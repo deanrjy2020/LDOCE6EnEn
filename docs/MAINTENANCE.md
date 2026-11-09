@@ -38,7 +38,17 @@ The initial `split -> merge --pristine` must reproduce the input byte for byte. 
 
 ## Daily workflow (Git Bash)
 
-Edit the relevant shard body, add a regression test, then run `python run.py --build`.
+The AI must complete these steps by default for an actual dictionary bugfix:
+
+1. Locate all affected records, including duplicate keys, and edit only the relevant TXT bodies.
+2. Add or extend a focused regression test in tests/test_*.py. Run the same test against pre-fix content and fixed content, and confirm fail-before/pass-after. Reuse existing coverage when it already detects this exact bug. Keep the test for future builds.
+3. Run `python run.py --build`. If the default output already exists, select a fresh --output without deleting previous artifacts.
+4. Review the final Git diff for both missing intended edits and unrelated changes. Keep keys, IDs, manifest metadata and shard boundaries unchanged.
+5. For rendering, navigation or audio changes, check the affected behavior in the reader when available. Report any reader check not performed and all actual test results.
+
+Do not stop at a TXT edit or ask the user to perform automated checks that the AI can run. Do not introduce a new expectation JSON or validation framework for every commit. Bulk migrations may justify a focused, one-time exact-transformation check. Documentation-only edits do not need new regression tests.
+
+The checks answer different questions: Git diff reviews scope; a regression test checks the reported bug; build read-back checks that packaging preserves the source. A matching diff or successful read-back does not replace the regression test, and none of these alone proves there are no new bugs.
 The build runs tests, merges the live shards internally, packs MDX and verifies all records by read-back. It does not require an old TXT or a manually maintained allow list.
 The tracked config/mdx-header.xml supplies header settings. Normal builds need neither original MDX nor an old TXT. Missing header config is an error unless --no-reference is explicit.
 
@@ -85,7 +95,7 @@ Keep checks focused on real maintenance risks:
 
 1. Verify byte-exact round-trip on the full corpus when importing or changing split/build code. Synthetic tests should cover duplicate keys, record boundaries, line endings, a final footer without a newline, meaningful whitespace, malformed input, and refusal to overwrite outputs.
 2. Review the Git diff before accepting a bugfix. Only intended records may change. Add a focused regression test and run --build. Previous-TXT scope checks are optional diagnostics, not daily prerequisites.
-3. Add a small regression test for the actual bug when useful. Locate the intended headword, sense, or content class and assert the expected behavior and relevant neighboring content. The test should fail before the fix and pass afterward. Do not merely reproduce the replacement regex or assert that it ran N times.
+3. Add or extend a small regression test for the actual bug, unless an existing test already detects it. Locate the intended headword, sense, or content class and assert the expected behavior and relevant neighboring content. The test should fail before the fix and pass afterward. Do not merely reproduce the replacement regex or assert that it ran N times.
 4. For changes to layout, anchors, scripts, or sound references, inspect affected records in the actual dictionary reader. Ordinary wording fixes do not require screenshots of the whole dictionary.
 
 Tag counts alone are not sufficient regression protection. Equal opening and closing counts do not prove correct nesting or that an example belongs to the intended sense. A failed automated check must return a nonzero exit code.
