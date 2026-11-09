@@ -1,0 +1,61 @@
+{
+  "source": "work/baseline-export/LongmanDictionaryOfContemporaryEnglish6thEnEn_20240202.mdx.txt",
+  "project": "dictionary",
+  "checks": {
+    "current_splitter_reproduces_source_shards": true,
+    "full_byte_roundtrip": true,
+    "full_scope_check": true,
+    "allowed_edit_passes_and_undeclared_edit_fails": true,
+    "pristine_build_rejects_edit_without_output": true,
+    "edited_build_matches_independent_expected_bytes": true,
+    "second_record_edit_is_rejected": true,
+    "new_html_error_is_rejected_even_when_record_allowed": true,
+    "html_self_closing_regression_is_rejected": true
+  },
+  "tool_sha256": {
+    "tools/dictionary_tools.py": "923222fee204ab0083f918a7b365905a3175779545079804bddf611647cf9dda",
+    "tools/dictionary_structure.py": "c5ce0f0f83c02123973a39e6cf9ec278a8ce2e05743fb26169f5e8c84bd5d208",
+    "tests/full_validation.py": "b25577f213517ec140bb3df95dbd1b75f4ddb3c07d2567a7d41bdf4baba1edd0",
+    "run.py": "e2069417d07f5e972c8c559628fd14505ad4b56ec40232ef0137349be0cfb354",
+    "tools/build_dictionary.py": "47396aa2065c861fec88bc91e7c70b9ce2e0883622aa2e2409f88f584018cfd8",
+    "tools/reference_mdx.py": "2bfcba51447a645177b65642cf02823d46bced51fdf077220f6389fad840f3b0",
+    "tools/tool.py": "4e82436aa4b3276548e3e3f397223fa480ac79d15036799353537d31150a44c2",
+    "config/mdx-header.xml": "3c8283f618e1a6de7101d897216e978fb6b4307e08d96c585afaae6ad5332662"
+  },
+  "split": {
+    "records": 52746,
+    "chunks": 565,
+    "bytes": 1153290084,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6"
+  },
+  "build": {
+    "records": 52746,
+    "bytes": 1153290084,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6"
+  },
+  "independent_byte_comparison": {
+    "bytes": 1153290084,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6",
+    "md5": "b401466dbadde35d82f462b9018595c9"
+  },
+  "scope": {
+    "records": 52746,
+    "changed_records": [],
+    "unchanged_records": 52746,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6",
+    "structure_comparison": true,
+    "baseline": "work/baseline-export/LongmanDictionaryOfContemporaryEnglish6thEnEn_20240202.mdx.txt"
+  },
+  "chunk_count": 565,
+  "formatted_source_bytes": 1164953288,
+  "elapsed_seconds": 423.394,
+  "status": "passed",
+  "workflow": {
+    "tests": 87,
+    "daily_build_requires_original_mdx": false,
+    "daily_build_requires_old_txt": false,
+    "header_config": "config/mdx-header.xml",
+    "full_build_records": 52746,
+    "output": "out/build-workflow-verified.mdx"
+  }
+}

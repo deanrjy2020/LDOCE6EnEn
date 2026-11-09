@@ -1,0 +1,19 @@
+{
+  "mdx": "build/2024/LongmanDictionaryOfContemporaryEnglish6thEnEn.mdx",
+  "md5": "01f052e6ce6c8a94b47f79550bb2411a",
+  "selected_by_user": "2026-11-08",
+  "status": "Imported and full-corpus validation passed",
+  "txt": "build/2024/LongmanDictionaryOfContemporaryEnglish6thEnEn.txt",
+  "txt_note": "mdict_utils unpacks the MDX without the final CRLF (1,153,290,082 bytes). The accepted baseline TXT ends with CRLF; append it to match txt_checksums.",
+  "txt_checksums": {
+    "bytes": 1153290084,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6",
+    "md5": "b401466dbadde35d82f462b9018595c9"
+  },
+  "dictionary": "dictionary",
+  "records": 52746,
+  "chunks": 565,
+  "validation": "docs/import-validation.json",
+  "shard_name_padding": 3,
+  "header": "config/mdx-header.xml"
+}

@@ -1,0 +1,53 @@
+{
+  "source": "work/baseline-export/LongmanDictionaryOfContemporaryEnglish6thEnEn_20240202.mdx.txt",
+  "project": "dictionary",
+  "checks": {
+    "current_splitter_reproduces_source_shards": true,
+    "full_byte_roundtrip": true,
+    "full_scope_check": true,
+    "allowed_edit_passes_and_undeclared_edit_fails": true,
+    "pristine_build_rejects_edit_without_output": true,
+    "edited_build_matches_independent_expected_bytes": true,
+    "second_record_edit_is_rejected": true,
+    "new_html_error_is_rejected_even_when_record_allowed": true,
+    "html_self_closing_regression_is_rejected": true
+  },
+  "tool_sha256": {
+    "tools/dictionary_tools.py": "2c601bd5dd385a0cd2a93a49f4070c1ce15927dc3f32df63e22b75827a62f3e4",
+    "tools/dictionary_structure.py": "c5ce0f0f83c02123973a39e6cf9ec278a8ce2e05743fb26169f5e8c84bd5d208",
+    "tests/full_validation.py": "b25577f213517ec140bb3df95dbd1b75f4ddb3c07d2567a7d41bdf4baba1edd0"
+  },
+  "split": {
+    "records": 52746,
+    "chunks": 565,
+    "bytes": 1153290084,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6"
+  },
+  "build": {
+    "records": 52746,
+    "bytes": 1153290084,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6"
+  },
+  "independent_byte_comparison": {
+    "bytes": 1153290084,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6",
+    "md5": "b401466dbadde35d82f462b9018595c9"
+  },
+  "scope": {
+    "records": 52746,
+    "changed_records": [],
+    "unchanged_records": 52746,
+    "sha256": "9ca11df5d8bdd47389a54f43ee42d33816cc96ce097fa96eea56318b0f48b6e6",
+    "structure_comparison": true,
+    "baseline": "work/baseline-export/LongmanDictionaryOfContemporaryEnglish6thEnEn_20240202.mdx.txt"
+  },
+  "chunk_count": 565,
+  "formatted_source_bytes": 1164953288,
+  "elapsed_seconds": 289.566,
+  "status": "passed",
+  "original_mdx": {
+    "path": "tmp/LongmanDictionaryOfContemporaryEnglish6thEnEn_20240202.mdx",
+    "md5": "01f052e6ce6c8a94b47f79550bb2411a"
+  },
+  "shard_name_padding": 3
+}

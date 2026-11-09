@@ -1,0 +1,167 @@
+{
+  "shards": 565,
+  "body_lines": 11874188,
+  "mean_chars": 96.77593794203023,
+  "median_chars": 67,
+  "p95_chars": 214,
+  "p99_chars": 352,
+  "maximum_chars": 23048,
+  "over_chars": {
+    "200": 861597,
+    "500": 68931,
+    "1000": 9785,
+    "2000": 6484,
+    "5000": 38,
+    "10000": 3
+  },
+  "longest": [
+    {
+      "chars": 23048,
+      "file": "entries/part-176.txt",
+      "line": 5421,
+      "key": "faq-about 33de5e2430c248afb78dd34e20f35466",
+      "tag_counts": {
+        "div": 1,
+        "h1": 1,
+        "p": 26,
+        "i": 11,
+        "h2": 2,
+        "b": 2,
+        "h3": 15,
+        "span": 3,
+        "br": 2,
+        "table": 1,
+        "tbody": 1,
+        "tr": 6,
+        "td": 12
+      },
+      "longest_tag_chars": 402
+    },
+    {
+      "chars": 21891,
+      "file": "entries/part-176.txt",
+      "line": 5439,
+      "key": "faq-about 33de5e2430c248afb78dd34e20f35466",
+      "tag_counts": {
+        "div": 1,
+        "h2": 1,
+        "h3": 3,
+        "p": 39,
+        "br": 43,
+        "em": 1,
+        "strong": 29,
+        "a": 2
+      },
+      "longest_tag_chars": 352
+    },
+    {
+      "chars": 15661,
+      "file": "entries/part-176.txt",
+      "line": 5435,
+      "key": "faq-about 33de5e2430c248afb78dd34e20f35466",
+      "tag_counts": {
+        "li": 1,
+        "p": 18,
+        "h3": 9,
+        "i": 4,
+        "h2": 1,
+        "span": 3,
+        "br": 2,
+        "table": 1,
+        "tbody": 1,
+        "tr": 6,
+        "td": 12
+      },
+      "longest_tag_chars": 402
+    },
+    {
+      "chars": 8573,
+      "file": "entries/part-210.txt",
+      "line": 9,
+      "key": "go",
+      "tag_counts": {
+        "span": 235
+      },
+      "longest_tag_chars": 87
+    },
+    {
+      "chars": 7834,
+      "file": "entries/part-176.txt",
+      "line": 5419,
+      "key": "faq-about 33de5e2430c248afb78dd34e20f35466",
+      "tag_counts": {
+        "div": 1,
+        "table": 2,
+        "thead": 1,
+        "tr": 31,
+        "th": 2,
+        "tbody": 2,
+        "td": 60,
+        "b": 25,
+        "span": 6,
+        "i": 1
+      },
+      "longest_tag_chars": 140
+    },
+    {
+      "chars": 7810,
+      "file": "entries/part-511.txt",
+      "line": 9,
+      "key": "time"
+    },
+    {
+      "chars": 7679,
+      "file": "entries/part-212.txt",
+      "line": 9,
+      "key": "good"
+    },
+    {
+      "chars": 7425,
+      "file": "entries/part-089.txt",
+      "line": 9441,
+      "key": "come"
+    },
+    {
+      "chars": 7097,
+      "file": "entries/part-176.txt",
+      "line": 5415,
+      "key": "faq-about 33de5e2430c248afb78dd34e20f35466"
+    },
+    {
+      "chars": 7063,
+      "file": "entries/part-548.txt",
+      "line": 4072,
+      "key": "way"
+    },
+    {
+      "chars": 6971,
+      "file": "entries/part-206.txt",
+      "line": 8,
+      "key": "get"
+    },
+    {
+      "chars": 6956,
+      "file": "entries/part-427.txt",
+      "line": 1928,
+      "key": "run"
+    },
+    {
+      "chars": 6478,
+      "file": "entries/part-548.txt",
+      "line": 7994,
+      "key": "way"
+    },
+    {
+      "chars": 6218,
+      "file": "entries/part-117.txt",
+      "line": 9,
+      "key": "cut"
+    },
+    {
+      "chars": 6193,
+      "file": "entries/part-272.txt",
+      "line": 9,
+      "key": "know"
+    }
+  ]
+}

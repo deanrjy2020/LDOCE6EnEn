@@ -1,0 +1,8 @@
+.venv/
+tmp/
+build/
+__pycache__/
+*.pyc
+
+*.mdx
+*.mdd

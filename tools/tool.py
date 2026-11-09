@@ -1,0 +1,144 @@
+"""Git Bash wrappers call this Windows Python entry point."""
+import argparse
+from collections import Counter
+import hashlib
+import importlib.metadata
+import json
+import os
+from pathlib import Path
+import platform
+import subprocess
+import sys
+import tempfile
+
+from fsutil import move_with_retry
+
+ROOT = Path(__file__).resolve().parents[1]
+
+def check_environment():
+    cfg = json.loads((ROOT / 'tools/toolchain.json').read_text())
+    minor = '.'.join(platform.python_version_tuple()[:2])
+    if (minor, platform.system(), platform.machine().upper()) != (cfg['python'], cfg['system'], cfg['machine']):
+        raise ValueError('Python runtime differs from toolchain.json')
+    for name, version in cfg['packages'].items():
+        if importlib.metadata.version(name) != version:
+            raise ValueError(f'{name} version changed; run setup.sh')
+
+def run(*args):
+    subprocess.run([sys.executable, '-m', 'mdict_utils', *map(str, args)], check=True,
+                   env={**os.environ, 'PYTHONUTF8': '1'})
+
+def entries(path):
+    """Compare unordered entries, preserving duplicate multiplicity and body whitespace.
+    Only CRLF/LF differences are normalized. An end marker must occupy its own line.
+    """
+    result = Counter()
+    key, body = None, []
+    with Path(path).open(encoding='utf-8-sig', newline=None) as stream:
+        for line in stream:
+            if line.rstrip('\n') == '</>':
+                if key is None or not body:
+                    raise ValueError(f'Malformed entry in {path}')
+                value = ''.join(body)
+                result[(key, hashlib.sha256(value.encode()).hexdigest())] += 1
+                key, body = None, []
+            elif key is None:
+                key = line.rstrip('\n')
+                if not key or key != key.strip():
+                    raise ValueError('Empty or padded headword is unsupported')
+            else:
+                body.append(line)
+    if key is not None:
+        raise ValueError('Missing final </> marker')
+    if not result:
+        raise ValueError('Empty dictionary')
+    return result
+
+def files(path):
+    return {str(p.relative_to(path)).replace('\\', '/'): hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in Path(path).rglob('*') if p.is_file()}
+
+def compare(source, archive):
+    with tempfile.TemporaryDirectory(prefix='ldoce-verify-') as tmp:
+        run('-x', archive, '-d', tmp)
+        if archive.suffix == '.mdx':
+            expected = entries(source)
+            actual = entries(Path(tmp) / (archive.name + '.txt'))
+            kind = 'entries (including duplicates)'
+            count = sum(expected.values())
+        else:
+            expected, actual = files(source), files(Path(tmp))
+            kind, count = 'resource files', len(expected)
+        if expected != actual:
+            raise ValueError(f'Round-trip mismatch: {source} vs {archive}')
+        return {'verified': True, 'count': count, 'kind': kind,
+                'archive_sha256': hashlib.sha256(archive.read_bytes()).hexdigest()}
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument('action', choices=['pack', 'unpack', 'verify'])
+    p.add_argument('source', type=Path)
+    p.add_argument('target', type=Path)
+    p.add_argument('--reference', type=Path)
+    args = p.parse_args()
+    check_environment()
+    source, target = args.source.resolve(), args.target.resolve()
+    if not source.exists():
+        raise ValueError(f'Missing input: {source}')
+    if args.action == 'verify':
+        if target.suffix not in ('.mdx', '.mdd') or not target.is_file():
+            raise ValueError('Second argument must be an existing .mdx or .mdd')
+        print(json.dumps(compare(source, target), indent=2))
+        return
+    if target.exists():
+        raise ValueError(f'Refusing to overwrite: {target}')
+    if args.action == 'unpack':
+        if source.suffix not in ('.mdx', '.mdd'):
+            raise ValueError('Input extension must be lowercase .mdx or .mdd')
+        run('-x', source, '-d', target)
+        return
+    if target.suffix not in ('.mdx', '.mdd'):
+        raise ValueError('Output extension must be lowercase .mdx or .mdd')
+    if target.suffix == '.mdx':
+        if not source.is_file():
+            raise ValueError('MDX source must be a UTF-8 text file')
+        entries(source)
+    elif not source.is_dir():
+        raise ValueError('MDD source must be a resource directory')
+    if source.is_dir() and target.is_relative_to(source):
+        raise ValueError('Output must be outside resource directory')
+    if args.reference is not None:
+        if args.action != 'pack' or target.suffix != '.mdx':
+            raise ValueError('--reference requires MDX packing')
+        from reference_mdx import validate_reference, apply_reference
+        validate_reference(args.reference)
+    cfg = json.loads((ROOT / 'config/build.json').read_text())
+    if args.reference is not None and cfg['encoding'].lower().replace('-', '') != 'utf8':
+        raise ValueError('Reference mode requires UTF-8 build config')
+    target.parent.mkdir(parents=True, exist_ok=True)
+    # Only publish after successful round-trip; temp output stays on same filesystem.
+    with tempfile.TemporaryDirectory(prefix='.ldoce-build-', dir=target.parent) as tmp:
+        staged = Path(tmp) / target.name
+        run('--title', ROOT / 'config/title.html', '--description', ROOT / 'config/description.html',
+            '--encoding', cfg['encoding'], '--key-size', cfg['key_size_kib'],
+            '--record-size', cfg['record_size_kib'], '-a', source, staged)
+        reference_report = apply_reference(staged, args.reference) if args.reference is not None else None
+        report = compare(source, staged)
+        if reference_report is not None:
+            report['reference_metadata'] = reference_report
+            if args.reference.suffix.lower() == '.mdx':
+                with args.reference.open('rb') as stream:
+                    original_md5 = hashlib.file_digest(stream, 'md5').hexdigest()
+                with staged.open('rb') as stream:
+                    packed_md5 = hashlib.file_digest(stream, 'md5').hexdigest()
+                report.update(original_md5=original_md5, packed_md5=packed_md5, binary_identical=original_md5 == packed_md5)
+        if target.exists():
+            raise ValueError(f'Refusing to overwrite: {target}')
+        move_with_retry(staged, target, replace=True)
+    print(json.dumps(report, indent=2))
+
+if __name__ == '__main__':
+    try:
+        main()
+    except (ValueError, subprocess.CalledProcessError) as exc:
+        sys.exit(f'ERROR: {exc}')
