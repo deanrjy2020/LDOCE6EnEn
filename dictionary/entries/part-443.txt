@@ -1,5 +1,5 @@
 serve
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serve_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serve_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serve_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serve_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_serve_1"></a>
 <span class="entry">
@@ -1509,10 +1509,10 @@ serve
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">servant</span></span><span class="w"><span class="wfwd">serve</span></span><span class="w"><span class="wfwd">server</span></span><span class="w"><span class="wfwd">service</span></span><span class="w"><span class="wfwd">disservice</span></span><span class="w">the services</span><span class="w"><span class="wfwd">serving</span></span><span class="w"><span class="wfwd">servery</span></span><span class="w"><span class="wfwd">servicing</span></span><span class="w"><span class="wfwd">servility</span></span><span class="w"><span class="wfwd">servitude</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">serviceable</span></span><span class="w"><span class="wfwd">servile</span></span><span class="w"><span class="wfwd">serving</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">serve</span></span><span class="w"><span class="wfwd">service</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_serve_2_s1"></a>
 <span class="sense"> 
 <span class="def">the action in a game such as tennis or <span class="nondv"><span class="refhwd">volleyball</span></span> when you throw the ball in the air and hit it over the net</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 server
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_server_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_server_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_server"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">server</span><span class="hyphenation frequent">serv<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːrvər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/server0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/server.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2774,10 +2774,10 @@ server
 <span class="example"><a href="sound://exa/bre/7/p008-000704181.mp3"><img src="img/spkr_g.png"></a>&nbsp;salad servers</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_server_s4"></a>
 <span class="sense"><span class="sensenum">4</span><span class="geo"> American English</span>
 <span class="def"> someone whose job is to bring you your food in a restaurant</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;waiter</span><span class="syn"><span class="neutral">, </span>waitress</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 server farm
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_server farm_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_server farm_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_server_farm"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">server farm</span><span class="hyphenation">ˈserver farm</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/ld42server_farm.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld42server_farm.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -3863,19 +3863,19 @@ server farm
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_server_farm_s1"></a>
 <span class="sense"> 
 <span class="def">an office which has a large amount of computer equipment holding all the software and information for websites</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 server-side
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_server-side_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_server-side_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_server_side"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">server-side</span><span class="hyphenation">ˈserver-side</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/9/ldoce6server_side.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ldoce6server_side.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_server_side_s1"></a>
 <span class="sense"> 
 <span class="def">relating to software that runs on a <span class="nondv"><span class="refhwd">server</span></span> rather than on the user's own computer</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 servery
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servery_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servery_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_servery"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">servery</span><span class="hyphenation">ser<span class="hs0"></span>ve<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvəri</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>serveries</span><span class="neutral">)</span></span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/b/ld41servery.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41servery.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4646,10 +4646,10 @@ servery
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">servant</span></span><span class="w"><span class="wfwd">serve</span></span><span class="w"><span class="wfwd">server</span></span><span class="w"><span class="wfwd">service</span></span><span class="w"><span class="wfwd">disservice</span></span><span class="w">the services</span><span class="w"><span class="wfwd">serving</span></span><span class="w"><span class="wfwd">servery</span></span><span class="w"><span class="wfwd">servicing</span></span><span class="w"><span class="wfwd">servility</span></span><span class="w"><span class="wfwd">servitude</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">serviceable</span></span><span class="w"><span class="wfwd">servile</span></span><span class="w"><span class="wfwd">serving</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">serve</span></span><span class="w"><span class="wfwd">service</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_servery_s1"></a>
 <span class="sense"> 
 <span class="def">the part of a restaurant where you get food to take back to your table</span><span class="amequiv"> <span class="synopp">SYN</span> buffet<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 service
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_service_1"></a>
 <span class="entry">
@@ -6866,10 +6866,10 @@ service
 <span class="example"><a href="sound://exa/bre/c/p008-000704431.mp3"><img src="img/spkr_g.png"></a>&nbsp;schools that service local communities</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_service_2_s3"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_service_2_s4"></a><span class="lexunit">service a debt/loan</span><span class="registerlab"> technical</span>
 <span class="def"> to pay the <span class="nondv"><span class="refhwd">interest</span></span> on a debt</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 serviceable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serviceable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serviceable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_serviceable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">serviceable</span><span class="hyphenation">ser<span class="hs0"></span>vice<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvəsəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/ld41serviceable.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/serviceable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6896,10 +6896,10 @@ serviceable
 <span class="sense"> 
 <span class="def">ready or able to be used</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;usable</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000704460.mp3"><img src="img/spkr_g.png"></a>&nbsp;Some of these old tools are still serviceable.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 service area
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service area_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service area_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_service_area"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">service area</span><span class="hyphenation">ˈservice ˌarea</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/3/service_area0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41service_area.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7122,10 +7122,10 @@ service area
 <span class="wswd">zebra crossing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_service_area_s1"></a>
 <span class="sense"> 
 <span class="def">a place on a <span class="nondv"><span class="refhwd">motorway</span></span> where you can stop for petrol, food, toilets etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 service charge
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service charge_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service charge_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_service_charge"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">service charge</span><span class="hyphenation">ˈservice ˌcharge</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/brelasdeservice_charge.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/service_charge.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7399,10 +7399,10 @@ service charge
 <span class="sense"><span class="sensenum">3</span><span class="geo">American English</span>
 <span class="def"> an amount of money that is added to the price of something in order to pay for the services that you use when buying it</span><span class="brequiv"> <span class="synopp">SYN</span> booking fee<span class="geo"> British English</span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001693658.mp3"><img src="img/spkr_g.png"></a>&nbsp;There's a service charge for advance tickets.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 service club
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service club_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service club_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_service_club"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">service club</span><span class="hyphenation">ˈservice ˌclub</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/b/service_club0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/service_club.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -7535,10 +7535,10 @@ service club
 <span class="wswd">vertical, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_service_club_s1"></a>
 <span class="sense"> 
 <span class="def">a national organization made of smaller local groups in which members do things to help their <span class="nondv"><span class="refhwd">community</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 service industry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service industry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service industry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_service_industry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">service industry</span><span class="hyphenation">ˈservice ˌindustry</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/8/service_indust0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/service_industry.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7697,10 +7697,10 @@ service industry
 <span class="wswd">wheeling and dealing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_service_industry_s1"></a>
 <span class="sense"> 
 <span class="def">an industry that provides a service rather than a product, for example insurance or advertising</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 serviceman
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serviceman_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serviceman_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_serviceman"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">serviceman</span><span class="hyphenation">ser<span class="hs0"></span>vice<span class="hs0"></span>man</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvəsmən</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>servicemen</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-mən</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/serviceman0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/serviceman.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8078,10 +8078,10 @@ serviceman
 <span class="wswd">zero hour, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_serviceman_s1"></a>
 <span class="sense"> 
 <span class="def">a man who is a member of the military</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 service station
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service station_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_service station_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_service_station"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">service station</span><span class="hyphenation">ˈservice ˌstation</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/brelasdeservice_station.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/service_station.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8307,10 +8307,10 @@ service station
 <span class="wswd">zebra crossing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_service_station_s1"></a>
 <span class="sense"> 
 <span class="def">a place at the side of the road where you can stop to buy petrol, food, and other goods</span><span class="amequiv"> <span class="synopp">SYN</span> gas station<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 servicewoman
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servicewoman_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servicewoman_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_servicewoman"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">servicewoman</span><span class="hyphenation">ser<span class="hs0"></span>vice<span class="hs0"></span>wom<span class="hs0"></span>an</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvəsˌwʊmən</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>servicewomen</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-ˌwɪmɪn</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/brelasdeservicewoman.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadservicewoman.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8684,10 +8684,10 @@ servicewoman
 <span class="wswd">zero hour, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_servicewoman_s1"></a>
 <span class="sense"> 
 <span class="def">a woman who is a member of the military</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 servicing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servicing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servicing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_servicing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">servicing</span><span class="hyphenation">ser<span class="hs0"></span>vic<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvəsɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ld41servicing.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41servicing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8719,10 +8719,10 @@ servicing
 <span class="sense"> 
 <span class="def">when a machine or vehicle is examined and things are done to keep it working well</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001775723.mp3"><img src="img/spkr_g.png"></a>&nbsp;The new model is quieter, needs less servicing, and is more fuel-efficient.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 serviette
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serviette_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serviette_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_serviette"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">serviette</span><span class="hyphenation">ser<span class="hs0"></span>vi<span class="hs0"></span>ette</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsɜːviˈet</span><span class="amevarpron"><span class="neutral"> $ </span>ˌsɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/f/serviette0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/serviette.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8916,10 +8916,10 @@ serviette
 <span class="wswd">wooden spoon, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_serviette_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">napkin</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 servile
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servile_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servile_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_servile"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">servile</span><span class="hyphenation">ser<span class="hs0"></span>vile</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvaɪl</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːrv<i>ə</i>l, -vaɪl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/servile0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/servile.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8995,10 +8995,10 @@ servile
 <span class="example"><a href="sound://exa/bre/6/p008-000704591.mp3"><img src="img/spkr_g.png"></a>&nbsp;a servile attitude</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_servile_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">relating to <span class="nondv"><span class="refhwd">slave</span><span class="suffix">s</span></span> or to being a slave</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>servility</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">sɜːˈvɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>sɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 servility
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servility_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servility_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_servile"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">servile</span><span class="hyphenation">ser<span class="hs0"></span>vile</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvaɪl</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːrv<i>ə</i>l, -vaɪl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/servile0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/servile.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9074,10 +9074,10 @@ servility
 <span class="example"><a href="sound://exa/bre/6/p008-000704591.mp3"><img src="img/spkr_g.png"></a>&nbsp;a servile attitude</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_servile_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">relating to <span class="nondv"><span class="refhwd">slave</span><span class="suffix">s</span></span> or to being a slave</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>servility</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">sɜːˈvɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>sɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 serving
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serving_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serving_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serving_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_serving_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_serving_1"></a>
 <span class="entry">
@@ -9984,10 +9984,10 @@ serving
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">servant</span></span><span class="w"><span class="wfwd">serve</span></span><span class="w"><span class="wfwd">server</span></span><span class="w"><span class="wfwd">service</span></span><span class="w"><span class="wfwd">disservice</span></span><span class="w">the services</span><span class="w"><span class="wfwd">serving</span></span><span class="w"><span class="wfwd">servery</span></span><span class="w"><span class="wfwd">servicing</span></span><span class="w"><span class="wfwd">servility</span></span><span class="w"><span class="wfwd">servitude</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">serviceable</span></span><span class="w"><span class="wfwd">servile</span></span><span class="w"><span class="wfwd">serving</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">serve</span></span><span class="w"><span class="wfwd">service</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_serving_2_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_serving_2_s2"></a><span class="lexunit"> serving spoon/dish etc</span>
 <span class="def"> a spoon, dish etc that is used to serve food</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 servitude
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servitude_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servitude_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_servitude"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">servitude</span><span class="hyphenation">ser<span class="hs0"></span>vi<span class="hs0"></span>tude</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvɪtjuːd</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːrvɪtuːd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/3/ld41servitude.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/servitude.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10032,20 +10032,20 @@ servitude
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">servant</span></span><span class="w"><span class="wfwd">serve</span></span><span class="w"><span class="wfwd">server</span></span><span class="w"><span class="wfwd">service</span></span><span class="w"><span class="wfwd">disservice</span></span><span class="w">the services</span><span class="w"><span class="wfwd">serving</span></span><span class="w"><span class="wfwd">servery</span></span><span class="w"><span class="wfwd">servicing</span></span><span class="w"><span class="wfwd">servility</span></span><span class="w"><span class="wfwd">servitude</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">serviceable</span></span><span class="w"><span class="wfwd">servile</span></span><span class="w"><span class="wfwd">serving</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">serve</span></span><span class="w"><span class="wfwd">service</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_servitude_s1"></a>
 <span class="sense"> 
 <span class="def">the condition of being a <span class="nondv"><span class="refhwd">slave</span></span> or being forced to obey someone else</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;slavery</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 servo
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servo_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_servo_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_servo"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">servo</span><span class="hyphenation">ser·vo</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsɜːvəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈsɜːrvoʊ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>servos</span><span class="neutral">)</span></span><span class="gram"> [countable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/5/lpd_servo.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/servo_n.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_servo_s1"></a>
 <span class="sense"> 
 <span class="def">a part of a machine which passes on or increases a force or movement</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/ldoce5_exa001444.mp3"><img src="img/spkr_g.png"></a>&nbsp;servo-assisted brakes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sesame
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sesame_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sesame_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sesame"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sesame</span><span class="hyphenation">ses<span class="hs0"></span>a<span class="hs0"></span>me</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsesəmi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/ld41sesame.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/sesame.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10301,19 +10301,19 @@ sesame
 <span class="example"><span class="neutral">· </span>Serve immediately, sprinkled with <span class="colloinexa">sesame seeds</span> if desired. 6 to 8 appetizer servings.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sesame_s1"></a>
 <span class="sense"> 
 <span class="def">a tropical plant grown for its seeds and oil and used in cooking</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://open sesame#6504937708254a64972bf4d4ccdfcc9d_open_sesame"> <span class="refhwd">open sesame</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Sesame Street
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Sesame Street_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Sesame Street_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sesame_street"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Sesame Street</span><span class="hyphenation">ˈSesame ˌStreet</span> <a href="sound://hwd/bre/0/p028-000011031.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/p028-000011031.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sesame_street_s1"></a>
 <span class="sense"> 
 <span class="def">a popular and admired television programme for young children, made in the US and also shown in the UK. It teaches children about numbers, letters etc in an amusing way, and it also deals with social questions such as <span class="nondv"><span class="refhwd">racism</span></span> and attitudes to people who are <span class="nondv"><span class="refhwd">disabled</span></span>. The characters who appear in the programme include Big Bird, Kermit the Frog, and the Cookie Monster.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 session
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_session_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_session_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_session"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">session</span><span class="hyphenation frequent">ses<span class="hs0"></span>sion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈseʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W2</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/session0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/cession.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11330,10 +11330,10 @@ session
 <span class="example"><span class="neutral">· </span>We're doing a photo session tomorrow.</span></span>
 <span class="collocate"><span class="colloc collo">attend a session</span><span class="registerlab"> formal</span>
 <span class="example"><span class="neutral">· </span>Some doctors require patients to attend counselling sessions.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 set
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set_2"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set_3"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_set_1"></a>
 <span class="entry">
@@ -17041,10 +17041,10 @@ set
 <span class="example"><a href="sound://exa/bre/8/p008-001834623.mp3"><img src="img/spkr_g.png"></a>&nbsp;He stared at her, his face set.</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001834624.mp3"><img src="img/spkr_g.png"></a>&nbsp;Kate's face was set in a grim expression.</span><span class="colloexa"><span class="collo">set smile/teeth/jaw</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001834627.mp3"><img src="img/spkr_g.png"></a>&nbsp;'Damn you,' he said through set teeth.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 set-aside
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set-aside_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set-aside_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_set_aside"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">set-aside</span><span class="hyphenation">ˈset-aˌside</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/3/ld41set-aside.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld41set-aside.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17062,10 +17062,10 @@ set-aside
 <span class="example"><a href="sound://exa/bre/e/p008-001810914.mp3"><img src="img/spkr_g.png"></a>&nbsp;In 1976, Connecticut established one of the nation's first set-aside programs.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_set_aside_s3"></a>
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">an amount of money that is kept so that it can be used for a special purpose</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;reserve</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 setback
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_setback_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_setback_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_setback"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">setback</span><span class="hyphenation frequent">set<span class="hs0"></span>back</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsetbæk</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/setback0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/setback.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17265,10 +17265,10 @@ setback
 <span class="example"><span class="neutral">· </span>The policy has been successful, despite some early setbacks.</span></span>
 <span class="collocate"><span class="colloc collo">a political/military/economic setback</span>
 <span class="example"><span class="neutral">· </span>The defeat represented a major political setback for the conservatives.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 set piece
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set piece_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set piece_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_set_piece"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">set piece</span><span class="hyphenation">ˌset ˈpiece</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41set_piece.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/set_piece.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17414,10 +17414,10 @@ set piece
 <span class="example"><a href="sound://exa/bre/6/p008-000707712.mp3"><img src="img/spkr_g.png"></a>&nbsp;The trial scene is a classic set piece.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_set_piece_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo"> British English</span>
 <span class="def"> a move such as a <span class="nondv"><span class="refhwd">free kick</span></span> or a <span class="nondv"><span class="refhwd">corner</span></span> in a game of football,<span class="nondv"> <span class="refhwd">hockey</span></span> etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 set square
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set square_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_set square_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_set_square"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">set square</span><span class="hyphenation">ˈset square</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/7/ld41setsquare.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41setsquare.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -17634,10 +17634,10 @@ set square
 <span class="wswd">y-axis, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_set_square_s1"></a>
 <span class="sense"> 
 <span class="def">a flat piece of plastic or metal with three sides and one angle of 90°, used for drawing or testing angles</span><span class="amequiv"> <span class="synopp">SYN</span> triangle<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sett
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sett_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sett_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sett"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sett</span><span class="hyphenation">sett</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">set</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ld41sett.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld41sett.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17672,10 +17672,10 @@ sett
 <span class="example"><span class="neutral">· </span>The fields were ablaze with light from the setting sun.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sett_s1"></a>
 <span class="sense"> 
 <span class="def">a passage in the ground made by a <span class="nondv"><span class="refhwd">badger</span></span> as a place to live</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 settee
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_settee_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_settee_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_settee"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">settee</span><span class="hyphenation">set<span class="hs0"></span>tee</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">seˈtiː</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> especially British English</span> <a href="sound://hwd/bre/2/settee0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/settee.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17844,10 +17844,10 @@ settee
 <span class="example"><span class="neutral">· </span>Pauline <span class="colloinexa">sits</span> on the <span class="colloinexa">settee</span>, and asks for a cup of tea.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_settee_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/sofa.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a long comfortable seat with a back and usually with arms, for more than one person to sit on</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;sofa</span></span><span class="tail"></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 setter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_setter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_setter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_setter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">setter</span><span class="hyphenation">set<span class="hs0"></span>ter</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsetə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld41setter.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/setter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18444,10 +18444,10 @@ setter
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_setter_s5"></a><span class="lexunit">exam-setter/policy-setter etc</span><span class="geo"> British English</span>
 <span class="def"> someone who decides or organizes something as part of a job</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001693806.mp3"><img src="img/spkr_g.png"></a>&nbsp;Who's the question-setter for the quiz night?</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="reflex"> set the pattern/tone/trend</span><a href="entry://set#6504937708254a64972bf4d4ccdfcc9d_set_1_s5"> <span class="refhwd"><span class="neutral">at </span>set</span><span class="refhomnum">1</span><span class="refsensenum">(5)</span></a><a href="entry://pacesetter#6504937708254a64972bf4d4ccdfcc9d_pacesetter"><span class="neutral">, </span><span class="refhwd">pacesetter</span></a><a href="entry://trendsetter#6504937708254a64972bf4d4ccdfcc9d_trendsetter"><span class="neutral">, </span><span class="refhwd">trendsetter</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 setting
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_setting_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_setting_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_setting"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">setting</span><span class="hyphenation frequent">set<span class="hs0"></span>ting</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsetɪŋ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/setting0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/setting.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18922,5 +18922,5 @@ setting
 <span class="secheading">verbs</span>
 <span class="collocate"><span class="colloc collo">provide a setting</span>
 <span class="example"><span class="neutral">· </span>The hotel provides an ideal setting for conferences.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

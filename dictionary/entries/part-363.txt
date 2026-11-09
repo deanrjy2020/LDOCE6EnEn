@@ -1,5 +1,5 @@
 periwinkle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_periwinkle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_periwinkle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_periwinkle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">periwinkle</span><span class="hyphenation">per<span class="hs0"></span>i<span class="hs0"></span>win<span class="hs0"></span>kle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈperɪwɪŋk<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/9/ld41periwinkle.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/periwinkle1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -574,10 +574,10 @@ periwinkle
 <span class="def"> a small plant with light blue or white flowers that grows close to the ground</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_periwinkle_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span>
 <span class="def"> a small sea animal that lives in a shell and can be eaten</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;winkle</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perjure
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perjure_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perjure_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perjure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perjure</span><span class="hyphenation">per<span class="hs0"></span>jure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːdʒə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrdʒer</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/b/ld41perjure.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/perjure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -606,10 +606,10 @@ perjure
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_perjure_s2"></a><span class="lexunit">perjure yourself</span><span class="registerlab"> law</span>
 <span class="def"> to tell a lie after promising to tell the truth in a court of law</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perjured</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001560075.mp3"><img src="img/spkr_g.png"></a>&nbsp;perjured evidence</span></span><span class="runon"><span class="deriv"><span>—</span>perjurer</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perjured
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perjured_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perjured_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perjure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perjure</span><span class="hyphenation">per<span class="hs0"></span>jure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːdʒə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrdʒer</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/b/ld41perjure.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/perjure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -638,10 +638,10 @@ perjured
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_perjure_s2"></a><span class="lexunit">perjure yourself</span><span class="registerlab"> law</span>
 <span class="def"> to tell a lie after promising to tell the truth in a court of law</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perjured</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001560075.mp3"><img src="img/spkr_g.png"></a>&nbsp;perjured evidence</span></span><span class="runon"><span class="deriv"><span>—</span>perjurer</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perjurer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perjurer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perjurer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perjure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perjure</span><span class="hyphenation">per<span class="hs0"></span>jure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːdʒə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrdʒer</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/b/ld41perjure.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/perjure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -670,10 +670,10 @@ perjurer
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_perjure_s2"></a><span class="lexunit">perjure yourself</span><span class="registerlab"> law</span>
 <span class="def"> to tell a lie after promising to tell the truth in a court of law</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perjured</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001560075.mp3"><img src="img/spkr_g.png"></a>&nbsp;perjured evidence</span></span><span class="runon"><span class="deriv"><span>—</span>perjurer</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perjury
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perjury_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perjury_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perjury"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perjury</span><span class="hyphenation">per<span class="hs0"></span>ju<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːdʒəri</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> law</span> <a href="sound://hwd/bre/8/perjury0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/perjury.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1372,10 +1372,10 @@ perjury
 <span class="sense"> 
 <span class="def">the crime of telling a lie after promising to tell the truth in a court of law, or a lie told in this way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000351610.mp3"><img src="img/spkr_g.png"></a>&nbsp;Hall was found guilty of perjury.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perk
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perk_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perk_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perk_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perk_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_perk_1"></a>
 <span class="entry">
@@ -1835,10 +1835,10 @@ perk
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to become more active, more interesting, more attractive etc, or to make something do this</span><span class="gramexa"><span class="propform">perk something ↔ up</span>
 <span class="example"><a href="sound://exa/bre/1/p008-000351659.mp3"><img src="img/spkr_g.png"></a>&nbsp;A little chili will perk up the sauce.</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perkily
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perkily_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perkily_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perky"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perky</span><span class="hyphenation">perk<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːki</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrki</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/f/ld41perky.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/perky.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1865,10 +1865,10 @@ perkily
 <span class="sense"> 
 <span class="def">confident, happy, and active</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000351670.mp3"><img src="img/spkr_g.png"></a>&nbsp;a perky salesgirl</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perkily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>perkiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perkiness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perkiness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perkiness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perky"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perky</span><span class="hyphenation">perk<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːki</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrki</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/f/ld41perky.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/perky.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1895,10 +1895,10 @@ perkiness
 <span class="sense"> 
 <span class="def">confident, happy, and active</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000351670.mp3"><img src="img/spkr_g.png"></a>&nbsp;a perky salesgirl</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perkily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>perkiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perky
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perky_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perky_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perky"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perky</span><span class="hyphenation">perk<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːki</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrki</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/f/ld41perky.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/perky.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1925,19 +1925,19 @@ perky
 <span class="sense"> 
 <span class="def">confident, happy, and active</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000351670.mp3"><img src="img/spkr_g.png"></a>&nbsp;a perky salesgirl</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perkily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>perkiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Perlman, Itzhak
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perlman, Itzhak_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perlman, Itzhak_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perlman_itzhak"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Perlman, Itzhak</span><span class="hyphenation">Perl<span class="hs0"></span>man, Itz<span class="hs0"></span>hak</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːlmən</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrl-, ˈjɪtsɑːk</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/f/lpd_perlman.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/lpd_perlman.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perlman_itzhak_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1945–) </span> an American <span class="nondv"><span class="refhwd">violin</span></span> player, born in Tel Aviv, who is considered one of the best players of the twentieth century</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perm
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perm_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perm_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perm_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perm_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_perm_1"></a>
 <span class="entry">
@@ -2521,10 +2521,10 @@ perm
 <span class="sense"><span class="sensenum">2</span><span class="geo">British English</span>
 <span class="def"> to choose and combine a number of football games from the list given in the <span class="nondv"><span class="refhwd">football pools</span></span> in order to try to win money</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perming</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001560104.mp3"><img src="img/spkr_g.png"></a>&nbsp;a home perming kit</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permafrost
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permafrost_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permafrost_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permafrost"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permafrost</span><span class="hyphenation">per<span class="hs0"></span>ma<span class="hs0"></span>frost</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːməfrɒst</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrməfrɒːst</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/ld41permafrost.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/permafrost.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2749,10 +2749,10 @@ permafrost
 <span class="wswd">water table, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_permafrost_s1"></a>
 <span class="sense"> 
 <span class="def">a layer of soil that is always frozen in countries where it is very cold</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permanence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanence_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permanent</span><span class="hyphenation frequent">per<span class="hs0"></span>ma<span class="hs0"></span>nent</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːmənənt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/permanent_n0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/permanent1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3213,10 +3213,10 @@ permanence
 <span class="example"><span class="neutral">· </span>the secret of <span class="colloinexa">eternal youth</span></span>
 <span class="example"><span class="neutral">· </span>She has my <span class="colloinexa">eternal gratitude</span><span class="gloss"><span class="neutral"> (=</span>I will always be grateful to her<span class="neutral">)</span></span>.</span>
 <span class="example"><span class="neutral">· </span>You're always the <span class="colloinexa">eternal optimist</span>. <span class="gloss"><span class="neutral"> (=</span>you always think that good things will happen<span class="neutral">)</span></span></span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permanent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanent_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanent_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanent_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_1"></a>
 <span class="entry">
@@ -4014,10 +4014,10 @@ permanent
 <li>The catchphrase, after all, is a <span class="nodeword">fixture</span> in an otherwise protean world of television comedy.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_2_s1"></a>
 <span class="sense"> <span class="geo">American English</span>
 <span class="def"> a <span class="nondv"><span class="refhwd">perm</span><span class="refhomnum">1</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permanently
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanently_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanently_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permanently"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permanently</span><span class="hyphenation frequent">per<span class="hs0"></span>ma<span class="hs0"></span>nent<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːmənəntli</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/d/brelasdepermanently.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/laadpermanently.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4256,28 +4256,28 @@ permanently
 <span class="sense"> 
 <span class="def">always, or for a very long time</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;temporarily</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001560229.mp3"><img src="img/spkr_g.png"></a>&nbsp;The accident left him permanently disabled.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://always#6504937708254a64972bf4d4ccdfcc9d_always_s13"><span class="refhwd">always</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permanent press
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanent press_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanent press_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_press"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permanent press</span><span class="hyphenation">ˌpermanent ˈpress</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/d/ld41permanent_pres.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadpermanent_press.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_press_s1"></a>
 <span class="sense"> 
 <span class="def">a process used to treat cloth so that it does not <span class="nondv"><span class="refhwd">wrinkle</span></span> easily, or cloth that has been treated in this way</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Permanent Secretary
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Permanent Secretary_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Permanent Secretary_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_secretary"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Permanent Secretary</span><span class="hyphenation">ˌPermanent ˈSecretary</span><span class="pos"> noun</span> <a href="sound://hwd/bre/c/ld5_permanent_sec.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld5_permanent_sec.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_secretary_s1"></a>
 <span class="sense"> 
 <span class="def">the non-political head of a British government department. Each main government department (such as Health or Education) is run by a <span class="nondv"><span class="refhwd">secretary of state</span></span>, who is an elected politician, and a Permanent Secretary, who is a member of the <span class="nondv"><span class="refhwd">civil service</span></span> and does not change when the government changes.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permanent wave
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanent wave_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permanent wave_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_wave"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permanent wave</span><span class="hyphenation">ˌpermanent ˈwave</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> old-fashioned</span> <a href="sound://hwd/bre/9/ld41permanent_wave.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/permanent_wave.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4542,10 +4542,10 @@ permanent wave
 <span class="wswd">wrinkle, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_permanent_wave_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">perm</span><span class="refhomnum">1</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permatan
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permatan_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permatan_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permatanned"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permatanned</span><span class="hyphenation">per·ma·tanned</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːməˌtænd</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="geo"> British English</span> <a href="sound://hwd/bre/1/ld5_permatanned.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld5_permatanned.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_permatanned_s1"></a>
@@ -4553,10 +4553,10 @@ permatan
 <span class="def">a permatanned person is a white person who always has brown skin because they use <span class="nondv"><span class="refhwd">sunbed</span><span class="suffix">s</span></span> or products that colour their skin</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/ldoce5_exa001187.mp3"><img src="img/spkr_g.png"></a>&nbsp;a permatanned chat show host</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>permatan</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/ldoce5_exa001188.mp3"><img src="img/spkr_g.png"></a>&nbsp;He has dyed hair and a permatan.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permatanned
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permatanned_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permatanned_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permatanned"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permatanned</span><span class="hyphenation">per·ma·tanned</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːməˌtænd</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="geo"> British English</span> <a href="sound://hwd/bre/1/ld5_permatanned.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld5_permatanned.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_permatanned_s1"></a>
@@ -4564,10 +4564,10 @@ permatanned
 <span class="def">a permatanned person is a white person who always has brown skin because they use <span class="nondv"><span class="refhwd">sunbed</span><span class="suffix">s</span></span> or products that colour their skin</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/ldoce5_exa001187.mp3"><img src="img/spkr_g.png"></a>&nbsp;a permatanned chat show host</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>permatan</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/ldoce5_exa001188.mp3"><img src="img/spkr_g.png"></a>&nbsp;He has dyed hair and a permatan.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permeability
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permeability_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permeability_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permeable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permeable</span><span class="hyphenation">per<span class="hs0"></span>me<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːmiəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/1/ld41permeable.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/permeable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4589,10 +4589,10 @@ permeability
 <span class="sense"> 
 <span class="def">material that is permeable allows water, gas etc to pass through it</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;impermeable</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000351828.mp3"><img src="img/spkr_g.png"></a>&nbsp;the permeable cell membrane</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>permeability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːmiəˈbɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permeable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permeable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permeable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permeable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permeable</span><span class="hyphenation">per<span class="hs0"></span>me<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːmiəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/1/ld41permeable.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/permeable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4614,10 +4614,10 @@ permeable
 <span class="sense"> 
 <span class="def">material that is permeable allows water, gas etc to pass through it</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;impermeable</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000351828.mp3"><img src="img/spkr_g.png"></a>&nbsp;the permeable cell membrane</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>permeability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːmiəˈbɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permeate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permeate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permeate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permeate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permeate</span><span class="hyphenation">per<span class="hs0"></span>me<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːmieɪt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/f/permeate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/permeate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4725,10 +4725,10 @@ permeate
 <span class="def"> if ideas, beliefs, emotions etc permeate something, they are present in every part of it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000351858.mp3"><img src="img/spkr_g.png"></a>&nbsp;Racism continues to permeate our society.</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001560125.mp3"><img src="img/spkr_g.png"></a>&nbsp;An emotional intensity permeates every one of O'Connor's songs.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perming
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perming_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perming_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perm_2"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perm</span><span class="hyphenation">perm</span><span class="homnum">2</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/8/perm_v0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/perm1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -5027,10 +5027,10 @@ perming
 <span class="sense"><span class="sensenum">2</span><span class="geo">British English</span>
 <span class="def"> to choose and combine a number of football games from the list given in the <span class="nondv"><span class="refhwd">football pools</span></span> in order to try to win money</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perming</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001560104.mp3"><img src="img/spkr_g.png"></a>&nbsp;a home perming kit</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permissible
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permissible_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permissible_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permissible"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permissible</span><span class="hyphenation">per<span class="hs0"></span>mis<span class="hs0"></span>si<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈmɪsəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/a/permissible0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/permissible.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5067,10 +5067,10 @@ permissible
 <span class="sense"> 
 <span class="def">allowed by law or by the rules</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;allowable</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;impermissible</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000351876.mp3"><img src="img/spkr_g.png"></a>&nbsp;the maximum permissible level of radiation</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permission
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permission_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permission_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permission"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permission</span><span class="hyphenation frequent">per<span class="hs0"></span>mis<span class="hs0"></span>sion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈmɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W3</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/a/permission0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/permission.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5475,10 +5475,10 @@ permission
 <span class="example"><span class="neutral">· </span>With your permission, I'd like to talk to your son alone.</span></span>
 <span class="collocate"><span class="colloc collo">by kind permission of somebody</span><span class="registerlab"> formal</span><span class="collgloss"><span class="neutral"> (=</span>used for thanking someone for allowing something<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>This photograph is reproduced by kind permission of Country Living.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permissive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permissive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permissive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permissive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permissive</span><span class="hyphenation">per<span class="hs0"></span>mis<span class="hs0"></span>sive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈmɪsɪv</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/permissive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/permissive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5578,10 +5578,10 @@ permissive
 <span class="example"><a href="sound://exa/bre/5/p008-000351919.mp3"><img src="img/spkr_g.png"></a>&nbsp;parents who are too permissive</span>
 <span class="example"><a href="sound://exa/bre/7/p008-000351920.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">permissive society</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>permissiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000351926.mp3"><img src="img/spkr_g.png"></a>&nbsp;permissiveness in education</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permissiveness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permissiveness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permissiveness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permissive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permissive</span><span class="hyphenation">per<span class="hs0"></span>mis<span class="hs0"></span>sive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈmɪsɪv</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/permissive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/permissive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5681,10 +5681,10 @@ permissiveness
 <span class="example"><a href="sound://exa/bre/5/p008-000351919.mp3"><img src="img/spkr_g.png"></a>&nbsp;parents who are too permissive</span>
 <span class="example"><a href="sound://exa/bre/7/p008-000351920.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">permissive society</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>permissiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000351926.mp3"><img src="img/spkr_g.png"></a>&nbsp;permissiveness in education</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permit
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permit_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permit_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permit_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permit_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_permit_1"></a>
 <span class="entry">
@@ -6470,10 +6470,10 @@ permit
 <span class="example"><span class="neutral">· </span>More than 300,000 civilians, in a country of 6 million, have gun permits.</span></span>
 <span class="collocate"><span class="colloc collo">a fishing permit</span>
 <span class="example"><span class="neutral">· </span>To fish you'll need a rod licence and a fishing permit.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 permutation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permutation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_permutation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_permutation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">permutation</span><span class="hyphenation">per<span class="hs0"></span>mu<span class="hs0"></span>ta<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːmjʊˈteɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld41permutation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/permutation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6510,10 +6510,10 @@ permutation
 <span class="sense"> 
 <span class="def">one of the different ways in which a number of things can be arranged</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000352491.mp3"><img src="img/spkr_g.png"></a>&nbsp;a sandwich shop that sells every possible permutation of meat and bread</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://combination#6504937708254a64972bf4d4ccdfcc9d_combination"> <span class="refhwd">combination</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pernicious
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pernicious_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pernicious_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pernicious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pernicious</span><span class="hyphenation">per<span class="hs0"></span>ni<span class="hs0"></span>cious</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈnɪʃəs</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/1/pernicious0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/pernicious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6610,10 +6610,10 @@ pernicious
 <span class="def">very harmful or evil, often in a way that you do not notice easily</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000352511.mp3"><img src="img/spkr_g.png"></a>&nbsp;the pernicious effects of poverty</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001560162.mp3"><img src="img/spkr_g.png"></a>&nbsp;the media's pernicious influence</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://harmful#6504937708254a64972bf4d4ccdfcc9d_harmful_s2"><span class="refhwd">harmful</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perniciously</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pernicious anaemia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pernicious anaemia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pernicious anaemia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pernicious_anaemia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pernicious anaemia</span><span class="hyphenation">perˌnicious aˈnaemia</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> medical</span> <a href="sound://hwd/bre/0/ld41pernicious_ana.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41pernicious_ana.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7390,10 +7390,10 @@ pernicious anaemia
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pernicious_anaemia_s1"></a>
 <span class="sense"> 
 <span class="def">a severe form of <span class="nondv"><span class="refhwd">anaemia</span><span class="gloss"><span class="neutral"> (=</span>too few red blood cells in the blood<span class="neutral">)</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perniciously
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perniciously_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perniciously_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pernicious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pernicious</span><span class="hyphenation">per<span class="hs0"></span>ni<span class="hs0"></span>cious</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈnɪʃəs</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/1/pernicious0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/pernicious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7490,10 +7490,10 @@ perniciously
 <span class="def">very harmful or evil, often in a way that you do not notice easily</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000352511.mp3"><img src="img/spkr_g.png"></a>&nbsp;the pernicious effects of poverty</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001560162.mp3"><img src="img/spkr_g.png"></a>&nbsp;the media's pernicious influence</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://harmful#6504937708254a64972bf4d4ccdfcc9d_harmful_s2"><span class="refhwd">harmful</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perniciously</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pernickety
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pernickety_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pernickety_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pernickety"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pernickety</span><span class="hyphenation">per<span class="hs0"></span>nick<span class="hs0"></span>e<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈnɪkəti</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="geo"> British English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/a/ld41pernickety.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41pernickety.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7509,28 +7509,28 @@ pernickety
 <li>However, the Protocol system does not encourage additional enquiries on detailed and <span class="nodeword">pernickety</span> points.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pernickety_s1"></a>
 <span class="sense"> 
 <span class="def">worrying too much about small and unimportant things</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;fussy</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Peron, Eva
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perón, Eva_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perón, Eva_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_peron_eva"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Perón, Eva</span><span class="hyphenation">Pe<span class="hs0"></span>rón, E<span class="hs0"></span>va</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">peˈrɒn, pə-</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈrəʊn,</span><span class="pron"> ˈeɪvə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/p028-000009652.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld5_per__n_eva.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_peron_eva_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1919–52) </span> an Argentinian actress who married Juan <span class="nondv"><span class="refhwd">perón</span></span> in 1945. When he became president of Argentina in 1946, she became active in social and educational work in the country, and this made her extremely popular. Her life story is known especially through the musical show and film<span class="bookfilm"> Evita</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Peron, Juan Domingo
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perón, Juan Domingo_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perón, Juan Domingo_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_peron_juan_domingo"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Perón, Juan Domingo</span><span class="hyphenation">Perón, Juan Do<span class="hs0"></span>min<span class="hs0"></span>go</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">wɑːn dəˈmɪŋɡəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>hwɑːn-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/p028-000009653.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld5_per__n_juan_d.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_peron_juan_domingo_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1895–1974) </span> an army officer who became president of Argentina in 1946. He and his wife Eva <span class="nondv"><span class="refhwd">perón</span></span> were very popular but after she died he lost a lot of his popularity and had to leave the country in 1955. He returned and became president again in 1973.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 peroration
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_peroration_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_peroration_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_peroration"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">peroration</span><span class="hyphenation">per<span class="hs0"></span>o<span class="hs0"></span>ra<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌperəˈreɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/ld41peroration.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/peroration.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7770,28 +7770,28 @@ peroration
 <span class="def"> the last part of a speech, in which the main points are repeated</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_peroration_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">formal</span>
 <span class="def"> a long speech that sounds impressive but does not have much meaning</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Perot, Ross
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perot, Ross_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perot, Ross_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perot_ross"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Perot, Ross</span><span class="hyphenation">Pe<span class="hs0"></span>rot, Ross</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈrəʊ</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/ld5_perot_ross.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld5_perot_ross.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perot_ross_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1930–) </span> a rich US businessman who entered the election for president of the US in 1992 and 1996 although he was not connected with either of the two main political parties. Although many people did not think of him as a serious politician, he was considered by many to be more honest than other politicians.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perovskite
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perovskite_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perovskite_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perovskite"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perovskite</span><span class="hyphenation">pe<span class="hs0"></span>rov<span class="hs0"></span>skite</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈrɒfskaɪt</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈrɒːf-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/8/perovskite1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/perovskite1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perovskite_s1"></a>
 <span class="sense"> 
 <span class="def">a mineral that contains various types of metals that are used in industry</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 peroxide
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_peroxide_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_peroxide_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_peroxide"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">peroxide</span><span class="hyphenation">per<span class="hs0"></span>ox<span class="hs0"></span>ide</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈrɒksaɪd</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈrɑːk-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41peroxide.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/peroxide.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7870,19 +7870,19 @@ peroxide
 <span class="sense"> 
 <span class="def">a liquid chemical used to make hair light in colour or to kill <span class="nondv"><span class="refhwd">bacteria</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001765664.mp3"><img src="img/spkr_g.png"></a>&nbsp;her waist-length <span class="colloinexa">peroxide blonde</span> hair <span class="gloss"><span class="neutral"> (=</span>hair made light yellow using peroxide<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perp
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perp_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perp_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perp"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perp</span><span class="hyphenation">perp</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pɜːp</span><span class="amevarpron"><span class="neutral"> $ </span>pɜːrp</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/4/lpd_perp.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/perp_n.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perp_s1"></a>
 <span class="sense"> 
 <span class="def">a person who has committed a particular crime – used especially by police officers</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpendicular
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpendicular_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpendicular_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpendicular_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpendicular_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_perpendicular_1"></a>
 <span class="entry">
@@ -8432,10 +8432,10 @@ perpendicular
 <span class="wswd">y-axis, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perpendicular_2_s1"></a>
 <span class="sense"> 
 <span class="def">an exactly vertical position or line</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpendicularly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpendicularly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpendicularly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpendicular_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpendicular</span><span class="hyphenation">per<span class="hs0"></span>pen<span class="hs0"></span>dic<span class="hs0"></span>u<span class="hs0"></span>lar</span><span class="homnum">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːpənˈdɪkjələ◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːrpənˈdɪkjələr◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/perpendicular_0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/perpendicular1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8767,10 +8767,10 @@ perpendicularly
 <span class="example"><a href="sound://exa/bre/d/p008-001560180.mp3"><img src="img/spkr_g.png"></a>&nbsp;a road perpendicular to the highway</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perpendicular_1_s4"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_perpendicular_1_s5"></a><span class="lexunit">Perpendicular</span>
 <span class="def"> in the style of 14th- and 15th-century English churches, which are decorated with straight upright lines</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perpendicularly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetrate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetrate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetrate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetrate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetrate</span><span class="hyphenation">per<span class="hs0"></span>pe<span class="hs0"></span>trate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpətreɪt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/2/perpetrate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/perpetrate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8816,10 +8816,10 @@ perpetrate
 <span class="sense"> 
 <span class="def">to do something that is morally wrong or illegal</span><span class="relatedwd"><span class="neutral"> → </span>commit</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000352661.mp3"><img src="img/spkr_g.png"></a>&nbsp;Who could have perpetrated such a dreadful crime?</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perpetration</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːpəˈtreɪʃən</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetration
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetration_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetration_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetrate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetrate</span><span class="hyphenation">per<span class="hs0"></span>pe<span class="hs0"></span>trate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpətreɪt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/2/perpetrate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/perpetrate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8865,10 +8865,10 @@ perpetration
 <span class="sense"> 
 <span class="def">to do something that is morally wrong or illegal</span><span class="relatedwd"><span class="neutral"> → </span>commit</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000352661.mp3"><img src="img/spkr_g.png"></a>&nbsp;Who could have perpetrated such a dreadful crime?</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perpetration</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːpəˈtreɪʃən</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetrator
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetrator_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetrator_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetrator"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetrator</span><span class="hyphenation">per<span class="hs0"></span>pe<span class="hs0"></span>tra<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpətreɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrpətreɪtər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/e/ld41perpetrator.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadperpetrator.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8895,10 +8895,10 @@ perpetrator
 <span class="def">someone who does something morally wrong or illegal</span><span class="relatedwd"><span class="neutral"> → </span>culprit</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001765721.mp3"><img src="img/spkr_g.png"></a>&nbsp;The perpetrators were never caught.</span><span class="gramexa"><span class="propformprep">perpetrator of</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001765724.mp3"><img src="img/spkr_g.png"></a>&nbsp;The perpetrators of racially motivated violence must be punished.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetual
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetual_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetual_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetual"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetual</span><span class="hyphenation frequent">per<span class="hs0"></span>pet<span class="hs0"></span>u<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpetʃuəl</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span><span class="gram"> [usually before noun]</span> <a href="sound://hwd/bre/3/perpetual0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/perpetual.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9077,10 +9077,10 @@ perpetual
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">literary</span>
 <span class="def"> permanent</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000352694.mp3"><img src="img/spkr_g.png"></a>&nbsp;the perpetual snows of the mountaintops</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perpetually</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetually
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetually_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetually_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetual"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetual</span><span class="hyphenation frequent">per<span class="hs0"></span>pet<span class="hs0"></span>u<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpetʃuəl</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span><span class="gram"> [usually before noun]</span> <a href="sound://hwd/bre/3/perpetual0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/perpetual.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9259,10 +9259,10 @@ perpetually
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">literary</span>
 <span class="def"> permanent</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000352694.mp3"><img src="img/spkr_g.png"></a>&nbsp;the perpetual snows of the mountaintops</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perpetually</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetual motion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetual motion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetual motion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetual_motion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetual motion</span><span class="hyphenation">perˌpetual ˈmotion</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/ld41perpetual_moti.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadperpetual_motion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9280,10 +9280,10 @@ perpetual motion
 <li>Within the Boundless, which is in <span class="nodeword">perpetual</span> motion, worlds, including our world, come into being and pass away.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perpetual_motion_s1"></a>
 <span class="sense"> 
 <span class="def">the ability of a machine to always continue moving without getting energy from anywhere else, which is not considered possible</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetuate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetuate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetuate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetuate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetuate</span><span class="hyphenation frequent">per<span class="hs0"></span>pet<span class="hs0"></span>u<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpetʃueɪt</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/perpetuate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/perpetuate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -9366,10 +9366,10 @@ perpetuate
 <span class="sense"> 
 <span class="def">to make a situation, attitude etc, especially a bad one, continue to exist for a long time</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000352709.mp3"><img src="img/spkr_g.png"></a>&nbsp;an education system that perpetuates the divisions in our society</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perpetuation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˌpetʃuˈeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetuation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetuation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetuation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetuate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetuate</span><span class="hyphenation frequent">per<span class="hs0"></span>pet<span class="hs0"></span>u<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpetʃueɪt</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/perpetuate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/perpetuate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -9452,10 +9452,10 @@ perpetuation
 <span class="sense"> 
 <span class="def">to make a situation, attitude etc, especially a bad one, continue to exist for a long time</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000352709.mp3"><img src="img/spkr_g.png"></a>&nbsp;an education system that perpetuates the divisions in our society</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perpetuation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˌpetʃuˈeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perpetuity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetuity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perpetuity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perpetuity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perpetuity</span><span class="hyphenation">per<span class="hs0"></span>pe<span class="hs0"></span>tu<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːpəˈtjuːəti</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːrpɪˈtuː-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/1/ld41perpetuity.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/perpetuity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9479,10 +9479,10 @@ perpetuity
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_perpetuity_s2"></a><span class="lexunit">in perpetuity</span><span class="registerlab"> law</span>
 <span class="def"> for all future time</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;forever</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000352728.mp3"><img src="img/spkr_g.png"></a>&nbsp;The land had been promised to the Indian tribes in perpetuity.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perplex
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplex_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplex_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perplex"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perplex</span><span class="hyphenation">per<span class="hs0"></span>plex</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpleks</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/4/ld41perplex.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/perplex.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9547,10 +9547,10 @@ perplex
 <span class="def">if something perplexes you, it makes you feel confused and worried because it is difficult to understand</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;puzzle</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000352739.mp3"><img src="img/spkr_g.png"></a>&nbsp;Shea's symptoms perplexed the doctors.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perplexing</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001560175.mp3"><img src="img/spkr_g.png"></a>&nbsp;a perplexing problem</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perplexed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplexed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplexed_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perplexed"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perplexed</span><span class="hyphenation">per<span class="hs0"></span>plexed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈplekst</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/brelasdeperplexed.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadperplexed.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9602,10 +9602,10 @@ perplexed
 <span class="def">confused and worried by something that you do not understand</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;puzzled</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000352750.mp3"><img src="img/spkr_g.png"></a>&nbsp;The student looked at him, perplexed.</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001560177.mp3"><img src="img/spkr_g.png"></a>&nbsp;Perplexed investors tried to work out what the deal meant.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perplexedly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpleksədli, -ˈplekstli</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perplexedly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplexedly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplexedly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perplexed"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perplexed</span><span class="hyphenation">per<span class="hs0"></span>plexed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈplekst</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/brelasdeperplexed.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadperplexed.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9657,10 +9657,10 @@ perplexedly
 <span class="def">confused and worried by something that you do not understand</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;puzzled</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000352750.mp3"><img src="img/spkr_g.png"></a>&nbsp;The student looked at him, perplexed.</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001560177.mp3"><img src="img/spkr_g.png"></a>&nbsp;Perplexed investors tried to work out what the deal meant.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perplexedly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpleksədli, -ˈplekstli</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perplexing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplexing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplexing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perplex"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perplex</span><span class="hyphenation">per<span class="hs0"></span>plex</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpleks</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/4/ld41perplex.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/perplex.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9725,10 +9725,10 @@ perplexing
 <span class="def">if something perplexes you, it makes you feel confused and worried because it is difficult to understand</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;puzzle</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000352739.mp3"><img src="img/spkr_g.png"></a>&nbsp;Shea's symptoms perplexed the doctors.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>perplexing</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001560175.mp3"><img src="img/spkr_g.png"></a>&nbsp;a perplexing problem</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perplexity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplexity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perplexity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perplexity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perplexity</span><span class="hyphenation">per<span class="hs0"></span>plex<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈpleksəti</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>perplexities</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/3/ld41perplexity.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/perplexity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9752,10 +9752,10 @@ perplexity
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable usually plural]</span>
 <span class="def"> something that is complicated or difficult to understand</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000352772.mp3"><img src="img/spkr_g.png"></a>&nbsp;moral perplexities</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perquisite
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perquisite_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perquisite_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perquisite"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perquisite</span><span class="hyphenation">per<span class="hs0"></span>qui<span class="hs0"></span>site</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːkwəzɪt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/f/ld41perquisite.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/perquisite.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9777,20 +9777,20 @@ perquisite
 <li>To him an important embassy was a <span class="nodeword">perquisite</span> of birth rather than the culmination of years of painstaking effort.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perquisite_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">perk</span><span class="refhomnum">1</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Perrier
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perrier_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perrier_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perrier"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Perrier</span><span class="hyphenation">Per<span class="hs0"></span>ri<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈperieɪ</span><span class="neutral">/</span></span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/b/p028-000009655.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/p028-000009655.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perrier_s1"></a>
 <span class="sense"> 
 <span class="def">a type of <span class="nondv"><span class="refhwd">mineral water</span></span> from Vergèze in the south of France, which is naturally <span class="nondv"><span class="refhwd">carbonated</span></span> (=the <span class="nondv"><span class="refhwd">bubble</span><span class="suffix">s</span></span> in it are natural, not added), and its name is sometimes used to mean any kind of carbonated mineral water</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/ldoce5_exa001191.mp3"><img src="img/spkr_g.png"></a>&nbsp;Could I have two beers and a Perrier, please?</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Perrin, Reginald
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perrin, Reginald_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perrin, Reginald_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perrin_reginald"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Perrin, Reginald</span><span class="hyphenation">Per<span class="hs0"></span>rin, Re<span class="hs0"></span>gin<span class="hs0"></span>ald</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈperən, ˈredʒən<i>ə</i>ld</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/lpd_perrin.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/lpd_perrin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perrin_reginald_s1"></a>
@@ -9798,10 +9798,10 @@ Perrin, Reginald
 <span class="def">a character played by the actor Leonard Rossiter in the humorous British television programme<span class="bookfilm"> The Fall and Rise of Reginald Perrin</span>. He was a businessman who made people think that he had died in the sea, because he was bored with his life and wanted to start a new life as a different person.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perrin_reginald_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_perrin_reginald_s3"></a><span class="lexunit">do a Reggie Perrin</span><span class="geo"> British English</span><span class="registerlab"> informal</span>
 <span class="def"> to pretend to disappear or die so that you can start a different life</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perry</span><span class="hyphenation">per<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈperi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ld41perry.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41perry.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -10136,10 +10136,10 @@ perry
 <span class="wswd">yeast, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perry_s1"></a>
 <span class="sense"> <span class="geo">especially British English</span>
 <span class="def"> an alcoholic drink made from <span class="nondv"><span class="refhwd">pear</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 per se
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_per se_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_per se_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_per_se"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">per se</span><span class="hyphenation">per se</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜː ˈseɪ</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr ˈsiː, -ˈseɪ, ˌper ˈseɪ</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/f/ld41per_se.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/per_se.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10155,10 +10155,10 @@ per se
 <span class="sense"> 
 <span class="def">used to say that something is being considered alone, not with other connected things</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000352814.mp3"><img src="img/spkr_g.png"></a>&nbsp;The color of the shell per se does not affect the quality of the egg.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persecute
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persecute_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persecute_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persecute"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persecute</span><span class="hyphenation">per<span class="hs0"></span>se<span class="hs0"></span>cute</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːsɪkjuːt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/5/persecute0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/persecute.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10284,10 +10284,10 @@ persecute
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to deliberately cause difficulties for someone by annoying them often</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;harass</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000352830.mp3"><img src="img/spkr_g.png"></a>&nbsp;Like many celebrities, she complained of being persecuted by the press.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>persecutor</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persecution
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persecution_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persecution_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persecution"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persecution</span><span class="hyphenation frequent">per<span class="hs0"></span>se<span class="hs0"></span>cu<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːsɪˈkjuːʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/c/ldoce6persecution.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadpersecution.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persecution_s1"></a>
@@ -10295,10 +10295,10 @@ persecution
 <span class="def">cruel or unfair treatment of someone over a period of time, especially because of their religious or political beliefs</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000352842.mp3"><img src="img/spkr_g.png"></a>&nbsp;the persecution of writers who criticize the government</span>
 <span class="example"><a href="sound://exa/bre/e/ldoce6exa_00647.mp3"><img src="img/spkr_g.png"></a>&nbsp;They are refugees who are fleeing religious persecution.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persecution complex
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persecution complex_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persecution complex_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persecution_complex"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persecution complex</span><span class="hyphenation">perseˈcution ˌcomplex</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/persecution_co0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadpersecution_complex.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -11063,10 +11063,10 @@ persecution complex
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persecution_complex_s1"></a>
 <span class="sense"> 
 <span class="def">a mental illness in which someone believes that other people are trying to harm them</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persecutor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persecutor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persecutor_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persecute"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persecute</span><span class="hyphenation">per<span class="hs0"></span>se<span class="hs0"></span>cute</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːsɪkjuːt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/5/persecute0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/persecute.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11192,28 +11192,28 @@ persecutor
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to deliberately cause difficulties for someone by annoying them often</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;harass</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000352830.mp3"><img src="img/spkr_g.png"></a>&nbsp;Like many celebrities, she complained of being persecuted by the press.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>persecutor</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Persephone
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persephone_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persephone_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persephone"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Persephone</span><span class="hyphenation">Per<span class="hs0"></span>se<span class="hs0"></span>pho<span class="hs0"></span>ne</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pɜːˈsef<i>ə</i>ni</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/p028-000009659.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/p028-000009659.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persephone_s1"></a>
 <span class="sense"> 
 <span class="def">in Greek <span class="nondv"><span class="refhwd">mythology</span></span>, the daughter of <span class="nondv"><span class="refhwd">zeus</span></span> who was taken to the <span class="nondv"><span class="refhwd">underworld</span><span class="gloss"><span class="neutral"> (=</span>the place under the ground where the spirits of dead people live<span class="neutral">)</span></span></span> by <span class="nondv"><span class="refhwd">pluto</span></span>, the god of the Underworld, and made queen there. Zeus allowed her to return, but only for six months each year, from the beginning of Spring to the end of Summer. As a result, she represents death and rebirth, and the change from Winter into Spring. In Roman mythology her name is Proserpina, and in English she is sometimes called Proserpine.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Perseus
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perseus_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Perseus_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perseus"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Perseus</span><span class="hyphenation">Per<span class="hs0"></span>se<span class="hs0"></span>us</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːsiəs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000009660.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000009660.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_perseus_s1"></a>
 <span class="sense"> 
 <span class="def">in ancient Greek stories, a <span class="nondv"><span class="refhwd">hero</span></span> who killed <span class="nondv"><span class="refhwd">medusa</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 perseverance
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perseverance_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_perseverance_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_perseverance"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">perseverance</span><span class="hyphenation">per<span class="hs0"></span>se<span class="hs0"></span>ver<span class="hs0"></span>ance</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːsəˈvɪərəns</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːrsəˈvɪr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/perseverance0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/perseverance.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11326,10 +11326,10 @@ perseverance
 <span class="sense"> 
 <span class="def">determination to keep trying to achieve something in spite of difficulties – use this to show approval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000352864.mp3"><img src="img/spkr_g.png"></a>&nbsp;It took perseverance to overcome his reading problems.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persevere
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persevere_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persevere_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persevere"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persevere</span><span class="hyphenation">per<span class="hs0"></span>se<span class="hs0"></span>vere</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːsəˈvɪə</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːrsəˈvɪr</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive]</span> <a href="sound://hwd/bre/e/persevere0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/persevere.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11434,10 +11434,10 @@ persevere
 <span class="example"><a href="sound://exa/bre/2/p008-001766602.mp3"><img src="img/spkr_g.png"></a>&nbsp;It can be tricky at first, but persevere.</span><span class="gramexa"><span class="propformprep">persevere with</span>
 <span class="example"><a href="sound://exa/bre/c/p008-000352878.mp3"><img src="img/spkr_g.png"></a>&nbsp;He persevered with his task until he had succeeded in collecting an armful of firewood.</span></span><span class="gramexa"><span class="propform">persevere in (doing) something</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001584406.mp3"><img src="img/spkr_g.png"></a>&nbsp;She had persevered in her claim for compensation.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://continue#6504937708254a64972bf4d4ccdfcc9d_continue_s8"><span class="refhwd">continue</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>persevering</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persevering
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persevering_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persevering_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persevere"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persevere</span><span class="hyphenation">per<span class="hs0"></span>se<span class="hs0"></span>vere</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːsəˈvɪə</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːrsəˈvɪr</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive]</span> <a href="sound://hwd/bre/e/persevere0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/persevere.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11542,19 +11542,19 @@ persevering
 <span class="example"><a href="sound://exa/bre/2/p008-001766602.mp3"><img src="img/spkr_g.png"></a>&nbsp;It can be tricky at first, but persevere.</span><span class="gramexa"><span class="propformprep">persevere with</span>
 <span class="example"><a href="sound://exa/bre/c/p008-000352878.mp3"><img src="img/spkr_g.png"></a>&nbsp;He persevered with his task until he had succeeded in collecting an armful of firewood.</span></span><span class="gramexa"><span class="propform">persevere in (doing) something</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001584406.mp3"><img src="img/spkr_g.png"></a>&nbsp;She had persevered in her claim for compensation.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://continue#6504937708254a64972bf4d4ccdfcc9d_continue_s8"><span class="refhwd">continue</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>persevering</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Persia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Persia</span><span class="hyphenation">Per<span class="hs0"></span>sia</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːʃə, -ʒə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrʒə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/p028-000009661.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/p028-000009661.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persia_s1"></a>
 <span class="sense"> 
 <span class="def">the name used for Iran from ancient times until the early 20th century</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Persian
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persian_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persian_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persian_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persian_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_persian_1"></a>
 <span class="entry">
@@ -12152,10 +12152,10 @@ Persian
 <span class="def"> someone from Iran, especially in the time when it was called Persia</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persian_2_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[uncountable]</span>
 <span class="def"> the language used in Iran</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;Farsi</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Persian cat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persian cat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Persian cat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persian_cat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Persian cat</span><span class="hyphenation">ˌPersian ˈcat</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/ld41persian_cat.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laadpersian_cat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12745,10 +12745,10 @@ Persian cat
 <span class="wswd">zygote, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persian_cat_s1"></a>
 <span class="sense"> 
 <span class="def">a cat with long silky hair</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persimmon
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persimmon_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persimmon_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persimmon"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persimmon</span><span class="hyphenation">per<span class="hs0"></span>sim<span class="hs0"></span>mon</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsɪmən</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/persimmon0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/persimmon.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13168,10 +13168,10 @@ persimmon
 <span class="wswd">Yorkshire pudding, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persimmon_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/ldoce_255.png" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a soft orange-coloured fruit that grows in hot countries</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persist</span><span class="hyphenation frequent">per<span class="hs0"></span>sist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsɪst</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="ac">AWL</span><span class="pos"> verb</span> <a href="sound://hwd/bre/0/persist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/persist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13447,10 +13447,10 @@ persist
 <span class="sense"><span class="sensenum">2</span><span class="gram">[intransitive]</span>
 <span class="def"> if something bad persists, it continues to exist or happen</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001584419.mp3"><img src="img/spkr_g.png"></a>&nbsp;If the pain persists, you must see a doctor.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://continue#6504937708254a64972bf4d4ccdfcc9d_continue_s8"><span class="refhwd">continue</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persistence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persistence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persistence_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persistence"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persistence</span><span class="hyphenation frequent">per<span class="hs0"></span>sis<span class="hs0"></span>tence</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsɪst<i>ə</i>ns</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/ld41persistence.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadpersistence.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13503,10 +13503,10 @@ persistence
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">when something continues to exist or happen, especially for longer than is usual or desirable</span><span class="gramexa"><span class="propformprep">persistence of</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001585022.mp3"><img src="img/spkr_g.png"></a>&nbsp;the persistence of high unemployment in the post-war years</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persistent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persistent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persistent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persistent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persistent</span><span class="hyphenation frequent">per<span class="hs0"></span>sis<span class="hs0"></span>tent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsɪst<i>ə</i>nt</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/persistent0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/persistent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13737,10 +13737,10 @@ persistent
 <span class="example"><a href="sound://exa/bre/6/p008-001584422.mp3"><img src="img/spkr_g.png"></a>&nbsp;persistent efforts</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001766605.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">Persistent offenders</span><span class="gloss"><span class="neutral"> (=</span>people who often break the law<span class="neutral">)</span></span><span class="geo"> </span> face a prison sentence.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>persistently</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001839837.mp3"><img src="img/spkr_g.png"></a>&nbsp;persistently low rainfall</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persistently
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persistently_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persistently_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persistent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persistent</span><span class="hyphenation frequent">per<span class="hs0"></span>sis<span class="hs0"></span>tent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsɪst<i>ə</i>nt</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/persistent0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/persistent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13971,10 +13971,10 @@ persistently
 <span class="example"><a href="sound://exa/bre/6/p008-001584422.mp3"><img src="img/spkr_g.png"></a>&nbsp;persistent efforts</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001766605.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">Persistent offenders</span><span class="gloss"><span class="neutral"> (=</span>people who often break the law<span class="neutral">)</span></span><span class="geo"> </span> face a prison sentence.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>persistently</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001839837.mp3"><img src="img/spkr_g.png"></a>&nbsp;persistently low rainfall</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persistent vegetative state
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persistent vegetative state_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persistent vegetative state_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persistent_vegetative_state"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persistent vegetative state</span><span class="hyphenation">perˌsistent ˈvegetative ˌstate</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> medical</span> <a href="sound://hwd/bre/7/ld44persistent_v.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41persistent_veg.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13985,10 +13985,10 @@ persistent vegetative state
 <li>He had been in a <span class="nodeword">persistent</span> vegetative state since being crushed in the Hillsborough disaster on April 15, 1989.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persistent_vegetative_state_s1"></a>
 <span class="sense"> 
 <span class="def">a condition in which someone's brain is so damaged that they cannot move or talk, and their condition is unlikely to improve</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persnickety
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persnickety_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persnickety_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persnickety"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persnickety</span><span class="hyphenation">per<span class="hs0"></span>snick<span class="hs0"></span>e<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsnɪkəti</span><span class="amevarpron"><span class="neutral"> $ </span>pər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="geo"> American English</span> <a href="sound://hwd/bre/5/ld41persnickety.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/persnickety.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14003,10 +14003,10 @@ persnickety
 <li><span class="nodeword">persnickety</span> rules</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_persnickety_s1"></a>
 <span class="sense"> 
 <span class="def">worrying too much about details that are not important – used to show disapproval</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 person
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_person_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_person_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_person"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">person</span><span class="hyphenation frequent">per<span class="hs0"></span>son</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːs<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/person0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/person.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14455,10 +14455,10 @@ person
 <span class="example"><span class="neutral">· </span>There are 25 people in the class.</span> <span class="cross"><span class="cross">✗</span></span>Don't say: <span class="badexa">There are 25 persons in the class.</span></span><span class="expl last"><span class="neutral">• </span>The plural <span class="expr">persons</span> is used in official English, for example in official notices, documents, or statements: 
 <span class="example"><span class="neutral">· </span>All persons born in the United States are citizens of the United States.</span>
 <span class="example"><span class="neutral">· </span>The maximum number of persons in each group is 14.</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 persona
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persona_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_persona_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_persona"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">persona</span><span class="hyphenation">per<span class="hs0"></span>so<span class="hs0"></span>na</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsəʊnə</span><span class="amevarpron"><span class="neutral"> $ </span>pərˈsoʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>personae</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-niː</span><span class="neutral">/</span></span><span class="linkword"> or</span><span class="pluralform"> personas</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/brelasdepersona.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/persona.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14510,10 +14510,10 @@ persona
 <span class="sense"> 
 <span class="def">the way you behave when you are with other people or in a particular situation, which gives people a particular idea about your character</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000353131.mp3"><img src="img/spkr_g.png"></a>&nbsp;Joel has a cheerful <span class="colloinexa">public persona</span> but in private he's different.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personable</span><span class="hyphenation">per<span class="hs0"></span>son<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːs<i>ə</i>nəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/ld41personable.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/personable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14538,10 +14538,10 @@ personable
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">person</span></span><span class="w"><span class="wfwd">personality</span></span><span class="w"><span class="wfwd">persona</span></span><span class="w"><span class="wfwd">personage</span></span><span class="w">the personals</span><span class="w"><span class="wfwd">personification</span></span><span class="w"><span class="wfwd">personnel</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">personal</span> ≠ <span class="opp"><span class="wfwd">impersonal</span></span></span><span class="w"><span class="wfwd">personalized</span></span><span class="w"><span class="wfwd">personable</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">personalize</span></span><span class="w"><span class="wfwd">personify</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">personally</span> ≠ <span class="opp"><span class="wfwd">impersonally</span></span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personable_s1"></a>
 <span class="sense"> 
 <span class="def">someone who is personable is attractive and pleasant</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personage</span><span class="hyphenation">per<span class="hs0"></span>son<span class="hs0"></span>age</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːs<i>ə</i>nɪdʒ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/0/ld41personage.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/personage.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14566,10 +14566,10 @@ personage
 <span class="sense"> 
 <span class="def">a person, usually someone famous or important</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000353153.mp3"><img src="img/spkr_g.png"></a>&nbsp;a royal personage</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal</span><span class="hyphenation frequent">per<span class="hs0"></span>son<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːs<i>ə</i>nəl</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/personal_las2_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/personal1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15671,10 +15671,10 @@ personal
 <span class="secheading">phrases</span>
 <span class="collocate"><span class="colloc collo">for personal reasons</span>
 <span class="example"><span class="neutral">· </span>The company's chief executive has resigned for personal reasons.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal ad
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal ad_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal ad_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_ad"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal ad</span><span class="hyphenation">ˈpersonal ˌad</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41personal_ad.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadpersonal_ad.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -16060,10 +16060,10 @@ personal ad
 <span class="wswd">write-up, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_ad_s1"></a>
 <span class="sense"> 
 <span class="def">a short advertisement put in a newspaper or magazine by someone who wants a friend or <span class="nondv"><span class="refhwd">lover</span></span></span><span class="relatedwd"><span class="neutral"> → </span>lonely hearts</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal allowance
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal allowance_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal allowance_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_allowance"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal allowance</span><span class="hyphenation">ˌpersonal alˈlowance</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/personal_allow0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41personal_allow.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16186,10 +16186,10 @@ personal allowance
 <span class="wswd">zero-rated, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_allowance_s1"></a>
 <span class="sense"> <span class="geo">British English</span>
 <span class="def"> the amount of money that you can earn each year before you must pay <span class="nondv"><span class="refhwd">income tax</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal assistant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal assistant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal assistant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_assistant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal assistant</span><span class="hyphenation">ˌpersonal asˈsistant</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> PA</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/b/ld41personal_assis.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadpersonal_assistant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16308,10 +16308,10 @@ personal assistant
 <span class="def">someone who works for one person and helps them do their job</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_assistant_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo">British English</span>
 <span class="def"> someone who works as a secretary for one person</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal column
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal column_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal column_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_column"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal column</span><span class="hyphenation">ˈpersonal ˌcolumn</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/f/ld41personal_colum.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41personal_colum.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16702,10 +16702,10 @@ personal column
 <span class="wswd">write-up, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_column_s1"></a>
 <span class="sense"> 
 <span class="def">a part of a newspaper in which people can have private or personal messages printed</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal communicator
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal communicator_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal communicator_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_communicator"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal communicator</span><span class="hyphenation">ˌpersonal comˈmunicator</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/ld42personal_commu.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld42personal_commu.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17797,10 +17797,10 @@ personal communicator
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_communicator_s1"></a>
 <span class="sense"> 
 <span class="def">a small computer that you can carry with you and use to send, store, and receive <span class="nondv"><span class="refhwd">fax</span><span class="suffix">es</span></span>, or spoken or written messages</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal computer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal computer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal computer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_computer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal computer</span><span class="hyphenation">ˌpersonal comˈputer</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/personal_compu0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/personal_computer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18893,19 +18893,19 @@ personal computer
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_computer_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">PC</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal data organizer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal data organizer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal data organizer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_data_organizer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal data organizer</span><span class="hyphenation">ˌpersonal ˈdata ˌorganizer</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld42personal_data_.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld42personal_data_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_data_organizer_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">PDA</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal digital assistant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal digital assistant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal digital assistant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_digital_assistant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal digital assistant</span><span class="hyphenation">ˌpersonal ˌdigital asˈsistant</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld42personal_digit.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld42personal_digit.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18916,10 +18916,10 @@ personal digital assistant
 <li>Of course the other important contributing factor to the success of the <span class="nodeword">personal</span> digital assistant will be software.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_digital_assistant_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">PDA</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal electronic device
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal electronic device_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal electronic device_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_electronic_device"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal electronic device</span><span class="hyphenation">ˌpersonal elecˌtronic deˈvice</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld42personal_elect.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadpersonal_electronic_de.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -20005,10 +20005,10 @@ personal electronic device
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_electronic_device_s1"></a>
 <span class="sense"> 
 <span class="def">a piece of electronic equipment, such as a <span class="nondv"><span class="refhwd">laptop</span></span> computer or a <span class="nondv"><span class="refhwd">mobile phone</span></span>, that is small and easy to carry</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal exemption
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal exemption_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal exemption_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_exemption"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal exemption</span><span class="hyphenation">ˌpersonal exˈemption</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/b/ld41personal_exemp.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadpersonal_exemption.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20021,10 +20021,10 @@ personal exemption
 <li>The <span class="nodeword">personal</span> exemption was nearly doubled to $ 2, 000 in 1989 and then indexed for inflation.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_exemption_s1"></a>
 <span class="sense"> 
 <span class="def">the amount of money that you can earn each year before you must pay <span class="nondv"><span class="refhwd">income tax</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personal identification number
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal identification number_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personal identification number_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personal_identification_number"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personal identification number</span><span class="hyphenation">ˌpersonal identifiˈcation ˌnumber</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/brelasdepersonal_identific.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/personal_identification_num.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20212,10 +20212,10 @@ personal identification number
 <span class="wswd">yield spread, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personal_identification_number_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">pin</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personality
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personality_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personality_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personality"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personality</span><span class="hyphenation frequent">per<span class="hs0"></span>son<span class="hs0"></span>al<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːsəˈnæləti</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>personalities</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/2/personality_las2_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/personality.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20703,10 +20703,10 @@ personality
 <span class="example"><span class="neutral">· </span>The band eventually split because of personality clashes.</span></span>
 <span class="collocate"><span class="colloc collo">a personality test</span>
 <span class="example"><span class="neutral">· </span>Employers are increasingly using personality tests to help them select staff.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personality cult
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personality cult_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personality cult_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personality_cult"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personality cult</span><span class="hyphenation">personˈality ˌcult</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> cult of personality</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/ld41personality_cu.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadpersonality_cult.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20794,10 +20794,10 @@ personality cult
 <span class="wswd">wheeling and dealing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_personality_cult_s1"></a>
 <span class="sense"> 
 <span class="def">a situation in which people are encouraged to admire and praise a famous person, especially a political leader – used to show disapproval</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personalize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personalize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personalize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personalize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personalize</span><span class="hyphenation">per<span class="hs0"></span>son<span class="hs0"></span>al<span class="hs0"></span>ize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> personalise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːs<i>ə</i>nəlaɪz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/personalize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/personalize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -20835,10 +20835,10 @@ personalize
 <span class="def">to discuss a subject by talking about or criticizing the people who are involved in it, rather than talking about it in a more general way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000353382.mp3"><img src="img/spkr_g.png"></a>&nbsp;the mass media's tendency to personalize politics</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>personalized</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001584572.mp3"><img src="img/spkr_g.png"></a>&nbsp;a personalized number plate</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 personalized
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personalized_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_personalized_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_personalize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">personalize</span><span class="hyphenation">per<span class="hs0"></span>son<span class="hs0"></span>al<span class="hs0"></span>ize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> personalise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːs<i>ə</i>nəlaɪz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/personalize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/personalize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -20876,5 +20876,5 @@ personalized
 <span class="def">to discuss a subject by talking about or criticizing the people who are involved in it, rather than talking about it in a more general way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000353382.mp3"><img src="img/spkr_g.png"></a>&nbsp;the mass media's tendency to personalize politics</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>personalized</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001584572.mp3"><img src="img/spkr_g.png"></a>&nbsp;a personalized number plate</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

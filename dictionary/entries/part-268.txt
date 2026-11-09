@@ -1,5 +1,5 @@
 just
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_just_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_just_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_just_1"> <i>adverb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_just_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_just_1"></a>
 <span class="entry">
@@ -2484,10 +2484,10 @@ just
 <span class="example"><a href="sound://exa/bre/a/p008-001788310.mp3"><img src="img/spkr_g.png"></a>&nbsp;I hope that he's caught and <span class="colloinexa">gets his just deserts</span><span class="gloss"><span class="neutral"> (=</span>is punished in the way he deserves<span class="neutral">)</span></span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>justly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001432992.mp3"><img src="img/spkr_g.png"></a>&nbsp;These men are criminals, but they must be dealt with justly.</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001788315.mp3"><img src="img/spkr_g.png"></a>&nbsp;an achievement of which we can be justly proud</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 justice
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justice_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justice_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_justice"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">justice</span><span class="hyphenation frequent">jus<span class="hs0"></span>tice</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdʒʌstɪs</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">W2</span><span class="pos"> noun</span> <a href="sound://hwd/bre/4/justice0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/justice.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -3510,10 +3510,10 @@ justice
 <span class="sense newline"><span class="sensenum">7</span><span class="signpost">judge</span><span class="gram"> [countable]</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> Justice</span><span class="neutral">)</span></span><span class="subsense"> <span class="sensenum">a)</span><span class="geo">American English</span>
 <span class="def"> a judge in a law court</span></span><span class="subsense"> <span class="sensenum">b)</span><span class="geo">British English</span>
 <span class="def"> the title of a judge in the High Court</span></span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="reflex"> rough justice</span><a href="entry://rough#6504937708254a64972bf4d4ccdfcc9d_rough_1_s22"> <span class="refhwd"><span class="neutral">at </span>rough</span><span class="refhomnum">1</span><span class="refsensenum">(16)</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Justice of the Peace
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Justice of the Peace_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Justice of the Peace_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_justice_of_the_peace"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Justice of the Peace</span><span class="hyphenation">ˌJustice of the ˈPeace</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/justice_of_the0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/justice_of_the_peace.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4146,10 +4146,10 @@ Justice of the Peace
 <span class="wswd">wrongful termination, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_justice_of_the_peace_s1"></a>
 <span class="sense"> <span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> JP</span><span class="neutral">)</span></span>
 <span class="def"> someone who judges less serious cases in small law courts and, in the US, can perform marriage ceremonies</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 justifiable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justifiable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justifiable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_justifiable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">justifiable</span><span class="hyphenation">jus<span class="hs0"></span>ti<span class="hs0"></span>fi<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdʒʌstəfaɪəb<i>ə</i>l</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/justifiable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadjustifiable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4223,10 +4223,10 @@ justifiable
 <span class="def">actions, reactions, decisions etc that are justifiable are acceptable because they are done for good reasons</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001433093.mp3"><img src="img/spkr_g.png"></a>&nbsp;justifiable anger</span><span class="colloexa"><span class="collo">economically/commercially justifiable</span></span>
 <span class="example"><a href="sound://exa/bre/1/p008-001755368.mp3"><img src="img/spkr_g.png"></a>&nbsp;Are these experiments morally justifiable?</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>justifiably</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 justifiable homicide
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justifiable homicide_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justifiable homicide_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_justifiable_homicide"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">justifiable homicide</span><span class="hyphenation">ˌjustifiable ˈhomicide</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> law</span> <a href="sound://hwd/bre/a/justifiable_ho0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/justifiable_homicide.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -4852,10 +4852,10 @@ justifiable homicide
 <span class="wswd">wrongful termination, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_justifiable_homicide_s1"></a>
 <span class="sense"> 
 <span class="def">a situation in which you are not punished for killing someone, usually because you did it to defend yourself</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 justifiably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justifiably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justifiably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_justifiable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">justifiable</span><span class="hyphenation">jus<span class="hs0"></span>ti<span class="hs0"></span>fi<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdʒʌstəfaɪəb<i>ə</i>l</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/justifiable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadjustifiable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4929,10 +4929,10 @@ justifiably
 <span class="def">actions, reactions, decisions etc that are justifiable are acceptable because they are done for good reasons</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001433093.mp3"><img src="img/spkr_g.png"></a>&nbsp;justifiable anger</span><span class="colloexa"><span class="collo">economically/commercially justifiable</span></span>
 <span class="example"><a href="sound://exa/bre/1/p008-001755368.mp3"><img src="img/spkr_g.png"></a>&nbsp;Are these experiments morally justifiable?</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>justifiably</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 justification
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justification_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justification_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_justification"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">justification</span><span class="hyphenation frequent">jus<span class="hs0"></span>ti<span class="hs0"></span>fi<span class="hs0"></span>ca<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdʒʌstɪfɪˈkeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/8/justification0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/justification.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5191,10 +5191,10 @@ justification
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_justification_s3"></a><span class="lexunit">in justification (of somebody/something)</span>
 <span class="def"> in order to explain why an idea or action is right</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001767609.mp3"><img src="img/spkr_g.png"></a>&nbsp;He made a speech in justification of his actions.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 justified
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justified_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justified_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_justified"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">justified</span><span class="hyphenation frequent">jus<span class="hs0"></span>ti<span class="hs0"></span>fied</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdʒʌstɪfaɪd</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/brelasdejustified.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/justified.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5288,10 +5288,10 @@ justified
 <span class="example"><a href="sound://exa/bre/3/p008-001433136.mp3"><img src="img/spkr_g.png"></a>&nbsp;Under the circumstances, the principal was justified in expelling this student.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_justified_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_justified_s3"></a><span class="lexunit">right/left justified</span><span class="registerlab"> technical</span>
 <span class="def"> used to describe a page where the words form a straight edge on the right or left side of the page</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 justify
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justify_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justify_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_justify"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">justify</span><span class="hyphenation frequent">jus<span class="hs0"></span>ti<span class="hs0"></span>fy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdʒʌstɪfaɪ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>justified</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>justifying</span><span class="t3perssing"><span class="neutral">, </span><span class="infllab">third person singular </span>justifies</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/e/justify0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/justify.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5620,20 +5620,20 @@ justify
 <span class="example"><a href="sound://exa/bre/3/p008-001433166.mp3"><img src="img/spkr_g.png"></a>&nbsp;Nothing justifies murdering another human being.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_justify_s3"></a>
 <span class="sense newline"><span class="sensenum">3</span><span class="registerlab">technical</span>
 <span class="def"> to arrange lines of words on a page or computer screen so that they form a straight edge on both the right and left sides</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 just-in-time
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_just-in-time_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_just-in-time_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_just_in_time"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">just-in-time</span><span class="hyphenation">ˈjust-in-time</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/d/ld42just-in-time.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld42just-in-time.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_just_in_time_s1"></a>
 <span class="sense"> 
 <span class="def">if goods are produced or bought using a just-in-time system, they are produced or bought just before they are needed so that the company does not have to store things for a long time</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001805842.mp3"><img src="img/spkr_g.png"></a>&nbsp;just-in-time manufacturing methods</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 justly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_justly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_just_2"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">just</span><span class="hyphenation frequent">just</span><span class="homnum frequent">2</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dʒʌst</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/brelasdejust1.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/l3just2.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6422,27 +6422,27 @@ justly
 <span class="example"><a href="sound://exa/bre/a/p008-001788310.mp3"><img src="img/spkr_g.png"></a>&nbsp;I hope that he's caught and <span class="colloinexa">gets his just deserts</span><span class="gloss"><span class="neutral"> (=</span>is punished in the way he deserves<span class="neutral">)</span></span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>justly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001432992.mp3"><img src="img/spkr_g.png"></a>&nbsp;These men are criminals, but they must be dealt with justly.</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001788315.mp3"><img src="img/spkr_g.png"></a>&nbsp;an achievement of which we can be justly proud</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Just Seventeen
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Just Seventeen_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Just Seventeen_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_just_seventeen"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Just Seventeen</span><span class="hyphenation">ˌJust Sevenˈteen</span> <a href="sound://hwd/bre/5/p028-000006838.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld5_just_seventee.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_just_seventeen_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://J-17#6504937708254a64972bf4d4ccdfcc9d_j_17"> <span class="refhwd">J-17</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Just William books
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Just William books_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Just William books_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_just_william_books_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Just William books, the</span><span class="hyphenation">ˌJust ˈWilliam books, the</span> <a href="sound://hwd/bre/3/p028-000006839.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld5_just_william_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_just_william_books_the_s1"></a>
 <span class="sense"> 
 <span class="def">a series of humorous British books for children by Richmal <span class="nondv"><span class="refhwd">crompton</span></span>, the first of which was called<span class="bookfilm"> Just William</span> (1922), about an English schoolboy called William Brown who likes to play tricks on adults and who always gets into trouble. William and his friends, Douglas and Ginger, call themselves 'the Outlaws'.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 jut
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_jut_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_jut_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_jut"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">jut</span><span class="hyphenation">jut</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dʒʌt</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> jut out</span><span class="neutral">)</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>jutted</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>jutting</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/e/jut0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/jut.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6521,10 +6521,10 @@ jut
 <span class="def"> if you jut your chin out, you move it so that it sticks forward</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001767634.mp3"><img src="img/spkr_g.png"></a>&nbsp;She jutted her chin out aggressively as she glowered back at him.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>jutting</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001767639.mp3"><img src="img/spkr_g.png"></a>&nbsp;jutting cliffs</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 jute
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_jute_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_jute_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_jute"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">jute</span><span class="hyphenation">jute</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dʒuːt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/ld41jute.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/jute.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6767,19 +6767,19 @@ jute
 <span class="wswd">yarn, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_jute_s1"></a>
 <span class="sense"> 
 <span class="def">a natural substance that is used for making rope and rough cloth</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Jutland
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Jutland_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Jutland_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_jutland"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Jutland</span><span class="hyphenation">Jut<span class="hs0"></span>land</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdʒʌtlənd</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/p028-000006840.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/p028-000006840.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_jutland_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">peninsula</span><span class="gloss"><span class="neutral"> (=</span>a long thin area of land with sea on three sides<span class="neutral">)</span></span></span> in northern Europe belonging partly to Denmark and partly to Germany. The Battle of Jutland was fought between the British navy and German navy off the coast of Jutland in World War I.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 jutting
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_jutting_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_jutting_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_jut"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">jut</span><span class="hyphenation">jut</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dʒʌt</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> jut out</span><span class="neutral">)</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>jutted</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>jutting</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/e/jut0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/jut.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6858,10 +6858,10 @@ jutting
 <span class="def"> if you jut your chin out, you move it so that it sticks forward</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001767634.mp3"><img src="img/spkr_g.png"></a>&nbsp;She jutted her chin out aggressively as she glowered back at him.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>jutting</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001767639.mp3"><img src="img/spkr_g.png"></a>&nbsp;jutting cliffs</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 juvenile
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juvenile_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juvenile_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_juvenile"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">juvenile</span><span class="hyphenation">ju<span class="hs0"></span>ve<span class="hs0"></span>nile</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdʒuːvənaɪl</span><span class="amevarpron"><span class="neutral"> $ </span>-n<i>ə</i>l, -naɪl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/juvenile0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/juvenile1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7667,10 +7667,10 @@ juvenile
 <span class="example"><a href="sound://exa/bre/7/p008-001433928.mp3"><img src="img/spkr_g.png"></a>&nbsp;a very juvenile sense of humour</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_juvenile_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">technical</span>
 <span class="def"> juvenile birds or animals are young</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>juvenile</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 juvenile delinquency
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juvenile delinquency_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juvenile delinquency_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_juvenile_delinquent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">juvenile delinquent</span><span class="hyphenation">ˌjuvenile deˈlinquent</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/juvenile_delin0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/juvenile_delinquent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7887,10 +7887,10 @@ juvenile delinquency
 <span class="wswd">wanted, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_juvenile_delinquent_s1"></a>
 <span class="sense"> 
 <span class="def">a child or young person who behaves in a criminal way</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;young offender</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>juvenile delinquency</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 juvenile delinquent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juvenile delinquent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juvenile delinquent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_juvenile_delinquent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">juvenile delinquent</span><span class="hyphenation">ˌjuvenile deˈlinquent</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/juvenile_delin0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/juvenile_delinquent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8107,10 +8107,10 @@ juvenile delinquent
 <span class="wswd">wanted, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_juvenile_delinquent_s1"></a>
 <span class="sense"> 
 <span class="def">a child or young person who behaves in a criminal way</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;young offender</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>juvenile delinquency</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 juxtapose
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juxtapose_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juxtapose_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_juxtapose"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">juxtapose</span><span class="hyphenation">jux<span class="hs0"></span>ta<span class="hs0"></span>pose</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdʒʌkstəˈpəʊz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈdʒʌkstəpoʊz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/juxtapose0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/juxtapose.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8130,10 +8130,10 @@ juxtapose
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> to put things together, especially things that are not normally together, in order to compare them or to make something new</span><span class="gramexa"><span class="propform">juxtapose something with something</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001767646.mp3"><img src="img/spkr_g.png"></a>&nbsp;a style of decor that juxtaposes antiques with modern furniture</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>juxtaposition</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdʒʌkstəpəˈzɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 juxtaposition
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juxtaposition_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_juxtaposition_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_juxtapose"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">juxtapose</span><span class="hyphenation">jux<span class="hs0"></span>ta<span class="hs0"></span>pose</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdʒʌkstəˈpəʊz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈdʒʌkstəpoʊz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/juxtapose0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/juxtapose.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8153,10 +8153,10 @@ juxtaposition
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> to put things together, especially things that are not normally together, in order to compare them or to make something new</span><span class="gramexa"><span class="propform">juxtapose something with something</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001767646.mp3"><img src="img/spkr_g.png"></a>&nbsp;a style of decor that juxtaposes antiques with modern furniture</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>juxtaposition</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdʒʌkstəpəˈzɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 K
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_K_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_K_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_K_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_K_2"> </a></div><a name="6504937708254a64972bf4d4ccdfcc9d_k_1"></a>
 <span class="entry">
@@ -9359,10 +9359,10 @@ K
 <span class="example"><a href="sound://exa/bre/f/p008-001823104.mp3"><img src="img/spkr_g.png"></a>&nbsp;a 20k international race walker</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_k_2_s4"></a>
 <span class="sense"><span class="sensenum">4</span>
 <span class="def">the abbreviation of <span class="fullform"> Kelvin</span> or <span class="fullform"> Kelvins</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 K-12
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_K-12_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_K-12_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_k_12"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">K-12</span><span class="hyphenation">K-12</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkeɪ ˈtwelv</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="geo"> American English</span> <a href="sound://hwd/bre/5/ld5_k_12.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/k-12.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_k_12_s1"></a>
@@ -9370,37 +9370,37 @@ K-12
 <span class="def">connected with the part of the US education system that includes <span class="nondv"><span class="refhwd">kindergarten</span></span> and <span class="nondv"><span class="refhwd">grade</span><span class="suffix">s</span></span> 1–12 (ages 5–17). All education during these years is paid for by the government</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/ldoce5_exa000902.mp3"><img src="img/spkr_g.png"></a>&nbsp;a K-12 teacher <span class="gloss"><span class="neutral"> (=</span>able to teach any level from kindergarten to 12th grade<span class="neutral">)</span></span></span>
 <span class="example"><a href="sound://exa/bre/4/ldoce5_exa000903.mp3"><img src="img/spkr_g.png"></a>&nbsp;the K-12 curriculum</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 K2
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_K2_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_K2_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_k2"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">K2</span><span class="hyphenation">K2</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkeɪ ˈtuː</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> Mount Godwin-Austen</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/6/p028-000006847.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ktwo.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_k2_s1"></a>
 <span class="sense"> 
 <span class="def">the second highest mountain in the world after Mount Everest, on the border between Kashmir and China</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kaaba
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kaaba_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kaaba_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaaba_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kaaba, the</span><span class="hyphenation">Kaa·ba, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːbə</span><span class="neutral">/</span></span><span class="pos"> </span> <a href="sound://hwd/bre/8/lpd_kaaba.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/lpd_kaaba.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaaba_the_s1"></a>
 <span class="sense"> 
 <span class="def">a building in the shape of a <span class="nondv"><span class="refhwd">cube</span></span> that is inside the al-Masjid al-Haram <span class="nondv"><span class="refhwd">mosque</span></span> in Makkah (Mecca), Saudi Arabia. It is the holiest place in Islam, and the direction which Muslims pray towards. During the Hajj, people walk together around the Kaaba as part of the religious ceremony.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kabala
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kabala_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kabala_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kabala"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kabala</span><span class="hyphenation">Ka<span class="hs0"></span>ba<span class="hs0"></span>la</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈbɑːlə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/6/p028-000006848.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000006848.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kabala_s1"></a>
 <span class="sense"> 
 <span class="def">the Cabala</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kabob
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kabob_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kabob_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kabob"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kabob</span><span class="hyphenation">ka<span class="hs0"></span>bob</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈbɒb</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈbɑːb</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/kabob0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/kabob.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9814,53 +9814,53 @@ kabob
 <span class="wswd">Yorkshire pudding, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kabob_s1"></a>
 <span class="sense"> 
 <span class="def">an American spelling of <span class="nondv"><span class="refhwd">kebab</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kabul
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kabul_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kabul_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kabul"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kabul</span><span class="hyphenation">Ka<span class="hs0"></span>bul</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːbʊl</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/p028-000006850.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/p028-000006850.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kabul_s1"></a>
 <span class="sense"> 
 <span class="def">the capital city of Afghanistan</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kaczynski, Theodore
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kaczynski, Theodore_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kaczynski, Theodore_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaczynski_theodore"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kaczynski, Theodore</span><span class="hyphenation">Kaczynski, Theodore</span> <a href="sound://hwd/bre/3/p028-000186586.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld5_kaczynski_the.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://Unabomber#6504937708254a64972bf4d4ccdfcc9d_unabomber"> <span class="refhwd">Unabomber</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kaffeeklatch
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaffeeklatch_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaffeeklatch_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaffeeklatch"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kaffeeklatch</span><span class="hyphenation">kaf<span class="hs0"></span>fee<span class="hs0"></span>klatch</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkæfeɪklætʃ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːfi-, ˈkɒːfi-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/kaffeeklatch0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld45kaffeeklatch.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaffeeklatch_s1"></a>
 <span class="sense"> <span class="geo">American English</span>
 <span class="def"> an informal social situation when people drink coffee and talk</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kaffir
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaffir_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaffir_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaffir"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kaffir</span><span class="hyphenation">kaf<span class="hs0"></span>fir</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkæfə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/kaffir0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld41kaffir.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaffir_s1"></a>
 <span class="sense"> <span class="registerlab">taboo</span>
 <span class="def"> a very offensive word for a black person, used by white people in South Africa. Do not use this word.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kafka, Franz
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kafka, Franz_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kafka, Franz_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kafka_franz"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kafka, Franz</span><span class="hyphenation">Kaf<span class="hs0"></span>ka, Franz</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkæfkə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːf-,</span><span class="pron"> frænts</span><span class="amevarpron"><span class="neutral"> $ </span>frɑːnts</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/p028-000006851.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/lpd_kafka.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kafka_franz_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1883–1924) </span> a Czech writer who wrote in German, known for his novels such as<span class="bookfilm"> The Trial</span> and<span class="bookfilm"> The Castle</span>, and his short stories such as<span class="bookfilm"> Metamorphosis</span>, in which a man turns into a large and ugly insect. His stories deal with the struggle of ordinary people on their own against the state or large organizations. The word Kafkaesque is used to describe this type of experience, in which you feel that no one understands you and there is no way of escaping from an unpleasant situation.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kaftan
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaftan_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaftan_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaftan"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kaftan</span><span class="hyphenation">kaf<span class="hs0"></span>tan</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkæftæn</span><span class="amevarpron"><span class="neutral"> $ </span>kæfˈtæn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld41kaftan.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/kaftan.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10382,37 +10382,37 @@ kaftan
 <span class="wswd">zoot suit, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaftan_s1"></a>
 <span class="sense"> 
 <span class="def">another spelling of <span class="nondv"><span class="refhwd">caftan</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kahlo, Frida
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kahlo, Frida_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kahlo, Frida_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kahlo_frida"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kahlo, Frida</span><span class="hyphenation">Kah<span class="hs0"></span>lo, Fri<span class="hs0"></span>da</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːləʊ, ˈfriːdə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/5/p028-000006852.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/lpd_kahlo.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kahlo_frida_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1907–1954) </span> a famous Mexican painter, who was married for a time to another painter, Diego Rivera. She is known for supporting Communism and for having an <span class="nondv"><span class="refhwd">affair</span></span> with Leon Trotsky.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kaiser
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kaiser_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kaiser_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaiser_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kaiser, the</span><span class="hyphenation">Kai<span class="hs0"></span>ser, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkaɪzə</span><span class="amevarpron"><span class="neutral"> $ </span>-zər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/b/p028-000006853.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/p028-000006853.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaiser_the_s1"></a>
 <span class="sense"> 
 <span class="def">Wilhelm II, the King of Germany from 1888 to 1918. He was given the <span class="nondv"><span class="refhwd">nickname</span></span> 'Kaiser Bill' by the British in World War I.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kalahari Desert
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kalahari Desert_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kalahari Desert_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kalahari_desert_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kalahari Desert, the</span><span class="hyphenation">Kal<span class="hs0"></span>a<span class="hs0"></span>ha<span class="hs0"></span>ri Des<span class="hs0"></span>ert, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæləhɑːri ˈdezət</span><span class="amevarpron"><span class="neutral"> $ </span>-zərt</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the Kalahari</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæləˈhɑːri◂</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/f/p028-000006854.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/p028-000006854.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kalahari_desert_the_s1"></a>
 <span class="sense"> 
 <span class="def">a large desert in southern Africa</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kalashnikov
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kalashnikov_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kalashnikov_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kalashnikov"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kalashnikov</span><span class="hyphenation">Ka<span class="hs0"></span>lash<span class="hs0"></span>ni<span class="hs0"></span>kov</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈlæʃnɪkɒf</span><span class="amevarpron"><span class="neutral"> $ </span>-kɒːf</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/kalashnikov0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/kalashnikov.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10683,10 +10683,10 @@ Kalashnikov
 <span class="wswd">weaponry, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kalashnikov_s1"></a>
 <span class="sense"> 
 <span class="def">a type of <span class="nondv"><span class="refhwd">rifle</span><span class="gloss"><span class="neutral"> (=</span>long gun<span class="neutral">)</span></span></span> that can fire very quickly</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kale
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kale_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kale_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kale"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kale</span><span class="hyphenation">kale</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">keɪl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/9/ld41kale.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/laadkale.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11106,10 +11106,10 @@ kale
 <span class="wswd">Yorkshire pudding, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kale_s1"></a>
 <span class="sense"> 
 <span class="def">a dark green vegetable with curled leaves</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kaleidoscope
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaleidoscope_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaleidoscope_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaleidoscope"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kaleidoscope</span><span class="hyphenation">ka<span class="hs0"></span>lei<span class="hs0"></span>do<span class="hs0"></span>scope</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈlaɪdəskəʊp</span><span class="amevarpron"><span class="neutral"> $ </span>-skoʊp</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/kaleidoscope0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/kaleidoscope.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11175,37 +11175,37 @@ kaleidoscope
 <span class="example"><a href="sound://exa/bre/5/p008-001434090.mp3"><img src="img/spkr_g.png"></a>&nbsp;a kaleidoscope of cultures</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaleidoscope_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a tube with mirrors and pieces of coloured glass at one end, which shows coloured patterns when you turn it</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kaleidoscopic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaleidoscopic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaleidoscopic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaleidoscopic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kaleidoscopic</span><span class="hyphenation">ka<span class="hs0"></span>lei<span class="hs0"></span>do<span class="hs0"></span>scop<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˌlaɪdəˈskɒpɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈskɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/kaleidoscopic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/kaleidoscopic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaleidoscopic_s1"></a>
 <span class="sense"> 
 <span class="def">kaleidoscopic scenes, colours, or patterns change often and quickly</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kali
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kali_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kali_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kali"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kali</span><span class="hyphenation">Ka<span class="hs0"></span>li</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːli</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/2/p028-000006856.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/p028-000006856.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kali_s1"></a>
 <span class="sense"> 
 <span class="def">in Hindu <span class="nondv"><span class="refhwd">mythology</span></span>, a goddess of death and destruction</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kama Sutra
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kama Sutra_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kama Sutra_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kama_sutra_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kama Sutra, the</span><span class="hyphenation">Ka<span class="hs0"></span>ma Su<span class="hs0"></span>tra, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɑːmə ˈsuːtrə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/4/p028-000006857.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/kama_sutra__the_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kama_sutra_the_s1"></a>
 <span class="sense"> 
 <span class="def">an ancient Hindu book about sex and love, known especially for the many positions it describes for sexual acts</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kamikaze
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kamikaze_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kamikaze_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kamikaze"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kamikaze</span><span class="hyphenation">kam<span class="hs0"></span>i<span class="hs0"></span>ka<span class="hs0"></span>ze</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæmɪˈkɑːzi◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/5/ld41kamikaze_.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld42kamikaze.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11218,55 +11218,55 @@ kamikaze
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">used to describe someone who is willing to take risks, without caring about their safety</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001434124.mp3"><img src="img/spkr_g.png"></a>&nbsp;kamikaze lorry drivers</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kampala
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kampala_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kampala_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kampala"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kampala</span><span class="hyphenation">Kam<span class="hs0"></span>pa<span class="hs0"></span>la</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kæmˈpɑːlə</span><span class="amevarpron"><span class="neutral"> $ </span>kɑːm-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/2/p028-000006858.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/p028-000006858.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kampala_s1"></a>
 <span class="sense"> 
 <span class="def">the capital city of Uganda, near Lake Victoria</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kampuchea
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kampuchea_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kampuchea_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kampuchea"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kampuchea</span><span class="hyphenation">Kam<span class="hs0"></span>pu<span class="hs0"></span>che<span class="hs0"></span>a</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæmpʊˈtʃiːə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/0/p028-000006859.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/p028-000006859.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kampuchea_s1"></a>
 <span class="sense"> 
 <span class="def">a former name of <span class="nondv"><span class="refhwd">cambodia</span></span>, a country in southeast Asia. This name is connected especially with <span class="nondv"><span class="refhwd">pol pot</span></span>, the Communist leader of the <span class="nondv"><span class="refhwd">khmer rouge</span></span>, who was responsible for the killing of millions of people when he was in power from 1975 to 1979.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kanchenjunga
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kanchenjunga_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kanchenjunga_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kanchenjunga"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kanchenjunga</span><span class="hyphenation">Kan<span class="hs0"></span>chen<span class="hs0"></span>jun<span class="hs0"></span>ga</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæntʃ<i>ə</i>nˈdʒʊŋɡə</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑːn-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/3/p028-000006860.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/p028-000006860.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kanchenjunga_s1"></a>
 <span class="sense"> 
 <span class="def">one of the world's highest mountains, on the border between India and Nepal</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kandahar
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kandahar_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kandahar_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kandahar"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kandahar</span><span class="hyphenation">Kan<span class="hs0"></span>da<span class="hs0"></span>har</span><span class="variant"><span class="neutral">, </span><span class="orthvar">Qandahar</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkændəˈhɑː</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈhɑːr</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/d/lpd_kandahar.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/lpd_kandahar.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kandahar_s1"></a>
 <span class="sense"> 
 <span class="def">a city in southern Afghanistan. It is the second largest city in the country and was considered by the Taliban to be their <span class="nondv"><span class="refhwd">spiritual</span></span> home.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kandinsky, Vasily
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kandinsky, Vasily_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kandinsky, Vasily_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kandinsky_vasily"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kandinsky, Vasily</span><span class="hyphenation">Kandinsky, Vasily</span> <a href="sound://hwd/bre/2/p028-000186572.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/lpd_kandinsky.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kandinsky_vasily_s1"></a>
 <span class="sense"> 
 <span class="def">(1866–1944) a Russian painter of <span class="nondv"><span class="refhwd">abstract</span></span> art</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kangaroo
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kangaroo_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kangaroo_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kangaroo"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kangaroo</span><span class="hyphenation">kan<span class="hs0"></span>ga<span class="hs0"></span>roo</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæŋɡəˈruː◂</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>kangaroos</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/kangaroo0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/kangaroo.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11883,10 +11883,10 @@ kangaroo
 <span class="example"><span class="neutral">· </span>The <span class="colloinexa">kangaroo court</span> decided the punishment must fit the crime and ruled that he stay in his cell during the jailhouse comedy.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kangaroo_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/joey.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">an Australian animal that moves by jumping and carries its babies in a <span class="nondv"><span class="refhwd">pouch</span><span class="gloss"><span class="neutral"> (=</span>a special pocket of skin<span class="neutral">)</span></span></span> on its stomach</span><span class="relatedwd"><span class="neutral"> → </span>marsupial</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kangaroo court
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kangaroo court_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kangaroo court_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kangaroo_court"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kangaroo court</span><span class="hyphenation">ˌkangaroo ˈcourt</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/kangaroo_court0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/kangaroo_court.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12521,10 +12521,10 @@ kangaroo court
 <span class="wswd">wrongful termination, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kangaroo_court_s1"></a>
 <span class="sense"> 
 <span class="def">an unofficial court that punishes people unfairly</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kansas
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kansas_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kansas_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kansas"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kansas</span><span class="hyphenation">Kan<span class="hs0"></span>sas</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkænzəs</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">written abbreviation</span><span class="abbr"> KS</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/9/p028-000006862.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/p028-000006862.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kansas_s1"></a>
@@ -12532,10 +12532,10 @@ Kansas
 <span class="def">a state in the <span class="nondv"><span class="refhwd">great plains</span></span> area of the central US, known especially for producing large amounts of wheat</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kansas_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_kansas_s3"></a><span class="lexunit">we're not in Kansas anymore</span><span class="geo"> especially American English</span>
 <span class="def"> a line from the film<span class="bookfilm"> The Wizard of Oz</span>, which people sometimes use humorously when they are in a strange or difficult situation</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kansas City
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kansas City_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kansas City_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kansas_city"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kansas City</span><span class="hyphenation">ˌKansas ˈCity</span><span class="variant"><span class="neutral"> (</span><span class="linkword">written abbreviation</span><span class="abbr"> KC</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/d/p028-000006863.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/p028-000006863.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kansas_city_s1"></a>
@@ -12543,19 +12543,19 @@ Kansas City
 <span class="def">a city and port in west Missouri, USA</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kansas_city_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a city and port in northeast Kansas, USA</span></span><span class="tail"></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kant, Immanuel
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kant, Immanuel_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kant, Immanuel_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kant_immanuel"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kant, Immanuel</span><span class="hyphenation">Kant, Im<span class="hs0"></span>man<span class="hs0"></span>u<span class="hs0"></span>el</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kænt</span><span class="amevarpron"><span class="neutral"> $ </span>kɑːnt,</span><span class="pron"> ɪˈmænjuəl</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/p028-000006864.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/lpd_kant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kant_immanuel_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1724–1804) </span> a German <span class="nondv"><span class="refhwd">philosopher</span></span> who believed that moral decisions must be based on reason, and who wrote books about the existence of God and about how we understand the world. His most important book is the<span class="bookfilm"> Critique of Pure Reason</span>. His works had great influence on 19th century philosophy.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kaolin
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaolin_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaolin_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaolin"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kaolin</span><span class="hyphenation">ka<span class="hs0"></span>o<span class="hs0"></span>lin</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkeɪəlɪn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ld41kaolin.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/kaolin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12777,19 +12777,19 @@ kaolin
 <span class="wswd">water table, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaolin_s1"></a>
 <span class="sense"> 
 <span class="def">a type of white clay used in medicine</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kapital, Das
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kapital, Das_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kapital, Das_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kapital_das"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kapital, Das</span><span class="hyphenation">Kap<span class="hs0"></span>i<span class="hs0"></span>tal, Das</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dæs ˌkæpɪˈtɑːl</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/8/p028-000006866.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/kapital__das_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kapital_das_s1"></a>
 <span class="sense"> 
 <span class="def">(1867) a book by Karl <span class="nondv"><span class="refhwd">marx</span></span> in which Marx explains his ideas about the <span class="nondv"><span class="refhwd">class struggle</span></span> and about the way that <span class="nondv"><span class="refhwd">capitalism</span></span> works. It is the most important book of <span class="nondv"><span class="refhwd">marxist</span></span> economics, and it had a great influence on the development of Communism.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kapok
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kapok_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kapok_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kapok"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kapok</span><span class="hyphenation">ka<span class="hs0"></span>pok</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkeɪpɒk</span><span class="amevarpron"><span class="neutral"> $ </span>-pɑːk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/ld41kapok.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld41kapok.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12956,10 +12956,10 @@ kapok
 <span class="wswd">worsted, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kapok_s1"></a>
 <span class="sense"> 
 <span class="def">a very light material like cotton, used for filling soft things like <span class="nondv"><span class="refhwd">cushion</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kaput
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaput_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kaput_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaput"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kaput</span><span class="hyphenation">ka<span class="hs0"></span>put</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈpʊt</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [not before noun]</span> <a href="sound://hwd/bre/8/kaput0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/kaput.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12981,46 +12981,46 @@ kaput
 <span class="sense"> <span class="registerlab">spoken</span>
 <span class="def"> broken</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001767649.mp3"><img src="img/spkr_g.png"></a>&nbsp;The TV's <span class="colloinexa">gone kaput</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Karachi
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karachi_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karachi_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karachi"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Karachi</span><span class="hyphenation">Ka<span class="hs0"></span>ra<span class="hs0"></span>chi</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈrɑːtʃi</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/c/p028-000006868.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/p028-000006868.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karachi_s1"></a>
 <span class="sense"> 
 <span class="def">a city in southern Pakistan, formerly the capital and still the main port and industrial centre</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Karadzic, Radovan
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karadzic, Radovan_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karadzic, Radovan_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karadzic_radovan"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Karadzic, Radovan</span><span class="hyphenation">Kar<span class="hs0"></span>a<span class="hs0"></span>dzic, Rad<span class="hs0"></span>o<span class="hs0"></span>van</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkærədɪtʃ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑː-,</span><span class="pron"> ˈrædəvæn</span><span class="amevarpron"><span class="neutral"> $ </span>ˈrɑːdəvɑːn</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/lpd_karadzic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/lpd_karadzic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karadzic_radovan_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1945–) </span> the leader of the Bosnian Serbs who fought against the Bosnian government during the Bosnian War. The UN <span class="gloss"><span class="neutral"> (=</span>United Nations<span class="neutral">)</span></span> decided that he was responsible for the killing of many Muslims and Croats who lived in towns and villages that the Serbs took, and charged him with war crimes. He went into hiding in 1996, but was <span class="nondv"><span class="refhwd">arrest</span><span class="suffix">ed</span></span> in 2008 and sent to the Netherlands for <span class="nondv"><span class="refhwd">trial</span></span> in a special law court.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Karajan, Herbert von
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karajan, Herbert von_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karajan, Herbert von_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karajan_herbert_von"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Karajan, Herbert von</span><span class="hyphenation">Kar<span class="hs0"></span>a<span class="hs0"></span>jan, Herbert von</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkærəjɑːn</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑː-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/lpd_karajan.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/lpd_karajan.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karajan_herbert_von_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1908–89) </span> an Austrian <span class="nondv"><span class="refhwd">conductor</span></span> and director of the Berlin Philharmonic Orchestra who made many musical recordings</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Karan, Donna
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karan, Donna_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karan, Donna_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karan_donna"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Karan, Donna</span><span class="hyphenation">Kar<span class="hs0"></span>an, Don<span class="hs0"></span>na</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkærən, ˈdɒnə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈdɑː-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/ld5_karan_donna.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld5_karan_donna.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karan_donna_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1948–) </span> a US fashion designer, whose company is DKNY <span class="gloss"><span class="neutral"> (=</span>Donna Karan New York<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 karaoke
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karaoke_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karaoke_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karaoke"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">karaoke</span><span class="hyphenation">kar<span class="hs0"></span>a<span class="hs0"></span>o<span class="hs0"></span>ke</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæriˈəʊki</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑːrəˈoʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/b/karaoke0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/karaoke.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13639,10 +13639,10 @@ karaoke
 <span class="sense"> <span class="gram">[uncountable]</span>
 <span class="def"> an activity that people do for entertainment, in which someone sings a popular song while a karaoke machine plays the music to the song</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001767654.mp3"><img src="img/spkr_g.png"></a>&nbsp;a karaoke bar</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 karat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">karat</span><span class="hyphenation">kar<span class="hs0"></span>at</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkærət</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/carat0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/carat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -13723,10 +13723,10 @@ karat
 <span class="wswd">wedding ring, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karat_s1"></a>
 <span class="sense"> 
 <span class="def">an American spelling of <span class="nondv"><span class="refhwd">carat</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 karate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">karate</span><span class="hyphenation frequent">ka<span class="hs0"></span>ra<span class="hs0"></span>te</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈrɑːti</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/3/karate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/karate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14083,28 +14083,28 @@ karate
 <span class="wswd">yardarm, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karate_s1"></a>
 <span class="sense"> 
 <span class="def">a Japanese fighting sport, in which you use your feet and hands to hit and kick</span><span class="relatedwd"><span class="neutral"> → </span>judo</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kariba Dam
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kariba Dam_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kariba Dam_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kariba_dam"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kariba Dam</span><span class="hyphenation">Ka·ri·ba Dam</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˌriːbə ˈdæm</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/2/p028-000006873.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/p028-000006873.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kariba_dam_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_kariba_dam_s2"></a><span class="lexunit">the Kariba Dam</span>
 <span class="def"> one of the world's biggest <span class="nondv"><span class="refhwd">dam</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>a large wall built across a river or lake<span class="neutral">)</span></span></span>, built across the Zambezi river in southern Africa</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Karloff, Boris
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karloff, Boris_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karloff, Boris_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karloff_boris"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Karloff, Boris</span><span class="hyphenation">Kar<span class="hs0"></span>loff, Bor<span class="hs0"></span>is</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːlɒf</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːrlɔːf,</span><span class="pron"> -ɑːf, ˈbɒrɪs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈbɔː-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/b/p028-000006874.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/lpd_karloff.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karloff_boris_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1887–1969) </span> a British actor, who is known for his work in US <span class="nondv"><span class="refhwd">horror film</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>films that are intended to make you feel frightened<span class="neutral">)</span></span></span>, and who is especially famous for appearing as the <span class="nondv"><span class="refhwd">monster</span></span> in the film <span class="bookfilm">Frankenstein</span> (1931)</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 karma
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karma_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karma_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karma"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">karma</span><span class="hyphenation">kar<span class="hs0"></span>ma</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːmə</span><span class="amevarpron"><span class="neutral"> $ </span>-ɑːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/karma0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/karma.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14147,10 +14147,10 @@ karma
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">informal</span>
 <span class="def"> the feeling that you get from a person, place, or action</span><span class="colloexa"><span class="collo">good/bad karma</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001767662.mp3"><img src="img/spkr_g.png"></a>&nbsp;The house had a lot of bad karma.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>karmic</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 karmic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karmic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karmic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karma"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">karma</span><span class="hyphenation">kar<span class="hs0"></span>ma</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːmə</span><span class="amevarpron"><span class="neutral"> $ </span>-ɑːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/karma0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/karma.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14193,108 +14193,108 @@ karmic
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">informal</span>
 <span class="def"> the feeling that you get from a person, place, or action</span><span class="colloexa"><span class="collo">good/bad karma</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001767662.mp3"><img src="img/spkr_g.png"></a>&nbsp;The house had a lot of bad karma.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>karmic</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Karnak
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karnak_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karnak_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karnak"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Karnak</span><span class="hyphenation">Kar<span class="hs0"></span>nak</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːnæk</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːr-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000006875.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000006875.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karnak_s1"></a>
 <span class="sense"> 
 <span class="def">a village in Egypt where many <span class="nondv"><span class="refhwd">temple</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>holy buildings<span class="neutral">)</span></span></span> of the Pharoahs have been found, especially a very large and impressive temple built for the god Amon</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Karpov, Anatoly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karpov, Anatoly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karpov, Anatoly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karpov_anatoly"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Karpov, Anatoly</span><span class="hyphenation">Kar<span class="hs0"></span>pov, An<span class="hs0"></span>a<span class="hs0"></span>to<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːpɒf</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːrpɔːf, ˌænəˈtəʊli</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/lpd_karpov.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/lpd_karpov.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karpov_anatoly_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1951–) </span> a Russian <span class="nondv"><span class="refhwd">chess</span></span> player famous as one of the greatest players of all time. In 1974 the world champion Bobby Fischer of the US would not agree to terms for a match and FIDE, the organization that controls chess, said it would recognise Karpov as world <span class="nondv"><span class="refhwd">champion</span></span>. Karpov was world champion from 1974–1985 and 1993–1999.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kart
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kart_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kart_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kart"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kart</span><span class="hyphenation">kart</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kɑːt</span><span class="amevarpron"><span class="neutral"> $ </span>kɑːrt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/lpd_kart.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/lpd_kart.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kart_s1"></a>
 <span class="sense"> 
 <span class="def">a small motor vehicle with an open frame and four wheels, used in races</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;go-kart</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>karting</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 karting
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karting_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karting_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kart"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kart</span><span class="hyphenation">kart</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kɑːt</span><span class="amevarpron"><span class="neutral"> $ </span>kɑːrt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/lpd_kart.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/lpd_kart.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kart_s1"></a>
 <span class="sense"> 
 <span class="def">a small motor vehicle with an open frame and four wheels, used in races</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;go-kart</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>karting</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Karzai, Hamid
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karzai, Hamid_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Karzai, Hamid_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karzai_hamid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Karzai, Hamid</span><span class="hyphenation">Kar<span class="hs0"></span>zai, Ham<span class="hs0"></span>id</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kɑːˈzaɪ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːr-,</span><span class="pron"> ˈhæmɪd</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑː-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/9/ld5_karzai_hamid.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld5_karzai_hamid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karzai_hamid_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1957–) </span> an Afghan politician who became <span class="nondv"><span class="refhwd">interim</span><span class="gloss"><span class="neutral"> (=</span>temporary<span class="neutral">)</span></span></span> president of Afghanistan in 2001 when its political leaders chose him to govern the country after the Taliban had left. In 2004 he was elected president.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 karzy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karzy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_karzy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_karzy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">karzy</span><span class="hyphenation">kar<span class="hs0"></span>zy</span><span class="variant"><span class="neutral">, </span><span class="orthvar">karzi</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɑːzi</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld5_karzy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld5_karzy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_karzy_s1"></a>
 <span class="sense"> 
 <span class="def">another spelling of <span class="nondv"><span class="refhwd">khazi</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kashmir
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kashmir_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kashmir_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kashmir"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kashmir</span><span class="hyphenation">Kash<span class="hs0"></span>mir</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæʃˈmɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɪr</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/p028-000006877.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/p028-000006877.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kashmir_s1"></a>
 <span class="sense"> 
 <span class="def">an area of northwest India and northeast Pakistan. After India became independent in 1947, Kashmir was divided so that part of it now belongs to India, and part to Pakistan. In the Indian part of Kashmir, there is often fighting between Indian soldiers and Kashmiri <span class="nondv"><span class="refhwd">separatist</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>people who want to start a new country with its own government<span class="neutral">)</span></span></span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Kashmiri</span><span class="pos"> noun</span><span class="pos"><span class="neutral">, </span>adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kashmiri
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kashmiri_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kashmiri_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kashmir"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kashmir</span><span class="hyphenation">Kash<span class="hs0"></span>mir</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæʃˈmɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɪr</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/p028-000006877.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/p028-000006877.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kashmir_s1"></a>
 <span class="sense"> 
 <span class="def">an area of northwest India and northeast Pakistan. After India became independent in 1947, Kashmir was divided so that part of it now belongs to India, and part to Pakistan. In the Indian part of Kashmir, there is often fighting between Indian soldiers and Kashmiri <span class="nondv"><span class="refhwd">separatist</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>people who want to start a new country with its own government<span class="neutral">)</span></span></span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Kashmiri</span><span class="pos"> noun</span><span class="pos"><span class="neutral">, </span>adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kasparov, Garry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kasparov, Garry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kasparov, Garry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kasparov_garry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kasparov, Garry</span><span class="hyphenation">Kas<span class="hs0"></span>pa<span class="hs0"></span>rov, Gar<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkæspərɒf</span><span class="amevarpron"><span class="neutral"> $ </span>-ɔːf,</span><span class="pron"> ˈɡæri</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/3/lpd_kasparov.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/lpd_kasparov.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kasparov_garry_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1963–) </span> a <span class="nondv"><span class="refhwd">chess</span></span> player, born in Azerbaijan, who became the youngest ever world chess <span class="nondv"><span class="refhwd">champion</span></span> in 1985 and remained champion until 2000. Some people think he is the best chess player ever. In 1993 he started his own chess organization, called the Professional Chess Association, because of a disagreement with FIDE, the organization that controls chess.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Katherine of Aragon
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Katherine of Aragon_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Katherine of Aragon_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_katherine_of_aragon"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Katherine of Aragon</span><span class="hyphenation">Kath<span class="hs0"></span>e<span class="hs0"></span>rine of Ar<span class="hs0"></span>a<span class="hs0"></span>gon</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæθ<i>ə</i>rən əv ˈærəɡən</span><span class="amevarpron"><span class="neutral"> $ </span>-ɡɑːn</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/4/p028-000006879.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/p028-000006879.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_katherine_of_aragon_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Catherine of Aragon#6504937708254a64972bf4d4ccdfcc9d_catherine_of_aragon"> <span class="refhwd">Catherine of Aragon</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kathmandu
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kathmandu_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kathmandu_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kathmandu"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kathmandu</span><span class="hyphenation">Kath<span class="hs0"></span>man<span class="hs0"></span>du</span><span class="variant"><span class="neutral">, </span><span class="orthvar">Katmandu</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkætmænˈduː◂</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/9/p028-000006880.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadkathmandu.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kathmandu_s1"></a>
 <span class="sense"> 
 <span class="def">the capital city of Nepal, in the Himalayas</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 katydid
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_katydid_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_katydid_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_katydid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">katydid</span><span class="hyphenation">ka<span class="hs0"></span>ty<span class="hs0"></span>did</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkeɪtidɪd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/katydid0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadkatydid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14421,19 +14421,19 @@ katydid
 <span class="wswd">woodworm, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_katydid_s1"></a>
 <span class="sense"> <span class="geo">American English</span>
 <span class="def"> a type of large <span class="nondv"><span class="refhwd">grasshopper</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kaunda, Kenneth
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kaunda, Kenneth_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kaunda, Kenneth_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kaunda_kenneth"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kaunda, Kenneth</span><span class="hyphenation">Ka<span class="hs0"></span>un<span class="hs0"></span>da, Ken<span class="hs0"></span>neth</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kɑːˈʊndə, ˈkenəθ</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/lpd_kaunda.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/lpd_kaunda.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kaunda_kenneth_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1924–) </span> a Zambian politician who became the first president of Zambia when it became an independent country in 1964, and was president until 1991</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kayak
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kayak_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kayak_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kayak"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kayak</span><span class="hyphenation">kay<span class="hs0"></span>ak</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkaɪæk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/kayak0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/kayak.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14886,10 +14886,10 @@ kayak
 <span class="example"><span class="neutral">· </span>Still, there Jackie sat, first time in a <span class="colloinexa">sea kayak</span>, not just coping but relishing the hairy conditions.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kayak_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/kayak.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a type of light boat, usually for one person, that is moved using a <span class="nondv"><span class="refhwd">paddle</span></span></span><span class="relatedwd"><span class="neutral"> → </span>canoe</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>kayaking</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kayaking
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kayaking_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kayaking_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kayak"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kayak</span><span class="hyphenation">kay<span class="hs0"></span>ak</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkaɪæk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/kayak0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/kayak.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15342,28 +15342,28 @@ kayaking
 <span class="example"><span class="neutral">· </span>Still, there Jackie sat, first time in a <span class="colloinexa">sea kayak</span>, not just coping but relishing the hairy conditions.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kayak_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/kayak.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a type of light boat, usually for one person, that is moved using a <span class="nondv"><span class="refhwd">paddle</span></span></span><span class="relatedwd"><span class="neutral"> → </span>canoe</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>kayaking</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kazakhstan
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kazakhstan_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kazakhstan_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kazakhstan"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kazakhstan</span><span class="hyphenation">Ka<span class="hs0"></span>zakh<span class="hs0"></span>stan</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkæzækˈstɑːn</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/c/p028-000006884.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/p028-000006884.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kazakhstan_s1"></a>
 <span class="sense"> 
 <span class="def">a country in central Asia, between Russia and China, which was part of the former Soviet Union, and is now an independent country. Population: 17,736,896 (2014). Capital: Astana.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Kazan, Elia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kazan, Elia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Kazan, Elia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kazan_elia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Kazan, Elia</span><span class="hyphenation">Ka<span class="hs0"></span>zan, E<span class="hs0"></span>lia</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈzɑːn, ˈiːljə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/b/lpd_kazan.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/lpd_kazan.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kazan_elia_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1909–2003) </span> a US film and theatre <span class="nondv"><span class="refhwd">director</span></span>, who helped to start the Actors' Studio in New York City. He is known as the director of plays such as <span class="nondv"><span class="refhwd">death of a salesman</span></span> (1949), and of films such as<span class="bookfilm"> A Streetcar Named Desire</span> (1951) and<span class="bookfilm"> On the Waterfront</span> (1954).</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kazoo
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kazoo_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kazoo_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kazoo"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kazoo</span><span class="hyphenation">ka<span class="hs0"></span>zoo</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈzuː</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>kazoos</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/ld41kazoo.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/kazoo.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15969,10 +15969,10 @@ kazoo
 <span class="wswd">zydeco, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kazoo_s1"></a>
 <span class="sense"> 
 <span class="def">a simple musical instrument that you play by holding it to your lips and making sounds into it</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 KB
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_KB_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_KB_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kb"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">KB</span><span class="hyphenation">KB</span><span class="variant"><span class="neutral">, </span><span class="orthvar">Kb</span></span><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -17058,10 +17058,10 @@ KB
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kb_s1"></a>
 <span class="sense"> 
 <span class="def">a written abbreviation of <span class="fullform"> kilobyte</span> or <span class="fullform"> kilobytes</span></span><span class="relatedwd"><span class="neutral"> → </span>MB</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 KC
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_KC_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_KC_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kc"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">KC</span><span class="hyphenation">KC</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkeɪ ˈsiː</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/f/ld41kc.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41kc.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -17142,37 +17142,37 @@ KC
 <span class="wswd">wrongdoing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kc_s1"></a>
 <span class="sense"> <span class="fullform"><span class="neutral"> (</span>King's Counsel<span class="neutral">)</span></span>
 <span class="def"> the highest level of <span class="nondv"><span class="refhwd">barrister</span><span class="gloss"><span class="neutral"> (=</span>lawyer who speaks in court<span class="neutral">)</span></span></span> in Britain when the ruler is a king</span><span class="relatedwd"><span class="neutral"> → </span>QC</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Keating, Paul
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keating, Paul_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keating, Paul_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_keating_paul"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Keating, Paul</span><span class="hyphenation">Kea<span class="hs0"></span>ting, Paul</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkiːtɪŋ</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/lpd_keating.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/lpd_keating.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_keating_paul_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1944–) </span> an Australian politician and former prime minister (1991–96)</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Keaton, Buster
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keaton, Buster_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keaton, Buster_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_keaton_buster"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Keaton, Buster</span><span class="hyphenation">Kea<span class="hs0"></span>ton, Buster</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkiːtn</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/f/p028-000006892.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/lpd_keaton.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_keaton_buster_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1896–1966) </span> a US film actor who made many humorous <span class="nondv"><span class="refhwd">silent film</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>films made with no sound<span class="neutral">)</span></span></span>. He is known for appearing as a character with a serious, sad face, who never smiles.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Keats, John
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keats, John_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keats, John_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_keats_john"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Keats, John</span><span class="hyphenation">Keats, John</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kiːts</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/5/p028-000006895.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/lpd_keats.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_keats_john_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1795–1821) </span> a British poet and a leading figure in the <span class="nondv"><span class="refhwd">romantic movement</span></span>. He was known for his <span class="nondv"><span class="refhwd">ode</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>long poems expressing his feelings about a particular person or thing<span class="neutral">)</span></span></span>, and his most famous odes include<span class="bookfilm"> To a Nightingale</span>,<span class="bookfilm"> On a Grecian Urn</span>, and<span class="bookfilm"> To Autumn</span>. He died very young from <span class="nondv"> <span class="refhwd">tuberculosis</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kebab
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kebab_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kebab_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kebab"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kebab</span><span class="hyphenation">ke<span class="hs0"></span>bab</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈbæb</span><span class="amevarpron"><span class="neutral"> $ </span>kəˈbɑːb</span><span class="neutral">/</span></span><span class="amevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> kabob</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/8/kebab0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/kebab.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17586,10 +17586,10 @@ kebab
 <span class="wswd">Yorkshire pudding, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kebab_s1"></a>
 <span class="sense"> <span class="gram">[countable]</span>
 <span class="def"> small pieces of meat and vegetables cooked on a stick</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 kedgeree
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kedgeree_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_kedgeree_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_kedgeree"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">kedgeree</span><span class="hyphenation">kedg<span class="hs0"></span>e<span class="hs0"></span>ree</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkedʒəriː</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkedʒəriː, ˌkedʒəˈriː</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/b/ld41kedgeree.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41kedgeree.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18001,19 +18001,19 @@ kedgeree
 <span class="wswd">Yorkshire pudding, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_kedgeree_s1"></a>
 <span class="sense"> 
 <span class="def">a cooked dish of fish, rice, and eggs mixed together</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Keegan, Kevin
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keegan, Kevin_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keegan, Kevin_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_keegan_kevin"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Keegan, Kevin</span><span class="hyphenation">Kee<span class="hs0"></span>gan, Kev<span class="hs0"></span>in</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkiːɡən, ˈkevɪn</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/lpd_keegan.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/lpd_keegan.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_keegan_kevin_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1951–) </span> a British football player, one of the most successful players of the 1970s and 1980s, who was also <span class="nondv"><span class="refhwd">captain</span></span> of the English national team. He was manager of the England team from 1999 to 2000, and has managed several club sides, including Newcastle, Fulham, and Manchester City.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 keel
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keel_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keel_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keel_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keel_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_keel_1"></a>
 <span class="entry">
@@ -18529,19 +18529,19 @@ keel
 <span class="sense"> 
 <span class="def">to fall over sideways</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001434383.mp3"><img src="img/spkr_g.png"></a>&nbsp;Several soldiers keeled over in the hot sun.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Keeler, Christine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keeler, Christine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Keeler, Christine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_keeler_christine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Keeler, Christine</span><span class="hyphenation">Kee<span class="hs0"></span>ler, Chris<span class="hs0"></span>tine</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkiːlə, ˈkrɪstiːn</span><span class="amevarpron"><span class="neutral"> $ </span>-lər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/lpd_keeler.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/lpd_keeler.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_keeler_christine_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1942–) </span> a British model, known for her part in the Profumo Scandal, which caused serious problems and embarrassment for the UK Conservative government in 1963</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 keelhaul
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keelhaul_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keelhaul_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_keelhaul"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">keelhaul</span><span class="hyphenation">keel<span class="hs0"></span>haul</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkiːlhɔːl</span><span class="amevarpron"><span class="neutral"> $ </span>-hɒːl</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/keelhaul0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadkeelhaul.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -18553,10 +18553,10 @@ keelhaul
 <span class="def">to punish someone severely – often used humorously</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_keelhaul_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to pull someone under the keel of a ship with a rope as a punishment</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 keen
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keen_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keen_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keen_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keen_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_keen_1"></a>
 <span class="entry">
@@ -19040,10 +19040,10 @@ keen
 <span class="example"><span class="neutral">· </span>Eisenhower had been an enthusiastic supporter of the regime.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_keen_2_s1"></a>
 <span class="sense"> <span class="registerlab">old use</span>
 <span class="def"> to sing a loud sad song for someone who has died</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 keenly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keenly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keenly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_keen_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">keen</span><span class="hyphenation frequent">keen</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kiːn</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/keen_adj0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/keen1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -19486,10 +19486,10 @@ keenly
 <span class="def"> keen prices are low</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>keenly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001767742.mp3"><img src="img/spkr_g.png"></a>&nbsp;I was keenly aware of the dangers.</span></span><span class="runon"><span class="deriv"><span>—</span>keenness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span><span class="tail"><span class="grambox"><span class="heading">GRAMMAR</span><span class="expl last">You are <span class="expr">keen on</span> something or <span class="expr">keen on doing</span> something: 
 <span class="example"><span class="neutral">· </span>We're all very keen on sports.</span> <span class="cross"><span class="cross">✗</span></span>Don't say: <span class="badexa">We're all very keen of sports.</span><span class="gramrefcont"><span>Grammar guide ‒ </span>ADJECTIVES</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 keenness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keenness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_keenness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_keen_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">keen</span><span class="hyphenation frequent">keen</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kiːn</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/keen_adj0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/keen1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -19932,5 +19932,5 @@ keenness
 <span class="def"> keen prices are low</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>keenly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001767742.mp3"><img src="img/spkr_g.png"></a>&nbsp;I was keenly aware of the dangers.</span></span><span class="runon"><span class="deriv"><span>—</span>keenness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span><span class="tail"><span class="grambox"><span class="heading">GRAMMAR</span><span class="expl last">You are <span class="expr">keen on</span> something or <span class="expr">keen on doing</span> something: 
 <span class="example"><span class="neutral">· </span>We're all very keen on sports.</span> <span class="cross"><span class="cross">✗</span></span>Don't say: <span class="badexa">We're all very keen of sports.</span><span class="gramrefcont"><span>Grammar guide ‒ </span>ADJECTIVES</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

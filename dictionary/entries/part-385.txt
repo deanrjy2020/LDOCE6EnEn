@@ -1,5 +1,5 @@
 primary
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_primary_1"></a>
 <span class="entry">
@@ -860,10 +860,10 @@ primary
 <span class="def">a primary election</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primary_2_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo">British English</span>
 <span class="def"> a primary school</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primary care
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary care_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary care_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primary_care"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primary care</span><span class="hyphenation">ˌprimary ˈcare</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/ld44primary_care.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld44primary_care.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -879,10 +879,10 @@ primary care
 <span class="sense"> 
 <span class="def">basic medical treatment that you receive from a doctor who is not a <span class="nondv"><span class="refhwd">specialist</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-002008573.mp3"><img src="img/spkr_g.png"></a>&nbsp;a primary care physician <span class="gloss"><span class="neutral"> (=</span>a doctor who provides primary care<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primary colour
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary colour_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary colour_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primary_colour"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primary colour</span><span class="hyphenation">ˌprimary ˈcolour</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/brelasdeprimary_colour.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/amelasdeprimary_colour.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1096,10 +1096,10 @@ primary colour
 <span class="wswd">yellowy, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primary_colour_s1"></a>
 <span class="sense"> 
 <span class="def">one of the three colours red, yellow, and blue, which you can mix together to make any of the other colours</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primary election
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary election_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary election_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primary_election"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primary election</span><span class="hyphenation">ˌprimary eˈlection</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/primary_electi0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadprimary_election.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1210,10 +1210,10 @@ primary election
 <span class="wswd">yes, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primary_election_s1"></a>
 <span class="sense"> 
 <span class="def">an election in the US at which people vote to decide who will be a party's <span class="nondv"><span class="refhwd">candidate</span></span> for a political position in the main election</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primary health care
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary health care_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary health care_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primary_health_care"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primary health care</span><span class="hyphenation">ˌprimary ˈhealth care</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> primary care</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/b/primary_health0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41primary_health.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1539,10 +1539,10 @@ primary health care
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primary_health_care_s1"></a>
 <span class="sense"> 
 <span class="def">the medical care that someone receives first when they become ill or have an accident</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primary school
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary school_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary school_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primary_school"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primary school</span><span class="hyphenation frequent">ˈprimary ˌschool</span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/primary_school0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/primary_school.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1747,10 +1747,10 @@ primary school
 <span class="wswd">valedictorian, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primary_school_s1"></a>
 <span class="sense"> <span class="geo">British English</span>
 <span class="def"> a school for children between 5 and 11 years old in England and Wales</span><span class="amequiv"> <span class="synopp">SYN</span> elementary school<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primary source
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary source_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary source_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primary_source"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primary source</span><span class="hyphenation">ˌprimary ˈsource</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/ld41primary_source.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadprimary_source.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1766,10 +1766,10 @@ primary source
 <li>Tobacco has collapsed as a <span class="nodeword">primary</span> source of funds.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primary_source_s1"></a>
 <span class="sense"> 
 <span class="def">a document, book etc that contains information that has been obtained from people's experiences and not taken from other documents, books etc</span><span class="relatedwd"><span class="neutral"> → </span>secondary source</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primary stress
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary stress_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primary stress_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primary_stress"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primary stress</span><span class="hyphenation">ˌprimary ˈstress</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/c/ld41primary_stress.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/primary_stress.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1987,10 +1987,10 @@ primary stress
 <span class="wswd">vowel, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primary_stress_s1"></a>
 <span class="sense"> <span class="registerlab">technical</span>
 <span class="def"> the strongest force that is put on a part of a long word when you say it, like the force given to 'pri' in 'primary'. It is shown in this dictionary by the mark (').</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Primate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Primate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Primate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primate_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Primate</span><span class="hyphenation">Pri<span class="hs0"></span>mate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpraɪmət</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/primate_las3_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld5_primate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -2322,10 +2322,10 @@ Primate
 <span class="wswd">Xmas, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primate_1_s1"></a>
 <span class="sense"> 
 <span class="def">the most important priest in a country, especially in the Church of England</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;archbishop</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primate</span><span class="hyphenation">pri<span class="hs0"></span>mate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpraɪmeɪt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/primate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld46primate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2944,10 +2944,10 @@ primate
 <span class="example"><span class="neutral">· </span>This feature usefully serves <span class="colloinexa">other primates</span>, which consume considerable amounts of ripe fruit: rich in vitamins, minerals and fibre.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primate_s1"></a>
 <span class="sense"> 
 <span class="def">a member of the group of animals that includes humans and monkeys</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prime
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime_2"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime_3"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_prime_1"></a>
 <span class="entry">
@@ -3584,10 +3584,10 @@ prime
 <span class="def"> to encourage a business, industry, or activity to develop by putting money or effort into it</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prime_3_s6"></a>
 <span class="sense newline"><span class="sensenum">5</span><span class="signpost">water</span>
 <span class="def"> to pour water into a water pump in order to make it ready to work</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prime Meridian
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prime Meridian_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prime Meridian_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prime_meridian"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prime Meridian</span><span class="hyphenation">ˌPrime ˈMeridian</span> <a href="sound://hwd/bre/c/p028-000009973.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/prime_meridian__t.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -4041,10 +4041,10 @@ Prime Meridian
 <span class="wswd">zoning, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prime_meridian_s1"></a>
 <span class="sense"> 
 <span class="def">the imaginary line drawn from north to south on the Earth, from which east and west are measured in degrees on a map</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prime Minister
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prime Minister_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prime Minister_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prime_minister"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prime Minister</span><span class="hyphenation frequent">ˌPrime ˈMinister</span><span class="variant"><span class="neutral">, </span><span class="orthvar">prime minister</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> PM</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/e/brelasdeprime_minister.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/prime_minister.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4316,19 +4316,19 @@ Prime Minister
 <span class="example"><a href="sound://exa/bre/2/p008-001698591.mp3"><img src="img/spkr_g.png"></a>&nbsp;the British prime minister</span>
 <span class="example"><a href="sound://exa/bre/b/p008-001698592.mp3"><img src="img/spkr_g.png"></a>&nbsp;He first became prime minister in 1982.</span><span class="gramexa"><span class="propformprep">Prime Minister of</span>
 <span class="example"><a href="sound://exa/bre/3/p008-001698595.mp3"><img src="img/spkr_g.png"></a>&nbsp;the prime minister of Turkey</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prime Minister's Question Time
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prime Minister's Question Time_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prime Minister's Question Time_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prime_minister_s_question_time"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prime Minister's Question Time</span><span class="hyphenation">ˌPrime ˌMinister's ˈQuestion Time</span> <a href="sound://hwd/bre/6/p028-000009975.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld5_prime_ministe.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prime_minister_s_question_time_s1"></a>
 <span class="sense"> 
 <span class="def">a period of time each week when any member of the British <span class="nondv"><span class="refhwd">house of commons</span></span> may ask the <span class="nondv"><span class="refhwd">prime minister</span></span> questions. It used to take place every Tuesday and Thursday afternoon, but since 1997 there has been just one longer Question Time each week. There are often loud and angry disagreements during Question Time, which are broadcast on radio and television, and many people feel that the arguing and interrupting shows one of the worst features of the British political system.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prime mover
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime mover_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime mover_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prime_mover"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prime mover</span><span class="hyphenation">ˌprime ˈmover</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld41prime_mover.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/prime_mover.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4366,10 +4366,10 @@ prime mover
 <span class="example"><a href="sound://exa/bre/d/ldoce5_exa020186.mp3"><img src="img/spkr_g.png"></a>&nbsp;She was a prime mover of social change in the 19th century.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prime_mover_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_prime_mover_s3"></a><span class="lexunit">Prime Mover</span>
 <span class="def"> a way of referring to God</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prime number
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime number_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime number_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prime_number"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prime number</span><span class="hyphenation">ˌprime ˈnumber</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld41prime_number.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/prime_number.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4531,10 +4531,10 @@ prime number
 <span class="wswd">zero, <span class="pos">number</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prime_number_s1"></a>
 <span class="sense"> 
 <span class="def">a number that can be divided only by itself and the number one. For example, three and seven are prime numbers.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primer</span><span class="hyphenation">prim<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpraɪmə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/a/primer0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/l3primer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4717,10 +4717,10 @@ primer
 <span class="example"><a href="sound://exa/bre/4/p008-002089304.mp3"><img src="img/spkr_g.png"></a>&nbsp;a primer of good management techniques</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primer_s4"></a>
 <span class="sense"><span class="sensenum">4</span><span class="gram">[countable]</span><span class="registerlab"> old-fashioned</span>
 <span class="def"> a school book that contains very basic facts about a subject</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prime rate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime rate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime rate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prime_rate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prime rate</span><span class="hyphenation">ˈprime ˌrate</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/ld41prime_rate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/prime_rate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4794,10 +4794,10 @@ prime rate
 <span class="wswd">venture capital, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prime_rate_s1"></a>
 <span class="sense"> 
 <span class="def">the lowest rate of interest at which companies can borrow money from a bank</span><span class="relatedwd"><span class="neutral"> → </span>base rate</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prime time
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime time_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prime time_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prime_time"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prime time</span><span class="hyphenation">ˈprime ˌtime</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/7/brelasdeprime_time.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadprime_time.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4929,10 +4929,10 @@ prime time
 <span class="example"><a href="sound://exa/bre/d/p008-001698608.mp3"><img src="img/spkr_g.png"></a>&nbsp;prime time television</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001698609.mp3"><img src="img/spkr_g.png"></a>&nbsp;prime time audiences</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001698610.mp3"><img src="img/spkr_g.png"></a>&nbsp;a speech that was broadcast live during prime time</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primeval
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primeval_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primeval_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primeval"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primeval</span><span class="hyphenation">pri<span class="hs0"></span>me<span class="hs0"></span>val</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> primaeval</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">praɪˈmiːv<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/primeval0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/primaeval.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5031,10 +5031,10 @@ primeval
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">primeval feelings are very strong and seem to come from a part of people's character that is ancient and animal-like</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001698612.mp3"><img src="img/spkr_g.png"></a>&nbsp;the primeval urge to reproduce</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primitive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primitive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primitive_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primitive_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primitive_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_primitive_1"></a>
 <span class="entry">
@@ -5400,10 +5400,10 @@ primitive
 <span class="example"><span class="neutral">· </span>In almost all primitive societies, volcanoes have been regarded with fear.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primitive_2_s1"></a>
 <span class="sense"> 
 <span class="def">an artist who paints simple pictures like those of a child</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primitively
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primitively_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primitively_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primitive_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primitive</span><span class="hyphenation frequent">prim<span class="hs0"></span>i<span class="hs0"></span>tive</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪmətɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/primitive_n0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/primitive1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -5645,10 +5645,10 @@ primitively
 <span class="def"> primitive feelings are not based on reason, and seem to come from a part of people's character that is ancient and animal-like</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001698628.mp3"><img src="img/spkr_g.png"></a>&nbsp;the primitive instinct of survival</span>
 <span class="example"><a href="sound://exa/bre/b/p008-001698632.mp3"><img src="img/spkr_g.png"></a>&nbsp;primitive desires</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>primitively</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>primitiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primitiveness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primitiveness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primitiveness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primitive_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primitive</span><span class="hyphenation frequent">prim<span class="hs0"></span>i<span class="hs0"></span>tive</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪmətɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/primitive_n0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/primitive1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -5890,10 +5890,10 @@ primitiveness
 <span class="def"> primitive feelings are not based on reason, and seem to come from a part of people's character that is ancient and animal-like</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001698628.mp3"><img src="img/spkr_g.png"></a>&nbsp;the primitive instinct of survival</span>
 <span class="example"><a href="sound://exa/bre/b/p008-001698632.mp3"><img src="img/spkr_g.png"></a>&nbsp;primitive desires</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>primitively</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>primitiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prim"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prim</span><span class="hyphenation">prim</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">prɪm</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/prim0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/prim.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5926,10 +5926,10 @@ primly
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">prim clothes are neat and formal</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000291286.mp3"><img src="img/spkr_g.png"></a>&nbsp;a prim suit</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>primly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primogeniture
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primogeniture_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primogeniture_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primogeniture"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primogeniture</span><span class="hyphenation">pri<span class="hs0"></span>mo<span class="hs0"></span>gen<span class="hs0"></span>i<span class="hs0"></span>ture</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpraɪməʊˈdʒenətʃə</span><span class="amevarpron"><span class="neutral"> $ </span>-moʊˈdʒenətʃər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> law</span> <a href="sound://hwd/bre/0/ld41primogeniture.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/primogeniture.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6569,10 +6569,10 @@ primogeniture
 <span class="wswd">wrongful termination, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primogeniture_s1"></a>
 <span class="sense"> 
 <span class="def">the system by which property that is owned by a man goes to his oldest son after his death</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primordial
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primordial_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primordial_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primordial"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primordial</span><span class="hyphenation">pri<span class="hs0"></span>mor<span class="hs0"></span>di<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">praɪˈmɔːdiəl</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɔːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/5/ld41primordial.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/primordial.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6657,10 +6657,10 @@ primordial
 <span class="example"><a href="sound://exa/bre/2/p008-000291856.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was driven on by a primordial terror.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primordial_s3"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_primordial_s4"></a><span class="lexunit">the primordial soup</span>
 <span class="def"> the mixture of gases and other substances that people believe existed before the beginning of life on Earth</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primp
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primp_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primp_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primp"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primp</span><span class="hyphenation">primp</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">prɪmp</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span><span class="registerlab"> old-fashioned</span> <a href="sound://hwd/bre/4/ld41primp.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/primp.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6936,10 +6936,10 @@ primp
 <span class="sense"> 
 <span class="def">to make yourself look attractive by arranging your hair, putting on <span class="nondv"><span class="refhwd">make-up</span></span> etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000291879.mp3"><img src="img/spkr_g.png"></a>&nbsp;She spends hours primping in front of the mirror.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primrose
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primrose_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primrose_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primrose"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primrose</span><span class="hyphenation">prim<span class="hs0"></span>rose</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪmrəʊz</span><span class="amevarpron"><span class="neutral"> $ </span>-roʊz</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/5/brelasdeprimrose.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/primrose.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7195,10 +7195,10 @@ primrose
 <span class="def"> a pale yellow colour</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primrose_s3"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_primrose_s4"></a><span class="lexunit">the primrose path</span><span class="registerlab"> literary</span>
 <span class="def"> a way of life that is full of pleasure but causes you harm after a period of time</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 primula
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primula_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_primula_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primula"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">primula</span><span class="hyphenation">prim<span class="hs0"></span>u<span class="hs0"></span>la</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪmjələ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/ld41primula.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld41primula.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7765,10 +7765,10 @@ primula
 <span class="wswd">yucca, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primula_s1"></a>
 <span class="sense"> 
 <span class="def">a small wild or garden plant with brightly coloured flowers</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Primus
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Primus_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Primus_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_primus"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Primus</span><span class="hyphenation">Pri<span class="hs0"></span>mus</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpraɪməs</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> ˈPrimus stove</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/ld41primus.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41primus.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7962,10 +7962,10 @@ Primus
 <span class="wswd">yachtswoman, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_primus_s1"></a>
 <span class="sense"> <span class="registerlab">trademark</span><span class="geo"> British English</span>
 <span class="def"> a small <span class="nondv"><span class="refhwd">stove</span><span class="gloss"><span class="neutral"> (=</span>a piece of equipment for cooking<span class="neutral">)</span></span></span> that burns oil and can be easily carried around, used especially when camping</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prince
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prince_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prince_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prince</span><span class="hyphenation frequent">prince</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">prɪns</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">W3</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/brelasdeprince.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/prince1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8282,44 +8282,44 @@ prince
 <span class="sense newline"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_s4"></a><span class="lexunit"> the prince of something/a prince among something</span><span class="registerlab"> literary</span>
 <span class="def"> the man who is best at something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001698642.mp3"><img src="img/spkr_g.png"></a>&nbsp;the prince of sculptors</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Albert
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Albert_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Albert_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_albert"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Albert</span><span class="hyphenation">Prince Albert</span> <a href="sound://hwd/bre/d/p028-000009981.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/prince_albert_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_albert_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Albert, Prince#6504937708254a64972bf4d4ccdfcc9d_albert_prince"> <span class="refhwd">Albert, Prince</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Andrew
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Andrew_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Andrew_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_andrew"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Andrew</span><span class="hyphenation">Prince Andrew</span> <a href="sound://hwd/bre/1/p028-000009982.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/prince_andrew_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_andrew_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Andrew, Prince#6504937708254a64972bf4d4ccdfcc9d_andrew_prince"> <span class="refhwd">Andrew, Prince</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Charles
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Charles_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Charles_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_charles"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Charles</span><span class="hyphenation">Prince Charles</span> <a href="sound://hwd/bre/a/p028-000009983.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/prince_charles_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_charles_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Charles, Prince#6504937708254a64972bf4d4ccdfcc9d_charles_prince"> <span class="refhwd">Charles, Prince</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Charming
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Charming_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Charming_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_charming"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Charming</span><span class="hyphenation">ˌPrince ˈCharming</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/ld41prince_charmin.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/prince_charming.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_charming_s1"></a>
 <span class="sense"> 
 <span class="def">a perfect man who a young woman might dream about meeting – often used humorously. The name comes from a character who appears in various <span class="nondv"><span class="refhwd">fairy tale</span><span class="suffix">s</span></span> and rescues a <span class="nondv"><span class="refhwd">damsel in distress</span></span><span class="gloss"><span class="neutral"> (=</span>woman who is in danger<span class="neutral">)</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001698644.mp3"><img src="img/spkr_g.png"></a>&nbsp;She is still waiting to find her Prince Charming.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prince consort
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prince consort_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prince consort_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_consort"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prince consort</span><span class="hyphenation">ˌprince ˈconsort</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld41prince_consort.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld41prince_consort.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -8518,35 +8518,35 @@ prince consort
 <span class="wswd">White House, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_consort_s1"></a>
 <span class="sense"> 
 <span class="def">a title that is sometimes given to the husband of a ruling queen</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Edward
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Edward_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Edward_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_edward"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Edward</span><span class="hyphenation">Prince Edward</span> <a href="sound://hwd/bre/5/p028-000009985.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/prince_edward_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_edward_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Edward, Prince#6504937708254a64972bf4d4ccdfcc9d_edward_prince"> <span class="refhwd">Edward, Prince</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Edward Island
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Edward Island_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Edward Island_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_edward_island"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Edward Island</span><span class="hyphenation">ˌPrince ˈEdward ˌIsland</span> <a href="sound://hwd/bre/e/lpd_prince_edward.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/p028-000009986.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_edward_island_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">province</span></span> in southeast Canada that is an island in the Gulf of St Lawrence</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Harry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Harry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Harry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_harry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Harry</span><span class="hyphenation">Prince Harry</span> <a href="sound://hwd/bre/2/p028-000009987.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/prince_harry_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_harry_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Harry, Prince#6504937708254a64972bf4d4ccdfcc9d_harry_prince"> <span class="refhwd">Harry, Prince</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 princely
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_princely_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_princely_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princely"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">princely</span><span class="hyphenation">prince<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪnsli</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/e/princely0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/princely.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8603,63 +8603,63 @@ princely
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">belonging or relating to a prince</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000292026.mp3"><img src="img/spkr_g.png"></a>&nbsp;a princely state</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince of Darkness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince of Darkness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince of Darkness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_of_darkness_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince of Darkness, the</span><span class="hyphenation">ˌPrince of ˈDarkness, the</span> <a href="sound://hwd/bre/2/p028-000009989.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/p028-000009989.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_of_darkness_the_s1"></a>
 <span class="sense"> 
 <span class="def">a poetic name for the <span class="nondv"><span class="refhwd">devil</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince of Peace
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince of Peace_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince of Peace_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_of_peace_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince of Peace, the</span><span class="hyphenation">ˌPrince of ˈPeace, the</span> <a href="sound://hwd/bre/3/p028-000009990.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/p028-000009990.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_of_peace_the_s1"></a>
 <span class="sense"> 
 <span class="def">a poetic name for <span class="nondv"><span class="refhwd">jesus</span></span> Christ</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince of Wales
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince of Wales_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince of Wales_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_of_wales_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince of Wales, the</span><span class="hyphenation">ˌPrince of ˈWales, the</span> <a href="sound://hwd/bre/4/ld41prince_of_wale.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41prince_of_wale.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_of_wales_the_s1"></a>
 <span class="sense"> 
 <span class="def">a title that is given to the first son of a British king or queen. Prince Charles was given the title by his mother, Queen Elizabeth II, in a special ceremony at Caernarvon Castle in Wales in 1969.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Philip
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Philip_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Philip_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_philip"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Philip</span><span class="hyphenation">Prince Philip</span> <a href="sound://hwd/bre/c/p028-000009992.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/prince_philip_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_philip_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Duke of Edinburgh#6504937708254a64972bf4d4ccdfcc9d_duke_of_edinburgh_the"> <span class="refhwd">Duke of Edinburgh</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince Regent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Regent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince Regent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_regent_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince Regent, the</span><span class="hyphenation">ˌPrince ˈRegent, the</span> <a href="sound://hwd/bre/1/ld5_prince_regent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/p028-000009993.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_regent_the_s1"></a>
 <span class="sense"> 
 <span class="def">the son of the British king, George III, who acted as king from 1811 to 1820 because his father was mentally ill. This period of British history is called 'the Regency'. When George III died in 1820, the Prince Regent became King George IV.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princes in the Tower
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princes in the Tower_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princes in the Tower_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princes_in_the_tower_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princes in the Tower, the</span><span class="hyphenation">ˌPrinces in the ˈTower, the</span> <a href="sound://hwd/bre/a/p028-000009994.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/p028-000009994.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princes_in_the_tower_the_s1"></a>
 <span class="sense"> 
 <span class="def">the English boy King Edward V and his brother Richard, who in 1483 were put in prison in the Tower of London by their <span class="nondv"><span class="refhwd">uncle</span></span>, who later became King Richard III. Many people believe that Richard ordered the two boys to be murdered.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 princess
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_princess_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_princess_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princess"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">princess</span><span class="hyphenation frequent">prin<span class="hs0"></span>cess</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌprɪnˈses◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˈprɪnsəs</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">W3</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/brelasdeprincess.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/princess.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8892,95 +8892,95 @@ princess
 <span class="example"><a href="sound://exa/bre/4/p008-000292047.mp3"><img src="img/spkr_g.png"></a>&nbsp;Princess Anne</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princess_s2"></a>
 <span class="sense newline"><span class="sensenum">2</span>
 <span class="def">the wife of a prince</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princess and the Pea, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess and the Pea, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess and the Pea, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princess_and_the_pea_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princess and the Pea, The</span><span class="hyphenation">ˌPrincess and the ˈPea, The</span> <a href="sound://hwd/bre/9/p028-000009997.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/p028-000009997.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princess_and_the_pea_the_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">fairy tale</span></span> by Hans Christian <span class="nondv"><span class="refhwd">andersen</span></span> in which a young woman proves that she is a princess by noticing that there is a <span class="nondv"><span class="refhwd">pea</span><span class="gloss"><span class="neutral"> (=</span>a small round green vegetable<span class="neutral">)</span></span></span> under the pile of <span class="nondv"><span class="refhwd">mattress</span><span class="suffix">es</span></span> she has been sleeping on. A queen has put the pea under her bed as a test to see if the young woman will feel it, because only a real princess would be so delicate that she would notice a small pea. As a result, the queen allows the young woman to marry her son, a prince.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princess Anne
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess Anne_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess Anne_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princess_anne"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princess Anne</span><span class="hyphenation">Princess Anne</span> <a href="sound://hwd/bre/b/p028-000009998.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/princess_anne_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princess_anne_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Anne, Princess#6504937708254a64972bf4d4ccdfcc9d_anne_princess"> <span class="refhwd">Anne, Princess</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princess Diana
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess Diana_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess Diana_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princess_diana"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princess Diana</span><span class="hyphenation">Princess Diana</span> <a href="sound://hwd/bre/a/p028-000009999.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/princess_diana_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princess_diana_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Diana, Princess of Wales#6504937708254a64972bf4d4ccdfcc9d_diana_princess_of_wales"> <span class="refhwd">Diana, Princess of Wales</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princess Margaret
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess Margaret_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess Margaret_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princess_margaret"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princess Margaret</span><span class="hyphenation">Princess Margaret</span> <a href="sound://hwd/bre/8/p028-000010000.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld5_princess_marg.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princess_margaret_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Margaret, Princess#6504937708254a64972bf4d4ccdfcc9d_margaret_princess"> <span class="refhwd">Margaret, Princess</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princess of Wales
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess of Wales_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess of Wales_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princess_of_wales"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princess of Wales</span><span class="hyphenation">ˌPrincess of ˈWales</span> <a href="sound://hwd/bre/c/p028-000010001.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/p028-000010001.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princess_of_wales_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Diana, Princess of Wales#6504937708254a64972bf4d4ccdfcc9d_diana_princess_of_wales"> <span class="refhwd">Diana, Princess of Wales</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princess Royal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess Royal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princess Royal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princess_royal_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princess Royal, the</span><span class="hyphenation">ˌPrincess ˈRoyal, the</span> <a href="sound://hwd/bre/e/ld5_princess_roya.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/p028-000010002.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princess_royal_the_s1"></a>
 <span class="sense"> 
 <span class="def">a title that is given to the eldest daughter of a British king or queen. Princess <span class="nondv"><span class="refhwd">anne</span></span> was given the title by her mother, Queen Elizabeth II, in 1987.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princes Street
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princes Street_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princes Street_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princes_street"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princes Street</span><span class="hyphenation">ˈPrinces Street</span> <a href="sound://hwd/bre/b/p028-000010003.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld5_princes_stree.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princes_street_s1"></a>
 <span class="sense"> 
 <span class="def">the main street in Edinburgh, Scotland, with many shops and banks</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince, The</span><span class="hyphenation">Prince, The</span> <a href="sound://hwd/bre/b/p028-000009980.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/prince__the_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_the_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1532) </span> a book by <span class="nondv"><span class="refhwd">machiavelli</span></span> which discusses what a ruler should do in order to gain and keep power and be an effective ruler, even if this means being cruel, dishonest or immoral</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Princeton University
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princeton University_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Princeton University_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_princeton_university"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Princeton University</span><span class="hyphenation">Prince<span class="hs0"></span>ton U<span class="hs0"></span>ni<span class="hs0"></span>ver<span class="hs0"></span>si<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌprɪnst<i>ə</i>n juːnəˈvɜːsəti</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːr-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/p028-000010004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/p028-000010004.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_princeton_university_s1"></a>
 <span class="sense"> 
 <span class="def">a private university in Princeton, New Jersey which is one of the oldest and most respected universities in the US and is part of the <span class="nondv"><span class="refhwd">ivy league</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prince William
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince William_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prince William_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prince_william"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prince William</span><span class="hyphenation">Prince William</span> <a href="sound://hwd/bre/3/p028-000010005.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/prince_william_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prince_william_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://William, Prince#6504937708254a64972bf4d4ccdfcc9d_william_prince"> <span class="refhwd">William, Prince</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 principal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principal_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principal_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principal_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_principal_1"></a>
 <span class="entry">
@@ -9733,10 +9733,10 @@ principal
 <span class="example"><a href="sound://exa/bre/1/p008-001698662.mp3"><img src="img/spkr_g.png"></a>&nbsp;She later became a principal with the Royal Ballet.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_principal_2_s5"></a>
 <span class="sense newline"><span class="sensenum">5</span><span class="signpost">money</span><span class="gram"> [singular]</span><span class="registerlab"> technical</span>
 <span class="def"> the original amount of money that is lent to someone, not including any of the <span class="nondv"><span class="refhwd">interest</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 principal boy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principal boy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principal boy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_principal_boy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">principal boy</span><span class="hyphenation">ˌprincipal ˈboy</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/ld41principal_boy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41principal_boy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9884,10 +9884,10 @@ principal boy
 <span class="wswd">wardrobe, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_principal_boy_s1"></a>
 <span class="sense"> <span class="geo">British English</span>
 <span class="def"> the main male character in a <span class="nondv"><span class="refhwd">pantomime</span></span>, usually played by a young woman</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 principality
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principality_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principality_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_principality"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">principality</span><span class="hyphenation">prin<span class="hs0"></span>ci<span class="hs0"></span>pal<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌprɪnsəˈpæləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>principalities</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/principality0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/principality.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10367,10 +10367,10 @@ principality
 <span class="def">a country that is ruled by a prince</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_principality_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_principality_s3"></a><span class="lexunit">the Principality</span><span class="geo"> British English</span>
 <span class="def"> Wales</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 principally
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principally_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principally_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_principally"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">principally</span><span class="hyphenation frequent">prin<span class="hs0"></span>ci<span class="hs0"></span>pally</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪnsəpli</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/b/principally0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/principally.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10445,10 +10445,10 @@ principally
 <span class="example"><a href="sound://exa/bre/8/p008-000292154.mp3"><img src="img/spkr_g.png"></a>&nbsp;The money is principally invested in stocks and shares.</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001698664.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was principally a landscape painter.</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001698665.mp3"><img src="img/spkr_g.png"></a>&nbsp;We met principally to discuss the future of the school.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 principle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_principle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">principle</span><span class="hyphenation frequent">prin<span class="hs0"></span>ci<span class="hs0"></span>ple</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪnsəp<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W1</span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/2/principle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/principal1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -10938,10 +10938,10 @@ principle
 <span class="example"><span class="neutral">· </span>Establish the principle that when your office door is shut you must not be disturbed.</span></span>
 <span class="collocate"><span class="colloc collo">lay down a principle</span><span class="collgloss"><span class="neutral"> (=</span>describe a principle and make it accepted<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>The report lays down general principles for the teaching of English.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 principled
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principled_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_principled_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_principled"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">principled</span><span class="hyphenation">prin<span class="hs0"></span>ci<span class="hs0"></span>pled</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪnsəp<i>ə</i>ld</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/1/brelasdeprincipled.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/principled.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10984,10 +10984,10 @@ principled
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">based on clear and definite ideas</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001698724.mp3"><img src="img/spkr_g.png"></a>&nbsp;an attempt to reduce prison sentences in a principled way</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 print
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_print_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_print_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_print_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_print_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_print_1"></a>
 <span class="entry">
@@ -13208,10 +13208,10 @@ print
 <span class="sense newline"><span class="sensenum">10</span><span class="signpost">picture</span><span class="gram"> [countable]</span><span class="subsense"> <span class="sensenum">a)</span>
 <span class="def">a picture that is made by cutting lines onto a piece of metal or wood and then printing it onto paper</span></span><span class="subsense"> <span class="sensenum">b)</span>
 <span class="def">a copy of a painting that is produced by taking a photograph of it and printing it onto paper</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 printable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_printable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">printable</span><span class="hyphenation">print<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪntəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/ld41printable.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/printable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13245,10 +13245,10 @@ printable
 <span class="sense"> 
 <span class="def">suitable to be printed and read by everyone</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;unprintable</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000293278.mp3"><img src="img/spkr_g.png"></a>&nbsp;Her remarks were scarcely printable <span class="gloss"><span class="neutral"> (=</span>were very rude<span class="neutral">)</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 printed circuit
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printed circuit_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printed circuit_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_printed_circuit"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">printed circuit</span><span class="hyphenation">ˌprinted ˈcircuit</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/ld41printed_circui.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/printed_circuit.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13354,10 +13354,10 @@ printed circuit
 <span class="wswd">zapper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_printed_circuit_s1"></a>
 <span class="sense"> 
 <span class="def">a set of connections in a piece of electrical equipment consisting of thin lines of metal on a board</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 printed matter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printed matter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printed matter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_printed_matter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">printed matter</span><span class="hyphenation">ˈprinted ˌmatter</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/ld41printed_matter.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/printed_matter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13749,10 +13749,10 @@ printed matter
 <span class="wswd">write-up, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_printed_matter_s1"></a>
 <span class="sense"> 
 <span class="def">printed articles – used especially about advertisements that can be sent by post at a cheap rate</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 printer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_printer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">printer</span><span class="hyphenation frequent">print<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪntə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/printer0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/printer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15000,10 +15000,10 @@ printer
 <span class="example"><a href="sound://exa/bre/7/p008-001568814.mp3"><img src="img/spkr_g.png"></a>&nbsp;a colour printer</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_printer_s2"></a>
 <span class="sense newline"><span class="sensenum">2</span>
 <span class="def">someone who is employed in the trade of printing</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 printing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_printing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">printing</span><span class="hyphenation">print<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪntɪŋ</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/c/brelasdeprinting.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/printing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15522,10 +15522,10 @@ printing
 <span class="example"><a href="sound://exa/bre/d/p008-000293357.mp3"><img src="img/spkr_g.png"></a>&nbsp;The first printing of her book was 10,000 copies.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_printing_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="gram">[uncountable]</span>
 <span class="def"> a method of writing when you write each letter separately rather than joining the letters of a word</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 printing ink
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printing ink_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printing ink_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_printing_ink"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">printing ink</span><span class="hyphenation">ˈprinting ink</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ld41printing_ink.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/printing_ink.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15917,10 +15917,10 @@ printing ink
 <span class="wswd">write-up, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_printing_ink_s1"></a>
 <span class="sense"> 
 <span class="def">a type of ink that dries very quickly and is used in printing books and newspapers etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 printing press
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printing press_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printing press_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_printing_press"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">printing press</span><span class="hyphenation">ˈprinting press</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> ˈprinting maˌchine</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/brelasdeprinting_press.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/printing_press.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16316,10 +16316,10 @@ printing press
 <span class="wswd">write-up, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_printing_press_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/printing_press.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a machine that prints newspapers, books etc</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;press</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 printout
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printout_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_printout_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_printout"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">printout</span><span class="hyphenation">print<span class="hs0"></span>out</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪntˌaʊt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/b/printout0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/printout.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17431,10 +17431,10 @@ printout
 <span class="example"><span class="neutral">· </span>I took a look inside: <span class="colloinexa">computer printouts</span> of columns of figures.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_printout_s1"></a>
 <span class="sense"> 
 <span class="def">a sheet or length of paper with printed information on it, produced by a computer</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 print run
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_print run_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_print run_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_print_run"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">print run</span><span class="hyphenation">ˈprint run</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld44print_run.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld44print_run.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17455,10 +17455,10 @@ print run
 <li>They also had calculated the cost of a <span class="nodeword">print</span> run of 10, 000.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_print_run_s1"></a>
 <span class="sense"> 
 <span class="def">the number of books or magazines that are printed at the same time</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prion</span><span class="hyphenation">pri<span class="hs0"></span>on</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpraɪɒn, ˈpriː-</span><span class="amevarpron"><span class="neutral"> $ </span>-ɑːn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/ld45prion.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld45prion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17491,10 +17491,10 @@ prion
 <span class="example"><span class="neutral">· </span>Design - Screening study of patients suspected clinically to have Creutzfeldt-Jakob disease and other neurodegenerative diseases by <span class="colloinexa">prion protein</span> gene analysis.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prion_s1"></a>
 <span class="sense"> 
 <span class="def">a very small piece of <span class="nondv"><span class="refhwd">protein</span></span> that is thought to cause some brain diseases such as <span class="nondv"><span class="refhwd">BSE</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prior
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prior_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prior_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prior_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prior_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_prior_1"></a>
 <span class="entry">
@@ -18186,10 +18186,10 @@ prior
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">informal</span>
 <span class="def"> a previous occasion when someone was found guilty of a crime</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001766379.mp3"><img src="img/spkr_g.png"></a>&nbsp;two priors for homicide</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prioress
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prioress_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prioress_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prioress"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prioress</span><span class="hyphenation">pri<span class="hs0"></span>or<span class="hs0"></span>ess</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpraɪərɪs</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/prioress0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadprioress.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18532,10 +18532,10 @@ prioress
 <span class="wswd">Xmas, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prioress_s1"></a>
 <span class="sense"> 
 <span class="def">the woman in charge of a <span class="nondv"><span class="refhwd">priory</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prioritization
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prioritization_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prioritization_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prioritize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prioritize</span><span class="hyphenation frequent">pri<span class="hs0"></span>o<span class="hs0"></span>ri<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> prioritise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">praɪˈɒrətaɪz</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɔːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/7/prioritize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/prioritize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -18565,10 +18565,10 @@ prioritization
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to deal with one thing first, because it is the most important</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000293472.mp3"><img src="img/spkr_g.png"></a>&nbsp;The public wants to see the fight against crime prioritized.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>prioritization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">praɪˌɒrətaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-ˌɔːrətə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prioritize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prioritize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prioritize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prioritize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prioritize</span><span class="hyphenation frequent">pri<span class="hs0"></span>o<span class="hs0"></span>ri<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> prioritise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">praɪˈɒrətaɪz</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɔːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/7/prioritize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/prioritize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -18598,10 +18598,10 @@ prioritize
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to deal with one thing first, because it is the most important</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000293472.mp3"><img src="img/spkr_g.png"></a>&nbsp;The public wants to see the fight against crime prioritized.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>prioritization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">praɪˌɒrətaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-ˌɔːrətə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 priority
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_priority_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_priority_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_priority_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_priority_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_priority_1"></a>
 <span class="entry">
@@ -19084,10 +19084,10 @@ priority
 <span class="sense"> 
 <span class="def">before other people or things</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001568796.mp3"><img src="img/spkr_g.png"></a>&nbsp;Members receive priority bookings and reduced ticket prices to all concerts.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 priory
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_priory_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_priory_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_priory"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">priory</span><span class="hyphenation">pri<span class="hs0"></span>o<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpraɪəri</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>priories</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41priory.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/priory.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19446,19 +19446,19 @@ priory
 <span class="example"><span class="neutral">· </span>It retains the font from the old <span class="colloinexa">priory church</span> and the bell is thought to have come from the priory refectory.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_priory_s1"></a>
 <span class="sense"> 
 <span class="def">a building where a group of <span class="nondv"><span class="refhwd">monk</span><span class="suffix">s</span></span> or <span class="nondv"><span class="refhwd">nun</span><span class="suffix">s</span></span><span class="gloss"><span class="neutral"> (=</span>men or women living a religious life<span class="neutral">)</span></span> live, which is smaller and less important than an <span class="nondv"><span class="refhwd">abbey</span></span></span><span class="relatedwd"><span class="neutral"> → </span>monastery</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Priory, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Priory, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Priory, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_priory_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Priory, The</span><span class="hyphenation">Priory, The</span> <a href="sound://hwd/bre/0/ld5_priory_the.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld5_priory_the.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_priory_the_s1"></a>
 <span class="sense"> 
 <span class="def">one of the mental health treatment centres in the UK run by a company called the Priory Group, best known for helping rich and famous people with drug or alcohol problems</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prise
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prise_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prise_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prise"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prise</span><span class="hyphenation">prise</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">prize</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">praɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive always + adverb/preposition]</span> <a href="sound://hwd/bre/7/prise0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld41prise.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -19566,10 +19566,10 @@ prise
 <span class="sense"> 
 <span class="def">to get something such as information or money from someone when they do not want to give it to you</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001766408.mp3"><img src="img/spkr_g.png"></a>&nbsp;I more or less had to prise it out of him.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prism</span><span class="hyphenation">pris<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/prism0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/prism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19804,10 +19804,10 @@ prism
 <span class="def">a transparent block of glass that breaks up white light into different colours</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prism_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">technical</span>
 <span class="def"> a solid object with matching ends and several sides which are the same width all the way up</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prismatic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prismatic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prismatic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prismatic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prismatic</span><span class="hyphenation">pris<span class="hs0"></span>mat<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">prɪzˈmætɪk</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/ld41prismatic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/prismatic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20029,10 +20029,10 @@ prismatic
 <span class="example"><a href="sound://exa/bre/3/p008-000293575.mp3"><img src="img/spkr_g.png"></a>&nbsp;a prismatic compass</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prismatic_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a prismatic colour is very clear and bright</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prison
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prison_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prison_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prison"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prison</span><span class="hyphenation frequent">pris<span class="hs0"></span>on</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪz<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> noun</span> <a href="sound://hwd/bre/8/brelasdeprison.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/prison.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20868,10 +20868,10 @@ prison
 <span class="def"> a small room in a prison or police station, where someone is kept as a punishment</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>a prison cell</span>
 <span class="example"><span class="neutral">· </span>Conditions were poor, and there were several prisoners to one cell.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prison camp
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prison camp_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prison camp_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prison_camp"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prison camp</span><span class="hyphenation">ˈprison camp</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41prison_camp.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/prison_camp.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20956,10 +20956,10 @@ prison camp
 <span class="wswd">yardbird, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prison_camp_s1"></a>
 <span class="sense"> 
 <span class="def">a special prison in which prisoners of war are kept</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prisoner
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prisoner_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prisoner_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prisoner</span><span class="hyphenation frequent">pris<span class="hs0"></span>on<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪz<i>ə</i>nə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W2</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/prisoner0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/prisoner.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21483,10 +21483,10 @@ prisoner
 <span class="example"><span class="neutral">· </span>In some cases, political detainees have been beaten or mistreated.</span>
 <span class="example"><span class="neutral">· </span>23,531 people passed through the camps between 1944 and 1962, including 14,647 political internees.</span>
 <span class="example"><span class="neutral">· </span>the detainees at Guantanamo Bay</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prisoner of conscience
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prisoner of conscience_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prisoner of conscience_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner_of_conscience"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prisoner of conscience</span><span class="hyphenation">ˌprisoner of ˈconscience</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/prisoner_of_co0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/prisoner_of_conscience.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21575,10 +21575,10 @@ prisoner of conscience
 <span class="wswd">yardbird, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner_of_conscience_s1"></a>
 <span class="sense"> 
 <span class="def">someone who is put in prison because of their political ideas</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prisoner of war
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prisoner of war_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prisoner of war_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner_of_war"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prisoner of war</span><span class="hyphenation">ˌprisoner of ˈwar</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/prisoner_of_wa0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/prisoner_of_war.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21702,28 +21702,28 @@ prisoner of war
 <span class="wswd">yardbird, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner_of_war_s1"></a>
 <span class="sense"> 
 <span class="def">a soldier, member of the navy etc who is caught by the enemy during a war and kept as a prisoner</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prisoner of Zenda, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prisoner of Zenda, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prisoner of Zenda, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner_of_zenda_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prisoner of Zenda, The</span><span class="hyphenation">Prisoner of Zen<span class="hs0"></span>da, The</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌprɪz<i>ə</i>nər əv ˈzendə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/p028-000010011.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/p028-000010011.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner_of_zenda_the_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1894) </span> a novel by Anthony <span class="nondv"><span class="refhwd">hope</span></span>, which has been made into several films, about the adventures of an Englishman in the imaginary country of <span class="nondv"><span class="refhwd">ruritania</span></span></span><span class="crossref"><span class="neutral"> →</span><a href="entry://Ruritania#6504937708254a64972bf4d4ccdfcc9d_ruritania"> <span class="refhwd">Ruritania</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Prisoner, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prisoner, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Prisoner, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Prisoner, The</span><span class="hyphenation">Prisoner, The</span> <a href="sound://hwd/bre/4/ld5_prisoner_the.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld5_prisoner_the.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prisoner_the_s1"></a>
 <span class="sense"> 
 <span class="def">a British television <span class="nondv"><span class="refhwd">series</span></span> about a man who is made to live in a strange village. He is called 'number six' and says 'I am not a number. I am a free man'. The head man in the village is 'number two', and the relationship between them and the whole situation, are very mysterious. The Prisoner, made in 1967–68, is still popular, with the sign connected with the programme, an old-fashioned bicycle called a <span class="nondv"><span class="refhwd">penny-farthing</span></span>, still being recognized.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prison visitor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prison visitor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prison visitor_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prison_visitor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prison visitor</span><span class="hyphenation">ˌprison ˈvisitor</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/ld41prison_visitor.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41prison_visitor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21807,10 +21807,10 @@ prison visitor
 <span class="wswd">yardbird, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prison_visitor_s1"></a>
 <span class="sense"> 
 <span class="def">someone who visits prisoners in Britain to help them</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prissily
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prissily_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prissily_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prissy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prissy</span><span class="hyphenation">pris<span class="hs0"></span>sy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪsi</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/4/ld41prissy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/prissy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21833,10 +21833,10 @@ prissily
 <li>To argue would be <span class="nodeword">prissy</span>, he decided.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prissy_s1"></a>
 <span class="sense"> 
 <span class="def">behaving very correctly and easily shocked by anything rude – used to show disapproval</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>prissily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>prissiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prissiness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prissiness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prissiness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prissy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prissy</span><span class="hyphenation">pris<span class="hs0"></span>sy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪsi</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/4/ld41prissy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/prissy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21859,10 +21859,10 @@ prissiness
 <li>To argue would be <span class="nodeword">prissy</span>, he decided.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prissy_s1"></a>
 <span class="sense"> 
 <span class="def">behaving very correctly and easily shocked by anything rude – used to show disapproval</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>prissily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>prissiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prissy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prissy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prissy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prissy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prissy</span><span class="hyphenation">pris<span class="hs0"></span>sy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪsi</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/4/ld41prissy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/prissy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21885,19 +21885,19 @@ prissy
 <li>To argue would be <span class="nodeword">prissy</span>, he decided.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prissy_s1"></a>
 <span class="sense"> 
 <span class="def">behaving very correctly and easily shocked by anything rude – used to show disapproval</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>prissily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>prissiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Pristina
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Pristina_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Pristina_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pristina"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Pristina</span><span class="hyphenation">Pristina</span> <a href="sound://hwd/bre/6/p028-000010012.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/lpd_pristina.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pristina_s1"></a>
 <span class="sense"> 
 <span class="def">the regional capital of Kosovo</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pristine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pristine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pristine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pristine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pristine</span><span class="hyphenation">pris<span class="hs0"></span>tine</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪstiːn</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/pristine0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/pristine.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21976,19 +21976,19 @@ pristine
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">not spoiled or damaged in any way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001568979.mp3"><img src="img/spkr_g.png"></a>&nbsp;pristine African rainforest</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Pritchett, V. S.
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Pritchett, V. S._1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Pritchett, V. S._1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pritchett_v_s_"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Pritchett, V. S.</span><span class="hyphenation">Pritch<span class="hs0"></span>ett, V. S.</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪtʃət</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000010013.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/lpd_pritchett.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pritchett_v_s__s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1900–97) </span> a British writer known especially for his short stories</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 prithee
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prithee_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_prithee_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_prithee"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">prithee</span><span class="hyphenation">prith<span class="hs0"></span>ee</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪði</span><span class="neutral">/</span></span><span class="pos"> interjection</span><span class="registerlab"> old use</span> <a href="sound://hwd/bre/a/ld41prithee.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/prithee.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21998,14 +21998,14 @@ prithee
 <div class="etymology"><b>Origin:</b></div><span class="etymsense"><span class="d"></span><span class="etymcentury">1500-1600</span> <span class="etymorigin">(I) pray thee</span> <span class="etymtran"> '(I) pray you'</span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_prithee_s1"></a>
 <span class="sense"> 
 <span class="def">please</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Pritt Stick
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Pritt Stick_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Pritt Stick_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pritt_stick"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Pritt Stick</span><span class="hyphenation">Pritt Stick</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈprɪt stɪk</span><span class="neutral">/</span></span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/f/ld5_pritt_stick.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld5_pritt_stick.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pritt_stick_s1"></a>
 <span class="sense"> 
 <span class="def">a type of <span class="nondv"><span class="refhwd">adhesive</span><span class="gloss"><span class="neutral"> (=</span>a substance for sticking things<span class="neutral">)</span></span></span> sold in a tube. It is a hard, white substance and you use it directly from the tube for sticking paper or <span class="nondv"><span class="refhwd">cardboard</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

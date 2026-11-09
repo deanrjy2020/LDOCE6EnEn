@@ -1,5 +1,5 @@
 entrepreneur
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrepreneur_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrepreneur_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrepreneur"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrepreneur</span><span class="hyphenation frequent">en<span class="hs0"></span>tre<span class="hs0"></span>pre<span class="hs0"></span>neur</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒntrəprəˈnɜː</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɑːntrəprəˈnɜːr</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/entrepreneur0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/entrepreneur.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -268,10 +268,10 @@ entrepreneur
 <span class="example"><span class="neutral">· </span>An <span class="colloinexa">entrepreneur</span> we <span class="colloinexa">talked</span> to illustrates the crucial importance of doing something you really love.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entrepreneur_s1"></a>
 <span class="sense"> 
 <span class="def">someone who starts a new business or arranges business deals in order to make money, often in a way that involves financial risks</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entrepreneurial</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrepreneurial
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrepreneurial_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrepreneurial_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrepreneur"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrepreneur</span><span class="hyphenation frequent">en<span class="hs0"></span>tre<span class="hs0"></span>pre<span class="hs0"></span>neur</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒntrəprəˈnɜː</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɑːntrəprəˈnɜːr</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/entrepreneur0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/entrepreneur.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -540,10 +540,10 @@ entrepreneurial
 <span class="example"><span class="neutral">· </span>An <span class="colloinexa">entrepreneur</span> we <span class="colloinexa">talked</span> to illustrates the crucial importance of doing something you really love.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entrepreneur_s1"></a>
 <span class="sense"> 
 <span class="def">someone who starts a new business or arranges business deals in order to make money, often in a way that involves financial risks</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entrepreneurial</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entropy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entropy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entropy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entropy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entropy</span><span class="hyphenation">en<span class="hs0"></span>tro<span class="hs0"></span>py</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentrəpi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/0/ld41entropy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/entropy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -574,10 +574,10 @@ entropy
 <span class="example"><span class="neutral">· </span>The Gibbs free energy <span class="colloinexa">change</span> therefore takes into account the enthalpy change of a reaction system and its <span class="colloinexa">entropy</span> change.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entropy_s1"></a>
 <span class="sense"> 
 <span class="def">a lack of order in a system, including the idea that the lack of order increases over a period of time</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrust
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrust_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrust_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrust"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrust</span><span class="hyphenation frequent">en<span class="hs0"></span>trust</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtrʌst</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/3/entrust0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadentrust.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -670,10 +670,10 @@ entrust
 <span class="def">to make someone responsible for doing something important, or for taking care of someone</span><span class="gramexa"><span class="propform">entrust something/somebody to somebody</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001625502.mp3"><img src="img/spkr_g.png"></a>&nbsp;She entrusted her son's education to a private tutor.</span></span><span class="gramexa"><span class="propform">be entrusted with something/somebody</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001625506.mp3"><img src="img/spkr_g.png"></a>&nbsp;I was entrusted with the task of looking after the money.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entry</span><span class="hyphenation frequent">en<span class="hs0"></span>try</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentri</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W2</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>entries</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/3/brelasdeentry.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/entry.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -1484,10 +1484,10 @@ entry
 <span class="secheading">phrases</span>
 <span class="collocate"><span class="colloc collo">no entry</span><span class="collgloss"><span class="neutral"> (=</span>written on signs to show that you are not allowed to go somewhere<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>The door had 'No Entry' written in large letters.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entry level
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entry level_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entry level_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entry_level"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entry level</span><span class="hyphenation">ˈentry ˌlevel</span><span class="variant"><span class="neutral">, </span><span class="orthvar">entry-level</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/ld42entry_level.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadentry-level.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1501,10 +1501,10 @@ entry level
 <li>We take a look at what is regarded by Ti'Ko as the <span class="nodeword">entry</span> level machine for serious computing.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entry_level_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_entry_level_s2"></a><span class="lexunit">entry level product/model/computer etc</span>
 <span class="def"> a product etc that is the most basic or simple of its kind, making it suitable for people who do not have much money to spend or who do not have experience using the product</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Entryphone
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Entryphone_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Entryphone_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entryphone"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Entryphone</span><span class="hyphenation">En<span class="hs0"></span>try<span class="hs0"></span>phone</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentrifəʊn</span><span class="amevarpron"><span class="neutral"> $ </span>-foʊn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41entryphone.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41entryphone.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1626,10 +1626,10 @@ Entryphone
 <span class="wswd">wiretapping, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entryphone_s1"></a>
 <span class="sense"> <span class="registerlab"> trademark</span>
 <span class="def"> a type of telephone outside a building that allows visitors to ask someone inside to open the door</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entryway
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entryway_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entryway_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entryway"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entryway</span><span class="hyphenation">en<span class="hs0"></span>try<span class="hs0"></span>way</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentriweɪ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/1/ld41entryway.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/entryway.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1920,10 +1920,10 @@ entryway
 <span class="wswd">workshop, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entryway_s1"></a>
 <span class="sense"> 
 <span class="def">a door, gate, room, or passage that you go through to enter a place</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;entry</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entwine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entwine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entwine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entwine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entwine</span><span class="hyphenation">en<span class="hs0"></span>twine</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtwaɪn</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/0/entwine0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/entwine.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -1960,10 +1960,10 @@ entwine
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_entwine_s3"></a><span class="lexunit">be entwined (with something)</span>
 <span class="def"> to be closely connected with something in a complicated way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001500080.mp3"><img src="img/spkr_g.png"></a>&nbsp;Our views of leadership are entwined with ideas of heroism.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 E number
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_E number_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_E number_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_e_number"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">E number</span><span class="hyphenation">E num<span class="hs0"></span>ber</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiː ˌnʌmbə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ld41e_number.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld41e_number.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2045,10 +2045,10 @@ E number
 <span class="wswd">wheatmeal, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_e_number_s1"></a>
 <span class="sense"> <span class="geo">British English</span>
 <span class="def"> a number representing a chemical that has been added to a food, shown on the outside of a container</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enumerate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enumerate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enumerate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enumerate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enumerate</span><span class="hyphenation">e<span class="hs0"></span>nu<span class="hs0"></span>me<span class="hs0"></span>rate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnjuːməreɪt</span><span class="amevarpron"><span class="neutral"> $ </span>ɪˈnuː-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/enumerate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/enumerate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2077,10 +2077,10 @@ enumerate
 <li>We follow through the six steps <span class="nodeword">enumerated</span> above. 1.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enumerate_s1"></a>
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> to name a list of things one by one</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enunciate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enunciate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enunciate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enunciate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enunciate</span><span class="hyphenation">e<span class="hs0"></span>nun<span class="hs0"></span>ci<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnʌnsieɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/3/ld41enunciate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/enunciate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2328,10 +2328,10 @@ enunciate
 <span class="sense"><span class="sensenum">2</span><span class="gram">[transitive]</span><span class="registerlab"> formal</span>
 <span class="def"> to express an idea clearly and exactly</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001500124.mp3"><img src="img/spkr_g.png"></a>&nbsp;ideas that he was to enunciate decades later</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enunciation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˌnʌnsiˈeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enunciation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enunciation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enunciation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enunciate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enunciate</span><span class="hyphenation">e<span class="hs0"></span>nun<span class="hs0"></span>ci<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnʌnsieɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/3/ld41enunciate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/enunciate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2579,19 +2579,19 @@ enunciation
 <span class="sense"><span class="sensenum">2</span><span class="gram">[transitive]</span><span class="registerlab"> formal</span>
 <span class="def"> to express an idea clearly and exactly</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001500124.mp3"><img src="img/spkr_g.png"></a>&nbsp;ideas that he was to enunciate decades later</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enunciation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˌnʌnsiˈeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enure
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enure_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enure_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enure</span><span class="hyphenation">e<span class="hs0"></span>nure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnjʊə</span><span class="amevarpron"><span class="neutral"> $ </span>ɪˈnjʊr</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/4/enure0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadenure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enure_s1"></a>
 <span class="sense"> 
 <span class="def">another spelling of <span class="nondv"><span class="refhwd">inure</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 envelop
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envelop_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envelop_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_envelop"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">envelop</span><span class="hyphenation">en<span class="hs0"></span>vel<span class="hs0"></span>op</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈveləp</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/b/envelop0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/envelop.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2672,10 +2672,10 @@ envelop
 <span class="def">to cover or wrap something or someone up completely</span><span class="gramexa"><span class="propformprep">envelop in</span>
 <span class="example"><a href="sound://exa/bre/3/p008-001625560.mp3"><img src="img/spkr_g.png"></a>&nbsp;mountain peaks enveloped in mist</span>
 <span class="example"><a href="sound://exa/bre/b/p008-002087146.mp3"><img src="img/spkr_g.png"></a>&nbsp;the enveloping darkness</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 envelope
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envelope_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envelope_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_envelope"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">envelope</span><span class="hyphenation frequent">en<span class="hs0"></span>ve<span class="hs0"></span>lope</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈenvələʊp</span><span class="amevarpron"><span class="neutral"> $ </span>-loʊp</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/envelope0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/envelope.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3169,10 +3169,10 @@ envelope
 <span class="secheading">phrases</span>
 <span class="collocate"><span class="colloc collo">on the back of an envelope</span><span class="collgloss"><span class="neutral"> (=</span>used to describe a calculation or plan that is written down quickly on any available small piece of paper<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>She scribbled a few ideas on the back of an envelope.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enviable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enviable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enviable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enviable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enviable</span><span class="hyphenation">en<span class="hs0"></span>vi<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈenviəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/enviable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/enviable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3217,10 +3217,10 @@ enviable
 <span class="sense"> 
 <span class="def">an enviable quality, position, or possession is good and other people would like to have it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001500190.mp3"><img src="img/spkr_g.png"></a>&nbsp;Now he was in the enviable position of not having to work for a living.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enviably</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enviably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enviably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enviably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enviable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enviable</span><span class="hyphenation">en<span class="hs0"></span>vi<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈenviəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/enviable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/enviable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3265,10 +3265,10 @@ enviably
 <span class="sense"> 
 <span class="def">an enviable quality, position, or possession is good and other people would like to have it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001500190.mp3"><img src="img/spkr_g.png"></a>&nbsp;Now he was in the enviable position of not having to work for a living.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enviably</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 envious
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envious_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envious_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_envious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">envious</span><span class="hyphenation frequent">en<span class="hs0"></span>vi<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈenviəs</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/envious0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/envious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3349,10 +3349,10 @@ envious
 <span class="def">wanting something that someone else has</span><span class="relatedwd"><span class="neutral"> → </span>jealous</span><span class="gramexa"><span class="propformprep">envious of</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001500207.mp3"><img src="img/spkr_g.png"></a>&nbsp;Colleagues were envious of her success.</span></span>
 <span class="example"><a href="sound://exa/bre/2/p008-001500204.mp3"><img src="img/spkr_g.png"></a>&nbsp;envious looks</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://jealous#6504937708254a64972bf4d4ccdfcc9d_jealous_s5"><span class="refhwd">jealous</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enviously</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enviously
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enviously_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enviously_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_envious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">envious</span><span class="hyphenation frequent">en<span class="hs0"></span>vi<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈenviəs</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/envious0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/envious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3433,10 +3433,10 @@ enviously
 <span class="def">wanting something that someone else has</span><span class="relatedwd"><span class="neutral"> → </span>jealous</span><span class="gramexa"><span class="propformprep">envious of</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001500207.mp3"><img src="img/spkr_g.png"></a>&nbsp;Colleagues were envious of her success.</span></span>
 <span class="example"><a href="sound://exa/bre/2/p008-001500204.mp3"><img src="img/spkr_g.png"></a>&nbsp;envious looks</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://jealous#6504937708254a64972bf4d4ccdfcc9d_jealous_s5"><span class="refhwd">jealous</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enviously</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 environment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">environment</span><span class="hyphenation frequent">en<span class="hs0"></span>vi<span class="hs0"></span>ron<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈvaɪrənmənt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/7/environment0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/environment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4284,19 +4284,19 @@ environment
 <span class="example"><span class="neutral">· </span>eco-tourism<span class="gloss"><span class="neutral"> (=</span>which does not harm the environment<span class="neutral">)</span></span></span>
 <span class="example"><span class="neutral">· </span>eco-warrior<span class="gloss"><span class="neutral"> (=</span>someone who protests to try to save the environment<span class="neutral">)</span></span></span>
 <span class="example"><span class="neutral">· </span>eco-sensitive land<span class="gloss"><span class="neutral"> (=</span>where the environment is easily damaged<span class="neutral">)</span></span></span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Environment Agency
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Environment Agency_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Environment Agency_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environment_agency_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Environment Agency, the</span><span class="hyphenation">Enˈvironment ˌAgency, the</span> <a href="sound://hwd/bre/a/p028-000004608.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld5_environment_a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_environment_agency_the_s1"></a>
 <span class="sense"> 
 <span class="def">a British government organization whose aim is to make sure that rivers and water supplies are clean, and that factories, farmers etc do not harm the environment with their waste materials</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 environmental
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmental_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmental_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environmental"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">environmental</span><span class="hyphenation frequent">en<span class="hs0"></span>vi<span class="hs0"></span>ron<span class="hs0"></span>men<span class="hs0"></span>tal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌvaɪrənˈmentl◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/environmental0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadenvironmental.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4878,10 +4878,10 @@ environmental
 <span class="example"><span class="neutral">· </span>Don't underestimate the environmental impact logging has on the rainforest.</span></span>
 <span class="collocate"><span class="colloc collo">environmental effects</span>
 <span class="example"><span class="neutral">· </span>The environmental effects of building the dam will be felt by generations to come.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 environmental footprint
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmental footprint_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmental footprint_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environmental_footprint"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">environmental footprint</span><span class="hyphenation">enˌvironmental ˈfootprint</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld5_environmental.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld5_environmental.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -4894,10 +4894,10 @@ environmental footprint
 <span class="sense"> 
 <span class="def">the harmful effects of your activities on the environment</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/ldoce5_exa000527.mp3"><img src="img/spkr_g.png"></a>&nbsp;You can <span class="colloinexa">reduce</span> your <span class="colloinexa">environmental footprint</span> by recycling as much as you can.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 environmentalist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmentalist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmentalist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environmentalist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">environmentalist</span><span class="hyphenation frequent">en<span class="hs0"></span>vi<span class="hs0"></span>ron<span class="hs0"></span>men<span class="hs0"></span>tal<span class="hs0"></span>ist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌvaɪrənˈment<i>ə</i>lɪst</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/brelasdeenvironmentalist.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/environmentalist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4989,10 +4989,10 @@ environmentalist
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">environment</span></span><span class="w"><span class="wfwd">environmentalist</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">environmental</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">environmentally</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_environmentalist_s1"></a>
 <span class="sense"> 
 <span class="def">someone who is concerned about protecting the environment</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 environmentally
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmentally_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmentally_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environmental"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">environmental</span><span class="hyphenation frequent">en<span class="hs0"></span>vi<span class="hs0"></span>ron<span class="hs0"></span>men<span class="hs0"></span>tal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌvaɪrənˈmentl◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/environmental0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadenvironmental.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5574,10 +5574,10 @@ environmentally
 <span class="example"><span class="neutral">· </span>Don't underestimate the environmental impact logging has on the rainforest.</span></span>
 <span class="collocate"><span class="colloc collo">environmental effects</span>
 <span class="example"><span class="neutral">· </span>The environmental effects of building the dam will be felt by generations to come.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 environmentally friendly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmentally friendly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environmentally friendly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environmentally_friendly"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">environmentally friendly</span><span class="hyphenation frequent">enˌvironmentally ˈfriendly</span><span class="level tooltip"> ●○○</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> enˌvironment ˈfriendly</span><span class="neutral">)</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/brelasdeenvironmentally_fr.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadenvironmentally_friend.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5792,19 +5792,19 @@ environmentally friendly
 <span class="exponent"><span class="exp display">carbon-neutral</span><span class="collorange"> company/building/city</span></span>
 <span class="exponent"><span class="exp display">low-carbon</span><span class="collorange"> economy/electricity</span></span>
 <span class="exponent"><span class="exp display">low-energy</span><span class="collorange"> light bulb/building</span></span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Environmental Protection Agency
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Environmental Protection Agency_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Environmental Protection Agency_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environmental_protection_agency_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Environmental Protection Agency, the</span><span class="hyphenation">Enˌvironmental Proˈtection ˌAgency, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the EPA</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/6/p028-000004609.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld5_environmental1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_environmental_protection_agency_the_s1"></a>
 <span class="sense"> 
 <span class="def">a US government organization whose aim is to protect the land, air, and water from <span class="nondv"><span class="refhwd">pollution</span></span>, for example by dangerous chemicals, smoke, or industrial waste. Its full name is the United States Environmental Protection Agency.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 environs
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environs_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_environs_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_environs"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">environs</span><span class="hyphenation">en<span class="hs0"></span>vi<span class="hs0"></span>rons</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈvaɪrənz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/e/ld41environs.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadenvirons.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6280,10 +6280,10 @@ environs
 <span class="def"> the area surrounding a place</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001500296.mp3"><img src="img/spkr_g.png"></a>&nbsp;people living in Geneva and its environs</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001642087.mp3"><img src="img/spkr_g.png"></a>&nbsp;outside the environs of the college</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 envisage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envisage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envisage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_envisage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">envisage</span><span class="hyphenation frequent">en<span class="hs0"></span>vis<span class="hs0"></span>age</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈvɪzɪdʒ</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/8/envisage0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laadenvisage.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6437,10 +6437,10 @@ envisage
 <span class="def">to think that something is likely to happen in the future</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001642088.mp3"><img src="img/spkr_g.png"></a>&nbsp;The scheme cost a lot more than we had originally envisaged.</span><span class="gramexa"><span class="propform">envisage doing something</span>
 <span class="example"><a href="sound://exa/bre/b/p008-001642091.mp3"><img src="img/spkr_g.png"></a>&nbsp;I don't envisage working with him again.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://imagine#6504937708254a64972bf4d4ccdfcc9d_imagine_s6"><span class="refhwd">imagine</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 envision
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envision_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envision_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_envision"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">envision</span><span class="hyphenation">en<span class="hs0"></span>vi<span class="hs0"></span>sion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈvɪʒ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/4/ld41envision.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/envision.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -6506,10 +6506,10 @@ envision
 <span class="sense"> 
 <span class="def">to imagine something that you think might happen in the future, especially something that you think will be good</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;envisage</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001642383.mp3"><img src="img/spkr_g.png"></a>&nbsp;I envisioned a future of educational excellence.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://imagine#6504937708254a64972bf4d4ccdfcc9d_imagine_s6"><span class="refhwd">imagine</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 envoy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envoy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envoy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_envoy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">envoy</span><span class="hyphenation frequent">en<span class="hs0"></span>voy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈenvɔɪ</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/envoy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/envoy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6619,10 +6619,10 @@ envoy
 <span class="sense"> 
 <span class="def">someone who is sent to another country as an official representative</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;emissary</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001500323.mp3"><img src="img/spkr_g.png"></a>&nbsp;The United Nations is sending a special envoy to the area.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 envy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envy_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envy_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_envy_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_envy_1"></a>
 <span class="entry">
@@ -6848,10 +6848,10 @@ envy
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_envy_2_s3"></a><span class="lexunit">be the envy of somebody</span>
 <span class="def"> to be something that other people admire and want to have very much</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001500364.mp3"><img src="img/spkr_g.png"></a>&nbsp;an education system that is the envy of all European countries</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enzyme
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enzyme_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enzyme_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enzyme"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enzyme</span><span class="hyphenation">en<span class="hs0"></span>zyme</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈenzaɪm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/enzyme0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/enzyme.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7405,10 +7405,10 @@ enzyme
 <span class="example"><span class="neutral">· </span>This has been a problem in metabolite measurements when <span class="colloinexa">using enzyme</span> electrodes.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enzyme_s1"></a>
 <span class="sense"> 
 <span class="def">a chemical substance that is produced in a plant or animal, and helps chemical changes to take place in the plant or animal</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 eon
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_eon_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_eon_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_eon"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">eon</span><span class="hyphenation">e<span class="hs0"></span>on</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiːən</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41eon.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/eon.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7430,37 +7430,37 @@ eon
 <li>Well at the, at the end of the list of words that we translate <span class="nodeword">eon</span> for example.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_eon_s1"></a>
 <span class="sense"> 
 <span class="def">another spelling of <span class="nondv"><span class="refhwd">aeon</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Eos
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Eos_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Eos_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_eos"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Eos</span><span class="hyphenation">E<span class="hs0"></span>os</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiːɒs</span><span class="amevarpron"><span class="neutral"> $ </span>-ɑːs</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/8/p028-000004610.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/p028-000004610.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_eos_s1"></a>
 <span class="sense"> 
 <span class="def">in Greek <span class="nondv"><span class="refhwd">mythology</span></span>, the goddess of the <span class="nondv"><span class="refhwd">dawn</span><span class="gloss"><span class="neutral"> (=</span>the beginning of the day when light first appears<span class="neutral">)</span></span></span>. In Roman mythology her name is <span class="nondv"><span class="refhwd">aurora</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 EPA
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_EPA_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_EPA_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epa_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">EPA, the</span><span class="hyphenation">EPA, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌiː piː ˈeɪ</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/3/ld5_epa_the.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/p028-000004611.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epa_the_s1"></a>
 <span class="sense"> 
 <span class="def">the <span class="nondv"><span class="refhwd">environmental protection agency</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 e-paper
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-paper_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-paper_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_e_paper"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">e-paper</span><span class="hyphenation">e-pa<span class="hs0"></span>per</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiː ˌpeɪpə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/6/ldoce6e_paper.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ldoce6e_paper.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_e_paper_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="nondv"><span class="refhwd">electronic paper</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epaulette
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epaulette_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epaulette_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epaulette"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epaulette</span><span class="hyphenation">ep<span class="hs0"></span>au<span class="hs0"></span>lette</span><span class="variant"><span class="neutral">, </span><span class="orthvar">epaulet</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepəˈlet</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/ld41epaulette.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadepaulet.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7662,19 +7662,19 @@ epaulette
 <span class="wswd">zipper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epaulette_s1"></a>
 <span class="sense"> 
 <span class="def">a small piece of cloth attached to the shoulder of a coat or shirt, especially on a military uniform</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Epcot Center
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epcot Center_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epcot Center_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epcot_center_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Epcot Center, the</span><span class="hyphenation">Ep<span class="hs0"></span>cot Cen<span class="hs0"></span>ter, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepkɒt ˌsentə</span><span class="amevarpron"><span class="neutral"> $ </span>-kɑːt, ˌsentər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/p028-000004612.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/p028-000004612.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epcot_center_the_s1"></a>
 <span class="sense"> 
 <span class="def">the Experimental Prototype Community of Tomorrow Center; a part of Walt Disney World in Orlando, Florida in the US, where visitors can see some of the machines and equipment which may be used in the future</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epee
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epee_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epee_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epee"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epee</span><span class="hyphenation">é<span class="hs0"></span>pée</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈeɪpeɪ, ˈep-</span><span class="amevarpron"><span class="neutral"> $ </span>eɪˈpeɪ, ˈepeɪ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/ld44epee.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld44epee.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7685,20 +7685,20 @@ epee
 <li>Fencing: The team <span class="nodeword">epee</span> competition begins but the United States faces an uphill battle.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epee_s1"></a>
 <span class="sense"> 
 <span class="def">a narrow sword with a sharp point, used in the sport of <span class="nondv"><span class="refhwd">fencing</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 e-petition
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-petition_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-petition_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_e_petition"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">e-petition</span><span class="hyphenation">e-pe<span class="hs0"></span>ti<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiː pəˌtɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/ldoce6e_petition.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ldoce6e_petition.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_e_petition_s1"></a>
 <span class="sense"> 
 <span class="def">a proposal on a website that people can show their support for by adding their name and email address</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/ldoce6exa_00311.mp3"><img src="img/spkr_g.png"></a>&nbsp;More than 20,000 people have signed an e-petition calling for the hospital to remain open.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ephemera
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ephemera_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ephemera_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ephemera"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ephemera</span><span class="hyphenation">e<span class="hs0"></span>phem<span class="hs0"></span>e<span class="hs0"></span>ra</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈfem<i>ə</i>rə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/9/ephemera0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadephemera.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7715,10 +7715,10 @@ ephemera
 <span class="sense"> 
 <span class="def">small cheap things that people use in their ordinary life</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001500432.mp3"><img src="img/spkr_g.png"></a>&nbsp;a collection of sporting ephemera</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ephemeral
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ephemeral_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ephemeral_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ephemeral"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ephemeral</span><span class="hyphenation">e<span class="hs0"></span>phem<span class="hs0"></span>e<span class="hs0"></span>ral</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈfem<i>ə</i>rəl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/ephemeral0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ephemeral.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7886,10 +7886,10 @@ ephemeral
 <span class="sense"> 
 <span class="def">existing or popular for only a short time</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;transitory</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001500442.mp3"><img src="img/spkr_g.png"></a>&nbsp;Fashion is by nature ephemeral.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://short#6504937708254a64972bf4d4ccdfcc9d_short_1_s42"><span class="refhwd">short</span><span class="refhomnum"></span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epic_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epic_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epic_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_epic_1"></a>
 <span class="entry">
@@ -8468,10 +8468,10 @@ epic
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">very large and impressive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001642110.mp3"><img src="img/spkr_g.png"></a>&nbsp;He had produced a meal <span class="colloinexa">of epic proportions</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epicentre
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epicentre_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epicentre_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epicentre"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epicentre</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>cen<span class="hs0"></span>tre</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">epicenter</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepɪˌsentə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41epicentre.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41epicentre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8692,10 +8692,10 @@ epicentre
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the place where the most important things happen and important decisions are made</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001642117.mp3"><img src="img/spkr_g.png"></a>&nbsp;London became the epicentre of the world fashion industry.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epicure
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epicure_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epicure_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epicure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epicure</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>cure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepɪkjʊə</span><span class="amevarpron"><span class="neutral"> $ </span>-kjʊr</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41epicure.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/epicure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9461,10 +9461,10 @@ epicure
 <span class="wswd">zwieback, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epicure_s1"></a>
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> someone who enjoys good food and drink</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;gourmet</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epicurean
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epicurean_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epicurean_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epicurean"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epicurean</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>cu<span class="hs0"></span>re<span class="hs0"></span>an</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪkjʊˈriːən</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/5/ld44epicurean.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld44epicurean.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9476,10 +9476,10 @@ epicurean
 <li>The fare laid before Botha last night was hardly <span class="nodeword">epicurean</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epicurean_s1"></a>
 <span class="sense"> 
 <span class="def">gaining pleasure from the senses, especially through good food and drink</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epidemic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidemic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidemic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epidemic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epidemic</span><span class="hyphenation frequent">ep<span class="hs0"></span>i<span class="hs0"></span>dem<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepəˈdemɪk◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/epidemic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/epidemic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10400,10 +10400,10 @@ epidemic
 <span class="def">a sudden increase in the number of times that something bad happens</span><span class="gramexa"><span class="propformprep">epidemic of</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001642123.mp3"><img src="img/spkr_g.png"></a>&nbsp;Britain is suffering an epidemic of petty crime.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>epidemic</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001500544.mp3"><img src="img/spkr_g.png"></a>&nbsp;Violent crime is reaching <span class="colloinexa">epidemic proportions</span> in some cities.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epidemiological
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidemiological_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidemiological_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epidemiology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epidemiology</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>de<span class="hs0"></span>mi<span class="hs0"></span>ol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepədiːmiˈɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɑːl-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41epidemiology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadepidemiology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10418,10 +10418,10 @@ epidemiological
 <li>These assays are essential to understanding the <span class="nodeword">epidemiology</span> of measles in vaccinated populations.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epidemiology_s1"></a>
 <span class="sense"> 
 <span class="def">the study of the way diseases spread, and how to control them</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>epidemiologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>epidemiological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪdiːmiəˈlɒdʒɪk<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epidemiologist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidemiologist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidemiologist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epidemiology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epidemiology</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>de<span class="hs0"></span>mi<span class="hs0"></span>ol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepədiːmiˈɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɑːl-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41epidemiology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadepidemiology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10436,10 +10436,10 @@ epidemiologist
 <li>These assays are essential to understanding the <span class="nodeword">epidemiology</span> of measles in vaccinated populations.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epidemiology_s1"></a>
 <span class="sense"> 
 <span class="def">the study of the way diseases spread, and how to control them</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>epidemiologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>epidemiological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪdiːmiəˈlɒdʒɪk<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epidemiology
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidemiology_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidemiology_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epidemiology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epidemiology</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>de<span class="hs0"></span>mi<span class="hs0"></span>ol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepədiːmiˈɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɑːl-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41epidemiology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadepidemiology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10454,10 +10454,10 @@ epidemiology
 <li>These assays are essential to understanding the <span class="nodeword">epidemiology</span> of measles in vaccinated populations.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epidemiology_s1"></a>
 <span class="sense"> 
 <span class="def">the study of the way diseases spread, and how to control them</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>epidemiologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>epidemiological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪdiːmiəˈlɒdʒɪk<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epidermis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidermis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidermis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epidermis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epidermis</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>der<span class="hs0"></span>mis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪˈdɜːmɪs</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/2/ld41epidermis.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/epidermis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10896,10 +10896,10 @@ epidermis
 <span class="wswd">yolk, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epidermis_s1"></a>
 <span class="sense"> <span class="registerlab">technical</span>
 <span class="def"> the outside layer of your skin</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epidural
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidural_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epidural_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epidural"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epidural</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>dur<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪˈdjʊərəl◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈdʊr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41epidural.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/epidural.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11229,19 +11229,19 @@ epidural
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epidural_s1"></a>
 <span class="sense"> 
 <span class="def">a drug that is put into your back using a needle, done to prevent you feeling pain, especially when having a baby</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epigenetics
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epigenetics_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epigenetics_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epigenetics"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epigenetics</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>ge<span class="hs0"></span>net<span class="hs0"></span>ics</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepɪdʒəˈnetɪks</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/c/ld5_epigenetics.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld5_epigenetics.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epigenetics_s1"></a>
 <span class="sense"> 
 <span class="def">the scientific study of changes in the behaviour of <span class="nondv"><span class="refhwd">gene</span><span class="suffix">s</span></span> that are caused by things that a living thing experiences</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epiglottis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epiglottis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epiglottis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epiglottis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epiglottis</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>glot<span class="hs0"></span>tis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪˈɡlɒtɪs</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɡlɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/ld41epiglottis.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/epiglottis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11738,10 +11738,10 @@ epiglottis
 <span class="wswd">yawn, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epiglottis_s1"></a>
 <span class="sense"> 
 <span class="def">the piece of flesh that hangs down at the back of your throat</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epigram
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epigram_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epigram_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epigram"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epigram</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>gram</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepɪɡræm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41epigram.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/epigram.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11983,10 +11983,10 @@ epigram
 <span class="wswd">yarn, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epigram_s1"></a>
 <span class="sense"> 
 <span class="def">a short sentence that expresses an idea in a clever or amusing way</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>epigrammatic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪɡrəˈmætɪk◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epigrammatic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epigrammatic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epigrammatic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epigram"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epigram</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>gram</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepɪɡræm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41epigram.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/epigram.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12228,10 +12228,10 @@ epigrammatic
 <span class="wswd">yarn, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epigram_s1"></a>
 <span class="sense"> 
 <span class="def">a short sentence that expresses an idea in a clever or amusing way</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>epigrammatic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepɪɡrəˈmætɪk◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epigraph
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epigraph_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epigraph_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epigraph"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epigraph</span><span class="hyphenation">epi<span class="hs0"></span>graph</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepɪɡrɑːf</span><span class="amevarpron"><span class="neutral"> $ </span>-ɡræf</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld41epigraph.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41epigraph.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12242,10 +12242,10 @@ epigraph
 <li>The text, quoted in the <span class="nodeword">epigraph</span> to this chapter, foresees the reestablishment of a renewed and glorious Jerusalem.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epigraph_s1"></a>
 <span class="sense"> 
 <span class="def">a short sentence written on a <span class="nondv"><span class="refhwd">statue</span></span>, or used as an introduction to a book</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epilepsy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epilepsy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epilepsy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epilepsy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epilepsy</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>lep<span class="hs0"></span>sy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepəlepsi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/epilepsy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/epilepsy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13026,10 +13026,10 @@ epilepsy
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epilepsy_s1"></a>
 <span class="sense"> 
 <span class="def">a medical condition affecting your brain, that can make you suddenly become unconscious or unable to control your movements for a short time</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epileptic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epileptic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epileptic_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epileptic_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epileptic_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_epileptic_1"></a>
 <span class="entry">
@@ -14625,10 +14625,10 @@ epileptic
 <span class="example"><a href="sound://exa/bre/c/p008-001791623.mp3"><img src="img/spkr_g.png"></a>&nbsp;people who suffer from <span class="colloinexa">epileptic fits</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epileptic_2_s1"></a>
 <span class="sense"> 
 <span class="def">someone who has epilepsy</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epilogue
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epilogue_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epilogue_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epilogue"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epilogue</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>logue</span><span class="amevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> epilog</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepəlɒɡ</span><span class="amevarpron"><span class="neutral"> $ </span>-lɒːɡ, -lɑːɡ</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/e/epilogue0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/laadepilogue.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14772,19 +14772,19 @@ epilogue
 <span class="sense"><span class="sensenum">2</span><span class="gram">[singular]</span><span class="registerlab"> literary</span>
 <span class="def"> something that happens at the end of a series of events</span><span class="relatedwd"><span class="neutral"> → </span>prologue</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001642135.mp3"><img src="img/spkr_g.png"></a>&nbsp;a disastrous epilogue to his career</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 EpiPen
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_EpiPen_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_EpiPen_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epipen"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">EpiPen</span><span class="hyphenation">Ep<span class="hs0"></span>i<span class="hs0"></span>Pen</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepɪpen</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/1/epipen1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/epipen1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epipen_s1"></a>
 <span class="sense"> 
 <span class="def">a medical instrument shaped like a large thick pen with a needle at one end, designed so that someone can <span class="nondv"><span class="refhwd">inject</span></span> a special drug into their body quickly and easily if they are having a severe <span class="nondv"><span class="refhwd">allergic reaction</span><span class="gloss"><span class="neutral"> (=</span>are extremely ill because of eating or touching a particular substance<span class="neutral">)</span></span></span> or an <span class="nondv"><span class="refhwd">asthma</span></span> attack that might kill them.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Epiphany
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epiphany_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epiphany_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epiphany_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Epiphany</span><span class="hyphenation">E<span class="hs0"></span>piph<span class="hs0"></span>a<span class="hs0"></span>ny</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈpɪfəni</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/epiphany0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/epiphany1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15129,19 +15129,19 @@ Epiphany
 <span class="wswd">Xmas, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epiphany_1_s1"></a>
 <span class="sense"> 
 <span class="def">a Christian holy day on January 6th that celebrates the day when the Three Kings came to see the baby Jesus</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epiphany
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epiphany_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epiphany_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epiphany"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epiphany</span><span class="hyphenation">epiphany</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/7/ld5_epiphany.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld5_epiphany.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epiphany_s1"></a>
 <span class="sense"> 
 <span class="def">an occasion when you suddenly understand something</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 episcopal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_episcopal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_episcopal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_episcopal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">episcopal</span><span class="hyphenation">e<span class="hs0"></span>pis<span class="hs0"></span>co<span class="hs0"></span>pal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈpɪskəp<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/ld41episcopal.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/episcopal.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15489,10 +15489,10 @@ episcopal
 <span class="sense"> 
 <span class="def">relating to a <span class="nondv"><span class="refhwd">bishop</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001642137.mp3"><img src="img/spkr_g.png"></a>&nbsp;his episcopal duties</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Episcopal Church
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Episcopal Church_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Episcopal Church_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_episcopal_church"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Episcopal Church</span><span class="hyphenation">Eˌpiscopal ˈChurch</span><span class="pos"> noun</span><span class="gram"> [singular]</span> <a href="sound://hwd/bre/f/episcopal_chur0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/episcopal_church.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15507,19 +15507,19 @@ Episcopal Church
 <li>The following Monday; the Mitjord Muse ran two front-page stories on the local <span class="nodeword">Episcopal</span> church community.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_episcopal_church_s1"></a>
 <span class="sense"> 
 <span class="def">a group of Christians in the US and Scotland</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Episcopalian
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Episcopalian_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Episcopalian_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_episcopalian"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Episcopalian</span><span class="hyphenation">E<span class="hs0"></span>pis<span class="hs0"></span>co<span class="hs0"></span>pa<span class="hs0"></span>li<span class="hs0"></span>an</span><span class="variant"><span class="neutral">, </span><span class="orthvar">episcopalian</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˌpɪskəˈpeɪliən◂</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/c/ld5_episcopalian.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadepiscopalian.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_episcopalian_s1"></a>
 <span class="sense"> 
 <span class="def">a member of an Episcopal church</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Episcopalian</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 episode
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_episode_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_episode_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_episode"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">episode</span><span class="hyphenation frequent">ep<span class="hs0"></span>i<span class="hs0"></span>sode</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepəsəʊd</span><span class="amevarpron"><span class="neutral"> $ </span>-soʊd</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/episode0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/episode.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15887,10 +15887,10 @@ episode
 <span class="def">a television or radio programme that is one of a series of programmes in which the same story is continued each week</span><span class="relatedwd"><span class="neutral"> → </span>series</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001500765.mp3"><img src="img/spkr_g.png"></a>&nbsp;Watch next week's thrilling episode!</span><span class="gramexa"><span class="propformprep">episode of</span>
 <span class="example"><a href="sound://exa/bre/b/p008-001642142.mp3"><img src="img/spkr_g.png"></a>&nbsp;the first episode of a new drama series</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://part#6504937708254a64972bf4d4ccdfcc9d_part_1_s55"><span class="refhwd">part</span><span class="refhomnum"></span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 episodic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_episodic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_episodic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_episodic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">episodic</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>sod<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌepəˈsɒdɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈsɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/c/ld41episodic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/episodic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15916,28 +15916,28 @@ episodic
 <span class="example"><a href="sound://exa/bre/e/p008-001642143.mp3"><img src="img/spkr_g.png"></a>&nbsp;his episodic involvement in politics</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_episodic_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">an episodic story or memory is one in which a lot of different events happen that do not follow on from each other</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epistemological
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epistemological_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epistemological_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epistemology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epistemology</span><span class="hyphenation">e<span class="hs0"></span>pis<span class="hs0"></span>te<span class="hs0"></span>mol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˌpɪstəˈmɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ldoce6epistemology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ldoce6epistemology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epistemology_s1"></a>
 <span class="sense"> 
 <span class="def">the part of <span class="nondv"><span class="refhwd">philosophy</span></span> that deals with how we know things, how firmly we can know things etc</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>epistemological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˌpɪstəməˈlɒdʒɪkəl</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epistemology
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epistemology_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epistemology_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epistemology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epistemology</span><span class="hyphenation">e<span class="hs0"></span>pis<span class="hs0"></span>te<span class="hs0"></span>mol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˌpɪstəˈmɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ldoce6epistemology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ldoce6epistemology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epistemology_s1"></a>
 <span class="sense"> 
 <span class="def">the part of <span class="nondv"><span class="refhwd">philosophy</span></span> that deals with how we know things, how firmly we can know things etc</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>epistemological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˌpɪstəməˈlɒdʒɪkəl</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Epistle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epistle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epistle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epistle_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Epistle</span><span class="hyphenation">Epistle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈpɪs<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ld41epistle2.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/epistle1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16278,10 +16278,10 @@ Epistle
 <span class="wswd">Xmas, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epistle_1_s1"></a>
 <span class="sense"> 
 <span class="def">one of the letters in the New Testament of the Bible</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epistle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epistle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epistle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epistle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epistle</span><span class="hyphenation">e<span class="hs0"></span>pis<span class="hs0"></span>tle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈpɪs<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ld41epistle2.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/epistle1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16417,10 +16417,10 @@ epistle
 <span class="wswd">zip code, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epistle_s1"></a>
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> a long or important letter</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epistolary
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epistolary_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epistolary_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epistolary"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epistolary</span><span class="hyphenation">e<span class="hs0"></span>pis<span class="hs0"></span>to<span class="hs0"></span>la<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈpɪstələri</span><span class="amevarpron"><span class="neutral"> $ </span>-leri</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/2/epistolary0105.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/epistolary.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16655,10 +16655,10 @@ epistolary
 <span class="sense"> 
 <span class="def">written in the form of a letter or a series of letters</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001500816.mp3"><img src="img/spkr_g.png"></a>&nbsp;an epistolary novel</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epitaph
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epitaph_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epitaph_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epitaph"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epitaph</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>taph</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepətɑːf</span><span class="amevarpron"><span class="neutral"> $ </span>-tæf</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/epitaph0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/epitaph.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16782,10 +16782,10 @@ epitaph
 <span class="wswd">wreath, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epitaph_s1"></a>
 <span class="sense"> 
 <span class="def">a short piece of writing on the stone over someone's <span class="nondv"><span class="refhwd">grave</span><span class="gloss"><span class="neutral"> (=</span>place in the ground where someone is buried<span class="neutral">)</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epithet
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epithet_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epithet_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epithet"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epithet</span><span class="hyphenation">ep<span class="hs0"></span>i<span class="hs0"></span>thet</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈepəθet</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ld41epithet.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/epithet.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16816,10 +16816,10 @@ epithet
 <span class="sense"> 
 <span class="def">a word or short phrase used to describe someone, especially when praising them or saying something unpleasant about them</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001500838.mp3"><img src="img/spkr_g.png"></a>&nbsp;He hardly deserves the epithet 'fascist'.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epitome
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epitome_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epitome_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epitome"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epitome</span><span class="hyphenation">e<span class="hs0"></span>pit<span class="hs0"></span>o<span class="hs0"></span>me</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈpɪtəmi</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/6/epitome0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/epitome.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16906,10 +16906,10 @@ epitome
 <span class="def"> the best possible example of something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001500849.mp3"><img src="img/spkr_g.png"></a>&nbsp;She looked the epitome of elegance.</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001642148.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was <span class="colloinexa">the very epitome of</span> evil.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epitomize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epitomize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epitomize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epitomize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epitomize</span><span class="hyphenation">e<span class="hs0"></span>pit<span class="hs0"></span>o<span class="hs0"></span>mize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> epitomise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈpɪtəmaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/epitomize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/laadepitomize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -16974,10 +16974,10 @@ epitomize
 <span class="sense"> 
 <span class="def">to be a very typical example of something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001500863.mp3"><img src="img/spkr_g.png"></a>&nbsp;This building epitomizes the spirit of the nineteenth century.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epoch
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epoch_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epoch_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epoch"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epoch</span><span class="hyphenation">e<span class="hs0"></span>poch</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiːpɒk</span><span class="amevarpron"><span class="neutral"> $ </span>ˈepək</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/epoch_las3_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/epoch.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17260,10 +17260,10 @@ epoch
 <span class="example"><a href="sound://exa/bre/9/p008-001642153.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Victorian epoch</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001642154.mp3"><img src="img/spkr_g.png"></a>&nbsp;The king's death marked <span class="colloinexa">the end of</span> an <span class="colloinexa">epoch</span>.</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001642160.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">the beginning of</span> a new <span class="colloinexa">epoch</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://period#6504937708254a64972bf4d4ccdfcc9d_period_1_s9"><span class="refhwd">period</span><span class="refhomnum"></span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epoch-making
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epoch-making_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epoch-making_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epoch_making"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epoch-making</span><span class="hyphenation">ˈepoch-ˌmaking</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/ld41epoch-making.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/epoch-making.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17282,19 +17282,19 @@ epoch-making
 <span class="sense"> 
 <span class="def">very important in changing the way people live or the way a society is organized</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001642164.mp3"><img src="img/spkr_g.png"></a>&nbsp;the epoch-making social changes of the 1960s</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 e-poll
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-poll_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-poll_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_e_poll"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">e-poll</span><span class="hyphenation">e-poll</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiː pəʊl</span><span class="amevarpron"><span class="neutral"> $ </span>-poʊl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/ldoce6e_poll.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ldoce6e_poll.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_e_poll_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">poll</span></span> that is done on the Internet, in order to find out what people think or do</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 eponymous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_eponymous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_eponymous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_eponymous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">eponymous</span><span class="hyphenation">e<span class="hs0"></span>pon<span class="hs0"></span>y<span class="hs0"></span>mous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈpɒnɪməs</span><span class="amevarpron"><span class="neutral"> $ </span>ɪˈpɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/9/ld41eponymous.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/eponymous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17444,10 +17444,10 @@ eponymous
 <span class="sense"> 
 <span class="def">the eponymous character in a book, film, or play is the character whose name is in its title</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001500895.mp3"><img src="img/spkr_g.png"></a>&nbsp;Hester, the book's eponymous heroine</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 epoxy resin
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epoxy resin_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_epoxy resin_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epoxy_resin"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">epoxy resin</span><span class="hyphenation">e<span class="hs0"></span>pox<span class="hs0"></span>y res<span class="hs0"></span>in</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˌpɒksi ˈrezɪn</span><span class="amevarpron"><span class="neutral"> $ </span>ɪˌpɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/8/ld41epoxy_resin.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld41epoxy_resin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17681,19 +17681,19 @@ epoxy resin
 <span class="wswd">yarn, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epoxy_resin_s1"></a>
 <span class="sense"> 
 <span class="def">a type of glue</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Epsom
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epsom_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epsom_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epsom"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Epsom</span><span class="hyphenation">Ep<span class="hs0"></span>som</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈeps<i>ə</i>m</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/2/p028-000004621.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/lpd_epsom.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epsom_s1"></a>
 <span class="sense"> 
 <span class="def">a town in southeast England which is famous for its <span class="nondv"><span class="refhwd">racecourse</span><span class="gloss"><span class="neutral"> (=</span>place where people go to watch horse races<span class="neutral">)</span></span></span>. One of the most famous British horse races, the Dwerby, takes place at Epsom each year.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Epsom salts
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epsom salts_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epsom salts_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epsom_salts"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Epsom salts</span><span class="hyphenation">Ep<span class="hs0"></span>som salts</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌeps<i>ə</i>m ˈsɔːlts</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈsɒːlts</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/3/ld41epsom_salts.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/epsom_salts.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17864,19 +17864,19 @@ Epsom salts
 <span class="wswd">witch-hazel, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epsom_salts_s1"></a>
 <span class="sense"> 
 <span class="def">a white powder that can be mixed with water and used as a medicine</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Epstein, Jacob
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epstein, Jacob_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Epstein, Jacob_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_epstein_jacob"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Epstein, Jacob</span><span class="hyphenation">Epstein, Jacob</span> <a href="sound://hwd/bre/a/p028-000186569.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/lpd_epstein.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_epstein_jacob_s1"></a>
 <span class="sense"> 
 <span class="def">(1880–1959) a British <span class="nondv"><span class="refhwd">sculptor</span></span>, especially of religious subjects</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 e-publisher
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-publisher_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-publisher_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_e_publishing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">e-publishing</span><span class="hyphenation">e-pub<span class="hs0"></span>lish<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiː ˌpʌblɪʃɪŋ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/a/ld42e-publishing.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld42e-publishing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -18962,10 +18962,10 @@ e-publisher
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_e_publishing_s1"></a>
 <span class="sense"> <span class="fullform"><span class="neutral">(</span>electronic publishing<span class="neutral">)</span></span>
 <span class="def"> the business of producing books, magazines, or newspapers that are designed to be read using a computer</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>e-publisher</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 e-publishing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-publishing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_e-publishing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_e_publishing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">e-publishing</span><span class="hyphenation">e-pub<span class="hs0"></span>lish<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈiː ˌpʌblɪʃɪŋ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/a/ld42e-publishing.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld42e-publishing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -20051,10 +20051,10 @@ e-publishing
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_e_publishing_s1"></a>
 <span class="sense"> <span class="fullform"><span class="neutral">(</span>electronic publishing<span class="neutral">)</span></span>
 <span class="def"> the business of producing books, magazines, or newspapers that are designed to be read using a computer</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>e-publisher</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 equable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_equable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_equable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_equable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">equable</span><span class="hyphenation">eq<span class="hs0"></span>ua<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈekwəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/ld41equable.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/equable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20467,10 +20467,10 @@ equable
 <span class="def"> equable weather is neither too hot nor too cold</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;temperate</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001500957.mp3"><img src="img/spkr_g.png"></a>&nbsp;a place with a pleasant, equable climate</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>equably</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001642166.mp3"><img src="img/spkr_g.png"></a>&nbsp;She smiled equably.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 equably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_equably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_equably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_equable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">equable</span><span class="hyphenation">eq<span class="hs0"></span>ua<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈekwəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/ld41equable.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/equable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20883,5 +20883,5 @@ equably
 <span class="def"> equable weather is neither too hot nor too cold</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;temperate</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001500957.mp3"><img src="img/spkr_g.png"></a>&nbsp;a place with a pleasant, equable climate</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>equably</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001642166.mp3"><img src="img/spkr_g.png"></a>&nbsp;She smiled equably.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

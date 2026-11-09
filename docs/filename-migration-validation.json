@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "records": 52746,
+  "shards": 565,
+  "reference_replacements": {
+    ".css": 52746,
+    ".js": 52746
+  },
+  "raw_records_match_expected_in_order": true,
+  "source_bytes_match_only_expected_replacements": true,
+  "manifest_unchanged": true,
+  "resource_bytes_unchanged": true,
+  "mdx_sha256": "a29476ddf7e5299f71f70766268838e5de668c8a8a74c98ae411775cefb6b846",
+  "header_changes": {
+    "Title": [
+      "Longman Dictionary of Contemporary English 6th edition",
+      "LDOCE6 En-En"
+    ],
+    "CreationDate": [
+      "2024-2-2",
+      "2026-11-9"
+    ]
+  },
+  "reader_ui_checked": false
+}

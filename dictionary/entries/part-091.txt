@@ -1,5 +1,5 @@
 common
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_common_1"></a>
 <span class="entry">
@@ -1023,19 +1023,19 @@ common
 <span class="sense"><span class="sensenum">4</span><span class="gram">[countable]</span>
 <span class="def"> a large area of open land in a town or village that people walk or play sport on</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001669167.mp3"><img src="img/spkr_g.png"></a>&nbsp;Boston Common</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Common Agricultural Policy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Common Agricultural Policy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Common Agricultural Policy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_agricultural_policy_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Common Agricultural Policy, the</span><span class="hyphenation">ˌCommon Agriˈcultural ˌPolicy, the</span> <a href="sound://hwd/bre/7/p028-000003526.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/common_agricultur.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_agricultural_policy_the_s1"></a>
 <span class="sense"> 
 <span class="def">the full name of the <span class="nondv"><span class="refhwd">cap</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commonality
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commonality_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commonality_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commonality"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">commonality</span><span class="hyphenation">com<span class="hs0"></span>mo<span class="hs0"></span>nal<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒməˈnæləti</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/5/ld41commonality.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41commonality.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1052,10 +1052,10 @@ commonality
 <li>The sense definition with the highest <span class="nodeword">commonality</span> is the one chosen.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_commonality_s1"></a>
 <span class="sense"> 
 <span class="def">the fact of having things in common</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common cold
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common cold_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common cold_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_cold"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common cold</span><span class="hyphenation">ˌcommon ˈcold</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/common_cold0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/common_cold.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -1820,20 +1820,20 @@ common cold
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_cold_s1"></a>
 <span class="sense"> 
 <span class="def">a slight illness in which your throat hurts and it is difficult to breathe normally</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;cold</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common currency
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common currency_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common currency_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_currency"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common currency</span><span class="hyphenation">ˌcommon ˈcurrency</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/3/ld41common_currenc.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld41common_currenc.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_currency_s1"></a>
 <span class="sense"> 
 <span class="def">used to say that something is used by a lot of people or accepted by everyone</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001669316.mp3"><img src="img/spkr_g.png"></a>&nbsp;Words like 'spliff' and 'blunt' have become common currency.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common denominator
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common denominator_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common denominator_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_denominator"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common denominator</span><span class="hyphenation">ˌcommon deˈnominator</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld41common_denomin.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/common_denominator.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2616,19 +2616,19 @@ common denominator
 <span class="example"><a href="sound://exa/bre/6/p008-001096086.mp3"><img src="img/spkr_g.png"></a>&nbsp;trashy TV programs that appeal to the lowest common denominator</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_denominator_s4"></a>
 <span class="sense"><span class="sensenum">3</span><span class="registerlab"> technical</span>
 <span class="def"> a number that can be divided exactly by all the <span class="nondv"><span class="refhwd">denominator</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>bottom number<span class="neutral">)</span></span></span> in a set of <span class="nondv"><span class="refhwd">fraction</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Common Entrance Examination
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Common Entrance Examination_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Common Entrance Examination_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_entrance_examination_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Common Entrance Examination, the</span><span class="hyphenation">ˌCommon ˈEntrance Examiˌnation, the</span> <a href="sound://hwd/bre/0/p028-000003527.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld5_common_entran.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_entrance_examination_the_s1"></a>
 <span class="sense"> 
 <span class="def">an examination in the UK, taken in <span class="nondv"><span class="refhwd">preparatory school</span><span class="suffix">s</span></span> by children between the ages of 12 and 14, in order to be able to go to a <span class="nondv"><span class="refhwd">public school</span><span class="gloss"><span class="neutral"> (=</span>expensive private school<span class="neutral">)</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commoner
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commoner_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commoner_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commoner"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">commoner</span><span class="hyphenation">com<span class="hs0"></span>mon<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɒmənə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːmənər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld41commoner.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/commoner.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2760,19 +2760,19 @@ commoner
 <span class="wswd">working class, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_commoner_s1"></a>
 <span class="sense"> 
 <span class="def">someone who is not a member of the <span class="nondv"><span class="refhwd">nobility</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common land
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common land_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common land_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_land"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common land</span><span class="hyphenation">ˈcommon ˌland</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/0/ld41common_land.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41common_land.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_land_s1"></a>
 <span class="sense"> 
 <span class="def">land that belongs to or can be used by everyone living in an area</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common-law
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common-law_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common-law_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_law_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common-law</span><span class="hyphenation">ˈcommon-law</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/4/common_law0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/common-law.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -2785,10 +2785,10 @@ common-law
 <span class="def"> a relationship that is considered to be a marriage because the man and woman have lived together for a long time</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_law_1_s3"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">according to or related to common law</span><span class="colloexa"><span class="collo">common-law rules/courts/rights etc</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common law
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common law_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common law_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_law"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common law</span><span class="hyphenation">ˌcommon ˈlaw</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/ld41common_law.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/common_law.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3419,10 +3419,10 @@ common law
 <span class="wswd">wrongful termination, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_law_s1"></a>
 <span class="sense"> 
 <span class="def">the system of laws that has developed from customs and the decisions of judges rather than from laws made by Parliament</span><span class="relatedwd"><span class="neutral"> → </span>statute law</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commonly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commonly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commonly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commonly"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">commonly</span><span class="hyphenation frequent">com<span class="hs0"></span>mon<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɒmənli</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/0/brelasdecommonly.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/commonly.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3599,19 +3599,19 @@ commonly
 <span class="def">often, in many places, or in large numbers</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;widely</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001668960.mp3"><img src="img/spkr_g.png"></a>&nbsp;Lung cancer is the most commonly found cancer in men.</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001668961.mp3"><img src="img/spkr_g.png"></a>&nbsp;commonly available software packages</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Common Market
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Common Market_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Common Market_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_market"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Common Market</span><span class="hyphenation">ˌCommon ˈMarket</span> <a href="sound://hwd/bre/b/common_market0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/p028-000003528.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_market_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_common_market_s2"></a><span class="lexunit">the Common Market</span><span class="registerlab"> old-fashioned</span>
 <span class="def"> a former name for the <span class="nondv"><span class="refhwd">European Union</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common noun
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common noun_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common noun_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_noun"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common noun</span><span class="hyphenation">ˌcommon ˈnoun</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/ld41common_noun.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/common_noun.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -3816,10 +3816,10 @@ common noun
 <span class="wswd">vocative, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_noun_s1"></a>
 <span class="sense"> 
 <span class="def">in grammar, a common noun is any noun that is not the name of a particular person, place, or thing. For example, 'book', 'sugar', and 'stuff' are common nouns.</span><span class="relatedwd"><span class="neutral"> → </span>proper noun</span><span class="relatedwd"><span class="neutral">, </span>noun</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commonplace
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commonplace_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commonplace_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commonplace_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commonplace_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_commonplace_1"></a>
 <span class="entry">
@@ -3984,10 +3984,10 @@ commonplace
 <span class="def">something that has been said so often that it is no longer interesting or original</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_commonplace_2_s3"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_commonplace_2_s4"></a><span class="lexunit">the commonplace</span>
 <span class="def"> something that is ordinary or boring</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;the everyday</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common room
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common room_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common room_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_room"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common room</span><span class="hyphenation">ˈcommon room</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/5/ld41common_room.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41common_room.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -4244,20 +4244,20 @@ common room
 <span class="wswd">workshop, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_common_room_s1"></a>
 <span class="sense"> 
 <span class="def">a room in a school or college that a group of teachers or students use when they are not teaching or studying</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Commons
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Commons_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Commons_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commons"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Commons</span><span class="hyphenation">Com<span class="hs0"></span>mons</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɒmənz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/b/commons0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41commons.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_commons_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_commons_s2"></a><span class="lexunit">the Commons</span>
 <span class="def"> the larger and more powerful of the two parts of the British Parliament, whose members are elected by citizens</span><span class="relatedwd"><span class="neutral"> → </span>the Lords</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001668968.mp3"><img src="img/spkr_g.png"></a>&nbsp;The Government has a huge majority in the Commons.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 common sense
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common sense_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_common sense_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_common_sense"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">common sense</span><span class="hyphenation frequent">ˌcommon ˈsense</span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/brelasdecommon_sense.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/common_sense.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4379,10 +4379,10 @@ common sense
 <span class="example"><span class="neutral">· </span>Leaving the child alone in the car showed a lack of common sense.</span></span>
 <span class="collocate"><span class="colloc collo">an ounce of common sense</span><span class="collgloss"><span class="neutral"> (=</span>a very small amount<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>Anyone with an ounce of common sense would have realised that was a silly thing to do.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Commonwealth
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Commonwealth_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Commonwealth_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commonwealth"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Commonwealth</span><span class="hyphenation">Commonwealth</span><span class="pos"> noun</span> <a href="sound://hwd/bre/1/ld5_commonwealth.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/commonwealth__the.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_commonwealth_s1"></a>
@@ -4395,19 +4395,19 @@ Commonwealth
 <span class="def">some countries made up of a group of states, such as Australia</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_commonwealth_s3"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_commonwealth_s4"></a><span class="lexunit">the Commonwealth</span>
 <span class="def"> England during the period 1649–60, when there was no king or queen and the country was ruled by Oliver Cromwell.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Commonwealth Games
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Commonwealth Games_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Commonwealth Games_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commonwealth_games_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Commonwealth Games, the</span><span class="hyphenation">ˌCommonwealth ˈGames, the</span> <a href="sound://hwd/bre/c/p028-000003531.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/commonwealth_game.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_commonwealth_games_the_s1"></a>
 <span class="sense"> 
 <span class="def">an international sports event in which the member countries of the British Commonwealth compete in various sports, held every four years in one of the competing countries</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commotion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commotion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commotion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commotion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">commotion</span><span class="hyphenation">com<span class="hs0"></span>mo<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈməʊʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmoʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [singular, uncountable]</span> <a href="sound://hwd/bre/d/commotion0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/commotion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4562,10 +4562,10 @@ commotion
 <span class="def">sudden noisy activity</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000874270.mp3"><img src="img/spkr_g.png"></a>&nbsp;They heard a commotion downstairs.</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001668973.mp3"><img src="img/spkr_g.png"></a>&nbsp;Everyone looked to see what was <span class="colloinexa">causing</span> the <span class="colloinexa">commotion</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comms
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comms_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comms_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comms"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">comms</span><span class="hyphenation">comms</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kɒmz</span><span class="amevarpron"><span class="neutral"> $ </span>kɑːmz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span><span class="geo"> British English</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/b/ld41comms.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41comms.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5664,10 +5664,10 @@ comms
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_comms_s1"></a>
 <span class="sense"> <span class="fullform"><span class="neutral">(</span>communications<span class="neutral">)</span></span>
 <span class="def"> used when talking about computer programs that allow communication between different computers</span><span class="amequiv"> <span class="synopp">SYN</span> communications software<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communal</span><span class="hyphenation frequent">com<span class="hs0"></span>mu<span class="hs0"></span>nal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɒmjən<i>ə</i>l, kəˈmjuːnl</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/communal0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/communal.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5765,10 +5765,10 @@ communal
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">relating or belonging to all the people living in a particular <span class="nondv"><span class="refhwd">community</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001668985.mp3"><img src="img/spkr_g.png"></a>&nbsp;crops grown on communal land</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commune
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commune_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commune_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commune_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commune_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_commune_1"></a>
 <span class="entry">
@@ -6134,10 +6134,10 @@ commune
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_commune_2_s4"></a><span class="lexunit">commune with nature</span>
 <span class="def"> to spend time outside in a natural place, enjoying it in a quiet peaceful way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001825804.mp3"><img src="img/spkr_g.png"></a>&nbsp;Take time to relax and commune with nature.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communicable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communicable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communicable</span><span class="hyphenation">com<span class="hs0"></span>mu<span class="hs0"></span>ni<span class="hs0"></span>ca<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːnɪkəb<i>ə</i>l</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/9/ld41communicable.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/communicable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6167,10 +6167,10 @@ communicable
 <span class="def">a communicable disease can be passed on to other people</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;infectious</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_communicable_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">able to be communicated</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communicant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communicant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communicant</span><span class="hyphenation">com<span class="hs0"></span>mu<span class="hs0"></span>ni<span class="hs0"></span>cant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːnəkənt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/ld41communicant.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/communicant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6509,10 +6509,10 @@ communicant
 <span class="wswd">Xmas, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_communicant_s1"></a>
 <span class="sense"> 
 <span class="def">someone who receives <span class="nondv"><span class="refhwd">communion</span></span> regularly in the Christian Church</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communicate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communicate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communicate</span><span class="hyphenation frequent">com<span class="hs0"></span>mu<span class="hs0"></span>ni<span class="hs0"></span>cate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːnɪkeɪt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> verb</span> <a href="sound://hwd/bre/e/communicate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/communicate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -7723,10 +7723,10 @@ communicate
 <span class="def"> to contact someone that you do not know or have not contacted before, in order to offer them something or ask them for something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He has already been approached by several professional football teams.</span>
 <span class="example"><span class="neutral">· </span>The company confirmed that it had been approached about a merger.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communication
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communication_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communication_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communication"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communication</span><span class="hyphenation frequent">com<span class="hs0"></span>mu<span class="hs0"></span>ni<span class="hs0"></span>ca<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˌmjuːnɪˈkeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W1</span><span class="pos"> noun</span> <a href="sound://hwd/bre/7/communication0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/communication.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8217,10 +8217,10 @@ communication
 <span class="example"><span class="neutral">· </span>Most managers in business spend some time learning communication skills, so that they and their staff can understand each other.</span></span>
 <span class="collocate"><span class="colloc collo">a communication system</span>
 <span class="example"><span class="neutral">· </span>The natural communication system for humans is speech.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communication cord
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communication cord_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communication cord_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communication_cord"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communication cord</span><span class="hyphenation">comˌmuniˈcation ˌcord</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/2/ld41communication_.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41communication_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8321,10 +8321,10 @@ communication cord
 <span class="wswd">way station, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_communication_cord_s1"></a>
 <span class="sense"> 
 <span class="def">a chain that a passenger can pull to stop a train in an <span class="nondv"><span class="refhwd">emergency</span><span class="gloss"><span class="neutral"> (=</span>a sudden dangerous situation<span class="neutral">)</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communications satellite
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communications satellite_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communications satellite_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communications_satellite"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communications satellite</span><span class="hyphenation">comˌmuniˈcations ˌsatellite</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/ld41communications.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/communications_satellite.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8457,10 +8457,10 @@ communications satellite
 <span class="wswd">wireless, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_communications_satellite_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">satellite</span></span> that is used to send radio, television, and telephone signals around the world</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communicative
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicative_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicative_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communicative"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communicative</span><span class="hyphenation">com<span class="hs0"></span>mu<span class="hs0"></span>ni<span class="hs0"></span>ca<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːnəkətɪv</span><span class="amevarpron"><span class="neutral"> $ </span>-keɪtɪv</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/communicative0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/l3communicative.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8547,10 +8547,10 @@ communicative
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">relating to the ability to communicate, especially in a foreign language</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000874385.mp3"><img src="img/spkr_g.png"></a>&nbsp;students' communicative skills</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communicator
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicator_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communicator_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communicator"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communicator</span><span class="hyphenation">com<span class="hs0"></span>mu<span class="hs0"></span>ni<span class="hs0"></span>ca<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːnəkeɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ld44communicator.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld44communicator.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8570,10 +8570,10 @@ communicator
 <span class="sense"> 
 <span class="def">someone who is able to express ideas or their feelings clearly to other people</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001987370.mp3"><img src="img/spkr_g.png"></a>&nbsp;She's a skilled communicator.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communion</span><span class="hyphenation frequent">com<span class="hs0"></span>mu<span class="hs0"></span>nion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːnjən</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span> <a href="sound://hwd/bre/1/brelasdecommunion.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/communion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8834,10 +8834,10 @@ communion
 <span class="sense"><span class="sensenum">3</span><span class="gram">[countable]</span><span class="registerlab"> formal</span>
 <span class="def"> a group of people or organizations that share the same religious beliefs</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;denomination</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001096842.mp3"><img src="img/spkr_g.png"></a>&nbsp;He belongs to the Anglican communion.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communique
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communiqué_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communiqué_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communique"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communiqué</span><span class="hyphenation">com<span class="hs0"></span>mu<span class="hs0"></span>ni<span class="hs0"></span>qué</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːnəkeɪ</span><span class="amevarpron"><span class="neutral"> $ </span>kəˌmjuːnəˈkeɪ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/ld41communique.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41communique.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8864,10 +8864,10 @@ communique
 <span class="sense"> 
 <span class="def">an official report or announcement</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000874396.mp3"><img src="img/spkr_g.png"></a>&nbsp;A <span class="colloinexa">communiqué</span> was <span class="colloinexa">issued</span> by NATO Defence Ministers.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">communism</span><span class="hyphenation frequent">com<span class="hs0"></span>mu<span class="hs0"></span>nis<span class="hs0"></span>m</span><span class="variant"><span class="neutral">, </span><span class="orthvar">Communism</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɒmjənɪz<i>ə</i>m</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/brelasdecommunism.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/amelasdecommunism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8996,10 +8996,10 @@ communism
 <span class="def">a political system in which the government controls the production of all food and goods, and there is no privately owned property</span><span class="relatedwd"><span class="neutral"> → </span>capitalism</span><span class="relatedwd"><span class="neutral">, </span>socialism</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_communism_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the belief in this political system</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 communist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communist_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communist_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_communist_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_communist_1"></a>
 <span class="entry">
@@ -9304,37 +9304,37 @@ communist
 <span class="def">relating to communism</span><span class="relatedwd"><span class="neutral"> → </span>capitalist</span><span class="relatedwd"><span class="neutral">, </span>socialist</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000874420.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">communist country</span></span>
 <span class="example"><a href="sound://exa/bre/e/p008-000874421.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">communist regime</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Communist bloc
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Communist bloc_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Communist bloc_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communist_bloc_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Communist bloc, the</span><span class="hyphenation">ˈCommunist ˌbloc, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the Eastern bloc</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/9/p028-000003535.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/p028-000003535.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_communist_bloc_the_s1"></a>
 <span class="sense"> 
 <span class="def">the former Soviet Union and the countries of eastern Europe which had Communist governments and were under Soviet influence, especially between the end of World War II and about 1990</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="crossreftype"> </span><a href="entry://Warsaw Pact#6504937708254a64972bf4d4ccdfcc9d_warsaw_pact_the"> <span class="refhwd">Warsaw Pact</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Communist Manifesto, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Communist Manifesto, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Communist Manifesto, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communist_manifesto_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Communist Manifesto, The</span><span class="hyphenation">ˌCommunist Maniˈfesto, The</span> <a href="sound://hwd/bre/9/p028-000003536.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/p028-000003536.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_communist_manifesto_the_s1"></a>
 <span class="sense"> 
 <span class="def">a book by Karl <span class="nondv"><span class="refhwd">marx</span></span> and Friedrich <span class="nondv"><span class="refhwd">engels</span></span>, written in 1848, which explains the main ideas of <span class="nondv"><span class="refhwd">communism</span></span> and describes how society would need to change in order to achieve this</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Communist Party
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Communist Party_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Communist Party_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_communist_party"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Communist Party</span><span class="hyphenation">ˈCommunist ˌParty</span><span class="pos"> noun</span> <a href="sound://hwd/bre/a/p028-000003537.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/p028-000003537.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_communist_party_s1"></a>
 <span class="sense"> 
 <span class="def">a political party based on the principles of <span class="nondv"><span class="refhwd">marxism-leninism</span></span>, that believes that most economic activity (such as factories, banks, and farming) should be owned or controlled by the government</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 community
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_community"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">community</span><span class="hyphenation frequent">com<span class="hs0"></span>mu<span class="hs0"></span>ni<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːnəti</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>communities</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/b/community0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/community.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9868,10 +9868,10 @@ community
 <span class="example"><span class="neutral">· </span>This part of the city has a large gay community.</span></span>
 <span class="collocate"><span class="colloc collo">a minority community</span><span class="collgloss"><span class="neutral"> (=</span>people whose race, religion etc is different from most of the other people in the country<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>There should be better provision for the needs of minority communities.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 community centre
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community centre_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community centre_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_community_centre"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">community centre</span><span class="hyphenation">comˈmunity ˌcentre</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">community center</span><span class="geo"> American English</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/ld41community_cent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41community_cent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10097,10 +10097,10 @@ community centre
 <span class="wswd">zoo, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_community_centre_s1"></a>
 <span class="sense"> 
 <span class="def">a place where people from the same area can go for social events, classes etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 community chest
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community chest_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community chest_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_community_chest"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">community chest</span><span class="hyphenation">comˈmunity ˌchest</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span><span class="registerlab"> old-fashioned</span> <a href="sound://hwd/bre/c/community_ches0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/community_chest.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10154,10 +10154,10 @@ community chest
 <span class="wswd">workhouse, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_community_chest_s1"></a>
 <span class="sense"> 
 <span class="def">money that is collected by the people and businesses in an area to help poor people</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 community college
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community college_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community college_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_community_college"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">community college</span><span class="hyphenation">comˈmunity ˌcollege</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/community_coll0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/community_college.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10373,19 +10373,19 @@ community college
 <span class="def">a <span class="nondv"><span class="refhwd">secondary school</span></span> in the UK that students from the local area can go to, and which also has classes for adults</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_community_college_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a college in the US that students can go to for two years in order to learn a skill or prepare for university</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;junior college</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 community policing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community policing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community policing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_community_policing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">community policing</span><span class="hyphenation">comˌmunity poˈlicing</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ld5_community_pol.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld5_community_pol.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_community_policing_s1"></a>
 <span class="sense"> 
 <span class="def">the practice by the police of trying to build good relationships with the people in the area where they work</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 community property
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community property_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community property_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_community_property"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">community property</span><span class="hyphenation">comˈmunity ˌproperty</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> law</span> <a href="sound://hwd/bre/9/community_prop0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/community_property.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11016,10 +11016,10 @@ community property
 <span class="wswd">wrongful termination, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_community_property_s1"></a>
 <span class="sense"> 
 <span class="def">property that is considered to be owned equally by both a husband and wife in US law</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 community service
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community service_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community service_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_community_service"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">community service</span><span class="hyphenation">comˌmunity ˈservice</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/brelasdecommunity_service.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/community_service.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11079,19 +11079,19 @@ community service
 <span class="wswd">workhouse, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_community_service_s1"></a>
 <span class="sense"> 
 <span class="def">work that is not paid that someone does to help other people, sometimes as punishment for a crime</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 community support officer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community support officer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_community support officer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_community_support_officer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">community support officer</span><span class="hyphenation">comˌmunity supˈport ˌofficer</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/2/ld5_community_sup.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld5_community_sup.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_community_support_officer_s1"></a>
 <span class="sense"> 
 <span class="def">a type of police officer in Britain who does some police work but does not have all the powers of an ordinary police officer</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commutation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commutation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commutation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commutation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">commutation</span><span class="hyphenation">com<span class="hs0"></span>mu<span class="hs0"></span>ta<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmjəˈteɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/5/ld41commutation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/commutation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11730,10 +11730,10 @@ commutation
 <span class="sense"> <span class="gram">[countable, uncountable]</span><span class="registerlab"> law</span>
 <span class="def"> a reduction in how severe a punishment is</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001096932.mp3"><img src="img/spkr_g.png"></a>&nbsp;Activists campaigned for a commutation of Lee's sentence.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commute
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commute_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commute_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commute_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commute_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_commute_1"></a>
 <span class="entry">
@@ -11994,10 +11994,10 @@ commute
 <span class="sense"> 
 <span class="def">the journey to work every day</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000874537.mp3"><img src="img/spkr_g.png"></a>&nbsp;My morning commute takes 45 minutes.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://journey#6504937708254a64972bf4d4ccdfcc9d_journey_1_s3"><span class="refhwd">journey</span><span class="refhomnum"></span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commuter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commuter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commuter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commuter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">commuter</span><span class="hyphenation frequent">com<span class="hs0"></span>mut<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəˈmjuːtə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/commuter0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/commuter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12191,10 +12191,10 @@ commuter
 <span class="example"><span class="neutral">· </span>By 7:30 the roads are jammed with the usual morning commuters.</span></span>
 <span class="collocate"><span class="colloc collo">a rail commuter</span><span class="collgloss"><span class="neutral"> (=</span>a commuter who travels by train<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>Rail commuters face severe delays because of engineering works.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 commuter belt
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commuter belt_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_commuter belt_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_commuter_belt"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">commuter belt</span><span class="hyphenation">comˈmuter ˌbelt</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/5/commuter_belt0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld41commuter_belt.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12654,19 +12654,19 @@ commuter belt
 <span class="wswd">zoning, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_commuter_belt_s1"></a>
 <span class="sense"> 
 <span class="def">an area around a large city, from which many people travel to work every day</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Comoros
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Comoros_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Comoros_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comoros"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Comoros</span><span class="hyphenation">Comoros</span> <a href="sound://hwd/bre/2/p028-000186530.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadcomoros.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_comoros_s1"></a>
 <span class="sense"> 
 <span class="def">a country consisting of three islands in the Mozambique Channel between northwest Madagascar and southeast Africa. Population: 752,288 (2014). Capital: Moroni.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comp
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comp_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comp_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comp_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comp_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_comp_1"></a>
 <span class="entry">
@@ -12907,10 +12907,10 @@ comp
 <li>We <span class="nodeword">comped</span> tickets for some of the volunteers.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_comp_2_s1"></a>
 <span class="sense"> <span class="geo">American English</span><span class="registerlab"> spoken</span>
 <span class="def"> to give something, such as a ticket, away free</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compact
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact_2"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact_3"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_compact_1"></a>
 <span class="entry">
@@ -13398,10 +13398,10 @@ compact
 <span class="sense"> 
 <span class="def">to press something together so that it becomes smaller or more solid</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001690918.mp3"><img src="img/spkr_g.png"></a>&nbsp;compacted earth</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compact camera
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact camera_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact camera_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compact_camera"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compact camera</span><span class="hyphenation">ˌcompact ˈcamera</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ld41compact_camera.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld41compact_camera.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13412,10 +13412,10 @@ compact camera
 <li>If you venture out in all weathers, you need a <span class="nodeword">compact</span> camera that can brave the elements, too.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_compact_camera_s1"></a>
 <span class="sense"> 
 <span class="def">a small camera with a <span class="nondv"><span class="refhwd">lens</span></span> that cannot be removed</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compact disc
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact disc_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact disc_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compact_disc"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compact disc</span><span class="hyphenation">ˌcompact ˈdisc</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/2/brelasdecompact_disc.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadcompact_disc.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14514,10 +14514,10 @@ compact disc
 <span class="sense"> <span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> CD</span><span class="neutral">)</span></span>
 <span class="def"> a small circular piece of hard plastic on which high-quality recorded sound or large quantities of information can be stored</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000874623.mp3"><img src="img/spkr_g.png"></a>&nbsp;The new album is available on vinyl, cassette, or compact disc.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compact disc player
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact disc player_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compact disc player_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compact_disc_player"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compact disc player</span><span class="hyphenation">ˌcompact ˈdisc ˌplayer</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/compact_disc_p0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41compact_disc_p.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14624,19 +14624,19 @@ compact disc player
 <span class="wswd">wire, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_compact_disc_player_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">CD player</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 CompactFlash
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_CompactFlash_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_CompactFlash_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compactflash"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">CompactFlash</span><span class="hyphenation">Com<span class="hs0"></span>pact<span class="hs0"></span>Flash</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmpæktˈflæʃ</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑːm-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/7/compactflash1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/compactflash1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_compactflash_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">memory card</span></span> for <span class="nondv"><span class="refhwd">digital camera</span><span class="suffix">s</span></span> that allows you to take high-quality photographs of things that are moving</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compactly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compactly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compactly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compact_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compact</span><span class="hyphenation frequent">com<span class="hs0"></span>pact</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpækt, ˈkɒmpækt</span><span class="amevarpron"><span class="neutral"> $ </span>kəmˈpækt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/ld44compact.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld44compact.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14800,10 +14800,10 @@ compactly
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">small, but solid and strong</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000874586.mp3"><img src="img/spkr_g.png"></a>&nbsp;a short compact-looking man</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>compactly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>compactness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compactness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compactness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compactness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compact_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compact</span><span class="hyphenation frequent">com<span class="hs0"></span>pact</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpækt, ˈkɒmpækt</span><span class="amevarpron"><span class="neutral"> $ </span>kəmˈpækt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/ld44compact.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld44compact.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14967,10 +14967,10 @@ compactness
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">small, but solid and strong</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000874586.mp3"><img src="img/spkr_g.png"></a>&nbsp;a short compact-looking man</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>compactly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>compactness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 companion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_companion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">companion</span><span class="hyphenation frequent">com<span class="hs0"></span>pan<span class="hs0"></span>ion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpænjən</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/companion0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/companion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15647,10 +15647,10 @@ companion
 <span class="example"><span class="neutral">· </span>Lucinda was her best friend and lifelong companion.</span></span>
 <span class="collocate"><span class="colloc collo">a boon companion</span><span class="registerlab"> literary</span><span class="collgloss"><span class="neutral"> (=</span>a very close friend<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>Charles arrived at the house, together with his boon companion Herbert.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 companionable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companionable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companionable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_companionable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">companionable</span><span class="hyphenation">com<span class="hs0"></span>pan<span class="hs0"></span>ion<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpænjənəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/1/companionable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/companionable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15686,10 +15686,10 @@ companionable
 <span class="sense"> 
 <span class="def">friendly and pleasant to be with</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000874675.mp3"><img src="img/spkr_g.png"></a>&nbsp;They sat together in <span class="colloinexa">companionable silence</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>companionably</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 companionably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companionably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companionably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_companionable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">companionable</span><span class="hyphenation">com<span class="hs0"></span>pan<span class="hs0"></span>ion<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpænjənəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/1/companionable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/companionable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15725,19 +15725,19 @@ companionably
 <span class="sense"> 
 <span class="def">friendly and pleasant to be with</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000874675.mp3"><img src="img/spkr_g.png"></a>&nbsp;They sat together in <span class="colloinexa">companionable silence</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>companionably</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Companion of Honour
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Companion of Honour_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Companion of Honour_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_companion_of_honour_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Companion of Honour, the</span><span class="hyphenation">Comˌpanion of ˈHonour, the</span> <a href="sound://hwd/bre/c/p028-000003540.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld5_companion_of_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_companion_of_honour_the_s1"></a>
 <span class="sense"> 
 <span class="def">a special title or honour that is given by the British king or queen to someone who has achieved something very important for the country. A person who has received this title can use the letters CH after his or her name.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 companionship
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companionship_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companionship_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_companionship"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">companionship</span><span class="hyphenation">com<span class="hs0"></span>pan<span class="hs0"></span>ion<span class="hs0"></span>ship</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpænjənʃɪp</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/brelasdecompanionship.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/companionship.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15789,10 +15789,10 @@ companionship
 <span class="sense"> 
 <span class="def">when you are with someone you enjoy being with, and are not alone</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000874689.mp3"><img src="img/spkr_g.png"></a>&nbsp;When Stan died, I missed his companionship.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 companionway
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companionway_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_companionway_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_companionway"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">companionway</span><span class="hyphenation">com<span class="hs0"></span>pan<span class="hs0"></span>ion<span class="hs0"></span>way</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpænjənweɪ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/7/companionway0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld41companionway.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16186,10 +16186,10 @@ companionway
 <span class="wswd">yachting, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_companionway_s1"></a>
 <span class="sense"> 
 <span class="def">the steps going from one <span class="nondv"><span class="refhwd">deck</span><span class="gloss"><span class="neutral"> (=</span>level<span class="neutral">)</span></span></span> of a ship to another deck</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 company
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_company_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_company_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_company"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">company</span><span class="hyphenation frequent">com<span class="hs0"></span>pa<span class="hs0"></span>ny</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkʌmp<i>ə</i>ni</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>companies</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/d/company0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/company.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -17220,10 +17220,10 @@ company
 <span class="exponent"><span class="exp display">subsidiary</span>
 <span class="def"> a company that is owned by a larger company</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The company runs its New York operations through a US subsidiary.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 company car
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_company car_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_company car_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_company_car"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">company car</span><span class="hyphenation">ˌcompany ˈcar</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/company_car0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/company_car.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17358,10 +17358,10 @@ company car
 <span class="wswd">workweek, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_company_car_s1"></a>
 <span class="sense"> 
 <span class="def">a car that your employer gives you while you work for them</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 company law
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_company law_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_company law_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_company_law"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">company law</span><span class="hyphenation">ˌcompany ˈlaw</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> law</span> <a href="sound://hwd/bre/e/company_law0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld41company_law.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17379,10 +17379,10 @@ company law
 <li>Yet <span class="nodeword">company</span> law doctrine has failed to acknowledge this.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_company_law_s1"></a>
 <span class="sense"> 
 <span class="def">the laws relating to the way in which companies operate</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 company secretary
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_company secretary_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_company secretary_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_company_secretary"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">company secretary</span><span class="hyphenation">ˌcompany ˈsecretary</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>company secretaries</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/ld41company_secret.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41company_secret.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17439,10 +17439,10 @@ company secretary
 <span class="wswd">white knight, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_company_secretary_s1"></a>
 <span class="sense"> 
 <span class="def">someone with a high position in a company who deals with <span class="nondv"><span class="refhwd">administrative</span></span> and legal matters</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comparability
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparability_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparability_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comparable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">comparable</span><span class="hyphenation frequent">com<span class="hs0"></span>pa<span class="hs0"></span>ra<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɒmp<i>ə</i>rəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːm-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/comparable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/comparable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17619,10 +17619,10 @@ comparability
 <span class="def">being equally important, good, bad etc</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;incomparable</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000874754.mp3"><img src="img/spkr_g.png"></a>&nbsp;These two artists just aren't comparable.</span><span class="gramexa"><span class="propformprep">comparable with/to</span>
 <span class="example"><a href="sound://exa/bre/9/p008-000874757.mp3"><img src="img/spkr_g.png"></a>&nbsp;His poetry is hardly comparable with Shakespeare's.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>comparability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmp<i>ə</i>rəˈbɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑːm-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comparable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comparable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">comparable</span><span class="hyphenation frequent">com<span class="hs0"></span>pa<span class="hs0"></span>ra<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɒmp<i>ə</i>rəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːm-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/comparable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/comparable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17799,10 +17799,10 @@ comparable
 <span class="def">being equally important, good, bad etc</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;incomparable</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000874754.mp3"><img src="img/spkr_g.png"></a>&nbsp;These two artists just aren't comparable.</span><span class="gramexa"><span class="propformprep">comparable with/to</span>
 <span class="example"><a href="sound://exa/bre/9/p008-000874757.mp3"><img src="img/spkr_g.png"></a>&nbsp;His poetry is hardly comparable with Shakespeare's.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>comparability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmp<i>ə</i>rəˈbɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑːm-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comparably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comparably"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">comparably</span><span class="hyphenation">com<span class="hs0"></span>pa<span class="hs0"></span>ra<span class="hs0"></span>bly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkɒmp<i>ə</i>rəbli</span><span class="amevarpron"><span class="neutral"> $ </span>ˈkɑːm-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/b/comparably0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadcomparably.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17828,10 +17828,10 @@ comparably
 <span class="sense"> 
 <span class="def">in a similar way or to a similar degree</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;incomparably</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000874773.mp3"><img src="img/spkr_g.png"></a>&nbsp;comparably priced products</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comparative
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparative_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparative_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparative_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparative_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_comparative_1"></a>
 <span class="entry">
@@ -18356,10 +18356,10 @@ comparative
 <span class="example"><span class="neutral">· </span>He brought the team from relative obscurity to fame.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_comparative_2_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_comparative_2_s2"></a><span class="lexunit">the comparative</span><span class="registerlab"> technical</span>
 <span class="def"> the form of an adjective or adverb that shows an increase in size, degree etc when something is considered in relation to something else. For example, 'bigger' is the comparative of 'big', and 'more slowly' is the comparative of 'slowly'.</span><span class="relatedwd"><span class="neutral"> → </span>the superlative</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comparatively
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparatively_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparatively_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comparatively"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">comparatively</span><span class="hyphenation frequent">com<span class="hs0"></span>par<span class="hs0"></span>a<span class="hs0"></span>tive<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpærətəvli</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/7/brelasdecomparatively.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/comparatively.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18542,10 +18542,10 @@ comparatively
 <span class="example"><a href="sound://exa/bre/4/p008-001690977.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">Comparatively few</span> books have been written on the subject.</span>
 <span class="example"><a href="sound://exa/bre/b/p008-001690980.mp3"><img src="img/spkr_g.png"></a>&nbsp;Crime on the island is <span class="colloinexa">comparatively rare</span>.</span>
 <span class="example"><a href="sound://exa/bre/9/p008-000874820.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">Comparatively speaking</span>, this part of the coast is still unspoiled.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compare
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compare_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compare_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compare_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compare_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_compare_1"></a>
 <span class="entry">
@@ -18878,10 +18878,10 @@ compare
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_compare_2_s2"></a><span class="lexunit">beyond/without compare</span><span class="registerlab"> literary</span>
 <span class="def"> a quality that is beyond compare is the best of its kind</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001098156.mp3"><img src="img/spkr_g.png"></a>&nbsp;a beauty and an elegance beyond compare</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comparison
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparison_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparison_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comparison"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">comparison</span><span class="hyphenation frequent">com<span class="hs0"></span>pa<span class="hs0"></span>ri<span class="hs0"></span>son</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpærəs<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W2</span><span class="pos"> noun</span> <a href="sound://hwd/bre/f/comparison0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/comparison.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -19499,10 +19499,10 @@ comparison
 <span class="example"><span class="neutral">· </span>Students had to write a detailed comparison of the two texts.</span></span>
 <span class="collocate"><span class="colloc collo">a price comparison</span>
 <span class="example"><span class="neutral">· </span>A price comparison shopping site was launched last month.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comparison-shop
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparison-shop_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparison-shop_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comparison_shop"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">comparison-shop</span><span class="hyphenation">comˈparison-ˌshop</span><span class="pos"> verb</span><span class="gram"> [intransitive]</span> <a href="sound://hwd/bre/5/ld41comparison-sho.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadcomparison-shop.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -19512,10 +19512,10 @@ comparison-shop
 <div class="lemma">comparison-shop</div><table><tbody><tr><td class="header">Simple Form</td></tr><tr><td class="col1">Present</td><td class="col2">I, you, we, they</td><td><span class="verb_form ">comparison-shop</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="verb_form ">comparison-shops</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="verb_form ">comparison-shopped</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have </span><span class="verb_form ">comparison-shopped</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has </span><span class="verb_form ">comparison-shopped</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had </span><span class="verb_form ">comparison-shopped</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will </span><span class="verb_form">comparison-shop</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have </span><span class="verb_form ">comparison-shopped</span></td></tr></tbody></table><table><tbody><tr><td class="header">Continuous Form</td></tr><tr><td class="col1">Present</td><td class="col2">I</td><td><span class="aux">am </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">is </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1"></td><td class="col2">you, we, they</td><td><span class="aux">are </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, he, she, it</td><td><span class="aux">was </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1"></td><td class="col2">you, we, they</td><td><span class="aux">were </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have been </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has been </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had been </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will be </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have been </span><span class="verb_form ">comparison-shopping</span></td></tr></tbody></table></div></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_comparison_shop_s1"></a>
 <span class="sense"> 
 <span class="def">to go to different shops in order to compare the prices of things, so that you can buy things for the cheapest possible price</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>comparison shopping</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 comparison shopping
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparison shopping_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_comparison shopping_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_comparison_shop"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">comparison-shop</span><span class="hyphenation">comˈparison-ˌshop</span><span class="pos"> verb</span><span class="gram"> [intransitive]</span> <a href="sound://hwd/bre/5/ld41comparison-sho.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadcomparison-shop.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -19525,10 +19525,10 @@ comparison shopping
 <div class="lemma">comparison-shop</div><table><tbody><tr><td class="header">Simple Form</td></tr><tr><td class="col1">Present</td><td class="col2">I, you, we, they</td><td><span class="verb_form ">comparison-shop</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="verb_form ">comparison-shops</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="verb_form ">comparison-shopped</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have </span><span class="verb_form ">comparison-shopped</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has </span><span class="verb_form ">comparison-shopped</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had </span><span class="verb_form ">comparison-shopped</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will </span><span class="verb_form">comparison-shop</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have </span><span class="verb_form ">comparison-shopped</span></td></tr></tbody></table><table><tbody><tr><td class="header">Continuous Form</td></tr><tr><td class="col1">Present</td><td class="col2">I</td><td><span class="aux">am </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">is </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1"></td><td class="col2">you, we, they</td><td><span class="aux">are </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, he, she, it</td><td><span class="aux">was </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1"></td><td class="col2">you, we, they</td><td><span class="aux">were </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have been </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has been </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had been </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will be </span><span class="verb_form ">comparison-shopping</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have been </span><span class="verb_form ">comparison-shopping</span></td></tr></tbody></table></div></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_comparison_shop_s1"></a>
 <span class="sense"> 
 <span class="def">to go to different shops in order to compare the prices of things, so that you can buy things for the cheapest possible price</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>comparison shopping</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compartment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compartment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compartment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compartment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compartment</span><span class="hyphenation frequent">com<span class="hs0"></span>part<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpɑːtmənt</span><span class="amevarpron"><span class="neutral"> $ </span>-ɑːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/compartment0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/compartment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20090,10 +20090,10 @@ compartment
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">one of the separate areas into which a plane, ship, or train is divided</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000874831.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">first-class compartment</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compartmentalization
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compartmentalization_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compartmentalization_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compartmentalize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compartmentalize</span><span class="hyphenation">com<span class="hs0"></span>part<span class="hs0"></span>men<span class="hs0"></span>tal<span class="hs0"></span>ize</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> compartmentalise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmpɑːt-ˈmentl-aɪz</span><span class="amevarpron"><span class="neutral"> $ </span>kəmˌpɑːrt-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/ld41compartmentali.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/compartmentalize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -20120,10 +20120,10 @@ compartmentalization
 <span class="sense"> 
 <span class="def">to divide something into separate areas or groups</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001691003.mp3"><img src="img/spkr_g.png"></a>&nbsp;Women are better than men at compartmentalizing their lives.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>compartmentalized</span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>compartmentalization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmpɑːtˌmentl-aɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>kəmˌpɑːrtmentl-ə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compartmentalize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compartmentalize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compartmentalize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compartmentalize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compartmentalize</span><span class="hyphenation">com<span class="hs0"></span>part<span class="hs0"></span>men<span class="hs0"></span>tal<span class="hs0"></span>ize</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> compartmentalise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmpɑːt-ˈmentl-aɪz</span><span class="amevarpron"><span class="neutral"> $ </span>kəmˌpɑːrt-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/ld41compartmentali.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/compartmentalize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -20150,10 +20150,10 @@ compartmentalize
 <span class="sense"> 
 <span class="def">to divide something into separate areas or groups</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001691003.mp3"><img src="img/spkr_g.png"></a>&nbsp;Women are better than men at compartmentalizing their lives.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>compartmentalized</span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>compartmentalization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmpɑːtˌmentl-aɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>kəmˌpɑːrtmentl-ə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compartmentalized
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compartmentalized_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compartmentalized_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compartmentalize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compartmentalize</span><span class="hyphenation">com<span class="hs0"></span>part<span class="hs0"></span>men<span class="hs0"></span>tal<span class="hs0"></span>ize</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> compartmentalise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmpɑːt-ˈmentl-aɪz</span><span class="amevarpron"><span class="neutral"> $ </span>kəmˌpɑːrt-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/ld41compartmentali.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/compartmentalize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -20180,10 +20180,10 @@ compartmentalized
 <span class="sense"> 
 <span class="def">to divide something into separate areas or groups</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001691003.mp3"><img src="img/spkr_g.png"></a>&nbsp;Women are better than men at compartmentalizing their lives.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>compartmentalized</span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>compartmentalization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒmpɑːtˌmentl-aɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>kəmˌpɑːrtmentl-ə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compass
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compass_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compass_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compass"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compass</span><span class="hyphenation frequent">com<span class="hs0"></span>pass</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈkʌmpəs</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span> <a href="sound://hwd/bre/d/brelasdecompass.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/compass.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20728,10 +20728,10 @@ compass
 <span class="example"><span class="neutral">· </span>Wait until the needle settles, then set the compass.</span></span>
 <span class="collocate"><span class="colloc collo">a compass shows something</span>
 <span class="example"><span class="neutral">· </span>Our compass showed that we should bear right.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 compassion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compassion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_compassion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_compassion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">compassion</span><span class="hyphenation frequent">com<span class="hs0"></span>pas<span class="hs0"></span>sion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">kəmˈpæʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/compassion0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/compassion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20831,5 +20831,5 @@ compassion
 <span class="example"><a href="sound://exa/bre/5/p008-001691004.mp3"><img src="img/spkr_g.png"></a>&nbsp;Did he feel any compassion for the victim of his crime?</span></span><span class="gramexa"><span class="propform">with compassion</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001691007.mp3"><img src="img/spkr_g.png"></a>&nbsp;Lieberman explores this sensitive topic with compassion.</span></span>
 <span class="example"><a href="sound://exa/bre/e/p008-001790056.mp3"><img src="img/spkr_g.png"></a>&nbsp;I was shocked by the doctor's <span class="colloinexa">lack of compassion</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

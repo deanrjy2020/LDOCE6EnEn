@@ -23,7 +23,7 @@ def get_default_reference():
 
 
 # Entries hardcode this name for css/js, so the MDX uses it too.
-DEFAULT_BUILD_OUTPUT = ROOT / 'build/LDOCE6EnEn/LongmanDictionaryOfContemporaryEnglish6thEnEn.mdx'
+DEFAULT_BUILD_OUTPUT = ROOT / 'build/LDOCE6EnEn/LDOCE6EnEn.mdx'
 
 
 def run_tests():

@@ -1,5 +1,5 @@
 theory
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_theory_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_theory_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_theory"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">theory</span><span class="hyphenation frequent">theo<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪəri</span><span class="amevarpron"><span class="neutral"> $ </span>ˈθiːəri</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W1</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>theories</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/b/theory0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/theory.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -443,10 +443,10 @@ theory
 <span class="secheading">phrases</span>
 <span class="collocate"><span class="colloc collo">the theory of evolution/relativity etc</span>
 <span class="example"><span class="neutral">· </span>According to the theory of relativity, nothing can travel faster than light.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therapeutic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapeutic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapeutic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therapeutic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therapeutic</span><span class="hyphenation frequent">ther<span class="hs0"></span>a<span class="hs0"></span>peu<span class="hs0"></span>tic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθerəˈpjuːtɪk◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/therapeutic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/therapeutic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1310,10 +1310,10 @@ therapeutic
 <span class="sense"><span class="sensenum">2</span><span class="gram">[usually before noun]</span>
 <span class="def"> relating to the treatment or cure of an illness</span><span class="relatedwd"><span class="neutral"> → </span>therapy</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000594693.mp3"><img src="img/spkr_g.png"></a>&nbsp;Some claim that the herb has therapeutic value for treating pain.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>therapeutically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therapeutically
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapeutically_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapeutically_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therapeutic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therapeutic</span><span class="hyphenation frequent">ther<span class="hs0"></span>a<span class="hs0"></span>peu<span class="hs0"></span>tic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθerəˈpjuːtɪk◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/therapeutic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/therapeutic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2177,10 +2177,10 @@ therapeutically
 <span class="sense"><span class="sensenum">2</span><span class="gram">[usually before noun]</span>
 <span class="def"> relating to the treatment or cure of an illness</span><span class="relatedwd"><span class="neutral"> → </span>therapy</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000594693.mp3"><img src="img/spkr_g.png"></a>&nbsp;Some claim that the herb has therapeutic value for treating pain.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>therapeutically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therapeutics
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapeutics_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapeutics_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therapeutics"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therapeutics</span><span class="hyphenation">ther<span class="hs0"></span>a<span class="hs0"></span>peu<span class="hs0"></span>tics</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθerəˈpjuːtɪks</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/8/therapeutics0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/therapeutics.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2302,10 +2302,10 @@ therapeutics
 <span class="wswd">white blood cell, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_therapeutics_s1"></a>
 <span class="sense"> <span class="registerlab">technical</span>
 <span class="def"> the part of medical science relating to the treatment and cure of illness</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therapist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therapist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therapist</span><span class="hyphenation frequent">ther<span class="hs0"></span>a<span class="hs0"></span>pist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθerəpɪst</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/therapist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/therapist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2595,10 +2595,10 @@ therapist
 <span class="sense"> 
 <span class="def">someone who has been trained to give a particular form of treatment for physical or mental illness</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000594725.mp3"><img src="img/spkr_g.png"></a>&nbsp;a speech therapist</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://doctor#6504937708254a64972bf4d4ccdfcc9d_doctor_1_s5"><span class="refhwd">doctor</span><span class="refhomnum"></span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therapy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therapy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therapy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therapy</span><span class="hyphenation frequent">ther<span class="hs0"></span>a<span class="hs0"></span>py</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθerəpi</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>therapies</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/5/therapy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/therapy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3296,19 +3296,19 @@ therapy
 <span class="def"> the treatment or examination of someone's mental problems by talking to them for a long time about their feelings</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;psychotherapy</span><span class="gramexa"><span class="propform">in therapy</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001629168.mp3"><img src="img/spkr_g.png"></a>&nbsp;Rob was in therapy for several years.</span></span>
 <span class="example"><a href="sound://exa/bre/3/p008-001629169.mp3"><img src="img/spkr_g.png"></a>&nbsp;a therapy group</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://chemotherapy#6504937708254a64972bf4d4ccdfcc9d_chemotherapy"> <span class="refhwd">chemotherapy</span></a><a href="entry://occupational#6504937708254a64972bf4d4ccdfcc9d_occupational"><span class="neutral">, </span><span class="refhwd">occupational</span></a><a href="entry://physiotherapy#6504937708254a64972bf4d4ccdfcc9d_physiotherapy"><span class="neutral">, </span><span class="refhwd">physiotherapy</span></a><a href="entry://speech therapy#6504937708254a64972bf4d4ccdfcc9d_speech_therapy"><span class="neutral">, </span><span class="refhwd">speech therapy</span></a><a href="entry://hormone replacement therapy#6504937708254a64972bf4d4ccdfcc9d_hormone_replacement_therapy"><span class="neutral">, </span><span class="refhwd">hormone replacement therapy</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Theravada
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Theravada_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Theravada_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_theravada"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Theravada</span><span class="hyphenation">Ther·a·va·da</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθerəˈvɑːdə</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/p028-000011975.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/p028-000011975.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_theravada_s1"></a>
 <span class="sense"> 
 <span class="def">relating to the form of <span class="nondv"><span class="refhwd">Buddhism</span></span> practised in Cambodia, Laos, Myanmar, Sri Lanka, and Thailand. It is based on the teachings of the Buddha as recorded in the Pali Canon</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://Mahayana#6504937708254a64972bf4d4ccdfcc9d_mahayana"> <span class="refhwd">Mahayana</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 there
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_there_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_there_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_there_1"> <i>pronoun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_there_2"> <i>adverb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_there_3"> <i>interjection</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_there_1"></a>
 <span class="entry">
@@ -5730,10 +5730,10 @@ there
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_there_3_s5"></a><span class="lexunit"> so there!</span><span class="registerlab"> spoken</span>
 <span class="def"> used to show someone that you do not care what they think and you are not going to change your mind – used by children</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001787426.mp3"><img src="img/spkr_g.png"></a>&nbsp;I'm going to Elly's party, and you can't stop me, so there!</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereabouts
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereabouts_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereabouts_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereabouts"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereabouts</span><span class="hyphenation">there<span class="hs0"></span>a<span class="hs0"></span>bouts</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌðeərəˈbaʊts</span><span class="amevarpron"><span class="neutral"> $ </span>ˌðer-</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> thereabout</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-ˈbaʊt</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/3/thereabouts0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/thereabouts.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5792,10 +5792,10 @@ thereabouts
 <span class="sense"> 
 <span class="def">near a particular time, place, number etc, but not exactly</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000594918.mp3"><img src="img/spkr_g.png"></a>&nbsp;These houses were built in 1930 <span class="colloinexa">or thereabouts</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereafter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereafter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereafter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereafter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereafter</span><span class="hyphenation frequent">there<span class="hs0"></span>af<span class="hs0"></span>ter</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeərˈɑːftə</span><span class="amevarpron"><span class="neutral"> $ </span>ðerˈæftər</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/a/ld42thereafter.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld42thereafter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5862,10 +5862,10 @@ thereafter
 <span class="def">after a particular event or time</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;afterwards</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000594930.mp3"><img src="img/spkr_g.png"></a>&nbsp;10,000 men had volunteered by the end of September; thereafter, approximately 1,000 men enlisted each month.</span>
 <span class="example"><a href="sound://exa/bre/7/p008-001629175.mp3"><img src="img/spkr_g.png"></a>&nbsp;Sophie was born in France, but <span class="colloinexa">shortly thereafter</span> her family moved to the United States.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereby
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereby_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereby_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereby"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereby</span><span class="hyphenation frequent">there<span class="hs0"></span>by</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeəˈbaɪ, ˈðeəbaɪ</span><span class="amevarpron"><span class="neutral"> $ </span>ðerˈbaɪ, ˈðer-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/8/thereby0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/thereby.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5998,10 +5998,10 @@ thereby
 <span class="sense"> 
 <span class="def">with the result that something else happens</span><span class="gramexa"><span class="propform">thereby doing something</span>
 <span class="example"><a href="sound://exa/bre/5/p008-000594942.mp3"><img src="img/spkr_g.png"></a>&nbsp;He became a citizen in 1978, thereby gaining the right to vote.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therefore
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therefore_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therefore_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therefore"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therefore</span><span class="hyphenation frequent">there<span class="hs0"></span>fore</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈðeəfɔː</span><span class="amevarpron"><span class="neutral"> $ </span>ˈðerfɔːr</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W1</span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/8/therefore0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/therefore.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6158,10 +6158,10 @@ therefore
 <span class="exponent"><span class="exp display">for this reason</span>
 <span class="def"> used when explaining the reason for something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Spell check programs do not recognize when you have used the wrong word. For this reason, you must still read over your work carefully.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therein
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therein_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therein_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therein"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therein</span><span class="hyphenation">there<span class="hs0"></span>in</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeərˈɪn</span><span class="amevarpron"><span class="neutral"> $ </span>ðer-</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/d/therein0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/therein.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6210,10 +6210,10 @@ therein
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_therein_s3"></a><span class="lexunit">therein lies something</span>
 <span class="def"> used to say that something is caused by or comes from a particular situation</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000594977.mp3"><img src="img/spkr_g.png"></a>&nbsp;The treaty was imposed by force, and therein lay the cause of its ineffectiveness.</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://herein#6504937708254a64972bf4d4ccdfcc9d_herein"> <span class="refhwd">herein</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereinafter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereinafter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereinafter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereinafter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereinafter</span><span class="hyphenation">there<span class="hs0"></span>in<span class="hs0"></span>af<span class="hs0"></span>ter</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌðeərɪnˈɑːftə</span><span class="amevarpron"><span class="neutral"> $ </span>ˌðerɪnˈæftər</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> law</span> <a href="sound://hwd/bre/f/ld41thereinafter.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41thereinafter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -6839,10 +6839,10 @@ thereinafter
 <span class="wswd">wrongful termination, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thereinafter_s1"></a>
 <span class="sense"> 
 <span class="def">later in the same official paper, statement etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereof
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereof_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereof_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereof"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereof</span><span class="hyphenation">there<span class="hs0"></span>of</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeərˈɒv</span><span class="amevarpron"><span class="neutral"> $ </span>ðerˈɑːv</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/0/thereof0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/thereof.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6864,10 +6864,10 @@ thereof
 <span class="def">relating to something that has just been mentioned</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000594998.mp3"><img src="img/spkr_g.png"></a>&nbsp;States differ in standards for products and the labelling thereof.</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001629188.mp3"><img src="img/spkr_g.png"></a>&nbsp;Money, or the <span class="colloinexa">lack thereof</span>, played a major role in their marital problems.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereon
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereon_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereon_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereon"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereon</span><span class="hyphenation">there<span class="hs0"></span>on</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeərˈɒn</span><span class="amevarpron"><span class="neutral"> $ </span>ðerˈɒːn, -ˈɑːn</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/b/ld41thereon.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/thereon.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6884,10 +6884,10 @@ thereon
 <span class="def">on the thing that has just been mentioned</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thereon_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def"><span class="nondv"><span class="refhwd">thereupon</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereto
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereto_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereto_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereto"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereto</span><span class="hyphenation">there<span class="hs0"></span>to</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeəˈtuː</span><span class="amevarpron"><span class="neutral"> $ </span>ðerˈtuː</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/8/ld41thereto.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/thereto.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6904,10 +6904,10 @@ thereto
 <span class="sense"> 
 <span class="def">relating to an agreement, piece of writing, or thing that has just been mentioned</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000595024.mp3"><img src="img/spkr_g.png"></a>&nbsp;the treaty and any conditions attaching thereto</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereunder
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereunder_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereunder_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereunder"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereunder</span><span class="hyphenation">there<span class="hs0"></span>un<span class="hs0"></span>der</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeərˈʌndə</span><span class="amevarpron"><span class="neutral"> $ </span>ðerˈʌndər</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/b/ld41thereunder.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/thereunder.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thereunder_s1"></a>
@@ -6915,10 +6915,10 @@ thereunder
 <span class="def">under something that has just been mentioned</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thereunder_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">according to a document, law, or part of an agreement that has just been mentioned</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thereupon
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereupon_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thereupon_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thereupon"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thereupon</span><span class="hyphenation">there<span class="hs0"></span>up<span class="hs0"></span>on</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌðeərəˈpɒn, ˈðeərəpɒn</span><span class="amevarpron"><span class="neutral"> $ </span>ˌðerəˈpɒːn, -ˈpɑːn, ˈðerə-</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/6/thereupon0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/thereupon.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6938,10 +6938,10 @@ thereupon
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">relating to a subject that has just been mentioned</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000595053.mp3"><img src="img/spkr_g.png"></a>&nbsp;I read your article, and wish to comment thereupon.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therm
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therm_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therm_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therm"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therm</span><span class="hyphenation">therm</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θɜːm</span><span class="amevarpron"><span class="neutral"> $ </span>θɜːrm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/ld41therm.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadtherm.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7156,19 +7156,19 @@ therm
 <span class="sense"> 
 <span class="def">a unit for measuring heat, especially when calculating amounts of gas used</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001809163.mp3"><img src="img/spkr_g.png"></a>&nbsp;UK gas was selling for as little as 6p a therm.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 therm-
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therm-_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_therm-_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_therm_"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">therm-</span><span class="hyphenation">therm-</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θɜːm</span><span class="amevarpron"><span class="neutral"> $ </span>θɜːrm</span><span class="neutral">/</span></span><span class="pos"> prefix</span> <a href="sound://hwd/ame/a/therm__pre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_therm__s1"></a>
 <span class="sense"> 
 <span class="def">another form of <span class="nondv"><span class="refhwd">thermo-</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermal_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermal_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermal_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_thermal_1"></a>
 <span class="entry">
@@ -7894,10 +7894,10 @@ thermal
 <span class="def"> a rising current of warm air used by birds</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thermal_2_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_thermal_2_s3"></a><span class="lexunit">thermals</span><span class="gram"> [plural]</span><span class="geo"> British English</span><span class="registerlab"> informal</span>
 <span class="def"> special warm clothing, especially underwear, worn under your other clothes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermo-
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermo-_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermo-_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermo_"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thermo-</span><span class="hyphenation">thermo-</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θɜːməʊ, -mə</span><span class="amevarpron"><span class="neutral"> $ </span>θɜːrmoʊ, -mə</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> therm-</span><span class="neutral">)</span></span><span class="pos"> prefix</span><span class="registerlab"> technical</span> <a href="sound://hwd/ame/6/thermo__pre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7923,10 +7923,10 @@ thermo-
 <span class="def">relating to heat</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-002089478.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">thermostat</span> <span class="gloss"><span class="neutral"> (=</span>for controlling temperature<span class="neutral">)</span></span></span>
 <span class="example"><a href="sound://exa/bre/9/p008-002089481.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">thermostable</span> <span class="gloss"><span class="neutral"> (=</span>not changing when heated<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermodynamic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermodynamic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermodynamic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermodynamics"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thermodynamics</span><span class="hyphenation">ther<span class="hs0"></span>mo<span class="hs0"></span>dy<span class="hs0"></span>nam<span class="hs0"></span>ics</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθɜːməʊdaɪˈnæmɪks</span><span class="amevarpron"><span class="neutral"> $ </span>ˌθɜːrmoʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/thermodynamics0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/thermodynamics.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8106,10 +8106,10 @@ thermodynamic
 <span class="wswd">work, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thermodynamics_s1"></a>
 <span class="sense"> 
 <span class="def">the science that deals with the relationship between heat and other forms of energy</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>thermodynamic</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermodynamics
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermodynamics_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermodynamics_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermodynamics"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thermodynamics</span><span class="hyphenation">ther<span class="hs0"></span>mo<span class="hs0"></span>dy<span class="hs0"></span>nam<span class="hs0"></span>ics</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθɜːməʊdaɪˈnæmɪks</span><span class="amevarpron"><span class="neutral"> $ </span>ˌθɜːrmoʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/thermodynamics0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/thermodynamics.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8289,10 +8289,10 @@ thermodynamics
 <span class="wswd">work, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thermodynamics_s1"></a>
 <span class="sense"> 
 <span class="def">the science that deals with the relationship between heat and other forms of energy</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>thermodynamic</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermometer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermometer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermometer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermometer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thermometer</span><span class="hyphenation frequent">ther<span class="hs0"></span>mom<span class="hs0"></span>e<span class="hs0"></span>ter</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θəˈmɒmɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>θərˈmɑːmɪtər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/thermometer0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/thermometer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8643,10 +8643,10 @@ thermometer
 <span class="sense"> 
 <span class="def">a piece of equipment that measures the temperature of the air, of your body etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/ldoce5_exa020289.mp3"><img src="img/spkr_g.png"></a>&nbsp;The thermometer registered over 100º C.</span><span class="colloexa"><span class="collo">a candy/meat thermometer</span><span class="gloss"><span class="neutral"> (=</span>used in cooking<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermonuclear
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermonuclear_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermonuclear_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermonuclear"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thermonuclear</span><span class="hyphenation">ther<span class="hs0"></span>mo<span class="hs0"></span>nu<span class="hs0"></span>cle<span class="hs0"></span>ar</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθɜːməʊˈnjuːkliə◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌθɜːrmoʊˈnuːkliər◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/thermonuclear0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/thermonuclear.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8931,10 +8931,10 @@ thermonuclear
 <span class="sense"> 
 <span class="def">thermonuclear weapons use a <span class="nondv"><span class="refhwd">nuclear</span></span> reaction, involving the splitting of atoms, to produce very high temperatures and a very powerful explosion</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000595181.mp3"><img src="img/spkr_g.png"></a>&nbsp;a thermonuclear device</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermoplastic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermoplastic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermoplastic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermoplastic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thermoplastic</span><span class="hyphenation">ther<span class="hs0"></span>mo<span class="hs0"></span>plas<span class="hs0"></span>tic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθɜːməʊˈplæstɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌθɜːrmə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/7/ld41thermoplastic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/thermoplastic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -8957,10 +8957,10 @@ thermoplastic
 <span class="wswd">thermosetting, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thermoplastic_s1"></a>
 <span class="sense"> <span class="registerlab">technical</span>
 <span class="def"> a plastic that is soft and bendable when heated but hard when cold</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Thermos
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Thermos_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Thermos_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermos"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Thermos</span><span class="hyphenation">Ther<span class="hs0"></span>mos</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɜːməs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈθɜːr-</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> ˈThermos ˌflask</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/c/brelasdethermos.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadthermos.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9153,10 +9153,10 @@ Thermos
 <span class="wswd">wooden spoon, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thermos_s1"></a>
 <span class="sense"> 
 <span class="def">a special container like a bottle, that keeps drinks hot or cold</span><span class="brequiv"> <span class="synopp">SYN</span> flask<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermosetting
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermosetting_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermosetting_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermosetting"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thermosetting</span><span class="hyphenation">ther<span class="hs0"></span>mo<span class="hs0"></span>set<span class="hs0"></span>ting</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɜːməʊˌsetɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈθɜːrmoʊ-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/9/thermosetting0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41thermosetting.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -9179,10 +9179,10 @@ thermosetting
 <span class="wswd">thermosetting, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thermosetting_s1"></a>
 <span class="sense"> 
 <span class="def">thermosetting plastic becomes hard and unbendable after it has been heated</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thermostat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermostat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thermostat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thermostat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thermostat</span><span class="hyphenation">ther<span class="hs0"></span>mo<span class="hs0"></span>stat</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɜːməstæt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈθɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/thermostat_las3_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/thermostat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9286,19 +9286,19 @@ thermostat
 <span class="example"><span class="neutral">· </span>He got up and <span class="colloinexa">turned</span> the <span class="colloinexa">thermostat</span> to sixty and Dooley stomped back to bed.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thermostat_s1"></a>
 <span class="sense"> 
 <span class="def">an instrument used for keeping a room or a machine at a particular temperature</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Theroux, Paul
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Theroux, Paul_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Theroux, Paul_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_theroux_paul"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Theroux, Paul</span><span class="hyphenation">Theroux, Paul</span> <a href="sound://hwd/bre/f/lpd_theroux.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/lpd_theroux.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_theroux_paul_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1941–) </span> an American <span class="nondv"><span class="refhwd">travel writer</span></span> and <span class="nondv"><span class="refhwd">novelist</span></span> whose books include <span class="bookfilm">Waldo</span>, <span class="bookfilm">Doctor Slaughter</span>, and <span class="bookfilm">The Mosquito Coast</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thesaurus
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thesaurus_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thesaurus_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thesaurus"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thesaurus</span><span class="hyphenation">the<span class="hs0"></span>sau<span class="hs0"></span>rus</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θɪˈsɔːrəs</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>thesauruses</span><span class="linkword"> or</span><span class="pluralform"> thesauri</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-raɪ</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/thesaurus0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/thesaurus.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9523,10 +9523,10 @@ thesaurus
 <span class="wswd">vowel, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thesaurus_s1"></a>
 <span class="sense"> 
 <span class="def">a book in which words are put into groups with other words that have similar meanings</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 these
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_these_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_these_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_these"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">these</span><span class="hyphenation">these</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðiːz</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/8/these0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41these.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -9598,19 +9598,19 @@ these
 <li>What purpose did she serve sitting looking at these four <span class="nodeword">walls</span>?</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_these_s1"></a>
 <span class="sense"> 
 <span class="def">the plural of <span class="nondv"><span class="refhwd">this</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Theseus
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Theseus_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Theseus_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_theseus"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Theseus</span><span class="hyphenation">The<span class="hs0"></span>se<span class="hs0"></span>us</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθiːsiəs</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/p028-000011979.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/p028-000011979.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_theseus_s1"></a>
 <span class="sense"> 
 <span class="def">in ancient Greek stories, a <span class="nondv"><span class="refhwd">hero</span></span> from Athens who killed the <span class="nondv"><span class="refhwd">minotaur</span></span> and married the queen of the <span class="nondv"><span class="refhwd">amazon</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thesis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thesis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thesis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thesis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thesis</span><span class="hyphenation frequent">the<span class="hs0"></span>sis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθiːsɪs</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>theses</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-siːz</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/thesis0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/thesis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9888,10 +9888,10 @@ thesis
 <span class="sense"><span class="sensenum">3</span><span class="geo">American English</span>
 <span class="def"> in writing, the thesis is the sentence or group of sentences which state what the main idea of an <span class="nondv"><span class="refhwd">essay</span></span> is</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001629215.mp3"><img src="img/spkr_g.png"></a>&nbsp;a paragraph introducing your <span class="colloinexa">thesis statement</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thespian
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thespian_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thespian_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thespian"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thespian</span><span class="hyphenation">thes<span class="hs0"></span>pi<span class="hs0"></span>an</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθespiən</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41thespian.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/thespian.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10051,19 +10051,19 @@ thespian
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> an actor – sometimes used humorously</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001629218.mp3"><img src="img/spkr_g.png"></a>&nbsp;a distinguished thespian</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>thespian</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 THES, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_THES, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_THES, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thes_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">THES, The</span><span class="hyphenation">THES, The</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌtiː eɪtʃ iː ˈes</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/2/p028-000011978.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld5_thes_the.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thes_the_s1"></a>
 <span class="sense"> 
 <span class="def">the <span class="nondv"><span class="refhwd">times higher education supplement</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 they
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_they"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">they</span><span class="hyphenation frequent">they</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeɪ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> pronoun</span><span class="gram"> [used as the subject of a verb]</span> <a href="sound://hwd/bre/5/they0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/they.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10167,10 +10167,10 @@ they
 <span class="example"><span class="neutral">· </span><span class="colloinexa">Someone</span> has left <span class="colloinexa">their</span> coat behind.</span></span><span class="expl"><span class="neutral">• </span>People do this in order to avoid suggesting that the person can only be male, or to avoid using longer expressions such as 'he or she', 'him or her'.</span><span class="expl"><span class="neutral">• </span>This use is acceptable and very common in spoken English, and is becoming more acceptable in writing as well.</span><span class="expl"><span class="neutral">• </span>However, some people consider this use to be incorrect. You can sometimes avoid the problem by making the subject plural: 
 <span class="example"><span class="neutral">· </span>If <span class="colloinexa">people</span> don't like it, <span class="colloinexa">they</span> can leave.</span>
 <span class="example"><span class="neutral">· </span>When <span class="colloinexa">friends</span> upset you, do you tell <span class="colloinexa">them</span>?</span></span><span class="expl last"><span class="neutral">• </span>In the past, people used to use 'he' to refer to men or women, but most people now avoid doing this.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 they'd
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they'd_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they'd_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_they_d"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">they'd</span><span class="hyphenation">they'd</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeɪd</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/they_d0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/they_d.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_they_d_s1"></a>
@@ -10180,40 +10180,40 @@ they'd
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the short form of 'they would'</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000595340.mp3"><img src="img/spkr_g.png"></a>&nbsp;It's a pity my parents didn't come – they'd have enjoyed it.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 they'll
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they'll_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they'll_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_they_ll"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">they'll</span><span class="hyphenation">they'll</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeɪl</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/c/they_ll0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/they_ll.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_they_ll_s1"></a>
 <span class="sense"> 
 <span class="def">the short form of 'they will'</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000595349.mp3"><img src="img/spkr_g.png"></a>&nbsp;They'll be tired after the long journey.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 they're
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they're_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they're_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_they_re"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">they're</span><span class="hyphenation">they're</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðə</span><span class="pronstrong"><span class="neutral">; </span>strong</span><span class="pron"> ðeə, ðeɪə</span><span class="amevarpron"><span class="neutral"> $ </span>ðər</span><span class="pronstrong"> strong</span><span class="pron"> ðer, ðeɪər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/they_re0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld44they_re.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_they_re_s1"></a>
 <span class="sense"> 
 <span class="def">the short form of 'they are'</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000595362.mp3"><img src="img/spkr_g.png"></a>&nbsp;They're going to Crete next week.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 they've
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they've_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_they've_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_they_ve"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">they've</span><span class="hyphenation">they've</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ðeɪv</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/they_ve0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/they_ve.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_they_ve_s1"></a>
 <span class="sense"> 
 <span class="def">the short form of 'they have'</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000595373.mp3"><img src="img/spkr_g.png"></a>&nbsp;They've had a lot of trouble with their car.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thiamin
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thiamin_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thiamin_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thiamin"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thiamin</span><span class="hyphenation">thi<span class="hs0"></span>am<span class="hs0"></span>in</span><span class="variant"><span class="neutral">, </span><span class="lexvar">thi‧a‧mine</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθaɪəmiːn, -mɪn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/thiamin0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadthiamin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10292,10 +10292,10 @@ thiamin
 <span class="wswd">wheatmeal, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thiamin_s1"></a>
 <span class="sense"> 
 <span class="def">a natural chemical in some foods, that you need in order to prevent particular illnesses</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thick
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick_2"> <i>adverb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick_3"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_thick_1"></a>
 <span class="entry">
@@ -11129,10 +11129,10 @@ thick
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_thick_3_s4"></a><span class="lexunit">through thick and thin</span>
 <span class="def"> in spite of any difficulties or problems</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000595558.mp3"><img src="img/spkr_g.png"></a>&nbsp;Then, families <span class="colloinexa">stuck together through thick and thin</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thicken
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thicken_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thicken_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thicken"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thicken</span><span class="hyphenation">thick<span class="hs0"></span>en</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪkən</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/2/thicken0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/thicken.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -11218,10 +11218,10 @@ thicken
 <span class="example"><a href="sound://exa/bre/f/p008-000595569.mp3"><img src="img/spkr_g.png"></a>&nbsp;The fog was beginning to thicken.</span>
 <span class="example"><a href="sound://exa/bre/3/p008-001629270.mp3"><img src="img/spkr_g.png"></a>&nbsp;Thicken the soup by adding potatoes.</span><span class="gramexa"><span class="propform">thicken something with something</span>
 <span class="example"><a href="sound://exa/bre/7/p008-001629273.mp3"><img src="img/spkr_g.png"></a>&nbsp;a stew thickened with lentils and vegetables</span></span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="reflex"> the plot thickens</span><a href="entry://plot#6504937708254a64972bf4d4ccdfcc9d_plot_1_s3"> <span class="refhwd"><span class="neutral">at </span>plot</span><span class="refhomnum">1</span><span class="refsensenum">(3)</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thickener
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thickener_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thickener_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thickener"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thickener</span><span class="hyphenation">thick<span class="hs0"></span>en<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪkənə, ˈθɪknə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> thick‧en‧ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪkənɪŋ,ˈθɪknɪŋ</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/4/ld41thickener.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/thickener.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word family</span>
@@ -11230,10 +11230,10 @@ thickener
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">thick</span></span><span class="w"><span class="wfwd">thickness</span></span><span class="w"><span class="wfwd">thickener</span></span><span class="w">thickening</span><span class="w"><span class="wfwd">thicko</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">thick</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">thicken</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">thickly</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thickener_s1"></a>
 <span class="sense"> 
 <span class="def">a substance used to thicken a liquid</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thicket
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thicket_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thicket_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thicket"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thicket</span><span class="hyphenation">thick<span class="hs0"></span>et</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪkɪt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/thicket0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/thicket.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11693,10 +11693,10 @@ thicket
 <span class="example"><span class="neutral">· </span>Nightingales appreciate an open tree canopy with plenty of <span class="colloinexa">dense</span> undergrowth and <span class="colloinexa">thicket</span> below to provide nesting sites and shelter.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thicket_s1"></a>
 <span class="sense"> 
 <span class="def">a group of bushes and small trees</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;copse</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://forest#6504937708254a64972bf4d4ccdfcc9d_forest_s2"><span class="refhwd">forest</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thick-headed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick-headed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick-headed_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thick_headed"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thick-headed</span><span class="hyphenation">ˌthick-ˈheaded</span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/e/ld41thick-headed.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laadthick-headed.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11711,10 +11711,10 @@ thick-headed
 <span class="sense"> 
 <span class="def">extremely stupid</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000595616.mp3"><img src="img/spkr_g.png"></a>&nbsp;He's so thick-headed he can't understand simple instructions.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thickly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thickly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thickly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thickly"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thickly</span><span class="hyphenation">thick<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪkli</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/b/ld41thickly.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41thickly.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11775,10 +11775,10 @@ thickly
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_thickly_s3"></a><span class="lexunit">thickly populated/wooded etc</span>
 <span class="def"> if an area is thickly populated, wooded etc, there are a lot of people, trees etc there close together</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;densely</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001628972.mp3"><img src="img/spkr_g.png"></a>&nbsp;The eastern part of the country is more thickly populated.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thickness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thickness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thickness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thickness"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thickness</span><span class="hyphenation frequent">thick<span class="hs0"></span>ness</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪknəs</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span> <a href="sound://hwd/bre/2/thickness0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/thickness.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11867,10 +11867,10 @@ thickness
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span>
 <span class="def"> a layer of something</span><span class="gramexa"><span class="propformprep">thickness of</span>
 <span class="example"><a href="sound://exa/bre/6/p008-000595635.mp3"><img src="img/spkr_g.png"></a>&nbsp;Wrap the cake in a double thickness of foil.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thicko
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thicko_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thicko_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thicko"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thicko</span><span class="hyphenation">thick<span class="hs0"></span>o</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪkəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>-koʊ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>thickos</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/thicko0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld41thicko.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11884,10 +11884,10 @@ thicko
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">thick</span></span><span class="w"><span class="wfwd">thickness</span></span><span class="w"><span class="wfwd">thickener</span></span><span class="w">thickening</span><span class="w"><span class="wfwd">thicko</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">thick</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">thicken</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">thickly</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thicko_s1"></a>
 <span class="sense"> <span class="geo">British English</span><span class="registerlab"> spoken</span>
 <span class="def"> someone who is very stupid</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thickset
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thickset_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thickset_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thickset"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thickset</span><span class="hyphenation">thick<span class="hs0"></span>set</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌθɪkˈset◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/ld41thickset.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/thickset.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12391,10 +12391,10 @@ thickset
 <span class="sense"> 
 <span class="def">having a wide strong body</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;stocky</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000595657.mp3"><img src="img/spkr_g.png"></a>&nbsp;a short thickset man</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thick-skinned
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick-skinned_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thick-skinned_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thick_skinned"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thick-skinned</span><span class="hyphenation">ˌthick-ˈskinned</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/thick_skinned0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/thick-skinned.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12413,10 +12413,10 @@ thick-skinned
 <span class="sense"> 
 <span class="def">not easily offended by other people's criticism or insults</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;thin-skinned</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000595667.mp3"><img src="img/spkr_g.png"></a>&nbsp;a thick-skinned insurance salesman</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thief
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thief_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thief_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thief"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thief</span><span class="hyphenation frequent">thief</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θiːf</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>thieves</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θiːvz</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/thief0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/thief.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12857,10 +12857,10 @@ thief
 <span class="exponent"><span class="exp display">poacher</span>
 <span class="def"> someone who hunts animals, birds etc illegally on other people's land</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Their job is to prevent poachers from killing the elephants.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thievery
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thievery_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thievery_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thievery"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thievery</span><span class="hyphenation">thiev<span class="hs0"></span>e<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθiːvəri</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/thievery0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadthievery.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12873,10 +12873,10 @@ thievery
 <li>There is no evidence that the rifling and <span class="nodeword">thievery</span> of the files ever occurred.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thievery_s1"></a>
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> thieving</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thieving
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thieving_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thieving_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thieving"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thieving</span><span class="hyphenation">thiev<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθiːvɪŋ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/b/thieving0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld44thieving.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12897,10 +12897,10 @@ thieving
 <span class="sense"> <span class="geo">British English</span><span class="registerlab"> informal</span>
 <span class="def"> the act of stealing things</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>thieving</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000595726.mp3"><img src="img/spkr_g.png"></a>&nbsp;thieving pirates</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thievish
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thievish_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thievish_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thievish"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thievish</span><span class="hyphenation">thiev<span class="hs0"></span>ish</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθiːvɪʃ</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/1/ld41thievish.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/thievish.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13117,10 +13117,10 @@ thievish
 <span class="wswd">wanted, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thievish_s1"></a>
 <span class="sense"> 
 <span class="def">like a thief</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thigh
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thigh_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thigh_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thigh"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thigh</span><span class="hyphenation frequent">thigh</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θaɪ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/thigh0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/thigh.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13741,10 +13741,10 @@ thigh
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the top part of a bird's leg, used as food</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001629286.mp3"><img src="img/spkr_g.png"></a>&nbsp;chicken thighs</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thighbone
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thighbone_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thighbone_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thighbone"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thighbone</span><span class="hyphenation">thigh<span class="hs0"></span>bone</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθaɪbəʊn</span><span class="amevarpron"><span class="neutral"> $ </span>-boʊn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/ld41thighbone.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadthighbone.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13755,10 +13755,10 @@ thighbone
 <li>On the heels of this came Mr J. to tell us that young Mrs P. had had her <span class="nodeword">thighbone</span> crushed.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thighbone_s1"></a>
 <span class="sense"> 
 <span class="def">the bone in the top part of a leg</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thimble
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thimble_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thimble_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thimble"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thimble</span><span class="hyphenation">thim<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪmb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/thimble0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/thimble.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13780,10 +13780,10 @@ thimble
 <li>The shoe and the <span class="nodeword">thimble</span> in Monopoly have been replaced with little pills that help us along to Boardwalk.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thimble_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/thimble.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a small metal or plastic cap used to protect your finger when you are sewing</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thimbleful
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thimbleful_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thimbleful_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thimbleful"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thimbleful</span><span class="hyphenation">thim<span class="hs0"></span>ble<span class="hs0"></span>ful</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪmb<i>ə</i>lfʊl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable + of]</span> <a href="sound://hwd/bre/c/ld41thimbleful.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/thimbleful.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13798,19 +13798,19 @@ thimbleful
 <li>Scented by infusion with wild tarragon, like no other sorbet I have ever tasted, a mere <span class="nodeword">thimbleful</span> did the trick.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thimbleful_s1"></a>
 <span class="sense"> <span class="registerlab">informal</span>
 <span class="def"> a very small quantity of liquid</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Thimphu
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Thimphu_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Thimphu_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thimphu"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Thimphu</span><span class="hyphenation">Thimphu</span> <a href="sound://hwd/bre/0/p028-000186453.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/lpd_thimphu__thim.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_thimphu_s1"></a>
 <span class="sense"> 
 <span class="def">the capital city of Bhutan</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thin
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thin_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thin_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thin_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thin_2"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thin_3"> <i>adverb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_thin_1"></a>
 <span class="entry">
@@ -15633,10 +15633,10 @@ thin
 <span class="sense"> 
 <span class="def">thinly. Many teachers think this is not correct English</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000595974.mp3"><img src="img/spkr_g.png"></a>&nbsp;Don't cut the bread so thin.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thine_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thine_1"> <i>pronoun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thine_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_thine_1"></a>
 <span class="entry">
@@ -15673,10 +15673,10 @@ thine
 <span class="sense"> 
 <span class="def">a word meaning your, used before a word beginning with a vowel or 'h'</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/ldoce6exa_00886.mp3"><img src="img/spkr_g.png"></a>&nbsp;The title of the poem is 'Drink to me only with thine eyes'.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thing</span><span class="hyphenation frequent">thing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">θɪŋ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> noun</span> <a href="sound://hwd/bre/4/ld45thing.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld45thing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -18427,10 +18427,10 @@ thing
 <span class="exponent"><span class="exp display">thingy</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> thingamajig/thingamabob</span><span class="neutral">)</span></span><span class="registerlab"> spoken</span><span class="registerlab"> informal</span>
 <span class="def"> a thing – used especially when you cannot remember the name of the thing, but often the other person knows what you are talking about</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Can you pass me the thingy?</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 thingamajig
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thingamajig_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_thingamajig_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_thingamajig"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">thingamajig</span><span class="hyphenation">thing<span class="hs0"></span>a<span class="hs0"></span>ma<span class="hs0"></span>jig</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪŋəmədʒɪɡ</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> thing‧a‧ma-bob</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪŋəməbɒb</span><span class="amevarpron"><span class="neutral"> $ </span>-bɑːb</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">thing‧y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈθɪŋi</span><span class="neutral">/</span></span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> spoken</span> <a href="sound://hwd/bre/1/thingamajig0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadthingamajig.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18474,14 +18474,14 @@ thingamajig
 <span class="sense"><span class="sensenum">2</span><span class="geo">British English</span>
 <span class="def"> used when you cannot remember or do not know the name of the person you want to mention</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001984553.mp3"><img src="img/spkr_g.png"></a>&nbsp;Is thingy going?</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Things Fall Apart
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Things Fall Apart_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Things Fall Apart_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_things_fall_apart"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Things Fall Apart</span><span class="hyphenation">ˌThings Fall Aˈpart</span> <a href="sound://hwd/bre/7/p028-000011980.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld5_things_fall_a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_things_fall_apart_s1"></a>
 <span class="sense"> 
 <span class="def">(1958) a novel by the Nigerian writer Chinua Achebe about the problems experienced by traditional African societies as their way of life changes in the 20th century. It was one of the first African novels to become well known in Europe and the US.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

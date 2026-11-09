@@ -1,5 +1,5 @@
 enlisted
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enlisted_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enlisted_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enlisted"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enlisted</span><span class="hyphenation">en<span class="hs0"></span>list<span class="hs0"></span>ed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈlɪstɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [usually before noun]</span> <a href="sound://hwd/bre/0/ld41enlisted.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadenlisted.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -333,10 +333,10 @@ enlisted
 <span class="sense"> 
 <span class="def">having a rank below that of an officer in the army, navy etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001678729.mp3"><img src="img/spkr_g.png"></a>&nbsp;officers and <span class="colloinexa">enlisted men</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enlistment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enlistment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enlistment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enlist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enlist</span><span class="hyphenation frequent">en<span class="hs0"></span>list</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈlɪst</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span> <a href="sound://hwd/bre/3/enlist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/enlist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -789,10 +789,10 @@ enlistment
 <span class="def"> to join the army, navy etc</span><span class="gramexa"><span class="propformprep">enlist as</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001678724.mp3"><img src="img/spkr_g.png"></a>&nbsp;He enlisted as a private.</span></span><span class="gramexa"><span class="propformprep">enlist in</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001678727.mp3"><img src="img/spkr_g.png"></a>&nbsp;At the outbreak of war, he was enlisted in the army.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enlistment</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enliven
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enliven_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enliven_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enliven"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enliven</span><span class="hyphenation">en<span class="hs0"></span>liv<span class="hs0"></span>en</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈlaɪv<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/e/enliven0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/enliven.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -818,10 +818,10 @@ enliven
 <span class="sense"> 
 <span class="def">to make something more interesting</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;liven up</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001195901.mp3"><img src="img/spkr_g.png"></a>&nbsp;Humour can help enliven a dull subject.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 en masse
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_en masse_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_en masse_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_en_masse"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">en masse</span><span class="hyphenation">en masse</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒn ˈmæs</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɑːn-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/4/en_masse0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/en_masse.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -832,10 +832,10 @@ en masse
 <span class="sense"> 
 <span class="def">if people do something en masse, they do it together</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001195912.mp3"><img src="img/spkr_g.png"></a>&nbsp;The management team resigned en masse.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enmeshed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enmeshed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enmeshed_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enmeshed"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enmeshed</span><span class="hyphenation">en<span class="hs0"></span>meshed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈmeʃt</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [not before noun]</span> <a href="sound://hwd/bre/1/enmeshed0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadenmeshed.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -848,10 +848,10 @@ enmeshed
 <span class="sense"> 
 <span class="def">very involved in an unpleasant or complicated situation</span><span class="gramexa"><span class="propformprep">enmeshed in/with</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001195923.mp3"><img src="img/spkr_g.png"></a>&nbsp;Congress worried about becoming enmeshed in a foreign war.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enmity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enmity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enmity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enmity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enmity</span><span class="hyphenation">en<span class="hs0"></span>mi<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈenməti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>enmities</span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/2/enmity0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/enmity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -877,19 +877,19 @@ enmity
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> a feeling of hatred towards someone</span><span class="relatedwd"><span class="neutral"> → </span>enemy</span><span class="gramexa"><span class="propformprep">enmity between/towards</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001195935.mp3"><img src="img/spkr_g.png"></a>&nbsp;the enmity between the two communities</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Enniskillen
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Enniskillen_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Enniskillen_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enniskillen"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Enniskillen</span><span class="hyphenation">En<span class="hs0"></span>nis<span class="hs0"></span>kil<span class="hs0"></span>len</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌenɪˈskɪlɪn</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/c/p028-000004601.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/lpd_enniskillen.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enniskillen_s1"></a>
 <span class="sense"> 
 <span class="def">a town in Northern Ireland where 11 people were killed by an IRA bomb on <span class="nondv"><span class="refhwd">remembrance day</span></span> in November 1987</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ennoble
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ennoble_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ennoble_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ennoble"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ennoble</span><span class="hyphenation">en<span class="hs0"></span>no<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnəʊb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ɪˈnoʊ-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/8/ld41ennoble.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ennoble.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -912,10 +912,10 @@ ennoble
 <span class="example"><a href="sound://exa/bre/f/p008-001678736.mp3"><img src="img/spkr_g.png"></a>&nbsp;art which ennobles the human race</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ennoble_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to make someone a member of the <span class="nondv"><span class="refhwd">nobility</span><span class="gloss"><span class="neutral"> (=</span>the people in society who have a high rank, such as princes etc<span class="neutral">)</span></span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>ennoblement</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="runon"><span class="deriv"><span>—</span>ennobling</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ennoblement
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ennoblement_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ennoblement_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ennoble"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ennoble</span><span class="hyphenation">en<span class="hs0"></span>no<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnəʊb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ɪˈnoʊ-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/8/ld41ennoble.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ennoble.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -938,10 +938,10 @@ ennoblement
 <span class="example"><a href="sound://exa/bre/f/p008-001678736.mp3"><img src="img/spkr_g.png"></a>&nbsp;art which ennobles the human race</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ennoble_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to make someone a member of the <span class="nondv"><span class="refhwd">nobility</span><span class="gloss"><span class="neutral"> (=</span>the people in society who have a high rank, such as princes etc<span class="neutral">)</span></span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>ennoblement</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="runon"><span class="deriv"><span>—</span>ennobling</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ennobling
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ennobling_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ennobling_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ennoble"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ennoble</span><span class="hyphenation">en<span class="hs0"></span>no<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnəʊb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ɪˈnoʊ-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/8/ld41ennoble.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ennoble.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -964,10 +964,10 @@ ennobling
 <span class="example"><a href="sound://exa/bre/f/p008-001678736.mp3"><img src="img/spkr_g.png"></a>&nbsp;art which ennobles the human race</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ennoble_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to make someone a member of the <span class="nondv"><span class="refhwd">nobility</span><span class="gloss"><span class="neutral"> (=</span>the people in society who have a high rank, such as princes etc<span class="neutral">)</span></span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>ennoblement</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="runon"><span class="deriv"><span>—</span>ennobling</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ennui
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ennui_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ennui_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ennui"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ennui</span><span class="hyphenation">en<span class="hs0"></span>nui</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɒnˈwiː</span><span class="amevarpron"><span class="neutral"> $ </span>ɑːn-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ennui0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ennui.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -988,10 +988,10 @@ ennui
 <li>When they fail to do this, <span class="nodeword">ennui</span> is not far behind.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ennui_s1"></a>
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> a feeling of being tired, bored, and unsatisfied with your life</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enormity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enormity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enormity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enormity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enormity</span><span class="hyphenation">e<span class="hs0"></span>nor<span class="hs0"></span>mi<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnɔːməti</span><span class="amevarpron"><span class="neutral"> $ </span>-ɔːr-</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>enormities</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/2/enormity0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/enormity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1020,10 +1020,10 @@ enormity
 <span class="example"><a href="sound://exa/bre/a/p008-001678745.mp3"><img src="img/spkr_g.png"></a>&nbsp;the enormity of the task</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enormity_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable usually plural]</span><span class="registerlab"> formal</span>
 <span class="def"> a very evil and cruel act</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;atrocity</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enormous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enormous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enormous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enormous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enormous</span><span class="hyphenation frequent">e<span class="hs0"></span>nor<span class="hs0"></span>mous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnɔːməs</span><span class="amevarpron"><span class="neutral"> $ </span>-ɔːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/enormous0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/enormous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1584,10 +1584,10 @@ enormous
 <span class="example"><a href="sound://exa/bre/b/p008-001196006.mp3"><img src="img/spkr_g.png"></a>&nbsp;an <span class="colloinexa">enormous amount of</span> money</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001678750.mp3"><img src="img/spkr_g.png"></a>&nbsp;The team made an <span class="colloinexa">enormous effort</span>.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://big#6504937708254a64972bf4d4ccdfcc9d_big_1_s28"><span class="refhwd">big</span><span class="refhomnum"></span></a></span><span class="grambox"><span class="heading">GRAMMAR</span><span class="expl last"><span class="expr">Enormous</span> is not used with 'very'. You say: 
 <span class="example"><span class="neutral">· </span>Their garden is absolutely enormous.</span> <span class="cross"><span class="cross">✗</span></span>Don't say: <span class="badexa">Their garden is very enormous.</span><span class="gramrefcont"><span>Grammar guide ‒ </span>ADJECTIVES</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enormously
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enormously_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enormously_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enormously"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enormously</span><span class="hyphenation frequent">e<span class="hs0"></span>nor<span class="hs0"></span>mous<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪˈnɔːməsli</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɔːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/9/ld44enormously.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld44enormously.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1632,10 +1632,10 @@ enormously
 <span class="def">very or very much</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;hugely</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001987521.mp3"><img src="img/spkr_g.png"></a>&nbsp;an enormously successful actor</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001987522.mp3"><img src="img/spkr_g.png"></a>&nbsp;The project has benefited enormously from Jan's knowledge.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enough
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enough_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enough_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enough_1"> <i>adverb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enough_2"> <i>determiner, pronoun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_enough_1"></a>
 <span class="entry">
@@ -2974,10 +2974,10 @@ enough
 <span class="exponent"><span class="exp display">something will do/something should do</span><span class="registerlab"> spoken</span>
 <span class="def"> used to say that a particular number or amount will be enough for what you need</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>'How many envelopes do you want?' 'Ten should do.'</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enquire
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enquire_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enquire_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enquire"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enquire</span><span class="hyphenation">en<span class="hs0"></span>quire</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwaɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkwaɪr</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/c/enquire0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/inquire.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3051,10 +3051,10 @@ enquire
 <span class="example"><span class="neutral">· </span>Following the usual exchanges I <span class="colloinexa">enquired how</span> long they'd been there.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enquire_s1"></a>
 <span class="sense"> <span class="geo">especially British English</span>
 <span class="def"> another spelling of <span class="nondv"><span class="refhwd">inquire</span></span></span><span class="thesref"><br><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://ask#6504937708254a64972bf4d4ccdfcc9d_ask_1_s26"><span class="refhwd">ask</span><span class="refhomnum"></span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enquiry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enquiry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enquiry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enquiry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enquiry</span><span class="hyphenation">en<span class="hs0"></span>qui<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwaɪəri</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˈkwaɪri, ˈɪŋkwəri</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>enquiries</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/8/enquiry0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/inquiry.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3291,10 +3291,10 @@ enquiry
 <li>We will be making street and <span class="nodeword">house</span>-to-house collections during Battle of Britain Week.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enquiry_s1"></a>
 <span class="sense"> <span class="geo">especially British English</span>
 <span class="def"> another spelling of <span class="nondv"><span class="refhwd">inquiry</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enrage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enrage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enrage</span><span class="hyphenation">en<span class="hs0"></span>rage</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈreɪdʒ</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/d/enrage0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/enrage.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3335,20 +3335,20 @@ enrage
 <span class="sense"> 
 <span class="def">to make someone very angry</span><span class="relatedwd"><span class="neutral"> → </span>anger</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001196226.mp3"><img src="img/spkr_g.png"></a>&nbsp;Many readers were enraged by his article.</span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Enrage</span> is usually passive.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enraptured
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enraptured_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enraptured_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enraptured"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enraptured</span><span class="hyphenation">en<span class="hs0"></span>rap<span class="hs0"></span>tured</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈræptʃəd</span><span class="amevarpron"><span class="neutral"> $ </span>-ərd</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/e/enraptured0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41enraptured.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enraptured_s1"></a>
 <span class="sense"> 
 <span class="def">enjoying something so much that you can think of nothing else</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;enthralled</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001196237.mp3"><img src="img/spkr_g.png"></a>&nbsp;The orchestra played before an enraptured audience.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enrich
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrich_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrich_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enrich"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enrich</span><span class="hyphenation frequent">en<span class="hs0"></span>rich</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈrɪtʃ</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/enrich0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/enrich.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3436,10 +3436,10 @@ enrich
 <span class="def"> to increase the number of atoms in a <span class="nondv"><span class="refhwd">nuclear</span></span> <span class="nondv"><span class="refhwd">fuel</span></span> so that it produces more power</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enrichment</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001678810.mp3"><img src="img/spkr_g.png"></a>&nbsp;curriculum enrichment</span></span><span class="runon"><span class="deriv"><span>—</span>enriched</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001678814.mp3"><img src="img/spkr_g.png"></a>&nbsp;enriched uranium</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enriched
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enriched_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enriched_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enrich"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enrich</span><span class="hyphenation frequent">en<span class="hs0"></span>rich</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈrɪtʃ</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/enrich0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/enrich.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3527,10 +3527,10 @@ enriched
 <span class="def"> to increase the number of atoms in a <span class="nondv"><span class="refhwd">nuclear</span></span> <span class="nondv"><span class="refhwd">fuel</span></span> so that it produces more power</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enrichment</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001678810.mp3"><img src="img/spkr_g.png"></a>&nbsp;curriculum enrichment</span></span><span class="runon"><span class="deriv"><span>—</span>enriched</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001678814.mp3"><img src="img/spkr_g.png"></a>&nbsp;enriched uranium</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enrichment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrichment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrichment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enrich"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enrich</span><span class="hyphenation frequent">en<span class="hs0"></span>rich</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈrɪtʃ</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/enrich0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/enrich.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3618,10 +3618,10 @@ enrichment
 <span class="def"> to increase the number of atoms in a <span class="nondv"><span class="refhwd">nuclear</span></span> <span class="nondv"><span class="refhwd">fuel</span></span> so that it produces more power</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enrichment</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001678810.mp3"><img src="img/spkr_g.png"></a>&nbsp;curriculum enrichment</span></span><span class="runon"><span class="deriv"><span>—</span>enriched</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001678814.mp3"><img src="img/spkr_g.png"></a>&nbsp;enriched uranium</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enrol
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrol_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrol_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enrol"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enrol</span><span class="hyphenation frequent">en<span class="hs0"></span>rol</span><span class="geo"> British English</span><span class="variant"><span class="neutral">, </span><span class="orthvar">enroll</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈrəʊl</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈroʊl</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>enrolled</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>enrolling</span><span class="neutral">)</span></span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/3/enrol0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/enroll.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3801,10 +3801,10 @@ enrol
 <span class="def">to officially arrange to join a school, university, or course, or to arrange for someone else to do this</span><span class="gramexa"><span class="propformprep">enrol on/for<span class="geo"> British English</span></span>
 <span class="example"><a href="sound://exa/bre/1/p008-001625828.mp3"><img src="img/spkr_g.png"></a>&nbsp;I decided to enrol for 'Art for Beginners'.</span></span><span class="gramexa"><span class="propformprep">enrol in<span class="geo"> especially American English</span></span>
 <span class="example"><a href="sound://exa/bre/e/p008-001625829.mp3"><img src="img/spkr_g.png"></a>&nbsp;Californians are rushing to enroll in special aerobics classes.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enrolment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrolment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enrolment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enrolment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enrolment</span><span class="hyphenation">en·rol·ment</span><span class="geo"> British English</span><span class="variant"><span class="neutral">, </span><span class="orthvar">enrollment</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈrəʊlmənt</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˈroʊl-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/0/ld41enrolment.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41enrolment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3843,10 +3843,10 @@ enrolment
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span>
 <span class="def"> the number of people who have arranged to join a school, university, course etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001625793.mp3"><img src="img/spkr_g.png"></a>&nbsp;Student enrolments have more than doubled.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 en route
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_en route_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_en route_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_en_route"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">en route</span><span class="hyphenation">en route</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒn ˈruːt</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɑːn-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/d/en_route0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/en_route.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3909,10 +3909,10 @@ en route
 <span class="example"><a href="sound://exa/bre/5/p008-001495570.mp3"><img src="img/spkr_g.png"></a>&nbsp;a flight en route from Tokyo to Sydney</span></span><span class="gramexa"><span class="propformprep">en route for<span class="geo"> British English</span></span>
 <span class="example"><a href="sound://exa/bre/8/p008-001625810.mp3"><img src="img/spkr_g.png"></a>&nbsp;We stayed there en route for London.</span></span>
 <span class="example"><a href="sound://exa/bre/5/p008-001625811.mp3"><img src="img/spkr_g.png"></a>&nbsp;Why don't we stop for lunch en route?</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ensconce
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensconce_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensconce_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ensconce"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ensconce</span><span class="hyphenation">en<span class="hs0"></span>sconce</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈskɒns</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˈskɑːns</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/ensconce0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ensconce.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3934,10 +3934,10 @@ ensconce
 <span class="def">to settle yourself in a place where you feel comfortable and safe</span><span class="gramexa"><span class="propform">be ensconced in/at/on etc</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001625832.mp3"><img src="img/spkr_g.png"></a>&nbsp;Nick was <span class="colloinexa">comfortably ensconced</span> in front of the TV set.</span></span><span class="gramexa"><span class="propform">ensconce yourself</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001625838.mp3"><img src="img/spkr_g.png"></a>&nbsp;Agnes had ensconced herself in the best bedroom.</span></span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Ensconce</span> is usually either passive or reflexive (=followed by <span class="expr">myself/herself</span> etc).</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ensemble
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensemble_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensemble_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ensemble"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ensemble</span><span class="hyphenation">en<span class="hs0"></span>sem<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɒnˈsɒmb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ɑːnˈsɑːm-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/3/ensemble0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ensemble.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4498,10 +4498,10 @@ ensemble
 <span class="example"><a href="sound://exa/bre/b/p008-001495600.mp3"><img src="img/spkr_g.png"></a>&nbsp;an attractive ensemble</span></span><span class="tail"><span class="grambox"><span class="heading"><span class="heading">GRAMMAR: Singular or plural verb?</span></span><span class="expl"><span class="expr">Ensemble</span> is usually followed by a singular verb: 
 <span class="example"><span class="neutral">· </span>The jazz ensemble <span class="colloinexa">has</span> played all over Europe.</span></span><span class="expl last">In British English, you can also use a plural verb: 
 <span class="example"><span class="neutral">· </span>The jazz ensemble <span class="colloinexa">have</span> played all over Europe.</span><span class="gramrefcont"><span>Grammar guide ‒ </span>NOUNS</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enshrine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enshrine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enshrine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enshrine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enshrine</span><span class="hyphenation">en<span class="hs0"></span>shrine</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈʃraɪn</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/b/enshrine0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/enshrine.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -4519,10 +4519,10 @@ enshrine
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> if something such as a tradition or right is enshrined in something, it is preserved and protected so that people will remember and respect it</span><span class="gramexa"><span class="propform">be enshrined in something</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001625847.mp3"><img src="img/spkr_g.png"></a>&nbsp;The right of free speech is enshrined in the Constitution.</span></span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Enshrine</span> is usually passive.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enshroud
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enshroud_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enshroud_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enshroud"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enshroud</span><span class="hyphenation">en<span class="hs0"></span>shroud</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈʃraʊd</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/4/enshroud0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/enshroud.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -4539,10 +4539,10 @@ enshroud
 <span class="def">to cover or surround something so that it is not possible to see, understand, or explain it</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;shroud</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001625849.mp3"><img src="img/spkr_g.png"></a>&nbsp;hills enshrouded in mist</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001495631.mp3"><img src="img/spkr_g.png"></a>&nbsp;the mystery that enshrouds their disappearance</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ensign
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensign_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensign_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ensign"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ensign</span><span class="hyphenation">en<span class="hs0"></span>sign</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈensaɪn, -s<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˈens<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ensign0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ensign.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4618,10 +4618,10 @@ ensign
 <span class="example"><a href="sound://exa/bre/2/p008-001625852.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Russian ensign</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ensign_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a low rank in the US navy, or an officer who has this rank</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enslave
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enslave_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enslave_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enslave"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enslave</span><span class="hyphenation">en<span class="hs0"></span>slave</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsleɪv</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/b/enslave0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/enslave.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -4651,10 +4651,10 @@ enslave
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">formal</span>
 <span class="def"> if you are enslaved by something, it completely controls your life and your actions</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001495671.mp3"><img src="img/spkr_g.png"></a>&nbsp;She seemed enslaved by hatred.</span></span><span class="tail"><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Enslave</span> is usually passive.</span><span class="runon"><span class="deriv"><span>—</span>enslavement</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enslavement
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enslavement_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enslavement_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enslave"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enslave</span><span class="hyphenation">en<span class="hs0"></span>slave</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsleɪv</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/b/enslave0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/enslave.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -4684,10 +4684,10 @@ enslavement
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">formal</span>
 <span class="def"> if you are enslaved by something, it completely controls your life and your actions</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001495671.mp3"><img src="img/spkr_g.png"></a>&nbsp;She seemed enslaved by hatred.</span></span><span class="tail"><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Enslave</span> is usually passive.</span><span class="runon"><span class="deriv"><span>—</span>enslavement</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ensnare
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensnare_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensnare_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ensnare"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ensnare</span><span class="hyphenation">en<span class="hs0"></span>snare</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsneə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈsner</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/ld41ensnare.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ensnare.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -4711,10 +4711,10 @@ ensnare
 <span class="example"><a href="sound://exa/bre/7/p008-001625855.mp3"><img src="img/spkr_g.png"></a>&nbsp;Young girls were ensnared in prostitution rings.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ensnare_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to catch an animal in a trap</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ensue
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensue_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensue_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ensue"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ensue</span><span class="hyphenation frequent">en<span class="hs0"></span>sue</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsjuː</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˈsuː</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [intransitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/d/ensue0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ensue.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4811,10 +4811,10 @@ ensue
 <span class="sense"> 
 <span class="def">to happen after or as a result of something</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;follow</span><span class="gramexa"><span class="propformprep">ensue from</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001625862.mp3"><img src="img/spkr_g.png"></a>&nbsp;problems that ensue from food and medical shortages</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ensuing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensuing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensuing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ensuing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ensuing</span><span class="hyphenation">en<span class="hs0"></span>su<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsjuːɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈsuː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/5/ensuing0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41ensuing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4917,10 +4917,10 @@ ensuing
 <span class="def">happening after a particular action or event, especially as a result of it</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;following</span><span class="colloexa"><span class="collo">the ensuing battle/conflict/debate etc</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001495715.mp3"><img src="img/spkr_g.png"></a>&nbsp;In the ensuing fighting, two students were killed.</span></span><span class="colloexa"><span class="collo">the ensuing days/months/years etc</span><span class="gloss"><span class="neutral"> (=</span>the days, months etc after an event<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/0/p008-001625863.mp3"><img src="img/spkr_g.png"></a>&nbsp;The situation deteriorated over the ensuing weeks.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 en suite
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_en suite_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_en suite_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_en suite_1"> <i>adjective, adverb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_en suite_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_en_suite_1"></a>
 <span class="entry">
@@ -5052,10 +5052,10 @@ en suite
 <span class="example"><a href="sound://exa/bre/1/p008-002093579.mp3"><img src="img/spkr_g.png"></a>&nbsp;Each room has an ensuite and a balcony.</span></span><span class="subsense"> <span class="sensenum">b)</span>
 <span class="def">a bedroom that has a bathroom joined onto it, especially in a hotel</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-002093582.mp3"><img src="img/spkr_g.png"></a>&nbsp;All the en suites have a log fire and a private garden or terrace.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ensure
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensure_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ensure_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ensure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ensure</span><span class="hyphenation frequent">en<span class="hs0"></span>sure</span><span class="geo"> especially British English</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> insure</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈʃʊə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈʃʊr</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W1</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/4/ensure0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ensure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -5327,10 +5327,10 @@ ensure
 <span class="example"><a href="sound://exa/bre/d/p008-001495745.mp3"><img src="img/spkr_g.png"></a>&nbsp;facilities to ensure the safety of cyclists</span><span class="gramexa"><span class="propform">ensure (that)</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001495748.mp3"><img src="img/spkr_g.png"></a>&nbsp;The hospital tries to ensure that people are seen quickly.</span></span><span class="f2nbox"><span class="heading">Register</span><span class="expl">In everyday English, people usually say <span class="expr">make sure</span> rather than <span class="expr">ensure</span>:
 <span class="example"><span class="neutral">· </span>Please <span class="colloinexa">make sure</span> all the windows are closed.</span></span><span class="expl last"><span class="expr">Make sure</span> is followed by a clause (with or without <span class="expr">that</span>), never a direct object: <span class="badexa">regulations to <span class="colloinexa">ensure their safety</span></span><span class="goodexa"> ➔ regulations to <span class="colloinexa">make sure (that) they are safe</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 -ent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-ent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-ent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d__ent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">-ent</span><span class="hyphenation">-ent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron"><i>ə</i>nt</span><span class="neutral">/</span></span><span class="pos"> suffix</span><span class="gram"> [in adjectives and nouns]</span> <a href="sound://hwd/bre/0/lpd__ent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/_ent_suf.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5346,10 +5346,10 @@ ensure
 <span class="sense"> 
 <span class="def">someone or something that does something, or that has a particular quality</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001507898.mp3"><img src="img/spkr_g.png"></a>&nbsp;local residents</span><span class="crossref"><span class="neutral"> →</span><a href="entry://-ant#6504937708254a64972bf4d4ccdfcc9d__ant"> <span class="refhwd">-ant</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entail
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entail_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entail_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entail"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entail</span><span class="hyphenation">en<span class="hs0"></span>tail</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈteɪl</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/entail0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/entail.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5443,10 +5443,10 @@ entail
 <span class="example"><a href="sound://exa/bre/1/p008-001625874.mp3"><img src="img/spkr_g.png"></a>&nbsp;The journey will entail changing trains twice.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entail_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">old use</span>
 <span class="def"> if you entail property, you arrange for it to be given to a specific person, usually your oldest son, when you die</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entangle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entangle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entangle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entangle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entangle</span><span class="hyphenation">en<span class="hs0"></span>tan<span class="hs0"></span>gle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtæŋɡ<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive always + adverb/preposition]</span> <a href="sound://hwd/bre/5/entangle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/entangle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -5550,10 +5550,10 @@ entangle
 <span class="def">to involve someone in an argument, a relationship, or a situation that is difficult to escape from</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;disentangle</span><span class="gramexa"><span class="propform">be/get etc entangled in something</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001625886.mp3"><img src="img/spkr_g.png"></a>&nbsp;fears that the US could <span class="colloinexa">get entangled</span> in another war</span></span><span class="gramexa"><span class="propform">be/get etc entangled with somebody</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001625892.mp3"><img src="img/spkr_g.png"></a>&nbsp;I didn't want to <span class="colloinexa">become entangled</span> with my best friend's wife.</span></span></span><span class="tail"><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Entangle</span> is usually passive.</span><span class="runon"><span class="deriv"><span>—</span>entangled</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entangled
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entangled_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entangled_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entangle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entangle</span><span class="hyphenation">en<span class="hs0"></span>tan<span class="hs0"></span>gle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtæŋɡ<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive always + adverb/preposition]</span> <a href="sound://hwd/bre/5/entangle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/entangle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -5657,10 +5657,10 @@ entangled
 <span class="def">to involve someone in an argument, a relationship, or a situation that is difficult to escape from</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;disentangle</span><span class="gramexa"><span class="propform">be/get etc entangled in something</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001625886.mp3"><img src="img/spkr_g.png"></a>&nbsp;fears that the US could <span class="colloinexa">get entangled</span> in another war</span></span><span class="gramexa"><span class="propform">be/get etc entangled with somebody</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001625892.mp3"><img src="img/spkr_g.png"></a>&nbsp;I didn't want to <span class="colloinexa">become entangled</span> with my best friend's wife.</span></span></span><span class="tail"><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Entangle</span> is usually passive.</span><span class="runon"><span class="deriv"><span>—</span>entangled</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entanglement
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entanglement_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entanglement_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entanglement"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entanglement</span><span class="hyphenation">en<span class="hs0"></span>tan<span class="hs0"></span>gle<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtæŋɡ<i>ə</i>lmənt</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/f/entanglement0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/entanglement.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5702,19 +5702,19 @@ entanglement
 <span class="def"> when something becomes entangled in something</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entanglement_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="gram">[countable often plural]</span>
 <span class="def"> a fence made of <span class="nondv"><span class="refhwd">barbed wire</span></span> that prevents enemy soldiers from getting too close</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Entebbe
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Entebbe_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Entebbe_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entebbe"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Entebbe</span><span class="hyphenation">En<span class="hs0"></span>teb<span class="hs0"></span>be</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">enˈtebi</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/p028-000004604.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/p028-000004604.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entebbe_s1"></a>
 <span class="sense"> 
 <span class="def">a town in southern Uganda. It has an important international airport, where in 1976 Israeli soldiers saved 91 passengers who were on a plane which enemies of Israel had <span class="nondv"><span class="refhwd">hijack</span><span class="suffix">ed</span><span class="gloss"><span class="neutral"> (=</span>taken control of illegally, by threatening violence<span class="neutral">)</span></span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entendre
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entendre_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entendre_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entendre"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entendre</span><span class="hyphenation">entendre</span><span class="pos"> noun</span> <a href="sound://hwd/bre/0/entendre0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadentendre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5732,10 +5732,10 @@ entendre
 <div class="content">
 <span class="example"><span class="neutral">· </span>It was funny surely, because it dissolved that secret source of female power into a <span class="colloinexa">double entendre</span>.</span>
 <span class="example"><span class="neutral">· </span>The intrinsic hilarity of the <span class="colloinexa">double entendre</span>?</span></div></span></span></span></div> </span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="crossreftype"> </span><a href="entry://double entendre#6504937708254a64972bf4d4ccdfcc9d_double_entendre"> <span class="refhwd">double entendre</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entente
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entente_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entente_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entente"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entente</span><span class="hyphenation">en<span class="hs0"></span>tente</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɒnˈtɒnt</span><span class="amevarpron"><span class="neutral"> $ </span>ɑːnˈtɑːnt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/a/ld41entente.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/entente.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5753,19 +5753,19 @@ entente
 <span class="sense"> 
 <span class="def">a situation in which two countries have friendly relations with each other</span><span class="relatedwd"><span class="neutral"> → </span>détente</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001625572.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Anglo-Russian entente</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Entente Cordiale
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Entente Cordiale_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Entente Cordiale_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entente_cordiale"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Entente Cordiale</span><span class="hyphenation">Entente Cor<span class="hs0"></span>di<span class="hs0"></span>ale</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɒnˌtɒnt kɔːdiˈɑːl</span><span class="amevarpron"><span class="neutral"> $ </span>ɑːnˌtɑːnt</span><span class="pron"> kɔːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="geo"> Fr</span> <a href="sound://hwd/bre/7/ld5_entente_cordi.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/p028-000004606.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entente_cordiale_s1"></a>
 <span class="sense"> 
 <span class="def">a political agreement and feeling of friendship between two or more countries. The name 'Entente Cordiale' was originally used for an agreement between Britain and France in 1904.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enter</span><span class="hyphenation frequent">en<span class="hs0"></span>ter</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W1</span><span class="pos"> verb</span> <a href="sound://hwd/bre/a/enter0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/enter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -7949,10 +7949,10 @@ enter
 <span class="sense"> 
 <span class="def">to start doing something or being involved in it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001625644.mp3"><img src="img/spkr_g.png"></a>&nbsp;countries newly entering upon industrialization</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enteritis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enteritis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enteritis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enteritis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enteritis</span><span class="hyphenation">en<span class="hs0"></span>te<span class="hs0"></span>ri<span class="hs0"></span>tis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəˈraɪtɪs</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/7/ld41enteritis.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/enteritis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8746,10 +8746,10 @@ enteritis
 <span class="example"><span class="neutral">· </span>Medical therapy of diarrhoea <span class="colloinexa">caused</span> by chronic radiation <span class="colloinexa">enteritis</span> has been largely empirical and there have been no adequate controlled studies.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enteritis_s1"></a>
 <span class="sense"> 
 <span class="def">a painful infection in your <span class="nondv"><span class="refhwd">intestine</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enterprise
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprise_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprise_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enterprise"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enterprise</span><span class="hyphenation frequent">en<span class="hs0"></span>ter<span class="hs0"></span>prise</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentəpraɪz</span><span class="amevarpron"><span class="neutral"> $ </span>-tər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/6/enterprise0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/enterprise.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9212,10 +9212,10 @@ enterprise
 <span class="example"><span class="neutral">· </span>Many firms relocate to enterprise zones because of tax incentives.</span></span>
 <span class="collocate"><span class="colloc collo">an enterprise economy</span><span class="collgloss"><span class="neutral"> (=</span>an economic system in which there are many private businesses<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>An enterprise economy can generate wealth and reduce unemployment.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enterprise culture
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprise culture_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprise culture_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enterprise_culture"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enterprise culture</span><span class="hyphenation">ˈenterprise ˌculture</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/d/enterprise_cul0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41enterprise_cul.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9265,19 +9265,19 @@ enterprise culture
 <span class="wswd">veto, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enterprise_culture_s1"></a>
 <span class="sense"> 
 <span class="def">a society or attitude which encourages people to start new businesses and be successful</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enterprise zone
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprise zone_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprise zone_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enterprise_zone"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enterprise zone</span><span class="hyphenation">ˈenterprise ˌzone</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld5_enterprise_zo.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld5_enterprise_zo.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enterprise_zone_s1"></a>
 <span class="sense"> 
 <span class="def">an area where the government is encouraging business activity. New businesses there usually pay lower taxes and companies are given money to encourage them to move to the area.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enterprising
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprising_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprising_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enterprising"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enterprising</span><span class="hyphenation">en<span class="hs0"></span>ter<span class="hs0"></span>pris<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentəpraɪzɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-tər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/brelasdeenterprising.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/enterprising.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9309,10 +9309,10 @@ enterprising
 <span class="def">having the ability to think of new activities or ideas and make them work</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001498223.mp3"><img src="img/spkr_g.png"></a>&nbsp;Some enterprising students are designing software.</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001625670.mp3"><img src="img/spkr_g.png"></a>&nbsp;an enterprising scheme to provide interest-free loans</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enterprisingly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enterprisingly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprisingly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enterprisingly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enterprising"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enterprising</span><span class="hyphenation">en<span class="hs0"></span>ter<span class="hs0"></span>pris<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentəpraɪzɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-tər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/brelasdeenterprising.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/enterprising.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9344,10 +9344,10 @@ enterprisingly
 <span class="def">having the ability to think of new activities or ideas and make them work</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001498223.mp3"><img src="img/spkr_g.png"></a>&nbsp;Some enterprising students are designing software.</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001625670.mp3"><img src="img/spkr_g.png"></a>&nbsp;an enterprising scheme to provide interest-free loans</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enterprisingly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entertain
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertain_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertain_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entertain"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entertain</span><span class="hyphenation frequent">en<span class="hs0"></span>ter<span class="hs0"></span>tain</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəˈteɪn</span><span class="amevarpron"><span class="neutral"> $ </span>-tər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> verb</span> <a href="sound://hwd/bre/7/entertain0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/entertain.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9649,10 +9649,10 @@ entertain
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_entertain_s4"></a><span class="lexunit">entertain an idea/hope/thought etc</span><span class="registerlab"> formal</span>
 <span class="def"> to consider an idea etc, or allow yourself to think that something might happen or be true</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001625677.mp3"><img src="img/spkr_g.png"></a>&nbsp;She could never entertain the idea of living in the country.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entertainer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertainer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertainer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entertainer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entertainer</span><span class="hyphenation">en<span class="hs0"></span>ter<span class="hs0"></span>tain<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəˈteɪnə</span><span class="amevarpron"><span class="neutral"> $ </span>-tərˈteɪnər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/brelasdeentertainer.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/entertainer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9802,10 +9802,10 @@ entertainer
 <span class="def">someone whose job is to tell jokes, sing etc in order to entertain people</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001498260.mp3"><img src="img/spkr_g.png"></a>&nbsp;Sinatra remains one of the top entertainers of all time.</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001625678.mp3"><img src="img/spkr_g.png"></a>&nbsp;street entertainers</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entertaining
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertaining_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertaining_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertaining_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertaining_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_entertaining_1"></a>
 <span class="entry">
@@ -9869,10 +9869,10 @@ entertaining
 <span class="def">when you invite people for meals or to parties, at home or for business reasons</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001625679.mp3"><img src="img/spkr_g.png"></a>&nbsp;simple recipes for easy entertaining</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001625680.mp3"><img src="img/spkr_g.png"></a>&nbsp;The hotel is used for <span class="colloinexa">corporate entertaining</span> <span class="gloss"><span class="neutral"> (=</span>for business reasons<span class="neutral">)</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entertainment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertainment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entertainment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entertainment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entertainment</span><span class="hyphenation frequent">en<span class="hs0"></span>ter<span class="hs0"></span>tain<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəˈteɪnmənt</span><span class="amevarpron"><span class="neutral"> $ </span>-tər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/f/entertainment0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/entertainment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10343,10 +10343,10 @@ entertainment
 <span class="example"><span class="neutral">· </span>The union represents people who work in the entertainment industry.</span></span>
 <span class="collocate"><span class="colloc collo">entertainment value</span><span class="collgloss"><span class="neutral"> (=</span>how enjoyable something is to watch<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>The films provide great entertainment value for kids.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthral
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthral_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthral_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthral"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthral</span><span class="hyphenation">en<span class="hs0"></span>thral</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">enthrall</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈθrɔːl</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθrɒːl</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>enthralled</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>enthralling</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/4/enthral0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadenthrall.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -10408,10 +10408,10 @@ enthral
 <span class="sense"> 
 <span class="def">to make someone very interested and excited, so that they listen or watch something very carefully</span><span class="gramexa"><span class="propform">be enthralled by/with somebody/something</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001625712.mp3"><img src="img/spkr_g.png"></a>&nbsp;The children were enthralled by the story she was telling.</span></span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Enthral</span> is usually passive.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enthralled</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthralled
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthralled_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthralled_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthral"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthral</span><span class="hyphenation">en<span class="hs0"></span>thral</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">enthrall</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈθrɔːl</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθrɒːl</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>enthralled</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>enthralling</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/4/enthral0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadenthrall.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -10473,10 +10473,10 @@ enthralled
 <span class="sense"> 
 <span class="def">to make someone very interested and excited, so that they listen or watch something very carefully</span><span class="gramexa"><span class="propform">be enthralled by/with somebody/something</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001625712.mp3"><img src="img/spkr_g.png"></a>&nbsp;The children were enthralled by the story she was telling.</span></span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Enthral</span> is usually passive.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enthralled</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthralling
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthralling_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthralling_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthralling"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthralling</span><span class="hyphenation">en<span class="hs0"></span>thrall<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈθrɔːlɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθrɒːl-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/enthralling0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld41enthralling.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10580,10 +10580,10 @@ enthralling
 <span class="sense"> 
 <span class="def">extremely interesting</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001625717.mp3"><img src="img/spkr_g.png"></a>&nbsp;an enthralling experience</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://interesting#6504937708254a64972bf4d4ccdfcc9d_interesting_s2"><span class="refhwd">interesting</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthrone
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthrone_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthrone_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthrone"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthrone</span><span class="hyphenation">en<span class="hs0"></span>throne</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈθrəʊn</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθroʊn</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/b/ld41enthrone.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/enthrone.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -10604,10 +10604,10 @@ enthrone
 <li>Yet not even Leopold was merely the Enlightenment <span class="nodeword">enthroned</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enthrone_s1"></a>
 <span class="sense"> 
 <span class="def">if a king or queen is enthroned, there is a ceremony to show that they are starting to rule</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enthronement</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthronement
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthronement_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthronement_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthrone"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthrone</span><span class="hyphenation">en<span class="hs0"></span>throne</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈθrəʊn</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθroʊn</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/b/ld41enthrone.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/enthrone.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -10628,10 +10628,10 @@ enthronement
 <li>Yet not even Leopold was merely the Enlightenment <span class="nodeword">enthroned</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_enthrone_s1"></a>
 <span class="sense"> 
 <span class="def">if a king or queen is enthroned, there is a ceremony to show that they are starting to rule</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enthronement</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthuse
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthuse_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthuse_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthuse"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthuse</span><span class="hyphenation">en<span class="hs0"></span>thuse</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈθjuːz</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˈθuːz</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/a/enthuse0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/enthuse.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10681,10 +10681,10 @@ enthuse
 <span class="sense"><span class="sensenum">2</span><span class="gram">[transitive]</span>
 <span class="def"> to make someone interested in something or excited by it</span><span class="gramexa"><span class="propform">be enthused by/with something</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001625721.mp3"><img src="img/spkr_g.png"></a>&nbsp;The owners were certainly enthused by the offer.</span></span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Enthuse</span> is usually passive in this meaning.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthusiasm
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthusiasm_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthusiasm_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthusiasm"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthusiasm</span><span class="hyphenation frequent">en<span class="hs0"></span>thu<span class="hs0"></span>si<span class="hs0"></span>as<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈθjuːziæz<i>ə</i>m</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˈθuː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/e/enthusiasm0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/enthusiasm.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11106,10 +11106,10 @@ enthusiasm
 <span class="example"><span class="neutral">· </span>The new year began with a fresh wave of enthusiasm.</span></span>
 <span class="collocate"><span class="colloc collo">a lack of enthusiasm</span>
 <span class="example"><span class="neutral">· </span>My lack of enthusiasm for his suggestion made him angry.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthusiast
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthusiast_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthusiast_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthusiast"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthusiast</span><span class="hyphenation frequent">en<span class="hs0"></span>thu<span class="hs0"></span>si<span class="hs0"></span>ast</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈθjuːziæst</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˈθuː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41enthusiast.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/enthusiast.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11211,10 +11211,10 @@ enthusiast
 <span class="def">someone who is very interested in a particular activity or subject</span><span class="colloexa"><span class="collo">baseball/outdoors/sailing etc enthusiast</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001625742.mp3"><img src="img/spkr_g.png"></a>&nbsp;a keep-fit enthusiast</span></span><span class="gramexa"><span class="propformprep">enthusiast for</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001625745.mp3"><img src="img/spkr_g.png"></a>&nbsp;an enthusiast for the latest management thinking</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthusiastic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthusiastic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthusiastic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthusiastic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthusiastic</span><span class="hyphenation frequent">en<span class="hs0"></span>thu<span class="hs0"></span>si<span class="hs0"></span>as<span class="hs0"></span>tic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌθjuːziˈæstɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˌθuː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/enthusiastic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadenthusiastic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11689,10 +11689,10 @@ enthusiastic
 <span class="exponent"><span class="exp display">be looking forward to something</span>
 <span class="def"> to feel pleased and excited because you know that something is going to happen soon</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'm looking forward to the vacation.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enthusiastically
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthusiastically_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enthusiastically_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enthusiastic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enthusiastic</span><span class="hyphenation frequent">en<span class="hs0"></span>thu<span class="hs0"></span>si<span class="hs0"></span>as<span class="hs0"></span>tic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌθjuːziˈæstɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˌθuː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/enthusiastic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadenthusiastic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12167,10 +12167,10 @@ enthusiastically
 <span class="exponent"><span class="exp display">be looking forward to something</span>
 <span class="def"> to feel pleased and excited because you know that something is going to happen soon</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'm looking forward to the vacation.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entice
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entice_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entice_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entice"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entice</span><span class="hyphenation">en<span class="hs0"></span>tice</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪs</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/entice0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/entice.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12239,10 +12239,10 @@ entice
 <span class="def">to persuade someone to do something or go somewhere, usually by offering them something that they want</span><span class="gramexa"><span class="propformprep">entice into/away/from etc</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001625749.mp3"><img src="img/spkr_g.png"></a>&nbsp;The birds were enticed back into Britain 40 years ago.</span></span><span class="gramexa"><span class="propform">entice somebody/something to do something</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001625752.mp3"><img src="img/spkr_g.png"></a>&nbsp;Our special offers are intended to entice people to buy.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enticement</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enticement
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enticement_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enticement_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entice"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entice</span><span class="hyphenation">en<span class="hs0"></span>tice</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪs</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/entice0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/entice.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12311,10 +12311,10 @@ enticement
 <span class="def">to persuade someone to do something or go somewhere, usually by offering them something that they want</span><span class="gramexa"><span class="propformprep">entice into/away/from etc</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001625749.mp3"><img src="img/spkr_g.png"></a>&nbsp;The birds were enticed back into Britain 40 years ago.</span></span><span class="gramexa"><span class="propform">entice somebody/something to do something</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001625752.mp3"><img src="img/spkr_g.png"></a>&nbsp;Our special offers are intended to entice people to buy.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enticement</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enticing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enticing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enticing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enticing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enticing</span><span class="hyphenation">en<span class="hs0"></span>ti<span class="hs0"></span>cing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪsɪŋ</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/enticing0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadenticing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12372,10 +12372,10 @@ enticing
 <span class="sense"> 
 <span class="def">something that is enticing attracts or interests you a lot</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;tempting</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001498447.mp3"><img src="img/spkr_g.png"></a>&nbsp;It was a hot day and the water looked enticing.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enticingly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 enticingly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enticingly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_enticingly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_enticing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">enticing</span><span class="hyphenation">en<span class="hs0"></span>ti<span class="hs0"></span>cing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪsɪŋ</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/enticing0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadenticing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12433,10 +12433,10 @@ enticingly
 <span class="sense"> 
 <span class="def">something that is enticing attracts or interests you a lot</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;tempting</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001498447.mp3"><img src="img/spkr_g.png"></a>&nbsp;It was a hot day and the water looked enticing.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>enticingly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entire
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entire_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entire_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entire"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entire</span><span class="hyphenation frequent">en<span class="hs0"></span>tire</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtaɪr</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W2</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/9/entire0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/entire.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12750,10 +12750,10 @@ entire
 <span class="example"><a href="sound://exa/bre/3/p008-001498465.mp3"><img src="img/spkr_g.png"></a>&nbsp;It was the worst day in my entire life.</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001498464.mp3"><img src="img/spkr_g.png"></a>&nbsp;The entire staff agreed.</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001625754.mp3"><img src="img/spkr_g.png"></a>&nbsp;Have you drunk the entire bottle?</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entirely
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entirely_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entirely_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entirely"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entirely</span><span class="hyphenation frequent">en<span class="hs0"></span>tire<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪəli</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtaɪr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/5/brelasdeentirely.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/entirely.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13191,10 +13191,10 @@ entirely
 <span class="example"><a href="sound://exa/bre/1/p008-001498477.mp3"><img src="img/spkr_g.png"></a>&nbsp;Our situation is entirely different.</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001498478.mp3"><img src="img/spkr_g.png"></a>&nbsp;The ridge consists entirely of volcanic rock.</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001625755.mp3"><img src="img/spkr_g.png"></a>&nbsp;Her reasons were not entirely clear.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entirety
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entirety_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entirety_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entirety"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entirety</span><span class="hyphenation">en<span class="hs0"></span>tir<span class="hs0"></span>e<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪərəti</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtaɪr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/3/entirety0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/entirety.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13274,10 +13274,10 @@ entirety
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_entirety_s4"></a><span class="lexunit">the entirety of something</span>
 <span class="def"> the whole of something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001625763.mp3"><img src="img/spkr_g.png"></a>&nbsp;We stayed in the hotel throughout the entirety of the weekend.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entitle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entitle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entitle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entitle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entitle</span><span class="hyphenation frequent">en<span class="hs0"></span>ti<span class="hs0"></span>tle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪtl</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/entitle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/entitle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -13599,10 +13599,10 @@ entitle
 <span class="sense newline"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_entitle_s3"></a><span class="lexunit">be entitled something</span>
 <span class="def"> if a book, play etc is entitled something, that is its name</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/ldoce5_exa000526.mp3"><img src="img/spkr_g.png"></a>&nbsp;a documentary entitled 'The Price of Perfection'</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entitlement
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entitlement_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entitlement_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entitlement"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entitlement</span><span class="hyphenation frequent">en<span class="hs0"></span>ti<span class="hs0"></span>tle<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtaɪtlmənt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/0/entitlement0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laadentitlement.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13780,10 +13780,10 @@ entitlement
 <span class="def">the official right to have or do something, or the amount that you have a right to receive</span><span class="gramexa"><span class="propformprep">entitlement to</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001499654.mp3"><img src="img/spkr_g.png"></a>&nbsp;Do you need advice on your entitlement to state benefits?</span></span><span class="colloexa"><span class="collo">benefit/holiday/pension etc entitlement</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001625773.mp3"><img src="img/spkr_g.png"></a>&nbsp;The paid holiday entitlement is 25 days.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entitlement program
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entitlement program_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entitlement program_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entitlement_program"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entitlement program</span><span class="hyphenation">enˈtitlement ˌprogram</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> entitlement</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/ld41entitlement_pr.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laadentitlement_program.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13798,10 +13798,10 @@ entitlement program
 <li>It will create a new state-funded <span class="nodeword">entitlement</span> program.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entitlement_program_s1"></a>
 <span class="sense"> 
 <span class="def">a US government programme or system that gives money or help to people who need it</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entity</span><span class="hyphenation frequent">en<span class="hs0"></span>ti<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentəti</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>entities</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/entity0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/entity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13986,10 +13986,10 @@ entity
 <span class="def"> something that exists as a single and complete unit</span><span class="relatedwd"><span class="neutral"> → </span>being</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001499665.mp3"><img src="img/spkr_g.png"></a>&nbsp;The mind exists as a <span class="colloinexa">separate entity</span>.</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001625905.mp3"><img src="img/spkr_g.png"></a>&nbsp;Good design brings a house and garden together as a <span class="colloinexa">single entity</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entomb
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entomb_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entomb_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entomb"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entomb</span><span class="hyphenation">en<span class="hs0"></span>tomb</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtuːm</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/e/ld41entomb.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/entomb.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -14009,10 +14009,10 @@ entomb
 <span class="sense"> 
 <span class="def">to bury or trap someone in something or under the ground</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/ldoce6exa_00309.mp3"><img src="img/spkr_g.png"></a>&nbsp;They were entombed in rubble.</span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Entomb</span> is usually passive.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entomological
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entomological_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entomological_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entomology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entomology</span><span class="hyphenation">en<span class="hs0"></span>to<span class="hs0"></span>mol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəˈmɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41entomology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/entomology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14149,10 +14149,10 @@ entomological
 <span class="wswd">woodworm, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entomology_s1"></a>
 <span class="sense"> 
 <span class="def">the scientific study of insects</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entomologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>entomological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəməˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entomologist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entomologist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entomologist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entomology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entomology</span><span class="hyphenation">en<span class="hs0"></span>to<span class="hs0"></span>mol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəˈmɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41entomology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/entomology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14289,10 +14289,10 @@ entomologist
 <span class="wswd">woodworm, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entomology_s1"></a>
 <span class="sense"> 
 <span class="def">the scientific study of insects</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entomologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>entomological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəməˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entomology
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entomology_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entomology_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entomology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entomology</span><span class="hyphenation">en<span class="hs0"></span>to<span class="hs0"></span>mol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəˈmɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41entomology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/entomology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14429,10 +14429,10 @@ entomology
 <span class="wswd">woodworm, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entomology_s1"></a>
 <span class="sense"> 
 <span class="def">the scientific study of insects</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entomologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>entomological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌentəməˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entourage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entourage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entourage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entourage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entourage</span><span class="hyphenation">en<span class="hs0"></span>tou<span class="hs0"></span>rage</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒntʊrɑːʒ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɑːn-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually singular]</span> <a href="sound://hwd/bre/0/entourage0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/entourage.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14468,10 +14468,10 @@ entourage
 <span class="example"><a href="sound://exa/bre/3/p008-001499707.mp3"><img src="img/spkr_g.png"></a>&nbsp;the president and his entourage</span><span class="grambox"><span class="heading"><span class="heading">GRAMMAR: Singular or plural verb?</span></span><span class="expl"><span class="expr">Entourage</span> is usually followed by a singular verb: 
 <span class="example"><span class="neutral">· </span>Her entourage <span class="colloinexa">goes</span> everywhere with her.</span></span><span class="expl last">In British English, you can also use a plural verb: 
 <span class="example"><span class="neutral">· </span>Her entourage <span class="colloinexa">go</span> everywhere with her.</span><span class="gramrefcont"><span>Grammar guide ‒ </span>NOUNS</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrails
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrails_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrails_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrails"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrails</span><span class="hyphenation">en<span class="hs0"></span>trails</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentreɪlz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/1/ld41entrails.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/l3entrails.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15072,10 +15072,10 @@ entrails
 <span class="wswd">zygote, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entrails_s1"></a>
 <span class="sense"> 
 <span class="def">the inside parts of an animal's or person's body, especially their <span class="nondv"><span class="refhwd">intestine</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrance
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrance_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrance_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrance_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrance_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_entrance_1"></a>
 <span class="entry">
@@ -15541,10 +15541,10 @@ entrance
 <span class="example"><a href="sound://exa/bre/f/p008-001499783.mp3"><img src="img/spkr_g.png"></a>&nbsp;I was entranced by the sweetness of her voice.</span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Entrance</span> is usually passive.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entranced</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001625455.mp3"><img src="img/spkr_g.png"></a>&nbsp;She stopped, entranced.</span></span><span class="runon"><span class="deriv"><span>—</span>entrancing</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001625459.mp3"><img src="img/spkr_g.png"></a>&nbsp;entrancing stories</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entranced
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entranced_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entranced_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrance_2"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrance</span><span class="hyphenation">en<span class="hs0"></span>trance</span><span class="homnum">2</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtrɑːns</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtræns</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/9/ld41entrance.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld44entrance.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15594,10 +15594,10 @@ entranced
 <span class="example"><a href="sound://exa/bre/f/p008-001499783.mp3"><img src="img/spkr_g.png"></a>&nbsp;I was entranced by the sweetness of her voice.</span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Entrance</span> is usually passive.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entranced</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001625455.mp3"><img src="img/spkr_g.png"></a>&nbsp;She stopped, entranced.</span></span><span class="runon"><span class="deriv"><span>—</span>entrancing</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001625459.mp3"><img src="img/spkr_g.png"></a>&nbsp;entrancing stories</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrancing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrancing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrancing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrance_2"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrance</span><span class="hyphenation">en<span class="hs0"></span>trance</span><span class="homnum">2</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtrɑːns</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtræns</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/9/ld41entrance.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld44entrance.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15647,10 +15647,10 @@ entrancing
 <span class="example"><a href="sound://exa/bre/f/p008-001499783.mp3"><img src="img/spkr_g.png"></a>&nbsp;I was entranced by the sweetness of her voice.</span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Entrance</span> is usually passive.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entranced</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001625455.mp3"><img src="img/spkr_g.png"></a>&nbsp;She stopped, entranced.</span></span><span class="runon"><span class="deriv"><span>—</span>entrancing</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001625459.mp3"><img src="img/spkr_g.png"></a>&nbsp;entrancing stories</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrant</span><span class="hyphenation">en<span class="hs0"></span>trant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈentrənt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/entrant0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/entrant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15762,10 +15762,10 @@ entrant
 <span class="sense"><span class="sensenum">2</span><span class="geo">especially British English</span>
 <span class="def"> someone who has recently started studying at university, or working</span><span class="gramexa"><span class="propformprep">entrant to</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001625465.mp3"><img src="img/spkr_g.png"></a>&nbsp;new entrants to higher education</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrap
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrap_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrap_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrap"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrap</span><span class="hyphenation">en<span class="hs0"></span>trap</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtræp</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>entrapped</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>entrapping</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/9/ld41entrap.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/entrap.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -15790,10 +15790,10 @@ entrap
 <span class="sense"> 
 <span class="def">to trap someone or something, or make it impossible for them to escape from a situation, especially by tricking them</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001499821.mp3"><img src="img/spkr_g.png"></a>&nbsp;He felt that she was trying to entrap him.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrapment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrapment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrapment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrapment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrapment</span><span class="hyphenation">en<span class="hs0"></span>trap<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtræpm<i>ə</i>nt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/7/entrapment0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadentrapment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15807,10 +15807,10 @@ entrapment
 <li>The social resources for liberation from social <span class="nodeword">entrapment</span>, often in local milieux, are information and power.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entrapment_s1"></a>
 <span class="sense"> 
 <span class="def">the practice of trapping someone by tricking them, especially to show that they are guilty of a crime</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entreat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entreat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entreat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entreat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entreat</span><span class="hyphenation">en<span class="hs0"></span>treat</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtriːt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/c/entreat0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/entreat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15838,10 +15838,10 @@ entreat
 <span class="sense"> 
 <span class="def">to ask someone, in a very emotional way, to do something for you</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;beg</span><span class="gramexa"><span class="propform">entreat somebody to do something</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001625478.mp3"><img src="img/spkr_g.png"></a>&nbsp;His friends entreated him not to go.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entreaty
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entreaty_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entreaty_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entreaty"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entreaty</span><span class="hyphenation">en<span class="hs0"></span>trea<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtriːti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>entreaties</span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/c/ld41entreaty.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/entreaty.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15858,10 +15858,10 @@ entreaty
 <li>Thus, year after year, working people turn a deaf ear to union <span class="nodeword">entreaties</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entreaty_s1"></a>
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> a serious request in which you ask someone to do something for you</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entree
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrée_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrée_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entree"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrée</span><span class="hyphenation">en<span class="hs0"></span>trée</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒntreɪ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɑːn-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/4/ld41entree.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41entree.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16647,10 +16647,10 @@ entree
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable, uncountable]</span><span class="registerlab"> formal</span>
 <span class="def"> the right or freedom to enter a place or to join a social group</span><span class="gramexa"><span class="propformprep">entrée to/into</span>
 <span class="example"><a href="sound://exa/bre/7/ldoce6exa_00310.mp3"><img src="img/spkr_g.png"></a>&nbsp;My family name <span class="colloinexa">gave</span> me an <span class="colloinexa">entrée</span> into upper-class Boston society.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrench
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrench_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrench_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrenched"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrenched</span><span class="hyphenation">en<span class="hs0"></span>trenched</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtrentʃt</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/brelasdeentrenched.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/entrenched.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16724,10 +16724,10 @@ entrench
 <span class="def">strongly established and not likely to change – often used to show disapproval</span><span class="gramexa"><span class="propformprep">entrenched in</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001625489.mp3"><img src="img/spkr_g.png"></a>&nbsp;Ageism is entrenched in our society.</span></span><span class="colloexa"><span class="collo">entrenched attitudes/positions/interests etc</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001499884.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">deeply entrenched</span> belief in male superiority</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entrench</span><span class="pos"> verb</span><span class="gram"> [transitive]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrenched
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrenched_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrenched_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrenched"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrenched</span><span class="hyphenation">en<span class="hs0"></span>trenched</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtrentʃt</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/brelasdeentrenched.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/entrenched.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16801,10 +16801,10 @@ entrenched
 <span class="def">strongly established and not likely to change – often used to show disapproval</span><span class="gramexa"><span class="propformprep">entrenched in</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001625489.mp3"><img src="img/spkr_g.png"></a>&nbsp;Ageism is entrenched in our society.</span></span><span class="colloexa"><span class="collo">entrenched attitudes/positions/interests etc</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001499884.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">deeply entrenched</span> belief in male superiority</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>entrench</span><span class="pos"> verb</span><span class="gram"> [transitive]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entrenchment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrenchment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entrenchment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entrenchment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entrenchment</span><span class="hyphenation">en<span class="hs0"></span>trench<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈtrentʃmənt</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/1/entrenchment0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadentrenchment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16835,10 +16835,10 @@ entrenchment
 <span class="def"> when an attitude, belief etc becomes firmly established</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entrenchment_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span>
 <span class="def"> a system of <span class="nondv"><span class="refhwd">trench</span><span class="suffix">es</span><span class="gloss"><span class="neutral"> (=</span>long deep holes<span class="neutral">)</span></span></span> dug by soldiers for defence or protection</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 entre nous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entre nous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_entre nous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_entre_nous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">entre nous</span><span class="hyphenation">en<span class="hs0"></span>tre nous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒntrə ˈnuː</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɑːn-</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="geo"> British English</span><span class="registerlab"> spoken</span> <a href="sound://hwd/bre/0/ld41entre_nous.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41entre_nous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16848,5 +16848,5 @@ entre nous
 <div class="etymology"><b>Origin:</b></div><span class="etymsense"><span class="d"></span><span class="etymcentury">1600-1700</span> <span class="etymlang">French</span> <span class="etymtran"> 'between ourselves'</span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_entre_nous_s1"></a>
 <span class="sense"> 
 <span class="def">used humorously to tell someone that what you are going to say is secret and they must not tell anyone else</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

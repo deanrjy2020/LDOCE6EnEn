@@ -64,16 +64,16 @@ class BuildWorkflowTests(unittest.TestCase):
 
     def test_default_output_uses_the_name_entries_hardcode(self):
         path=entry.DEFAULT_BUILD_OUTPUT
-        self.assertEqual(path,ROOT/'build/LDOCE6EnEn/LongmanDictionaryOfContemporaryEnglish6thEnEn.mdx')
-        self.assertEqual(path.with_suffix('.txt').name,'LongmanDictionaryOfContemporaryEnglish6thEnEn.txt')
+        self.assertEqual(path,ROOT/'build/LDOCE6EnEn/LDOCE6EnEn.mdx')
+        self.assertEqual(path.with_suffix('.txt').name,'LDOCE6EnEn.txt')
 
     def test_resources_are_copied_next_to_the_mdx_with_the_names_entries_use(self):
         shard=(ROOT/'dictionary/entries/part-001.txt').read_text(encoding='utf-8')
         names=sorted(p.name for p in (ROOT/'dictionary/resources').iterdir())
-        for name in ('LongmanDictionaryOfContemporaryEnglish6thEnEn.css','LongmanDictionaryOfContemporaryEnglish6thEnEn.js'):
+        for name in ('LDOCE6EnEn.css','LDOCE6EnEn.js'):
             self.assertIn(name,names)
             self.assertIn(name,shard)
-        self.assertIn('LongmanDictionaryOfContemporaryEnglish6thEnEn.jpg',names)
+        self.assertIn('LDOCE6EnEn.jpg',names)
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp); source=root/'import.txt'; project=root/'dictionary'; resources=root/'res'
             source.write_bytes(RECORD)
@@ -124,3 +124,14 @@ class BuildWorkflowTests(unittest.TestCase):
                 entry.main()
             self.assertEqual(error.exception.code,2)
             tests.assert_not_called()
+
+    def test_all_shards_use_deployed_resource_names(self):
+        import json
+        manifest = json.loads((ROOT/'dictionary/manifest.json').read_text(encoding='utf-8'))
+        for chunk in manifest['chunks']:
+            body = (ROOT/'dictionary'/chunk['file']).read_bytes()
+            for suffix in (b'.css', b'.js'):
+                name = b'LDOCE6EnEn' + suffix
+                self.assertTrue((ROOT/'dictionary/resources'/name.decode()).is_file())
+                self.assertEqual(body.count(name), len(chunk['records']), chunk['file'])
+            self.assertNotIn(b'LongmanDictionaryOfContemporaryEnglish6thEnEn', body)

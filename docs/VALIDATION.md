@@ -86,3 +86,15 @@ Environment: Windows x64, CPython 3.14.0, Git Bash. The Python check now require
 - Transient `PermissionError` on rename/replace (Windows scanners) is retried by tools/fsutil.py; before this change `split_dictionary` failed in about half of the unit-test runs.
 
 Not performed: reader display of the title, css, js, cover, navigation, and audio; the full-corpus split/merge validation (`tests.full_validation`) after the retry change; checking that the css and js match the original MDD.
+
+## Short deployment filenames (2026-11-09)
+
+- Default build output is build/LDOCE6EnEn/LDOCE6EnEn.mdx, with matching TXT, CSS, JS, JPG and external MDD names.
+- 98 tests, smoke and reference suites passed as part of a complete --build. Read-back verified all 52,746 records.
+- Independent raw MDX comparison against the selected original passed in record order, including duplicates and NUL terminators. Only the CSS and JS filename substitutions are allowed by that comparison.
+- All 565 source shards were independently compared against Git HEAD. Exactly 52,746 CSS and 52,746 JS references changed; all other source bytes and the manifest are unchanged. This covers every record ID in the manifest.
+- CSS, JS and JPG contents match their former tracked files byte for byte, both in source and deployment output.
+- MDD was copied from build/LDOCE6EnEn_oldname/ into the new deployment directory. SHA-256 matches before and after copying; see config/mdd.json. Neither MDD nor generated output is tracked by Git.
+- See filename-migration-validation.json for archive comparison results and the generated MDX SHA-256.
+- Historical baseline paths and hashes are unchanged. The pristine-import full_validation runner was not rerun against intentionally edited shards; this change does not alter split/merge logic. The full build and independent whole-corpus comparisons above validate the migration.
+- Not performed: reader checks for CSS, JavaScript interactions, cover, images and audio. No commit or push.

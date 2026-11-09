@@ -1,5 +1,5 @@
 input
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_input_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_input_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_input_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_input_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_input_1"></a>
 <span class="entry">
@@ -2329,10 +2329,10 @@ input
 <span class="sense"> 
 <span class="def">to put information into a computer</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;output</span><span class="gramexa"><span class="propform">be input to something</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001751007.mp3"><img src="img/spkr_g.png"></a>&nbsp;The information is input to our computer system.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquest
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquest_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquest_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquest"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquest</span><span class="hyphenation">in<span class="hs0"></span>quest</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪŋkwest</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/inquest0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/inquest.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3107,19 +3107,19 @@ inquest
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">an unofficial discussion about the reasons for someone's defeat or failure to do something</span><span class="gramexa"><span class="propformprep">inquest into</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001751017.mp3"><img src="img/spkr_g.png"></a>&nbsp;The Tories will <span class="colloinexa">hold</span> a private <span class="colloinexa">inquest</span> into why they were defeated.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquietude
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquietude_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquietude_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquietude"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquietude</span><span class="hyphenation">in<span class="hs0"></span>qui<span class="hs0"></span>e<span class="hs0"></span>tude</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwaɪətjuːd</span><span class="amevarpron"><span class="neutral"> $ </span>-tuːd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/8/ld41inquietude.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/inquietude.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inquietude_s1"></a>
 <span class="sense"> 
 <span class="def">a feeling of anxiety</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquire
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquire_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquire_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquire"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquire</span><span class="hyphenation frequent">in<span class="hs0"></span>quire</span><span class="variant"><span class="neutral">, </span><span class="orthvar">enquire</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwaɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkwaɪr</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/c/enquire0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/inquire.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3260,10 +3260,10 @@ inquire
 <span class="sense"> 
 <span class="def">to ask questions in order to get more information about something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001414324.mp3"><img src="img/spkr_g.png"></a>&nbsp;The investigation will inquire into the company's financial dealings.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquirer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquirer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquirer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquire"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquire</span><span class="hyphenation frequent">in<span class="hs0"></span>quire</span><span class="variant"><span class="neutral">, </span><span class="orthvar">enquire</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwaɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkwaɪr</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/c/enquire0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/inquire.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3404,10 +3404,10 @@ inquirer
 <span class="sense"> 
 <span class="def">to ask questions in order to get more information about something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001414324.mp3"><img src="img/spkr_g.png"></a>&nbsp;The investigation will inquire into the company's financial dealings.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquiring
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquiring_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquiring_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquiring"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquiring</span><span class="hyphenation">in<span class="hs0"></span>quir<span class="hs0"></span>ing</span><span class="variant"><span class="neutral">, </span><span class="orthvar">enquiring</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwaɪərɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkwaɪr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/d/brelasdeinquiring.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/inquiring.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inquiring_s1"></a>
@@ -3418,10 +3418,10 @@ inquiring
 <span class="def"> someone who has an inquiring mind is very interested in finding out more about everything</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001414355.mp3"><img src="img/spkr_g.png"></a>&nbsp;As a child, he had a lively inquiring mind.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inquiringly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001414360.mp3"><img src="img/spkr_g.png"></a>&nbsp;Victor looked at her inquiringly.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquiringly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquiringly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquiringly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquiring"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquiring</span><span class="hyphenation">in<span class="hs0"></span>quir<span class="hs0"></span>ing</span><span class="variant"><span class="neutral">, </span><span class="orthvar">enquiring</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwaɪərɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkwaɪr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/d/brelasdeinquiring.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/inquiring.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inquiring_s1"></a>
@@ -3432,10 +3432,10 @@ inquiringly
 <span class="def"> someone who has an inquiring mind is very interested in finding out more about everything</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001414355.mp3"><img src="img/spkr_g.png"></a>&nbsp;As a child, he had a lively inquiring mind.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inquiringly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001414360.mp3"><img src="img/spkr_g.png"></a>&nbsp;Victor looked at her inquiringly.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquiry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquiry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquiry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquiry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquiry</span><span class="hyphenation frequent">in<span class="hs0"></span>quir<span class="hs0"></span>y</span><span class="variant"><span class="neutral">, </span><span class="orthvar">enquiry</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwaɪəri</span><span class="amevarpron"><span class="neutral"> $ </span>ɪnˈkwaɪri, ˈɪŋkwəri</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W2</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>inquiries</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/8/enquiry0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/inquiry.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3950,19 +3950,19 @@ inquiry
 <span class="example"><span class="neutral">· </span>The accident inquiry revealed that the accident had been caused by human error.</span></span>
 <span class="collocate"><span class="colloc collo">a parliamentary/congressional inquiry</span><span class="collgloss"><span class="neutral"> (=</span>by Parliament/Congress<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>The report of a parliamentary inquiry into the drugs trade is published today.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Inquisition
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Inquisition_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Inquisition_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquisition_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Inquisition, the</span><span class="hyphenation">Inquisition, the</span> <a href="sound://hwd/bre/c/ld5_inquisition_t.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/inquisition__the_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inquisition_the_s1"></a>
 <span class="sense"> 
 <span class="def">an official Roman Catholic organization which tried to find and punish <span class="nondv"><span class="refhwd">heretic</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>people with unacceptable religious beliefs<span class="neutral">)</span></span></span> during the <span class="nondv"><span class="refhwd">middle ages</span></span>, and which is known for the cruel ways that it tortured(<span class="nondv"><span class="refhwd">torture</span></span>) and killed people. The most famous part of the organization was the Spanish Inquisition, led in the 15th century by Tomás de <span class="nondv"><span class="refhwd">torquemada</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquisition
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisition_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisition_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquisition"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquisition</span><span class="hyphenation">in<span class="hs0"></span>qui<span class="hs0"></span>si<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪŋkwəˈzɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/3/inquisition0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/inquisition1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3993,10 +3993,10 @@ inquisition
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable usually singular]</span>
 <span class="def"> a series of questions that someone asks you in a threatening or unpleasant way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001414440.mp3"><img src="img/spkr_g.png"></a>&nbsp;I had to face a two-hour inquisition from my parents about where I'd been.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquisitive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquisitive</span><span class="hyphenation">in<span class="hs0"></span>quis<span class="hs0"></span>i<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwɪzətɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/inquisitive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/inquisitive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4045,10 +4045,10 @@ inquisitive
 <span class="example"><a href="sound://exa/bre/9/p008-001414454.mp3"><img src="img/spkr_g.png"></a>&nbsp;a cheerful, inquisitive little boy</span>
 <span class="example"><a href="sound://exa/bre/7/p008-001718747.mp3"><img src="img/spkr_g.png"></a>&nbsp;an inquisitive mind</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inquisitively</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001414459.mp3"><img src="img/spkr_g.png"></a>&nbsp;He peeped inquisitively into the drawer.</span></span><span class="runon"><span class="deriv"><span>—</span>inquisitiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquisitively
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitively_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitively_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquisitive</span><span class="hyphenation">in<span class="hs0"></span>quis<span class="hs0"></span>i<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwɪzətɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/inquisitive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/inquisitive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4097,10 +4097,10 @@ inquisitively
 <span class="example"><a href="sound://exa/bre/9/p008-001414454.mp3"><img src="img/spkr_g.png"></a>&nbsp;a cheerful, inquisitive little boy</span>
 <span class="example"><a href="sound://exa/bre/7/p008-001718747.mp3"><img src="img/spkr_g.png"></a>&nbsp;an inquisitive mind</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inquisitively</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001414459.mp3"><img src="img/spkr_g.png"></a>&nbsp;He peeped inquisitively into the drawer.</span></span><span class="runon"><span class="deriv"><span>—</span>inquisitiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquisitiveness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitiveness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitiveness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquisitive</span><span class="hyphenation">in<span class="hs0"></span>quis<span class="hs0"></span>i<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwɪzətɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/inquisitive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/inquisitive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4149,10 +4149,10 @@ inquisitiveness
 <span class="example"><a href="sound://exa/bre/9/p008-001414454.mp3"><img src="img/spkr_g.png"></a>&nbsp;a cheerful, inquisitive little boy</span>
 <span class="example"><a href="sound://exa/bre/7/p008-001718747.mp3"><img src="img/spkr_g.png"></a>&nbsp;an inquisitive mind</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inquisitively</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001414459.mp3"><img src="img/spkr_g.png"></a>&nbsp;He peeped inquisitively into the drawer.</span></span><span class="runon"><span class="deriv"><span>—</span>inquisitiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquisitor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitor_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquisitor</span><span class="hyphenation">in<span class="hs0"></span>quis<span class="hs0"></span>i<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwɪzɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld41inquisitor.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/inquisitor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -4486,10 +4486,10 @@ inquisitor
 <span class="def">someone who is asking you a lot of difficult questions and making you feel very uncomfortable</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitor_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">an official of the Inquisition</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inquisitorial</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌkwɪzəˈtɔːriəl◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>inquisitorially</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquisitorial
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitorial_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitorial_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquisitor</span><span class="hyphenation">in<span class="hs0"></span>quis<span class="hs0"></span>i<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwɪzɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld41inquisitor.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/inquisitor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -4823,10 +4823,10 @@ inquisitorial
 <span class="def">someone who is asking you a lot of difficult questions and making you feel very uncomfortable</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitor_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">an official of the Inquisition</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inquisitorial</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌkwɪzəˈtɔːriəl◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>inquisitorially</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inquisitorially
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitorially_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inquisitorially_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inquisitor</span><span class="hyphenation">in<span class="hs0"></span>quis<span class="hs0"></span>i<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈkwɪzɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld41inquisitor.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/inquisitor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -5160,10 +5160,10 @@ inquisitorially
 <span class="def">someone who is asking you a lot of difficult questions and making you feel very uncomfortable</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inquisitor_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">an official of the Inquisition</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inquisitorial</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌkwɪzəˈtɔːriəl◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>inquisitorially</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inroad
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inroad_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inroad_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inroad"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inroad</span><span class="hyphenation">in<span class="hs0"></span>road</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnrəʊd</span><span class="amevarpron"><span class="neutral"> $ </span>-roʊd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [usually plural]</span> <a href="sound://hwd/bre/5/ld41inroad.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41inroad.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -5204,28 +5204,28 @@ inroad
 <span class="example"><a href="sound://exa/bre/c/p008-001414528.mp3"><img src="img/spkr_g.png"></a>&nbsp;The administrative workload is making massive inroads into our working day <span class="gloss"><span class="neutral"> (=</span>taking away time<span class="neutral">)</span></span>.</span></span><span class="subsense"> <span class="sensenum">b)</span>
 <span class="def">to make some progress towards achieving something difficult</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001718757.mp3"><img src="img/spkr_g.png"></a>&nbsp;We haven't made much of an inroad into the backlog of work.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inrush
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inrush_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inrush_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inrush"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inrush</span><span class="hyphenation">in·rush</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnrʌʃ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually singular]</span> <a href="sound://hwd/bre/f/ld41inrush.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41inrush.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inrush_s1"></a>
 <span class="sense"> 
 <span class="def">a sudden flow of something that enters a place</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001719031.mp3"><img src="img/spkr_g.png"></a>&nbsp;The inrush of fresh air filled the room.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 INS
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_INS_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_INS_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ins_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">INS, the</span><span class="hyphenation">INS, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌaɪ en ˈes</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/ld5_ins_the.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/p028-000006453.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ins_the_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Immigration and Naturalization Service#6504937708254a64972bf4d4ccdfcc9d_immigration_and_naturalization_service_the"> <span class="refhwd">Immigration and Naturalization Service</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ins and outs
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ins and outs_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ins and outs_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ins_and_outs"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ins and outs</span><span class="hyphenation">ˌins and ˈouts</span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/f/brelasdeins_and_outs.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/amelasdeins_and_outs.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Thesaurus</span>
@@ -5275,10 +5275,10 @@ ins and outs
 <span class="sense"> 
 <span class="def">all the exact details of a complicated situation, problem, system etc</span><span class="gramexa"><span class="propformprep">ins and outs of</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001414549.mp3"><img src="img/spkr_g.png"></a>&nbsp;I don't really know all <span class="colloinexa">the ins and outs</span> of the matter.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insane
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insane_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insane_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insane"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insane</span><span class="hyphenation frequent">in<span class="hs0"></span>sane</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈseɪn</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/insane0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/insane.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6318,10 +6318,10 @@ insane
 <span class="example"><a href="sound://exa/bre/6/p008-001414573.mp3"><img src="img/spkr_g.png"></a>&nbsp;My little brother's been driving me insane all weekend.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insanely</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001414578.mp3"><img src="img/spkr_g.png"></a>&nbsp;insanely jealous</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001718771.mp3"><img src="img/spkr_g.png"></a>&nbsp;She giggled insanely.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insanely
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insanely_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insanely_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insane"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insane</span><span class="hyphenation frequent">in<span class="hs0"></span>sane</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈseɪn</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/insane0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/insane.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7361,10 +7361,10 @@ insanely
 <span class="example"><a href="sound://exa/bre/6/p008-001414573.mp3"><img src="img/spkr_g.png"></a>&nbsp;My little brother's been driving me insane all weekend.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insanely</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001414578.mp3"><img src="img/spkr_g.png"></a>&nbsp;insanely jealous</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001718771.mp3"><img src="img/spkr_g.png"></a>&nbsp;She giggled insanely.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insanitary
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insanitary_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insanitary_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insanitary"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insanitary</span><span class="hyphenation">in<span class="hs0"></span>san<span class="hs0"></span>i<span class="hs0"></span>ta<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsænət<i>ə</i>ri</span><span class="amevarpron"><span class="neutral"> $ </span>-teri</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/ld41insanitary.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/insanitary.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7585,10 +7585,10 @@ insanitary
 <span class="example"><span class="neutral">· </span>Diseases spread quickly among people living in insanitary conditions.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insanitary_s1"></a>
 <span class="sense"> 
 <span class="def">insanitary conditions or places are very dirty and likely to cause disease</span><span class="amequiv"> <span class="synopp">SYN</span> unsanitary<span class="geo"> American English</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://dirty#6504937708254a64972bf4d4ccdfcc9d_dirty_1_s21"><span class="refhwd">dirty</span><span class="refhomnum"></span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insanity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insanity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insanity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insanity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insanity</span><span class="hyphenation">in<span class="hs0"></span>san<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsænəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/7/insanity0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/insanity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8420,10 +8420,10 @@ insanity
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">very stupid actions that may cause you serious harm</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;lunacy</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001414589.mp3"><img src="img/spkr_g.png"></a>&nbsp;Can't they see the insanity of dumping radioactive waste in the sea?</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insatiable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insatiable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insatiable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insatiable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insatiable</span><span class="hyphenation">in<span class="hs0"></span>sa<span class="hs0"></span>tia<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈseɪʃəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/insatiable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/insatiable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8487,10 +8487,10 @@ insatiable
 <span class="def">always wanting more and more of something</span><span class="colloexa"><span class="collo">insatiable appetite/desire/demand etc (for something)</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001414608.mp3"><img src="img/spkr_g.png"></a>&nbsp;his insatiable appetite for power</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001718772.mp3"><img src="img/spkr_g.png"></a>&nbsp;our insatiable thirst for knowledge</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insatiably</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insatiably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insatiably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insatiably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insatiable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insatiable</span><span class="hyphenation">in<span class="hs0"></span>sa<span class="hs0"></span>tia<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈseɪʃəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/insatiable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/insatiable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8554,10 +8554,10 @@ insatiably
 <span class="def">always wanting more and more of something</span><span class="colloexa"><span class="collo">insatiable appetite/desire/demand etc (for something)</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001414608.mp3"><img src="img/spkr_g.png"></a>&nbsp;his insatiable appetite for power</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001718772.mp3"><img src="img/spkr_g.png"></a>&nbsp;our insatiable thirst for knowledge</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insatiably</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inscribe
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscribe_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscribe_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inscribe"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inscribe</span><span class="hyphenation">in<span class="hs0"></span>scribe</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈskraɪb</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/0/inscribe0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/inscribe.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8594,10 +8594,10 @@ inscribe
 <span class="example"><a href="sound://exa/bre/3/p008-001414626.mp3"><img src="img/spkr_g.png"></a>&nbsp;Inside the cover someone had inscribed the words 'To Thomas, with love'.</span><span class="gramexa"><span class="propform">be inscribed in/on something</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001718775.mp3"><img src="img/spkr_g.png"></a>&nbsp;The team's name is inscribed on the base of the trophy.</span></span><span class="gramexa"><span class="propform">be inscribed with something</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001414629.mp3"><img src="img/spkr_g.png"></a>&nbsp;The tomb was inscribed with a short poem.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inscription
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscription_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscription_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inscription"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inscription</span><span class="hyphenation frequent">in<span class="hs0"></span>scrip<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈskrɪpʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld41inscription.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/inscription.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8661,10 +8661,10 @@ inscription
 <span class="sense"> 
 <span class="def">a piece of writing inscribed on a stone, in the front of a book etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001718778.mp3"><img src="img/spkr_g.png"></a>&nbsp;a Latin inscription on the memorial stone</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inscrutability
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscrutability_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscrutability_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inscrutable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inscrutable</span><span class="hyphenation">in<span class="hs0"></span>scru<span class="hs0"></span>ta<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈskruːtəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/inscrutable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/inscrutable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8714,10 +8714,10 @@ inscrutability
 <span class="sense"> 
 <span class="def">someone who is inscrutable shows no emotion or reaction in the expression on their face so that it is impossible to know what they are feeling or thinking</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001718779.mp3"><img src="img/spkr_g.png"></a>&nbsp;He stood silent and inscrutable.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inscrutably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>inscrutability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌskruːtəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inscrutable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscrutable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscrutable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inscrutable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inscrutable</span><span class="hyphenation">in<span class="hs0"></span>scru<span class="hs0"></span>ta<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈskruːtəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/inscrutable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/inscrutable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8767,10 +8767,10 @@ inscrutable
 <span class="sense"> 
 <span class="def">someone who is inscrutable shows no emotion or reaction in the expression on their face so that it is impossible to know what they are feeling or thinking</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001718779.mp3"><img src="img/spkr_g.png"></a>&nbsp;He stood silent and inscrutable.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inscrutably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>inscrutability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌskruːtəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inscrutably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscrutably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inscrutably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inscrutable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inscrutable</span><span class="hyphenation">in<span class="hs0"></span>scru<span class="hs0"></span>ta<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈskruːtəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/inscrutable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/inscrutable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8820,10 +8820,10 @@ inscrutably
 <span class="sense"> 
 <span class="def">someone who is inscrutable shows no emotion or reaction in the expression on their face so that it is impossible to know what they are feeling or thinking</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001718779.mp3"><img src="img/spkr_g.png"></a>&nbsp;He stood silent and inscrutable.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inscrutably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>inscrutability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌskruːtəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insect
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insect_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insect_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insect"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insect</span><span class="hyphenation frequent">in<span class="hs0"></span>sect</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnsekt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">W3</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/insect0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/insect.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9243,10 +9243,10 @@ insect
 <span class="exponent"><span class="exp display">aphid</span><span class="registerlab"> technical</span>
 <span class="def"> a small insect that lives on the juice of plants and destroys them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The leaves have been attacked by aphids.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insecticidal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecticidal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecticidal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insecticide"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insecticide</span><span class="hyphenation">in<span class="hs0"></span>sec<span class="hs0"></span>ti<span class="hs0"></span>cide</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsektɪsaɪd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/insecticide0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/insecticide.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9519,10 +9519,10 @@ insecticidal
 <span class="example"><span class="neutral">· </span>I built up my soil, added trace elements, made compost, never <span class="colloinexa">used</span> herbicides or chemical <span class="colloinexa">insecticides</span>.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insecticide_s1"></a>
 <span class="sense"> 
 <span class="def">a chemical substance used for killing insects</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://pesticide#6504937708254a64972bf4d4ccdfcc9d_pesticide"> <span class="refhwd">pesticide</span></a></span><span class="runon"><span class="deriv"><span>—</span>insecticidal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsektəˈsaɪdl◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insecticide
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecticide_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecticide_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insecticide"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insecticide</span><span class="hyphenation">in<span class="hs0"></span>sec<span class="hs0"></span>ti<span class="hs0"></span>cide</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsektɪsaɪd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/insecticide0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/insecticide.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9795,10 +9795,10 @@ insecticide
 <span class="example"><span class="neutral">· </span>I built up my soil, added trace elements, made compost, never <span class="colloinexa">used</span> herbicides or chemical <span class="colloinexa">insecticides</span>.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insecticide_s1"></a>
 <span class="sense"> 
 <span class="def">a chemical substance used for killing insects</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://pesticide#6504937708254a64972bf4d4ccdfcc9d_pesticide"> <span class="refhwd">pesticide</span></a></span><span class="runon"><span class="deriv"><span>—</span>insecticidal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsektəˈsaɪdl◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insectivore
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insectivore_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insectivore_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insectivore"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insectivore</span><span class="hyphenation">in<span class="hs0"></span>sec<span class="hs0"></span>ti<span class="hs0"></span>vore</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsektəvɔː</span><span class="amevarpron"><span class="neutral"> $ </span>-vɔːr</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41insectivore.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/insectivore.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10395,10 +10395,10 @@ insectivore
 <span class="wswd">zygote, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insectivore_s1"></a>
 <span class="sense"> 
 <span class="def">a creature that eats insects for food</span><span class="relatedwd"><span class="neutral"> → </span>carnivore</span><span class="relatedwd"><span class="neutral">, </span>herbivore</span><span class="relatedwd"><span class="neutral">, </span>omnivore</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insectivorous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsekˈtɪv<i>ə</i>rəs◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insectivorous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insectivorous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insectivorous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insectivore"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insectivore</span><span class="hyphenation">in<span class="hs0"></span>sec<span class="hs0"></span>ti<span class="hs0"></span>vore</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsektəvɔː</span><span class="amevarpron"><span class="neutral"> $ </span>-vɔːr</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41insectivore.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/insectivore.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10995,10 +10995,10 @@ insectivorous
 <span class="wswd">zygote, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insectivore_s1"></a>
 <span class="sense"> 
 <span class="def">a creature that eats insects for food</span><span class="relatedwd"><span class="neutral"> → </span>carnivore</span><span class="relatedwd"><span class="neutral">, </span>herbivore</span><span class="relatedwd"><span class="neutral">, </span>omnivore</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insectivorous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsekˈtɪv<i>ə</i>rəs◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insecure
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecure_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecure_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insecure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insecure</span><span class="hyphenation frequent">in<span class="hs0"></span>se<span class="hs0"></span>cure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪˈkjʊə◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkjʊr◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/insecure0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/insecure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11125,10 +11125,10 @@ insecure
 <span class="def">a building or structure that is insecure is not safe, because it could fall down</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insecurity</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001414738.mp3"><img src="img/spkr_g.png"></a>&nbsp;Student teachers often suffer from a great sense of insecurity.</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001718795.mp3"><img src="img/spkr_g.png"></a>&nbsp;her deepest fears and insecurities</span></span><span class="runon"><span class="deriv"><span>—</span>insecurely</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insecurely
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecurely_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecurely_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insecure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insecure</span><span class="hyphenation frequent">in<span class="hs0"></span>se<span class="hs0"></span>cure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪˈkjʊə◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkjʊr◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/insecure0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/insecure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11255,10 +11255,10 @@ insecurely
 <span class="def">a building or structure that is insecure is not safe, because it could fall down</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insecurity</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001414738.mp3"><img src="img/spkr_g.png"></a>&nbsp;Student teachers often suffer from a great sense of insecurity.</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001718795.mp3"><img src="img/spkr_g.png"></a>&nbsp;her deepest fears and insecurities</span></span><span class="runon"><span class="deriv"><span>—</span>insecurely</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insecurity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecurity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insecurity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insecure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insecure</span><span class="hyphenation frequent">in<span class="hs0"></span>se<span class="hs0"></span>cure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪˈkjʊə◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkjʊr◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/insecure0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/insecure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11385,10 +11385,10 @@ insecurity
 <span class="def">a building or structure that is insecure is not safe, because it could fall down</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insecurity</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001414738.mp3"><img src="img/spkr_g.png"></a>&nbsp;Student teachers often suffer from a great sense of insecurity.</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001718795.mp3"><img src="img/spkr_g.png"></a>&nbsp;her deepest fears and insecurities</span></span><span class="runon"><span class="deriv"><span>—</span>insecurely</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inseminate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inseminate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inseminate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inseminate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inseminate</span><span class="hyphenation">in<span class="hs0"></span>sem<span class="hs0"></span>i<span class="hs0"></span>nate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈseməneɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/ld41inseminate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/inseminate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11824,10 +11824,10 @@ inseminate
 <span class="wswd">yolk, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inseminate_s1"></a>
 <span class="sense"> 
 <span class="def">to put <span class="nondv"><span class="refhwd">sperm</span></span> into a woman or female animal in order to make her have a baby</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insemination</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌseməˈneɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="crossref"><span class="neutral"> →</span><a href="entry://artificial insemination#6504937708254a64972bf4d4ccdfcc9d_artificial_insemination"> <span class="refhwd">artificial insemination</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insemination
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insemination_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insemination_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inseminate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inseminate</span><span class="hyphenation">in<span class="hs0"></span>sem<span class="hs0"></span>i<span class="hs0"></span>nate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈseməneɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/ld41inseminate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/inseminate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12263,10 +12263,10 @@ insemination
 <span class="wswd">yolk, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inseminate_s1"></a>
 <span class="sense"> 
 <span class="def">to put <span class="nondv"><span class="refhwd">sperm</span></span> into a woman or female animal in order to make her have a baby</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insemination</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌseməˈneɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="crossref"><span class="neutral"> →</span><a href="entry://artificial insemination#6504937708254a64972bf4d4ccdfcc9d_artificial_insemination"> <span class="refhwd">artificial insemination</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insensate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insensate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insensate</span><span class="hyphenation">in<span class="hs0"></span>sen<span class="hs0"></span>sate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsenseɪt</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/1/ld41insensate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/insensate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12700,10 +12700,10 @@ insensate
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">unreasonable and crazy</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001414783.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insensate hatred of America</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insensibility
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensibility_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensibility_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insensibility"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insensibility</span><span class="hyphenation">in<span class="hs0"></span>sen<span class="hs0"></span>si<span class="hs0"></span>bil<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsensəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/ld41insensibility.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/insensibility.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word family</span>
@@ -12714,10 +12714,10 @@ insensibility
 <span class="def"> the state of being unconscious</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insensibility_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">old-fashioned</span>
 <span class="def"> inability to experience feelings such as love, sympathy, anger etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insensible
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensible_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensible_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insensible"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insensible</span><span class="hyphenation">in<span class="hs0"></span>sen<span class="hs0"></span>si<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsensəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/d/ld41insensible.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/insensible.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word family</span>
@@ -12733,10 +12733,10 @@ insensible
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">literary</span>
 <span class="def"> not conscious</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001414823.mp3"><img src="img/spkr_g.png"></a>&nbsp;He fell to the ground, insensible.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insensibly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insensibly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensibly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensibly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insensible"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insensible</span><span class="hyphenation">in<span class="hs0"></span>sen<span class="hs0"></span>si<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsensəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/d/ld41insensible.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/insensible.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word family</span>
@@ -12752,10 +12752,10 @@ insensibly
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">literary</span>
 <span class="def"> not conscious</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001414823.mp3"><img src="img/spkr_g.png"></a>&nbsp;He fell to the ground, insensible.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insensibly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insensitive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensitive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensitive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insensitive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insensitive</span><span class="hyphenation">in<span class="hs0"></span>sen<span class="hs0"></span>si<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsensətɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/insensitive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/insensitive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12829,10 +12829,10 @@ insensitive
 <span class="sense"><span class="sensenum">3</span><span class="gram">[not before noun]</span>
 <span class="def"> not affected by physical effects or changes</span><span class="gramexa"><span class="propformprep">insensitive to</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001414854.mp3"><img src="img/spkr_g.png"></a>&nbsp;insensitive to pain</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insensitively</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insensitivity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsensəˈtɪvəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insensitively
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensitively_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensitively_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insensitive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insensitive</span><span class="hyphenation">in<span class="hs0"></span>sen<span class="hs0"></span>si<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsensətɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/insensitive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/insensitive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12906,10 +12906,10 @@ insensitively
 <span class="sense"><span class="sensenum">3</span><span class="gram">[not before noun]</span>
 <span class="def"> not affected by physical effects or changes</span><span class="gramexa"><span class="propformprep">insensitive to</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001414854.mp3"><img src="img/spkr_g.png"></a>&nbsp;insensitive to pain</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insensitively</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insensitivity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsensəˈtɪvəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insensitivity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensitivity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insensitivity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insensitive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insensitive</span><span class="hyphenation">in<span class="hs0"></span>sen<span class="hs0"></span>si<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsensətɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/insensitive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/insensitive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12983,10 +12983,10 @@ insensitivity
 <span class="sense"><span class="sensenum">3</span><span class="gram">[not before noun]</span>
 <span class="def"> not affected by physical effects or changes</span><span class="gramexa"><span class="propformprep">insensitive to</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001414854.mp3"><img src="img/spkr_g.png"></a>&nbsp;insensitive to pain</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insensitively</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insensitivity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsensəˈtɪvəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inseparability
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inseparability_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inseparability_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inseparable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inseparable</span><span class="hyphenation">in<span class="hs0"></span>sep<span class="hs0"></span>a<span class="hs0"></span>ra<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsep<i>ə</i>rəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/inseparable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/inseparable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13050,10 +13050,10 @@ inseparability
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">things that are inseparable cannot be separated or cannot be considered separately</span><span class="gramexa"><span class="propformprep">inseparable from</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001414881.mp3"><img src="img/spkr_g.png"></a>&nbsp;Britain's economic fortunes are inseparable from the world situation.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inseparably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>inseparability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsep<i>ə</i>rəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inseparable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inseparable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inseparable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inseparable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inseparable</span><span class="hyphenation">in<span class="hs0"></span>sep<span class="hs0"></span>a<span class="hs0"></span>ra<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsep<i>ə</i>rəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/inseparable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/inseparable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13117,10 +13117,10 @@ inseparable
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">things that are inseparable cannot be separated or cannot be considered separately</span><span class="gramexa"><span class="propformprep">inseparable from</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001414881.mp3"><img src="img/spkr_g.png"></a>&nbsp;Britain's economic fortunes are inseparable from the world situation.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inseparably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>inseparability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsep<i>ə</i>rəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inseparably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inseparably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inseparably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inseparable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inseparable</span><span class="hyphenation">in<span class="hs0"></span>sep<span class="hs0"></span>a<span class="hs0"></span>ra<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsep<i>ə</i>rəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/inseparable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/inseparable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13184,10 +13184,10 @@ inseparably
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">things that are inseparable cannot be separated or cannot be considered separately</span><span class="gramexa"><span class="propformprep">inseparable from</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001414881.mp3"><img src="img/spkr_g.png"></a>&nbsp;Britain's economic fortunes are inseparable from the world situation.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inseparably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>inseparability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsep<i>ə</i>rəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insert
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insert_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insert_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insert_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insert_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_insert_1"></a>
 <span class="entry">
@@ -13740,10 +13740,10 @@ insert
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">something that is designed to be put inside something else</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001414928.mp3"><img src="img/spkr_g.png"></a>&nbsp;He wore special inserts in his shoes to make him look taller.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insertion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insertion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insertion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insertion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insertion</span><span class="hyphenation">in<span class="hs0"></span>ser<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɜːʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːr-</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/d/ld41insertion.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/insertion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word family</span>
@@ -13754,10 +13754,10 @@ insertion
 <span class="def"> the act of putting something inside something else</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insertion_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span>
 <span class="def"> something that is added to the middle of a document or piece of writing</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 in-service
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_in-service_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_in-service_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_in_service"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">in-service</span><span class="hyphenation">ˌin-ˈservice</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/ld41in-service.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/in-service.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13819,20 +13819,20 @@ in-service
 <li>The second one, which is two hours long, is designed for teachers, college lecturers and <span class="nodeword">in</span>-service training.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_in_service_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_in_service_s2"></a><span class="lexunit">in-service training/courses etc</span>
 <span class="def"> training etc that you do while you are working in a job</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 INSET
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_INSET_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_INSET_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inset"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">INSET</span><span class="hyphenation">INSET</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnset</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/e/p028-000006454.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld5_inset.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inset_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="fullform"><span class="neutral">(</span>in-service education training<span class="neutral">)</span></span> in the UK, training for teachers which takes place during the school year</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/ldoce5_exa000845.mp3"><img src="img/spkr_g.png"></a>&nbsp;an INSET day</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inset
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inset_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inset_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inset_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inset_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_inset_1"></a>
 <span class="entry">
@@ -14627,19 +14627,19 @@ inset
 <span class="example"><a href="sound://exa/bre/e/p008-001718818.mp3"><img src="img/spkr_g.png"></a>&nbsp;spotlights inset into the ceiling</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inset_2_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to put a small picture, map etc on a printed page</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Inset day
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Inset day_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Inset day_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inset_day"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Inset day</span><span class="hyphenation">Inset day</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/ld5_inset_day.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld5_inset_day.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inset_day_s1"></a>
 <span class="sense"> 
 <span class="def">one of a number of days during the usual school year in Britain when teachers receive training and children do not go to school. Informally, Inset days used to be called Baker days.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inshore
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inshore_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inshore_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inshore"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inshore</span><span class="hyphenation">in<span class="hs0"></span>shore</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnˈʃɔː◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈʃɔːr◂</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/7/ld41inshore.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/inshore.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15111,10 +15111,10 @@ inshore
 <span class="def">near, towards, or to the shore</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;offshore</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001414996.mp3"><img src="img/spkr_g.png"></a>&nbsp;The fishing boats usually stay close inshore.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>inshore</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001718820.mp3"><img src="img/spkr_g.png"></a>&nbsp;inshore waters</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inside
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inside_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inside_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inside_1"> <i>adverb, preposition</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inside_2"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inside_3"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_inside_1"></a>
 <span class="entry">
@@ -16301,10 +16301,10 @@ inside
 <span class="example"><a href="sound://exa/bre/f/p008-001415172.mp3"><img src="img/spkr_g.png"></a>&nbsp;Police believe the robbers may have had inside information.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_inside_3_s4"></a>
 <span class="sense newline"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_inside_3_s5"></a><span class="lexunit">the inside lane</span><span class="geo"> British English</span>
 <span class="def"> the <span class="nondv"><span class="refhwd">lane</span></span> that is furthest away from the middle of the road</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;outside lane</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insider
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insider_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insider_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insider"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insider</span><span class="hyphenation">in<span class="hs0"></span>sid<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsaɪdə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/insider0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/insider.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16534,10 +16534,10 @@ insider
 <span class="sense"> 
 <span class="def">someone who has a special knowledge of a particular organization because they are part of it</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;outsider</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001415199.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insider's view of the way that a Japanese company works</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insider trading
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insider trading_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insider trading_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insider_trading"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insider trading</span><span class="hyphenation">inˌsider ˈtrading</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> inˌsider ˈdealing</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/ld41insider_tradin.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld42insider_tradin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16613,10 +16613,10 @@ insider trading
 <span class="wswd">unlisted, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insider_trading_s1"></a>
 <span class="sense"> 
 <span class="def">the crime of using secret information that you have about a company, or knowledge of a situation, to buy or sell <span class="nondv"><span class="refhwd">share</span><span class="suffix">s</span></span> at a profit</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 inside track
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inside track_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_inside track_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_inside_track"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">inside track</span><span class="hyphenation">ˌinside ˈtrack</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/inside_track0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/inside_track.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16965,10 +16965,10 @@ inside track
 <span class="sense"><span class="sensenum">2</span><span class="geo">American English</span>
 <span class="def"> a position that gives someone an advantage over the people they are competing against</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001415239.mp3"><img src="img/spkr_g.png"></a>&nbsp;the inside track to success in business</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insidious
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insidious_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insidious_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insidious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insidious</span><span class="hyphenation">in<span class="hs0"></span>sid<span class="hs0"></span>i<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪdiəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/f/insidious0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/insidious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17005,10 +17005,10 @@ insidious
 <span class="sense"> 
 <span class="def">an insidious change or problem spreads gradually without being noticed, and causes serious harm</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001415249.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insidious trend towards censorship of the press</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insidiously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insidiousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insidiously
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insidiously_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insidiously_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insidious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insidious</span><span class="hyphenation">in<span class="hs0"></span>sid<span class="hs0"></span>i<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪdiəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/f/insidious0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/insidious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17045,10 +17045,10 @@ insidiously
 <span class="sense"> 
 <span class="def">an insidious change or problem spreads gradually without being noticed, and causes serious harm</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001415249.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insidious trend towards censorship of the press</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insidiously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insidiousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insidiousness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insidiousness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insidiousness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insidious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insidious</span><span class="hyphenation">in<span class="hs0"></span>sid<span class="hs0"></span>i<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪdiəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/f/insidious0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/insidious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17085,10 +17085,10 @@ insidiousness
 <span class="sense"> 
 <span class="def">an insidious change or problem spreads gradually without being noticed, and causes serious harm</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001415249.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insidious trend towards censorship of the press</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insidiously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insidiousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insight
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insight_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insight_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insight"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insight</span><span class="hyphenation frequent">in<span class="hs0"></span>sight</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnsaɪt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/1/insight0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/insight.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17345,10 +17345,10 @@ insight
 <span class="sense"><span class="sensenum">2</span><span class="gram">[uncountable]</span>
 <span class="def"> the ability to understand and realize what people or situations are really like</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001415268.mp3"><img src="img/spkr_g.png"></a>&nbsp;a woman of great insight</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insightful
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insightful_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insightful_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insightful"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insightful</span><span class="hyphenation">in<span class="hs0"></span>sight<span class="hs0"></span>ful</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnsaɪtf<i>ə</i>l</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/ld41insightful.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld41insightful.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word family</span>
@@ -17358,10 +17358,10 @@ insightful
 <span class="sense"> 
 <span class="def">able to understand, or showing that you understand, what a situation or person is really like</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;perceptive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001719020.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insightful analysis</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insignia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insignia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insignia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insignia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insignia</span><span class="hyphenation">in<span class="hs0"></span>sig<span class="hs0"></span>ni<span class="hs0"></span>a</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪɡniə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>insignia</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/insignia0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/insignia.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17736,10 +17736,10 @@ insignia
 <span class="def">a <span class="nondv"><span class="refhwd">badge</span></span> or sign that shows what official or military rank someone has, or which group or organization they belong to</span><span class="relatedwd"><span class="neutral"> → </span>emblem</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001415294.mp3"><img src="img/spkr_g.png"></a>&nbsp;the royal insignia</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001415295.mp3"><img src="img/spkr_g.png"></a>&nbsp;military insignia</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insignificance
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insignificance_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insignificance_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insignificant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insignificant</span><span class="hyphenation frequent">in<span class="hs0"></span>sig<span class="hs0"></span>nif<span class="hs0"></span>i<span class="hs0"></span>cant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪɡˈnɪfɪkənt◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/insignificant0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/insignificant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17914,10 +17914,10 @@ insignificance
 <span class="sense"> 
 <span class="def">too small or unimportant to consider or worry about</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;trivial</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001718882.mp3"><img src="img/spkr_g.png"></a>&nbsp;You realize that your problems are insignificant in comparison.</span><span class="colloexa"><span class="collo">insignificant number/amount</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://unimportant#6504937708254a64972bf4d4ccdfcc9d_unimportant_s2"><span class="refhwd">unimportant</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insignificantly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insignificance</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insignificant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insignificant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insignificant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insignificant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insignificant</span><span class="hyphenation frequent">in<span class="hs0"></span>sig<span class="hs0"></span>nif<span class="hs0"></span>i<span class="hs0"></span>cant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪɡˈnɪfɪkənt◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/insignificant0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/insignificant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18092,10 +18092,10 @@ insignificant
 <span class="sense"> 
 <span class="def">too small or unimportant to consider or worry about</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;trivial</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001718882.mp3"><img src="img/spkr_g.png"></a>&nbsp;You realize that your problems are insignificant in comparison.</span><span class="colloexa"><span class="collo">insignificant number/amount</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://unimportant#6504937708254a64972bf4d4ccdfcc9d_unimportant_s2"><span class="refhwd">unimportant</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insignificantly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insignificance</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insignificantly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insignificantly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insignificantly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insignificant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insignificant</span><span class="hyphenation frequent">in<span class="hs0"></span>sig<span class="hs0"></span>nif<span class="hs0"></span>i<span class="hs0"></span>cant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪɡˈnɪfɪkənt◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/insignificant0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/insignificant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18270,10 +18270,10 @@ insignificantly
 <span class="sense"> 
 <span class="def">too small or unimportant to consider or worry about</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;trivial</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001718882.mp3"><img src="img/spkr_g.png"></a>&nbsp;You realize that your problems are insignificant in comparison.</span><span class="colloexa"><span class="collo">insignificant number/amount</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://unimportant#6504937708254a64972bf4d4ccdfcc9d_unimportant_s2"><span class="refhwd">unimportant</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insignificantly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insignificance</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insincere
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insincere_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insincere_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insincere"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insincere</span><span class="hyphenation frequent">in<span class="hs0"></span>sin<span class="hs0"></span>cere</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪnˈsɪə◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈsɪr◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/insincere0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/insincere.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18324,10 +18324,10 @@ insincere
 <span class="def">pretending to be pleased, sympathetic etc, especially by saying nice things, but not really meaning what you say</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001415325.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insincere smile</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001415324.mp3"><img src="img/spkr_g.png"></a>&nbsp;an offer which she knew to be impractical and insincere</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insincerely</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insincerity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪnˈserəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insincerely
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insincerely_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insincerely_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insincere"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insincere</span><span class="hyphenation frequent">in<span class="hs0"></span>sin<span class="hs0"></span>cere</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪnˈsɪə◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈsɪr◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/insincere0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/insincere.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18378,10 +18378,10 @@ insincerely
 <span class="def">pretending to be pleased, sympathetic etc, especially by saying nice things, but not really meaning what you say</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001415325.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insincere smile</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001415324.mp3"><img src="img/spkr_g.png"></a>&nbsp;an offer which she knew to be impractical and insincere</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insincerely</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insincerity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪnˈserəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insincerity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insincerity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insincerity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insincere"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insincere</span><span class="hyphenation frequent">in<span class="hs0"></span>sin<span class="hs0"></span>cere</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪnˈsɪə◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈsɪr◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/insincere0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/insincere.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18432,10 +18432,10 @@ insincerity
 <span class="def">pretending to be pleased, sympathetic etc, especially by saying nice things, but not really meaning what you say</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001415325.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insincere smile</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001415324.mp3"><img src="img/spkr_g.png"></a>&nbsp;an offer which she knew to be impractical and insincere</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insincerely</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insincerity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsɪnˈserəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insinuate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insinuate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insinuate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insinuate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insinuate</span><span class="hyphenation">in<span class="hs0"></span>sin<span class="hs0"></span>u<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪnjueɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/c/insinuate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/insinuate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18458,10 +18458,10 @@ insinuate
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">formal</span>
 <span class="def"> to move yourself or a part of your body into a place</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001718893.mp3"><img src="img/spkr_g.png"></a>&nbsp;a large cat insinuated itself through the gap</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insinuation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insinuation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insinuation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insinuation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insinuation</span><span class="hyphenation">in<span class="hs0"></span>sin<span class="hs0"></span>u<span class="hs0"></span>a<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˌsɪnjuˈeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/6/ld41insinuation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/insinuation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18475,10 +18475,10 @@ insinuation
 <span class="example"><a href="sound://exa/bre/c/p008-001415364.mp3"><img src="img/spkr_g.png"></a>&nbsp;She rejected the insinuation that she was partly to blame.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insinuation_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[uncountable]</span>
 <span class="def"> when someone says something insinuating</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insipid
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insipid_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insipid_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insipid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insipid</span><span class="hyphenation">in<span class="hs0"></span>sip<span class="hs0"></span>id</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪpɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/insipid0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/insipid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19254,10 +19254,10 @@ insipid
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">not interesting, exciting, or attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001718894.mp3"><img src="img/spkr_g.png"></a>&nbsp;insipid colours</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insipidly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insipidness, insipidity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsəˈpɪdəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insipidly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insipidly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insipidly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insipid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insipid</span><span class="hyphenation">in<span class="hs0"></span>sip<span class="hs0"></span>id</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪpɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/insipid0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/insipid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20033,10 +20033,10 @@ insipidly
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">not interesting, exciting, or attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001718894.mp3"><img src="img/spkr_g.png"></a>&nbsp;insipid colours</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insipidly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insipidness, insipidity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsəˈpɪdəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insipidness, insipidity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insipidness, insipidity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insipidness, insipidity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insipid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insipid</span><span class="hyphenation">in<span class="hs0"></span>sip<span class="hs0"></span>id</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪpɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/insipid0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/insipid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20812,10 +20812,10 @@ insipidness, insipidity
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">not interesting, exciting, or attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001718894.mp3"><img src="img/spkr_g.png"></a>&nbsp;insipid colours</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insipidly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insipidness, insipidity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsəˈpɪdəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insist</span><span class="hyphenation frequent">in<span class="hs0"></span>sist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪst</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W2</span><span class="pos"> verb</span><span class="gram"> [intransitive]</span> <a href="sound://hwd/bre/1/insist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/insist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21169,10 +21169,10 @@ insist
 <span class="exponent"><span class="exp display">put your foot down</span>
 <span class="def"> to say very firmly that someone must not do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Ed was talking about dropping out of school, but Mom and Dad put their foot down.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insistence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insistence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insistence_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insistence"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insistence</span><span class="hyphenation">in<span class="hs0"></span>sis<span class="hs0"></span>tence</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪst<i>ə</i>ns</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/insistence0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/insistence.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Thesaurus</span>
@@ -21265,10 +21265,10 @@ insistence
 <span class="example"><a href="sound://exa/bre/5/p008-001415704.mp3"><img src="img/spkr_g.png"></a>&nbsp;his insistence that they discuss the problem</span></span><span class="gramexa"><span class="propformprep">insistence on</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001415707.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insistence on punctuality</span></span><span class="gramexa"><span class="propform">at somebody's insistence</span><span class="gloss"><span class="neutral"> (=</span>because someone insisted<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/a/p008-001415711.mp3"><img src="img/spkr_g.png"></a>&nbsp;At her father's insistence, she joined them for a drink.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insistent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insistent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insistent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insistent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insistent</span><span class="hyphenation">in<span class="hs0"></span>sis<span class="hs0"></span>tent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪst<i>ə</i>nt</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/insistent0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/insistent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21366,10 +21366,10 @@ insistent
 <span class="def">making a continuous pattern of sounds that is difficult to ignore</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001415730.mp3"><img src="img/spkr_g.png"></a>&nbsp;the music's insistent rhythm</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insistently</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001718917.mp3"><img src="img/spkr_g.png"></a>&nbsp;The bell rang again insistently.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insistently
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insistently_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insistently_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insistent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insistent</span><span class="hyphenation">in<span class="hs0"></span>sis<span class="hs0"></span>tent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪnˈsɪst<i>ə</i>nt</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/insistent0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/insistent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21467,10 +21467,10 @@ insistently
 <span class="def">making a continuous pattern of sounds that is difficult to ignore</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001415730.mp3"><img src="img/spkr_g.png"></a>&nbsp;the music's insistent rhythm</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insistently</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001718917.mp3"><img src="img/spkr_g.png"></a>&nbsp;The bell rang again insistently.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 in situ
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_in situ_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_in situ_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_in_situ"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">in situ</span><span class="hyphenation">in si<span class="hs0"></span>tu</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɪn ˈsɪtjuː</span><span class="amevarpron"><span class="neutral"> $ </span>ɪn ˈsaɪtuː</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/2/ld41in_situ.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/in_situ.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21480,10 +21480,10 @@ in situ
 <div class="etymology"><b>Origin:</b></div><span class="etymsense"><span class="d"></span><span class="etymcentury">1700-1800</span> <span class="etymlang">Latin</span> <span class="etymtran"> 'in place'</span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_in_situ_s1"></a>
 <span class="sense"> 
 <span class="def">if something remains in situ, it remains in its usual place</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insofar
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insofar_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insofar_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insofar"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insofar</span><span class="hyphenation">in<span class="hs0"></span>so<span class="hs0"></span>far</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɪnsəˈfɑː</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈfɑːr</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/e/ld41insofar.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41insofar.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21497,10 +21497,10 @@ insofar
 <li>It is separated only <span class="nodeword">insofar</span> as organization and method is concerned.</li>
 <li>Tammy, however, had succeeded, <span class="nodeword">insofar</span> as she had succeeded, despite her environment.</li>
 <li>Yes, <span class="nodeword">insofar</span> as the explanation I got.</li></ul></span></div> </span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="reflex"> in so far as</span><a href="entry://far#6504937708254a64972bf4d4ccdfcc9d_far_1_s37"> <span class="refhwd"><span class="neutral">at </span>far</span><span class="refhomnum">1</span><span class="refsensenum">(20)</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insole
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insole_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insole_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insole"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insole</span><span class="hyphenation">in<span class="hs0"></span>sole</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnsəʊl</span><span class="amevarpron"><span class="neutral"> $ </span>-soʊl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/ld41insole.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/insole.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -22025,10 +22025,10 @@ insole
 <span class="wswd">zoot suit, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_insole_s1"></a>
 <span class="sense"> 
 <span class="def">the inside part of a shoe, or a piece of cloth, leather etc which is the same shape as your foot that you put inside your shoe</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insolence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insolence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insolence_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insolent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insolent</span><span class="hyphenation">in<span class="hs0"></span>so<span class="hs0"></span>lent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnsələnt</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/insolent0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/insolent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -22161,10 +22161,10 @@ insolence
 <span class="def">rude and not showing any respect</span><span class="relatedwd"><span class="neutral"> → </span>cheeky</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001415778.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insolent tone of voice</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001415779.mp3"><img src="img/spkr_g.png"></a>&nbsp;You insolent child!</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://rude#6504937708254a64972bf4d4ccdfcc9d_rude_s8"><span class="refhwd">rude</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insolently</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insolence</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 insolent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insolent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_insolent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_insolent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">insolent</span><span class="hyphenation">in<span class="hs0"></span>so<span class="hs0"></span>lent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɪnsələnt</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/insolent0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/insolent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -22297,5 +22297,5 @@ insolent
 <span class="def">rude and not showing any respect</span><span class="relatedwd"><span class="neutral"> → </span>cheeky</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001415778.mp3"><img src="img/spkr_g.png"></a>&nbsp;an insolent tone of voice</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001415779.mp3"><img src="img/spkr_g.png"></a>&nbsp;You insolent child!</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://rude#6504937708254a64972bf4d4ccdfcc9d_rude_s8"><span class="refhwd">rude</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>insolently</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>insolence</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

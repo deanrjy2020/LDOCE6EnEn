@@ -1,5 +1,5 @@
 senatorial
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senatorial_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senatorial_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senator"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senator</span><span class="hyphenation frequent">sen<span class="hs0"></span>a<span class="hs0"></span>tor</span><span class="variant"><span class="neutral">, </span><span class="orthvar">Senator</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenətə</span><span class="amevarpron"><span class="neutral"> $ </span>-tər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="variant"><span class="neutral"> (</span><span class="linkword">written abbreviation</span><span class="abbr"> Sen.</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/0/senator0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/senator.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -328,10 +328,10 @@ senatorial
 <span class="sense"> 
 <span class="def">a member of the Senate or a senate</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000698259.mp3"><img src="img/spkr_g.png"></a>&nbsp;Senator Kennedy</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>senatorial</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsenəˈtɔːriəl◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 send
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_send_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_send_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_send"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">send</span><span class="hyphenation frequent">send</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">send</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>sent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">sent</span><span class="neutral">/</span></span><span class="neutral">)</span></span> <a href="sound://hwd/bre/b/send0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/send.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -2522,10 +2522,10 @@ send
 <span class="sense newline"><span class="sensenum">2</span><span class="geo">British English</span><span class="registerlab"> informal</span>
 <span class="def"> to make someone or something seem silly by copying them in a funny way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000698546.mp3"><img src="img/spkr_g.png"></a>&nbsp;The film hilariously sends up Hollywood disaster movies.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sender
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sender_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sender_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sender"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sender</span><span class="hyphenation">send<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsendə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/ld41sender.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/sender.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2675,10 +2675,10 @@ sender
 <span class="sense"> 
 <span class="def">the person who sent a particular letter, package, message etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001635208.mp3"><img src="img/spkr_g.png"></a>&nbsp;a package marked '<span class="colloinexa">return to sender</span>'</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 send-off
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_send-off_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_send-off_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_send_off"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">send-off</span><span class="hyphenation">ˈsend-off</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/5/send_off0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/amelasdesend-off.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2701,10 +2701,10 @@ send-off
 <span class="sense"> 
 <span class="def">a party or other occasion when people meet to say goodbye to someone who is leaving</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001635212.mp3"><img src="img/spkr_g.png"></a>&nbsp;The department <span class="colloinexa">gave</span> Tom a <span class="colloinexa">send-off</span> he won't forget!</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 send-up
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_send-up_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_send-up_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_send_up"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">send-up</span><span class="hyphenation">ˈsend-up</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/8/ld41send-up.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/send-up.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2744,10 +2744,10 @@ send-up
 <span class="sense"> 
 <span class="def">a film, article, show etc that copies someone or something in a way that makes them seem funny or silly</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;take-off</span><span class="gramexa"><span class="propformprep">send-up of</span>
 <span class="example"><a href="sound://exa/bre/b/p008-000700319.mp3"><img src="img/spkr_g.png"></a>&nbsp;a hilarious send-up of a Hollywood disaster movie</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Seneca
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Seneca_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Seneca_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Seneca_1"> </a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Seneca_2"> </a></div><a name="6504937708254a64972bf4d4ccdfcc9d_seneca_1"></a>
 <span class="entry">
@@ -2764,28 +2764,28 @@ Seneca
 <span class="def"> a member of the Seneca tribe</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_seneca_2_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="gram">[uncountable]</span>
 <span class="def"> a Native American language spoken by the Seneca tribe</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Senegal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Senegal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Senegal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senegal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Senegal</span><span class="hyphenation">Sen<span class="hs0"></span>e<span class="hs0"></span>gal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsenəˈɡɔːl</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000011010.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000011010.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_senegal_s1"></a>
 <span class="sense"> 
 <span class="def">a country in West Africa on the Atlantic coast. Population: 13,300,410 (2014). Capital: Dakar.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Senegalese</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsenəɡəˈliːz◂</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="pos"><span class="neutral">, </span>adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Senegalese
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Senegalese_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Senegalese_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senegal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Senegal</span><span class="hyphenation">Sen<span class="hs0"></span>e<span class="hs0"></span>gal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsenəˈɡɔːl</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000011010.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000011010.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_senegal_s1"></a>
 <span class="sense"> 
 <span class="def">a country in West Africa on the Atlantic coast. Population: 13,300,410 (2014). Capital: Dakar.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Senegalese</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsenəɡəˈliːz◂</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="pos"><span class="neutral">, </span>adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senescence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senescence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senescence_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senescent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senescent</span><span class="hyphenation">se<span class="hs0"></span>nes<span class="hs0"></span>cent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">səˈnes<i>ə</i>nt</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/4/ld41senescent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/senescent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2804,10 +2804,10 @@ senescence
 <span class="sense"> 
 <span class="def">becoming old and showing the effects of getting older</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;ageing</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000700330.mp3"><img src="img/spkr_g.png"></a>&nbsp;a senescent industry</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>senescence</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senescent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senescent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senescent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senescent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senescent</span><span class="hyphenation">se<span class="hs0"></span>nes<span class="hs0"></span>cent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">səˈnes<i>ə</i>nt</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/4/ld41senescent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/senescent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2826,10 +2826,10 @@ senescent
 <span class="sense"> 
 <span class="def">becoming old and showing the effects of getting older</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;ageing</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000700330.mp3"><img src="img/spkr_g.png"></a>&nbsp;a senescent industry</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>senescence</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senile
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senile_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senile_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senile"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senile</span><span class="hyphenation">se<span class="hs0"></span>nile</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsiːnaɪl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/senile0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/senile.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3667,10 +3667,10 @@ senile
 <span class="def">mentally confused or behaving strangely, because of old age</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000700347.mp3"><img src="img/spkr_g.png"></a>&nbsp;a senile old man</span>
 <span class="example"><a href="sound://exa/bre/3/p008-001635219.mp3"><img src="img/spkr_g.png"></a>&nbsp;She worries about <span class="colloinexa">going senile</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>senility</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">sɪˈnɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senile dementia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senile dementia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senile dementia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senile_dementia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senile dementia</span><span class="hyphenation">ˌsenile deˈmentia</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/senile_dementi0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadsenile_dementia.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4446,10 +4446,10 @@ senile dementia
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_senile_dementia_s1"></a>
 <span class="sense"> 
 <span class="def">a serious medical condition that affects the minds of some old people, and makes them confused and behave in a strange way</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senility
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senility_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senility_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senile"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senile</span><span class="hyphenation">se<span class="hs0"></span>nile</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsiːnaɪl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/senile0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/senile.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5287,20 +5287,20 @@ senility
 <span class="def">mentally confused or behaving strangely, because of old age</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000700347.mp3"><img src="img/spkr_g.png"></a>&nbsp;a senile old man</span>
 <span class="example"><a href="sound://exa/bre/3/p008-001635219.mp3"><img src="img/spkr_g.png"></a>&nbsp;She worries about <span class="colloinexa">going senile</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>senility</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">sɪˈnɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Senior
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Senior_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Senior_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senior"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Senior</span><span class="hyphenation">Se·ni·or</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsiːniə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">written abbreviation</span><span class="abbr"> Sr.</span><span class="geo"> American English,</span><span class="abbr"> Snr</span><span class="geo"> British English</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/d/ld42senior.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld42senior.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_senior_s1"></a>
 <span class="sense"> 
 <span class="def">used after the name of a man who has the same name as his son</span><span class="relatedwd"><span class="neutral"> → </span>Junior</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000700382.mp3"><img src="img/spkr_g.png"></a>&nbsp;John J. Wallace, Sr.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senior
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_senior_1"></a>
 <span class="entry">
@@ -6058,10 +6058,10 @@ senior
 <span class="sense"><span class="sensenum">4</span><span class="geo">British English</span>
 <span class="def"> an adult or a person who has reached an advanced level in a particular sport</span><span class="relatedwd"><span class="neutral"> → </span>junior</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001635240.mp3"><img src="img/spkr_g.png"></a>&nbsp;Juniors and seniors train together on Wednesdays.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senior citizen
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior citizen_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior citizen_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senior_citizen"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senior citizen</span><span class="hyphenation frequent">ˌsenior ˈcitizen</span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/senior_citizen0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/senior_citizen.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Thesaurus</span>
@@ -6103,10 +6103,10 @@ senior citizen
 <span class="example"><span class="neutral">· </span>The three-day event is a chance for old timers to get together and swap war stories.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_senior_citizen_s1"></a>
 <span class="sense"> 
 <span class="def">someone who is over 60 years old or who is <span class="nondv"><span class="refhwd">retired</span></span></span></span><span class="tail"></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senior high school
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior high school_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior high school_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senior_high_school"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senior high school</span><span class="hyphenation">ˌsenior ˈhigh school</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> ˌsenior ˈhigh</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/4/brelasdesenior_high_school.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadsenior_high_school.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6295,10 +6295,10 @@ senior high school
 <span class="wswd">valedictorian, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_senior_high_school_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="nondv"><span class="refhwd">high school</span></span></span><span class="relatedwd"><span class="neutral"> → </span>junior high school</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 seniority
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_seniority_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_seniority_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_seniority"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">seniority</span><span class="hyphenation">se<span class="hs0"></span>ni<span class="hs0"></span>or<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsiːniˈɒrəti</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɔː-, -ˈɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/8/seniority0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/seniority.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6331,10 +6331,10 @@ seniority
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">when you are older or higher in rank than someone else</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001635250.mp3"><img src="img/spkr_g.png"></a>&nbsp;a position of seniority</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senior moment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior moment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior moment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senior_moment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senior moment</span><span class="hyphenation">ˌsenior ˈmoment</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld5_senior_moment.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld5_senior_moment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -6347,10 +6347,10 @@ senior moment
 <span class="sense"> 
 <span class="def">a time when you cannot remember something, because you are getting older – used humorously</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/ldoce5_exa001440.mp3"><img src="img/spkr_g.png"></a>&nbsp;I <span class="colloinexa">had a senior moment</span> and just couldn't think of his name.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senior school
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior school_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senior school_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senior_school"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senior school</span><span class="hyphenation">ˈsenior ˌschool</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/4/ld41senior_school.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41senior_school.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6364,10 +6364,10 @@ senior school
 <li>Two-thirds had attended a school visit which would have required organisation by <span class="nodeword">senior</span> school management.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_senior_school_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">secondary school</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senna
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senna_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senna_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senna"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senna</span><span class="hyphenation">sen<span class="hs0"></span>na</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/d/ld41senna.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/senna.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6537,10 +6537,10 @@ senna
 <span class="wswd">witch-hazel, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_senna_s1"></a>
 <span class="sense"> 
 <span class="def">a tropical plant with a fruit that is often used to make a medicine to help your <span class="nondv"><span class="refhwd">bowel</span><span class="suffix">s</span></span> work</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensation</span><span class="hyphenation frequent">sen<span class="hs0"></span>sa<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">senˈseɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span> <a href="sound://hwd/bre/5/sensation0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/sensation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6830,10 +6830,10 @@ sensation
 <span class="example"><span class="neutral">· </span>He felt a tingling sensation down his left side.</span></span>
 <span class="collocate"><span class="colloc collo">cause/produce a sensation</span>
 <span class="example"><span class="neutral">· </span>The drug can produce strange sensations in some patients.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensational
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensational_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensational_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensational"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensational</span><span class="hyphenation frequent">sen<span class="hs0"></span>sa<span class="hs0"></span>tion<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">senˈseɪʃ<i>ə</i>nəl</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/sensational0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/sensational.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6894,10 +6894,10 @@ sensational
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">informal</span>
 <span class="def"> very good</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;stunning</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001635272.mp3"><img src="img/spkr_g.png"></a>&nbsp;She looked sensational.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensationally</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensationalism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensationalism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensationalism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensationalism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensationalism</span><span class="hyphenation">sen<span class="hs0"></span>sa<span class="hs0"></span>tion<span class="hs0"></span>al<span class="hs0"></span>is<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">senˈseɪʃ<i>ə</i>nəlɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/3/brelasdesensationalism.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/sensationalism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6911,10 +6911,10 @@ sensationalism
 <li>The culture of the country is increasingly enrolled in the junk cults of celebrity, <span class="nodeword">sensationalism</span> and gossip.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sensationalism_s1"></a>
 <span class="sense"> 
 <span class="def">a way of reporting events or stories that makes them seem as strange, exciting, or shocking as possible – used to show disapproval</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensationalist</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensationalist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensationalist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensationalist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensationalism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensationalism</span><span class="hyphenation">sen<span class="hs0"></span>sa<span class="hs0"></span>tion<span class="hs0"></span>al<span class="hs0"></span>is<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">senˈseɪʃ<i>ə</i>nəlɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/3/brelasdesensationalism.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/sensationalism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6928,10 +6928,10 @@ sensationalist
 <li>The culture of the country is increasingly enrolled in the junk cults of celebrity, <span class="nodeword">sensationalism</span> and gossip.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sensationalism_s1"></a>
 <span class="sense"> 
 <span class="def">a way of reporting events or stories that makes them seem as strange, exciting, or shocking as possible – used to show disapproval</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensationalist</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensationalize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensationalize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensationalize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensationalize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensationalize</span><span class="hyphenation">sen<span class="hs0"></span>sa<span class="hs0"></span>tion<span class="hs0"></span>al<span class="hs0"></span>ize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> sensationalise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">senˈseɪʃ<i>ə</i>nəlaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/5/sensationalize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadsensationalize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -6947,10 +6947,10 @@ sensationalize
 <span class="sense"> 
 <span class="def">to deliberately make something seem as strange, exciting, or shocking as possible – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000700608.mp3"><img src="img/spkr_g.png"></a>&nbsp;The media often sensationalizes crime.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensationally
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensationally_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensationally_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensational"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensational</span><span class="hyphenation frequent">sen<span class="hs0"></span>sa<span class="hs0"></span>tion<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">senˈseɪʃ<i>ə</i>nəl</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/sensational0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/sensational.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7011,10 +7011,10 @@ sensationally
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">informal</span>
 <span class="def"> very good</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;stunning</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001635272.mp3"><img src="img/spkr_g.png"></a>&nbsp;She looked sensational.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensationally</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sense
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sense_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sense_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sense_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sense_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_sense_1"></a>
 <span class="entry">
@@ -9543,19 +9543,19 @@ sense
 <span class="example"><span class="neutral">· </span>Luke paused and she sensed his reluctance to continue.</span></span>
 <span class="collocate"><span class="colloc collo">sense somebody's mood</span><span class="collgloss"><span class="neutral"> (=</span>be aware of how someone is feeling<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>He instinctively sensed her mood and changed the subject.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Sense and Sensibility
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Sense and Sensibility_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Sense and Sensibility_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sense_and_sensibility"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Sense and Sensibility</span><span class="hyphenation">ˌSense and Sensiˈbility</span> <a href="sound://hwd/bre/6/p028-000011016.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000011016.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sense_and_sensibility_s1"></a>
 <span class="sense"> 
 <span class="def">(1811) a book by Jane <span class="nondv"><span class="refhwd">austen</span></span> about two sisters, Elinor, who is a very sensible person, and Marianne, who is a very romantic and emotional person, and the difficulties they face in finding suitable husbands. It was made into a successful film in 1995.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senseless
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senseless_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senseless_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senseless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senseless</span><span class="hyphenation">sense<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensləs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/senseless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/senseless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10408,10 +10408,10 @@ senseless
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">unconscious</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000700830.mp3"><img src="img/spkr_g.png"></a>&nbsp;He had been <span class="colloinexa">beaten senseless</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>senselessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>senselessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senselessly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senselessly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senselessly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senseless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senseless</span><span class="hyphenation">sense<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensləs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/senseless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/senseless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11264,10 +11264,10 @@ senselessly
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">unconscious</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000700830.mp3"><img src="img/spkr_g.png"></a>&nbsp;He had been <span class="colloinexa">beaten senseless</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>senselessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>senselessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 senselessness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senselessness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_senselessness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_senseless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">senseless</span><span class="hyphenation">sense<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensləs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/senseless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/senseless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12120,10 +12120,10 @@ senselessness
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">unconscious</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000700830.mp3"><img src="img/spkr_g.png"></a>&nbsp;He had been <span class="colloinexa">beaten senseless</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>senselessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>senselessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sense organ
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sense organ_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sense organ_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sense_organ"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sense organ</span><span class="hyphenation">ˈsense ˌorgan</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld41sense_organ.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/sense_organ.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12552,10 +12552,10 @@ sense organ
 <span class="wswd">yolk, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sense_organ_s1"></a>
 <span class="sense"> 
 <span class="def">a part of your body through which you see, smell, hear, taste, or feel something</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensibility
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensibility_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensibility_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensibility"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensibility</span><span class="hyphenation">sen<span class="hs0"></span>si<span class="hs0"></span>bil<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsensəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>sensibilities</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/c/sensibility0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/sensibility.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12608,10 +12608,10 @@ sensibility
 <span class="sense"><span class="sensenum">2</span><span class="gram">[uncountable]</span>
 <span class="def"> the ability to understand feelings, especially those expressed in literature or art</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000700866.mp3"><img src="img/spkr_g.png"></a>&nbsp;the sensibility of the artist</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensible
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensible_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensible_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensible"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensible</span><span class="hyphenation frequent">sen<span class="hs0"></span>si<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/sensible0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/sensible.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13243,10 +13243,10 @@ sensible
 <span class="sense newline"><span class="sensenum">4</span><a name="6504937708254a64972bf4d4ccdfcc9d_sensible_s5"></a><span class="lexunit">be sensible of something</span><span class="registerlab"> literary</span>
 <span class="def"> to know or realize that something exists or is true</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;aware</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001777420.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was very sensible of the difficult situation she was in.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensibly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensibly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensibly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensibly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensible"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensible</span><span class="hyphenation frequent">sen<span class="hs0"></span>si<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/sensible0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/sensible.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13878,10 +13878,10 @@ sensibly
 <span class="sense newline"><span class="sensenum">4</span><a name="6504937708254a64972bf4d4ccdfcc9d_sensible_s5"></a><span class="lexunit">be sensible of something</span><span class="registerlab"> literary</span>
 <span class="def"> to know or realize that something exists or is true</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;aware</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001777420.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was very sensible of the difficult situation she was in.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensibly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensitive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensitive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensitive</span><span class="hyphenation frequent">sen<span class="hs0"></span>si<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensətɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/sensitive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/sensitive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -14371,10 +14371,10 @@ sensitive
 <span class="def"> able to understand or express yourself through art, music, literature etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000700953.mp3"><img src="img/spkr_g.png"></a>&nbsp;a very sensitive performance</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensitively</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001982831.mp3"><img src="img/spkr_g.png"></a>&nbsp;It is an issue which needs to be handled sensitively.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensitively
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitively_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitively_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensitive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensitive</span><span class="hyphenation frequent">sen<span class="hs0"></span>si<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensətɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/sensitive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/sensitive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -14864,10 +14864,10 @@ sensitively
 <span class="def"> able to understand or express yourself through art, music, literature etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000700953.mp3"><img src="img/spkr_g.png"></a>&nbsp;a very sensitive performance</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensitively</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001982831.mp3"><img src="img/spkr_g.png"></a>&nbsp;It is an issue which needs to be handled sensitively.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensitivity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitivity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitivity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensitivity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensitivity</span><span class="hyphenation frequent">sen<span class="hs0"></span>si<span class="hs0"></span>tiv<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsensəˈtɪvəti</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>sensitivities</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/e/ld41sensitivity.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadsensitivity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -15037,10 +15037,10 @@ sensitivity
 <span class="sense newline"><span class="sensenum">8</span><span class="signpost">reaction to new situations</span><span class="gram"> [countable, uncountable]</span>
 <span class="def"> the fact of quickly reacting to new situations</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001777542.mp3"><img src="img/spkr_g.png"></a>&nbsp;the market's price sensitivity</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensitization
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitization_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitization_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensitize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensitize</span><span class="hyphenation">sen<span class="hs0"></span>si<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> sensitise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensətaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/9/ld41sensitize.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/sensitize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -15403,10 +15403,10 @@ sensitization
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">technical</span>
 <span class="def"> to treat a material or a piece of equipment so that it will react to physical or chemical changes</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000701021.mp3"><img src="img/spkr_g.png"></a>&nbsp;sensitized photographic paper</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensitization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsensətaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-tə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensitize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensitize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensitize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensitize</span><span class="hyphenation">sen<span class="hs0"></span>si<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> sensitise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensətaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/9/ld41sensitize.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/sensitize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -15769,10 +15769,10 @@ sensitize
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">technical</span>
 <span class="def"> to treat a material or a piece of equipment so that it will react to physical or chemical changes</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000701021.mp3"><img src="img/spkr_g.png"></a>&nbsp;sensitized photographic paper</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensitization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsensətaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-tə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensor_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensor</span><span class="hyphenation frequent">sen<span class="hs0"></span>sor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/censor_n0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/censor1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16013,10 +16013,10 @@ sensor
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">sensible</span></span><span class="w"><span class="wfwd">insensible</span></span><span class="w"><span class="wfwd">senseless</span></span><span class="w"><span class="wfwd">sensitive</span> ≠ <span class="opp"><span class="wfwd">insensitive</span></span></span><span class="w"><span class="wfwd">sensory</span></span><span class="w"><span class="wfwd">nonsensical</span></span><span class="w"><span class="wfwd">insensate</span></span></span><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">sense</span> ≠ <span class="opp"><span class="wfwd">nonsense</span></span></span><span class="w"><span class="wfwd">sensibility</span> ≠ <span class="opp"><span class="wfwd">insensibility</span></span></span><span class="w"><span class="wfwd">sensitivity</span> ≠ <span class="opp"><span class="wfwd">insensitivity</span></span></span><span class="w"><span class="wfwd">senselessness</span></span><span class="w"><span class="wfwd">sensitization</span></span><span class="w"><span class="wfwd">sensor</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">sensibly</span></span><span class="w"><span class="wfwd">senselessly</span></span><span class="w"><span class="wfwd">sensitively</span> ≠ <span class="opp"><span class="wfwd">insensitively</span></span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">sense</span></span><span class="w"><span class="wfwd">sensitize</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sensor_s1"></a>
 <span class="sense"> 
 <span class="def">a piece of equipment used for discovering the presence of light, heat, movement etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensory
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensory_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensory_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensory"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensory</span><span class="hyphenation">sen<span class="hs0"></span>so<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsensəri</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/sensory0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/sensory.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16539,10 +16539,10 @@ sensory
 <span class="def">relating to or using your senses of sight, hearing, smell, taste, or touch</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000701049.mp3"><img src="img/spkr_g.png"></a>&nbsp;sensory stimuli such as music</span>
 <span class="example"><a href="sound://exa/bre/1/p008-000701050.mp3"><img src="img/spkr_g.png"></a>&nbsp;sensory deprivation</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://ESP#6504937708254a64972bf4d4ccdfcc9d_esp_s1"> <span class="refhwd">ESP</span><span class="refsensenum">(1)</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensual
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensual_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensual_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensual"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensual</span><span class="hyphenation">sen<span class="hs0"></span>su<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenʃuəl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/sensual0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/sensual.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16618,10 +16618,10 @@ sensual
 <span class="def">interested in or making you think of physical pleasure, especially sexual pleasure</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000701070.mp3"><img src="img/spkr_g.png"></a>&nbsp;the faint smile on his sensual mouth</span>
 <span class="example"><a href="sound://exa/bre/5/p008-000701071.mp3"><img src="img/spkr_g.png"></a>&nbsp;a sensual woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensually</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>sensuality</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsenʃuˈæləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensualist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensualist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensualist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensualist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensualist</span><span class="hyphenation">sen<span class="hs0"></span>su<span class="hs0"></span>al<span class="hs0"></span>ist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenʃuəlɪst</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/sensualist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/sensualist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16634,10 +16634,10 @@ sensualist
 <li>Monsieur Humbrecht must be a <span class="nodeword">sensualist</span> at heart.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sensualist_s1"></a>
 <span class="sense"> 
 <span class="def">someone who is only interested in physical pleasure</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensuality
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensuality_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensuality_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensual"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensual</span><span class="hyphenation">sen<span class="hs0"></span>su<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenʃuəl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/sensual0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/sensual.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16713,10 +16713,10 @@ sensuality
 <span class="def">interested in or making you think of physical pleasure, especially sexual pleasure</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000701070.mp3"><img src="img/spkr_g.png"></a>&nbsp;the faint smile on his sensual mouth</span>
 <span class="example"><a href="sound://exa/bre/5/p008-000701071.mp3"><img src="img/spkr_g.png"></a>&nbsp;a sensual woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensually</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>sensuality</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsenʃuˈæləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensually
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensually_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensually_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensual"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensual</span><span class="hyphenation">sen<span class="hs0"></span>su<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenʃuəl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/sensual0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/sensual.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16792,10 +16792,10 @@ sensually
 <span class="def">interested in or making you think of physical pleasure, especially sexual pleasure</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000701070.mp3"><img src="img/spkr_g.png"></a>&nbsp;the faint smile on his sensual mouth</span>
 <span class="example"><a href="sound://exa/bre/5/p008-000701071.mp3"><img src="img/spkr_g.png"></a>&nbsp;a sensual woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensually</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>sensuality</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsenʃuˈæləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensuous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensuous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensuous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensuous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensuous</span><span class="hyphenation">sen<span class="hs0"></span>su<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenʃuəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/sensuous0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/sensuous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16983,10 +16983,10 @@ sensuous
 <span class="def"> attractive in a sexual way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001635324.mp3"><img src="img/spkr_g.png"></a>&nbsp;full sensuous lips</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001777439.mp3"><img src="img/spkr_g.png"></a>&nbsp;a beautiful and sensuous young woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensuously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>sensuousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensuously
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensuously_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensuously_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensuous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensuous</span><span class="hyphenation">sen<span class="hs0"></span>su<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenʃuəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/sensuous0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/sensuous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17174,10 +17174,10 @@ sensuously
 <span class="def"> attractive in a sexual way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001635324.mp3"><img src="img/spkr_g.png"></a>&nbsp;full sensuous lips</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001777439.mp3"><img src="img/spkr_g.png"></a>&nbsp;a beautiful and sensuous young woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensuously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>sensuousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sensuousness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensuousness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sensuousness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sensuous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sensuous</span><span class="hyphenation">sen<span class="hs0"></span>su<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenʃuəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/sensuous0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/sensuous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17365,10 +17365,10 @@ sensuousness
 <span class="def"> attractive in a sexual way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001635324.mp3"><img src="img/spkr_g.png"></a>&nbsp;full sensuous lips</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001777439.mp3"><img src="img/spkr_g.png"></a>&nbsp;a beautiful and sensuous young woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sensuously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>sensuousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sent</span><span class="hyphenation">sent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">sent</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/cent0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/cent1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17419,10 +17419,10 @@ sent
 <span class="example"><span class="neutral">· </span>Smith's lawyer battled to stop him being sent for trial in Britain.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sent_s1"></a>
 <span class="sense"> 
 <span class="def">the past tense and past participle of <span class="nondv"><span class="refhwd">send</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sentence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentence_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentence_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentence_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_sentence_1"></a>
 <span class="entry">
@@ -19174,10 +19174,10 @@ sentence
 <span class="sense"> 
 <span class="def">if a judge sentences someone who is guilty of a crime, they give them a punishment</span><span class="gramexa"><span class="propform">sentence somebody to something</span>
 <span class="example"><a href="sound://exa/bre/1/p008-000701181.mp3"><img src="img/spkr_g.png"></a>&nbsp;Sanchez was sentenced to three years in prison.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sentence adverb
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentence adverb_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentence adverb_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sentence_adverb"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sentence adverb</span><span class="hyphenation">ˈsentence ˌadverb</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/sentence_adver0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadsentence_adverb.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -19382,10 +19382,10 @@ sentence adverb
 <span class="wswd">vocative, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sentence_adverb_s1"></a>
 <span class="sense"> 
 <span class="def">an adverb that relates to the whole sentence that contains it</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sententious
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sententious_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sententious_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sententious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sententious</span><span class="hyphenation">sen<span class="hs0"></span>ten<span class="hs0"></span>tious</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">senˈtenʃəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/b/ld41sententious.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/sententious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19403,10 +19403,10 @@ sententious
 <span class="sense"> 
 <span class="def">telling people how they should behave – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000701202.mp3"><img src="img/spkr_g.png"></a>&nbsp;sententious remarks</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sententiously</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sententiously
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sententiously_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sententiously_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sententious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sententious</span><span class="hyphenation">sen<span class="hs0"></span>ten<span class="hs0"></span>tious</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">senˈtenʃəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/b/ld41sententious.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/sententious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19424,10 +19424,10 @@ sententiously
 <span class="sense"> 
 <span class="def">telling people how they should behave – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000701202.mp3"><img src="img/spkr_g.png"></a>&nbsp;sententious remarks</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>sententiously</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sentient
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentient_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentient_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sentient"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sentient</span><span class="hyphenation">sen<span class="hs0"></span>tient</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsenʃ<i>ə</i>nt</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span><span class="linkword"> or</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/3/ld41sentient.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/sentient.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19450,10 +19450,10 @@ sentient
 <span class="sense"> 
 <span class="def">able to experience things through your senses</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000701217.mp3"><img src="img/spkr_g.png"></a>&nbsp;Man is a sentient being.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sentiment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentiment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sentiment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_sentiment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">sentiment</span><span class="hyphenation frequent">sen<span class="hs0"></span>ti<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈsentəmənt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span> <a href="sound://hwd/bre/6/sentiment0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/sentiment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19659,5 +19659,5 @@ sentiment
 <span class="sense"><span class="sensenum">2</span><span class="gram">[uncountable]</span>
 <span class="def"> feelings of pity, love, sadness etc that are often considered to be too strong or not suitable for a particular situation</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;emotion</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000701240.mp3"><img src="img/spkr_g.png"></a>&nbsp;There's no place for sentiment in business!</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

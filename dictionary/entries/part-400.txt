@@ -1,5 +1,5 @@
 radioactive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radioactive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radioactive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radioactive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radioactive</span><span class="hyphenation frequent">ra<span class="hs0"></span>di<span class="hs0"></span>o<span class="hs0"></span>ac<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiəʊˈæktɪv◂</span><span class="amevarpron"><span class="neutral"> $ </span>-dioʊ-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/brelasderadioactive.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/radioactive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -329,10 +329,10 @@ radioactive
 <span class="def">a radioactive substance is dangerous because it contains <span class="nondv"><span class="refhwd">radiation</span><span class="gloss"><span class="neutral"> (=</span>a form of energy that can harm living things<span class="neutral">)</span></span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000470462.mp3"><img src="img/spkr_g.png"></a>&nbsp;the problem of how to dispose of <span class="colloinexa">radioactive waste</span></span>
 <span class="example"><a href="sound://exa/bre/4/p008-000470463.mp3"><img src="img/spkr_g.png"></a>&nbsp;a consignment of <span class="colloinexa">highly radioactive</span> plutonium</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radioactive dating
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radioactive dating_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radioactive dating_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radioactive_dating"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radioactive dating</span><span class="hyphenation">ˌradioactive ˈdating</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/7/radioactive_da0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/radioactive_dating.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -537,10 +537,10 @@ radioactive dating
 <span class="wswd">zero, <span class="pos">number</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radioactive_dating_s1"></a>
 <span class="sense"> 
 <span class="def">a scientific method of calculating the age of a very old object by measuring the amount of a certain substance in it</span><span class="brequiv"> <span class="synopp">SYN</span> carbon dating<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radioactive waste
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radioactive waste_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radioactive waste_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radioactive_waste"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radioactive waste</span><span class="hyphenation">ˌradioactive ˈwaste</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/b/radioactive_wa0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/radioactive_waste.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -610,10 +610,10 @@ radioactive waste
 <span class="wswd">waste product, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radioactive_waste_s1"></a>
 <span class="sense"> 
 <span class="def">harmful radioactive substances that remain after energy has been produced in a <span class="nondv"><span class="refhwd">nuclear reactor</span></span></span><span class="syn"> <span class="synopp">SYN</span> &nbsp;nuclear waste</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radioactivity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radioactivity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radioactivity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radioactivity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radioactivity</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>o<span class="hs0"></span>ac<span class="hs0"></span>tiv<span class="hs0"></span>i<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiəʊækˈtɪvəti</span><span class="amevarpron"><span class="neutral"> $ </span>-dioʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/radioactivity0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/radioactivity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -826,10 +826,10 @@ radioactivity
 <span class="def">the sending out of <span class="nondv"><span class="refhwd">radiation</span><span class="gloss"><span class="neutral"> (=</span>a form of energy<span class="neutral">)</span></span></span> when the <span class="nondv"><span class="refhwd">nucleus</span><span class="gloss"><span class="neutral"> (=</span>central part<span class="neutral">)</span></span></span> of an atom has broken apart</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001628340.mp3"><img src="img/spkr_g.png"></a>&nbsp;the discovery of radioactivity</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001628341.mp3"><img src="img/spkr_g.png"></a>&nbsp;high levels of radioactivity</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radio beacon
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio beacon_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio beacon_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radio_beacon"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radio beacon</span><span class="hyphenation">ˈradio ˌbeacon</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/ld41radio_beacon.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/radio_beacon.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1029,10 +1029,10 @@ radio beacon
 <span class="wswd">zeppelin, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radio_beacon_s1"></a>
 <span class="sense"> 
 <span class="def">a tower that sends out radio signals to help aircraft stay on the correct course</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radiocarbon dating
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiocarbon dating_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiocarbon dating_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radiocarbon_dating"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radiocarbon dating</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>o<span class="hs0"></span>car<span class="hs0"></span>bon dat<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiəʊkɑːbən ˈdeɪtɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-dioʊkɑːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/1/ld41radiocarbon_da.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/radiocarbon_dating.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1049,10 +1049,10 @@ radiocarbon dating
 <li>This is the basis of conventional <span class="nodeword">radiocarbon</span> dating.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radiocarbon_dating_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="nondv"><span class="refhwd">carbon dating</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radio-cassette player
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio-cassette player_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio-cassette player_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radio_cassette_player"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radio-cassette player</span><span class="hyphenation">ˌradio-casˈsette ˌplayer</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/radio_cassette0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadradio-cassette_player.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1142,19 +1142,19 @@ radio-cassette player
 <span class="wswd">walkie-talkie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radio_cassette_player_s1"></a>
 <span class="sense"> 
 <span class="def">a piece of equipment that contains both a radio and a <span class="nondv"><span class="refhwd">cassette player</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Radio City Music Hall
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Radio City Music Hall_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Radio City Music Hall_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radio_city_music_hall"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Radio City Music Hall</span><span class="hyphenation">ˌRadio City ˈMusic Hall</span> <a href="sound://hwd/bre/9/p028-000010205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/p028-000010205.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radio_city_music_hall_s1"></a>
 <span class="sense"> 
 <span class="def">a large theatre in New York City, where concerts, film <span class="nondv"><span class="refhwd">festival</span><span class="suffix">s</span></span>, the <span class="nondv"><span class="refhwd">tony award</span><span class="suffix">s</span></span> ceremony, and shows with lots of singing and dancing take place</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radio-controlled
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio-controlled_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio-controlled_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radio_controlled"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radio-controlled</span><span class="hyphenation">ˌradio-conˈtrolled</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/radio_controll0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/laadradio-controlled.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1172,10 +1172,10 @@ radio-controlled
 <span class="sense"> 
 <span class="def">controlled from far away using radio signals</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001628346.mp3"><img src="img/spkr_g.png"></a>&nbsp;a radio-controlled toy car</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radiogram
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiogram_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiogram_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radiogram"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radiogram</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>o<span class="hs0"></span>gram</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪdiəʊɡræm</span><span class="amevarpron"><span class="neutral"> $ </span>-dioʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/ld41radiogram.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadradiogram.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -1260,10 +1260,10 @@ radiogram
 <span class="wswd">walkie-talkie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radiogram_s1"></a>
 <span class="sense"> <span class="geo">British English</span>
 <span class="def"> a piece of furniture, popular in the 1950s, which contained a radio and a record player</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radiographer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiographer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiographer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radiographer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radiographer</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>og<span class="hs0"></span>ra<span class="hs0"></span>pher</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiˈɒɡrəfə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɑːɡrəfər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld41radiographer.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/radiographer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1637,10 +1637,10 @@ radiographer
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radiographer_s1"></a>
 <span class="sense"> 
 <span class="def">someone whose job is to take <span class="nondv"><span class="refhwd">X-ray</span></span> photographs of the inside of people's bodies, or who treats people for illnesses using an X-ray machine</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radiography
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiography_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiography_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radiography"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radiography</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>og<span class="hs0"></span>ra<span class="hs0"></span>phy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiˈɒɡrəfi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɑːɡ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/a/ld41radiography.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/radiography.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1966,10 +1966,10 @@ radiography
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radiography_s1"></a>
 <span class="sense"> 
 <span class="def">the taking of <span class="nondv"><span class="refhwd">X-ray</span></span> photographs of the inside of people's bodies for medical purposes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radiologist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiologist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiologist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radiologist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radiologist</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>ol<span class="hs0"></span>o<span class="hs0"></span>gist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiˈɒlədʒɪst</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/radiologist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadradiologist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2295,10 +2295,10 @@ radiologist
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radiologist_s1"></a>
 <span class="sense"> 
 <span class="def">a hospital doctor who is trained in the use of <span class="nondv"><span class="refhwd">radiation</span></span> to treat people</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radiology
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiology_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiology_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radiology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radiology</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>ol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiˈɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/7/radiology0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/radiology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2504,10 +2504,10 @@ radiology
 <span class="wswd">wetting agent, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radiology_s1"></a>
 <span class="sense"> 
 <span class="def">the study and medical use of <span class="nondv"><span class="refhwd">radiation</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radio-telephone
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio-telephone_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio-telephone_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radio_telephone"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radio-telephone</span><span class="hyphenation">ˌradio-ˈtelephone</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/radio_telephon0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41radio-telephon.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -2621,10 +2621,10 @@ radio-telephone
 <span class="wswd">wiretapping, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radio_telephone_s1"></a>
 <span class="sense"> 
 <span class="def">a telephone that works by sending and receiving radio signals and can be used in a car, boat etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radio telescope
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio telescope_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio telescope_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radio_telescope"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radio telescope</span><span class="hyphenation">ˌradio ˈtelescope</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/ld41radio_telescop.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/radio_telescope.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2743,10 +2743,10 @@ radio telescope
 <span class="wswd">zenith, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radio_telescope_s1"></a>
 <span class="sense"> 
 <span class="def">a piece of equipment that collects <span class="nondv"><span class="refhwd">radio wave</span><span class="suffix">s</span></span> from space and is used to find stars and other objects in space</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radiotherapist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiotherapist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiotherapist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radiotherapy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radiotherapy</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>o<span class="hs0"></span>ther<span class="hs0"></span>a<span class="hs0"></span>py</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiəʊˈθerəpi</span><span class="amevarpron"><span class="neutral"> $ </span>-dioʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/radiotherapy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/radiotherapy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3080,10 +3080,10 @@ radiotherapist
 <span class="example"><span class="neutral">· </span>Other patients who did not <span class="colloinexa">receive radiotherapy</span> received up to 15 intrathecal injections in the first year.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radiotherapy_s1"></a>
 <span class="sense"> 
 <span class="def">the treatment of illnesses using <span class="nondv"><span class="refhwd">radiation</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>radiotherapist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radiotherapy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiotherapy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radiotherapy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radiotherapy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radiotherapy</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>o<span class="hs0"></span>ther<span class="hs0"></span>a<span class="hs0"></span>py</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌreɪdiəʊˈθerəpi</span><span class="amevarpron"><span class="neutral"> $ </span>-dioʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/radiotherapy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/radiotherapy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3417,19 +3417,19 @@ radiotherapy
 <span class="example"><span class="neutral">· </span>Other patients who did not <span class="colloinexa">receive radiotherapy</span> received up to 15 intrathecal injections in the first year.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radiotherapy_s1"></a>
 <span class="sense"> 
 <span class="def">the treatment of illnesses using <span class="nondv"><span class="refhwd">radiation</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>radiotherapist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Radio Times, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Radio Times, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Radio Times, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radio_times_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Radio Times, The</span><span class="hyphenation">ˌRadio ˈTimes, The</span> <a href="sound://hwd/bre/3/p028-000010206.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld5_radio_times_t.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radio_times_the_s1"></a>
 <span class="sense"> 
 <span class="def">a British weekly magazine that gives the times and details of television and radio programmes, as well as articles about programmes, actors etc</span><span class="crossref"><span class="neutral"> →</span><a href="entry://TV Guide#6504937708254a64972bf4d4ccdfcc9d_tv_guide"> <span class="refhwd">TV Guide</span></a><a href="entry://TV Times#6504937708254a64972bf4d4ccdfcc9d_tv_times"><span class="neutral">, </span><span class="refhwd">TV Times</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radio wave
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio wave_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radio wave_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radio_wave"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radio wave</span><span class="hyphenation">ˈradio ˌwave</span><span class="pos"> noun</span><span class="gram"> [countable usually plural]</span> <a href="sound://hwd/bre/b/ld41radio_wave.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadradio_wave.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -3498,10 +3498,10 @@ radio wave
 <span class="wswd">voltmeter, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radio_wave_s1"></a>
 <span class="sense"> 
 <span class="def">a form of electric energy that can move through air or space</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radish
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radish_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radish_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radish"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radish</span><span class="hyphenation">rad<span class="hs0"></span>ish</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrædɪʃ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/radish0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/radish.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3921,10 +3921,10 @@ radish
 <span class="wswd">Yorkshire pudding, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radish_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/radish.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a small vegetable whose red or white root is eaten raw and has a strong spicy taste</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radium
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radium_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radium_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radium"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radium</span><span class="hyphenation">ra<span class="hs0"></span>di<span class="hs0"></span>um</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪdiəm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/ld41radium.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/radium.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4005,10 +4005,10 @@ radium
 <span class="wswd">zinc, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radium_s1"></a>
 <span class="sense"> 
 <span class="def">a white metal that is <span class="nondv"><span class="refhwd">radioactive</span></span> and is used in the treatment of diseases such as <span class="nondv"><span class="refhwd">cancer</span></span>. It is a chemical <span class="nondv"><span class="refhwd">element</span></span>: symbol Ra</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radius
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radius_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radius_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radius"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radius</span><span class="hyphenation frequent">ra<span class="hs0"></span>di<span class="hs0"></span>us</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪdiəs</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>radii</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-diaɪ</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/radius0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/radius.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4545,19 +4545,19 @@ radius
 <span class="example"><a href="sound://exa/bre/e/p008-001628350.mp3"><img src="img/spkr_g.png"></a>&nbsp;There are more than a dozen golf courses within a 15-mile radius of St Andrews.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radius_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">technical</span>
 <span class="def"> the outer bone of the lower part of your arm</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Radley, Boo
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Radley, Boo_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Radley, Boo_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radley_boo"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Radley, Boo</span><span class="hyphenation">Rad<span class="hs0"></span>ley, Boo</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrædli</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/4/p028-000010207.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/lpd_radley.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radley_boo_s1"></a>
 <span class="sense"> 
 <span class="def">a character in the book<span class="bookfilm"> To Kill a Mockingbird</span> (1960) by Harper Lee. He is locked in the house by his father as a punishment, and is never allowed out. Because the people in the town never see him, they believe many strange stories about him, and think that he comes out at night to hunt and eat <span class="nondv"> <span class="refhwd">squirrel</span><span class="suffix">s</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radon
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radon_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radon_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radon"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radon</span><span class="hyphenation">ra<span class="hs0"></span>don</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪdɒn</span><span class="amevarpron"><span class="neutral"> $ </span>-dɑːn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/radon0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/radon.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4652,10 +4652,10 @@ radon
 <span class="example"><span class="neutral">· </span>In recent years, concern has been raised over exposure to ionizing radiation from <span class="colloinexa">radon gas</span>.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radon_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">radioactive</span></span> gas that is used in the treatment of diseases such as <span class="nondv"><span class="refhwd">cancer</span></span>. It is a chemical <span class="nondv"><span class="refhwd">element</span></span>: symbol Rn</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 radwaste
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radwaste_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_radwaste_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_radwaste"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">radwaste</span><span class="hyphenation">rad<span class="hs0"></span>waste</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrædweɪst</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/c/radwaste0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld41radwaste.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4666,10 +4666,10 @@ radwaste
 <li>In the context of <span class="nodeword">radwaste</span> disposal, this is not critical, but for some other operations, it obviously is.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_radwaste_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="nondv"><span class="refhwd">radioactive waste</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 RAF
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_RAF_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_RAF_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raf_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">RAF, the</span><span class="hyphenation">RAF, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɑːr eɪ ˈef, ræf</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/ld41raf.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41raf.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4719,10 +4719,10 @@ RAF
 <span class="wswd">wing commander, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raf_the_s1"></a>
 <span class="sense"> <span class="fullform"><span class="neutral"> (</span>the Royal Air Force<span class="neutral">)</span></span>
 <span class="def"> the British air force</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raffia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raffia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raffia</span><span class="hyphenation">raf<span class="hs0"></span>fi<span class="hs0"></span>a</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræfiə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/3/ld41raffia.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/raffia.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4778,10 +4778,10 @@ raffia
 <span class="wswd">woodwork, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raffia_s1"></a>
 <span class="sense"> 
 <span class="def">a soft substance like string that comes from the leaves of a <span class="nondv"><span class="refhwd">palm</span></span> tree and is used for making baskets, hats,<span class="nondv"> <span class="refhwd">mat</span><span class="suffix">s</span></span> etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raffish
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffish_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffish_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raffish"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raffish</span><span class="hyphenation">raf<span class="hs0"></span>fish</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræfɪʃ</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/c/ld41raffish.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/raffish.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4989,10 +4989,10 @@ raffish
 <span class="sense"> 
 <span class="def">behaving or dressing in a way which is not respected by many people but which is still confident and attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000470829.mp3"><img src="img/spkr_g.png"></a>&nbsp;an interesting character with a raffish air</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>raffishly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>raffishness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raffishly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffishly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffishly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raffish"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raffish</span><span class="hyphenation">raf<span class="hs0"></span>fish</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræfɪʃ</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/c/ld41raffish.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/raffish.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5200,10 +5200,10 @@ raffishly
 <span class="sense"> 
 <span class="def">behaving or dressing in a way which is not respected by many people but which is still confident and attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000470829.mp3"><img src="img/spkr_g.png"></a>&nbsp;an interesting character with a raffish air</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>raffishly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>raffishness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raffishness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffishness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffishness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raffish"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raffish</span><span class="hyphenation">raf<span class="hs0"></span>fish</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræfɪʃ</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/c/ld41raffish.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/raffish.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5411,10 +5411,10 @@ raffishness
 <span class="sense"> 
 <span class="def">behaving or dressing in a way which is not respected by many people but which is still confident and attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000470829.mp3"><img src="img/spkr_g.png"></a>&nbsp;an interesting character with a raffish air</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>raffishly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>raffishness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raffle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffle_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffle_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raffle_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_raffle_1"></a>
 <span class="entry">
@@ -5563,37 +5563,37 @@ raffle
 <span class="wswd">wager, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raffle_2_s1"></a>
 <span class="sense"> 
 <span class="def">to offer something as a prize in a raffle</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Raffles
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Raffles_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Raffles_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raffles"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Raffles</span><span class="hyphenation">Raffles</span> <a href="sound://hwd/bre/4/p028-000010209.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/lpd_raffles.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raffles_s1"></a>
 <span class="sense"> 
 <span class="def">a jewel thief who was also a gentleman in the book The Amateur Cracksman (1899). Raffles also played cricket for England.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Raffles Hotel
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Raffles Hotel_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Raffles Hotel_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raffles_hotel"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Raffles Hotel</span><span class="hyphenation">Raf<span class="hs0"></span>fles Ho<span class="hs0"></span>tel</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌræf<i>ə</i>lz həʊˈtel</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/c/p028-000010210.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld5_raffles_hotel.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raffles_hotel_s1"></a>
 <span class="sense"> 
 <span class="def">a famous old hotel in Singapore, in a beautiful 19th century building. It is a popular place for wealthy people to stay, and is named after Sir Stamford Raffles, who brought Singapore under British control in 1819.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Rafsanjani, Hojatoleslam Ali Akbar Hashemi
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Rafsanjani, Hojatoleslam Ali Akbar Hashemi_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Rafsanjani, Hojatoleslam Ali Akbar Hashemi_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rafsanjani_hojatoleslam_ali_akbar_hashemi"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Rafsanjani, Hojatoleslam Ali Akbar Hashemi</span><span class="hyphenation">Raf<span class="hs0"></span>san<span class="hs0"></span>ja<span class="hs0"></span>ni, Ho<span class="hs0"></span>ja<span class="hs0"></span>tol<span class="hs0"></span>es<span class="hs0"></span>lam Al<span class="hs0"></span>i Ak<span class="hs0"></span>bar Hash<span class="hs0"></span>e<span class="hs0"></span>mi</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌræfsænˈdʒɑːni, ˈhəʊdʒætɒlɪˌslɑːm ˈæli ˈækbɑː ˈhæʃemi</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhoʊdʒətɑːl-, -bɑːr</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/lpd_rafsanjani.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/lpd_rafsanjani.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rafsanjani_hojatoleslam_ali_akbar_hashemi_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1934–) </span> an Iranian religious teacher and politician who became state president after the death of Ayatollah Khomeini in 1989 and ruled until 1997</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raft
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raft_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raft_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raft"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raft</span><span class="hyphenation frequent">raft</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɑːft</span><span class="amevarpron"><span class="neutral"> $ </span>ræft</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/raft0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/raft1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6164,10 +6164,10 @@ raft
 <span class="def">a flat floating structure that you can sit on, jump from etc when you are swimming</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raft_s5"></a>
 <span class="sense"><span class="sensenum">4</span>
 <span class="def">a small flat rubber boat filled with air, used for example if a boat sinks</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rafter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rafter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rafter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rafter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rafter</span><span class="hyphenation">raf<span class="hs0"></span>ter</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrɑːftə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈræftər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually plural]</span> <a href="sound://hwd/bre/8/rafter0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/rafter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6454,10 +6454,10 @@ rafter
 <span class="sense"> 
 <span class="def">one of the large sloping pieces of wood that form the structure of a roof</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001769877.mp3"><img src="img/spkr_g.png"></a>&nbsp;The club was <span class="colloinexa">packed to the rafters</span> <span class="gloss"><span class="neutral"> (=</span>very full<span class="neutral">)</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rafting
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rafting_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rafting_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rafting"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rafting</span><span class="hyphenation">raft<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrɑːftɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈræf-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/rafting0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadrafting.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6852,10 +6852,10 @@ rafting
 <span class="sense"> 
 <span class="def">the activity of travelling on a raft, especially as a sport</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001769876.mp3"><img src="img/spkr_g.png"></a>&nbsp;white-water rafting</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rag
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_rag_1"></a>
 <span class="entry">
@@ -7190,10 +7190,10 @@ rag
 <li>Naturally this was like a <span class="nodeword">red</span> rag to a bull and I refused to even consider such a course of action.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rag_2_s1"></a>
 <span class="sense"> <span class="geo">British English</span><span class="registerlab"> old-fashioned</span>
 <span class="def"> to laugh at someone or play tricks on them</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;tease</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raga
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raga_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raga_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raga"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raga</span><span class="hyphenation">ra<span class="hs0"></span>ga</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrɑːɡə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld41raga.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/raga.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7800,10 +7800,10 @@ raga
 <span class="def">a piece of Indian music based on an ancient pattern of notes</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raga_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">one of the ancient patterns of notes that are used in Indian music</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragamuffin
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragamuffin_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragamuffin_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragamuffin"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragamuffin</span><span class="hyphenation">rag<span class="hs0"></span>a<span class="hs0"></span>muf<span class="hs0"></span>fin</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡəˌmʌfɪn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/ragamuffin0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ragamuffin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7867,10 +7867,10 @@ ragamuffin
 <span class="wswd">ward, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ragamuffin_s1"></a>
 <span class="sense"> <span class="registerlab">literary</span>
 <span class="def"> a dirty young child wearing torn clothes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rag-and-bone-man
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag-and-bone-man_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag-and-bone-man_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rag_and_bone_man"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rag-and-bone-man</span><span class="hyphenation">ˌrag-and-ˈbone-man</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>rag-and-bone-men</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld41rag-and-bone-m.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41rag-and-bone-m.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -8370,10 +8370,10 @@ rag-and-bone-man
 <span class="wswd">zoo-keeper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rag_and_bone_man_s1"></a>
 <span class="sense"> <span class="geo">British English</span>
 <span class="def"> a man who goes around the streets buying and collecting old clothes and other things that people no longer want</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragbag
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragbag_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragbag_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragbag"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragbag</span><span class="hyphenation">rag<span class="hs0"></span>bag</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡbæɡ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [singular]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/8/ragbag0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ragbag.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8388,10 +8388,10 @@ ragbag
 <span class="sense"> 
 <span class="def">a mixture of very different things that do not seem to fit together well</span><span class="gramexa"><span class="propformprep">ragbag of</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001628370.mp3"><img src="img/spkr_g.png"></a>&nbsp;a ragbag of leftover bits of food</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rag doll
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag doll_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag doll_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rag_doll"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rag doll</span><span class="hyphenation">ˌrag ˈdoll</span><span class="proncodes"><span class="neutral"> /</span><span class="amevarpron"><span class="neutral"> $ </span>ˈ..</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld41rag_doll.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/rag_doll.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8462,20 +8462,20 @@ rag doll
 <span class="wswd">whoopee cushion, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rag_doll_s1"></a>
 <span class="sense"> 
 <span class="def">a soft <span class="nondv"><span class="refhwd">doll</span></span> made of cloth</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 -rage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-rage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-rage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d__rage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">-rage</span><span class="hyphenation">-rage</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">reɪdʒ</span><span class="neutral">/</span></span><span class="pos"> suffix</span><span class="gram"> [in nouns]</span><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d__rage_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d__rage_s2"></a><span class="lexunit">road-rage/air-rage etc</span>
 <span class="def"> when someone becomes extremely angry and violent while they are driving, on a plane etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001812655.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was attacked in a road-rage incident.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rage_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rage_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rage_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_rage_1"></a>
 <span class="entry">
@@ -9050,10 +9050,10 @@ rage
 <span class="sense"><span class="sensenum">4</span><span class="gram">[intransitive]</span><span class="registerlab"> informal</span>
 <span class="def"> to have fun with a group of people in a wild and uncontrolled way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001836211.mp3"><img src="img/spkr_g.png"></a>&nbsp;We couldn't wait to go out and rage.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragga
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragga_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragga_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragga"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragga</span><span class="hyphenation">rag<span class="hs0"></span>ga</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/b/ragga0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41ragga.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9659,10 +9659,10 @@ ragga
 <span class="wswd">zydeco, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ragga_s1"></a>
 <span class="sense"> 
 <span class="def">a form of popular music from the West Indies</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragged
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragged_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragged_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragged"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragged</span><span class="hyphenation">rag<span class="hs0"></span>ged</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ragged0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ragged.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -9940,10 +9940,10 @@ ragged
 <span class="def"> to be feeling very tired or upset</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>raggedly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000471171.mp3"><img src="img/spkr_g.png"></a>&nbsp;raggedly dressed</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001628412.mp3"><img src="img/spkr_g.png"></a>&nbsp;She was breathing raggedly.</span></span><span class="runon"><span class="deriv"><span>—</span>raggedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raggedly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raggedly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raggedly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragged"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragged</span><span class="hyphenation">rag<span class="hs0"></span>ged</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ragged0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ragged.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -10221,10 +10221,10 @@ raggedly
 <span class="def"> to be feeling very tired or upset</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>raggedly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000471171.mp3"><img src="img/spkr_g.png"></a>&nbsp;raggedly dressed</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001628412.mp3"><img src="img/spkr_g.png"></a>&nbsp;She was breathing raggedly.</span></span><span class="runon"><span class="deriv"><span>—</span>raggedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raggedness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raggedness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raggedness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragged"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragged</span><span class="hyphenation">rag<span class="hs0"></span>ged</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ragged0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ragged.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -10502,19 +10502,19 @@ raggedness
 <span class="def"> to be feeling very tired or upset</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>raggedly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000471171.mp3"><img src="img/spkr_g.png"></a>&nbsp;raggedly dressed</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001628412.mp3"><img src="img/spkr_g.png"></a>&nbsp;She was breathing raggedly.</span></span><span class="runon"><span class="deriv"><span>—</span>raggedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Raggedy Ann
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Raggedy Ann_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Raggedy Ann_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raggedy_ann"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Raggedy Ann</span><span class="hyphenation">Rag<span class="hs0"></span>ged<span class="hs0"></span>y Ann</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌræɡədi ˈæn</span><span class="neutral">/</span></span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/5/p028-000010213.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/p028-000010213.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raggedy_ann_s1"></a>
 <span class="sense"> 
 <span class="def">a type of <span class="nondv"><span class="refhwd">rag doll</span><span class="gloss"><span class="neutral"> (=</span>doll made from cloth<span class="neutral">)</span></span></span> which is a popular children's toy in the US. She has a large round face, red circles on her cheeks, and hair made from pieces of red wool. The male doll that looks like this is her brother, Raggedy Andy.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raging
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raging_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raging_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raging"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raging</span><span class="hyphenation">rag<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪdʒɪŋ</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/7/raging0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadraging.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10949,10 +10949,10 @@ raging
 <span class="example"><a href="sound://exa/bre/5/p008-001628423.mp3"><img src="img/spkr_g.png"></a>&nbsp;a raging storm</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001628424.mp3"><img src="img/spkr_g.png"></a>&nbsp;a raging sea</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001628425.mp3"><img src="img/spkr_g.png"></a>&nbsp;The fire had become a raging blaze.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raglan
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raglan_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raglan_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raglan"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raglan</span><span class="hyphenation">rag<span class="hs0"></span>lan</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡlən</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41raglan.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/raglan.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11469,10 +11469,10 @@ raglan
 <span class="wswd">zoot suit, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raglan_s1"></a>
 <span class="sense"> 
 <span class="def">if a coat, <span class="nondv"><span class="refhwd">sweater</span></span> etc has raglan sleeves, the sleeves are joined with a sloping line from the arm to the neck</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragout
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragout_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragout_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragout"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragout</span><span class="hyphenation">ra<span class="hs0"></span>gout</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ræˈɡuː, ˈræɡuː</span><span class="amevarpron"><span class="neutral"> $ </span>ræˈɡuː</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/9/ld41ragout.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ragout.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11885,19 +11885,19 @@ ragout
 <span class="wswd">Yorkshire pudding, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ragout_s1"></a>
 <span class="sense"> 
 <span class="def">a mixture of vegetables and meat boiled together</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;stew</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rags-to-riches
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rags-to-riches_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rags-to-riches_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rags_to_riches"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rags-to-riches</span><span class="hyphenation">ˌrags-to-ˈriches</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/7/ld41rags-to-riches.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41rags-to-riches.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rags_to_riches_s1"></a>
 <span class="sense"> 
 <span class="def">a rags-to-riches story is about someone who becomes very rich after starting life very poor</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragtag
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragtag_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragtag_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragtag"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragtag</span><span class="hyphenation">rag<span class="hs0"></span>tag</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡtæɡ</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/9/ragtag0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadragtag.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11920,10 +11920,10 @@ ragtag
 <span class="sense"> <span class="registerlab">informal</span>
 <span class="def"> a ragtag group is not tidy or properly organized</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000471238.mp3"><img src="img/spkr_g.png"></a>&nbsp;a ragtag fighting force</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragtime
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragtime_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragtime_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragtime"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragtime</span><span class="hyphenation">rag<span class="hs0"></span>time</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡtaɪm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/ragtime0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ragtime.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12533,10 +12533,10 @@ ragtime
 <span class="wswd">zydeco, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ragtime_s1"></a>
 <span class="sense"> 
 <span class="def">a type of music and dancing that has a strong beat and was popular in the US in the early part of the 20th century</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rag trade
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag trade_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rag trade_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rag_trade"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rag trade</span><span class="hyphenation">ˈrag trade</span><span class="pos"> noun</span> <a href="sound://hwd/bre/0/ld41rag_trade.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41rag_trade.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12553,10 +12553,10 @@ rag trade
 <li>The <span class="nodeword">rag</span> trade adopted the same approach when it came to designing and flogging its clobber.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rag_trade_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_rag_trade_s2"></a><span class="lexunit">the rag trade</span><span class="geo"> British English</span><span class="registerlab"> informal</span>
 <span class="def"> the business of making and selling clothes, especially women's clothes</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;the fashion industry</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragweed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragweed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragweed_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragweed"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragweed</span><span class="hyphenation">rag<span class="hs0"></span>weed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡwiːd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/6/ragweed0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadragweed.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -13115,10 +13115,10 @@ ragweed
 <span class="wswd">yucca, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ragweed_s1"></a>
 <span class="sense"> 
 <span class="def">a North American plant that produces a substance which causes <span class="nondv"><span class="refhwd">hay fever</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ragwort
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragwort_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ragwort_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ragwort"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ragwort</span><span class="hyphenation">rag<span class="hs0"></span>wort</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈræɡwɜːt</span><span class="amevarpron"><span class="neutral"> $ </span>-wɜːrt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/ragwort0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41ragwort.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13686,19 +13686,19 @@ ragwort
 <span class="wswd">yucca, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ragwort_s1"></a>
 <span class="sense"> 
 <span class="def">a common plant with yellow flowers, and leaves with uneven edges</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rai
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rai_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rai_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rai"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rai</span><span class="hyphenation">rai</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">raɪ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/rai1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/rai1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rai_s1"></a>
 <span class="sense"> 
 <span class="def">a style of Algerian popular music</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raid
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raid_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raid_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raid_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raid_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_raid_1"></a>
 <span class="entry">
@@ -14785,10 +14785,10 @@ raid
 <span class="sense"><span class="sensenum">4</span>
 <span class="def">to go to a place that has supplies of food or drink and take some because you are hungry</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001628440.mp3"><img src="img/spkr_g.png"></a>&nbsp;Peter went into the kitchen to raid the fridge.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raider
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raider_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raider_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raider"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raider</span><span class="hyphenation">raid<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪdə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/ld41raider.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41raider.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14819,10 +14819,10 @@ raider
 <span class="def">someone who goes into a place and steals things</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001628652.mp3"><img src="img/spkr_g.png"></a>&nbsp;an armed raider</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001769921.mp3"><img src="img/spkr_g.png"></a>&nbsp;Masked raiders carried out a bank robbery today.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rail
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rail_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rail_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rail_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rail_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_rail_1"></a>
 <span class="entry">
@@ -15512,20 +15512,20 @@ rail
 <span class="sense"><span class="sensenum">2</span><span class="gram">[intransitive, transitive]</span><span class="registerlab"> formal</span>
 <span class="def"> to complain angrily about something, especially something that you think is very unfair</span><span class="gramexa"><span class="propformprep">rail against/at</span>
 <span class="example"><a href="sound://exa/bre/8/p008-000471434.mp3"><img src="img/spkr_g.png"></a>&nbsp;Consumers rail against the way companies fix prices.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Railcard
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Railcard_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Railcard_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railcard"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Railcard</span><span class="hyphenation">Rail<span class="hs0"></span>card</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪlkɑːd</span><span class="amevarpron"><span class="neutral"> $ </span>-kɑːrd</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/e/ld5_railcard.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld5_railcard.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_railcard_s1"></a>
 <span class="sense"> 
 <span class="def">a special card sold in the UK to particular groups of people, such as <span class="nondv"><span class="refhwd">pensioner</span><span class="suffix">s</span></span> and families, which allows them to buy rail tickets for less than the normal price</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/ldoce5_exa001284.mp3"><img src="img/spkr_g.png"></a>&nbsp;If you use your Family Railcard, the kids only pay £2 each.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 railhead
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railhead_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railhead_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railhead"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">railhead</span><span class="hyphenation">rail<span class="hs0"></span>head</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪlhed</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/ld41railhead.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41railhead.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15542,10 +15542,10 @@ railhead
 <li>The great stations in these cities thus became massive meat <span class="nodeword">railheads</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_railhead_s1"></a>
 <span class="sense"> 
 <span class="def">the end of a railway line</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 railing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">railing</span><span class="hyphenation">rail<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪlɪŋ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/railing0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/railing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15701,10 +15701,10 @@ railing
 <span class="example"><a href="sound://exa/bre/4/p008-000471446.mp3"><img src="img/spkr_g.png"></a>&nbsp;a small park surrounded by railings</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_railing_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">one of the bars in some railings</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raillery
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raillery_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raillery_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raillery"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raillery</span><span class="hyphenation">rail<span class="hs0"></span>le<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪləri</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/ld41raillery.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/raillery.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15722,10 +15722,10 @@ raillery
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> friendly joking about someone</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000471458.mp3"><img src="img/spkr_g.png"></a>&nbsp;affectionate raillery</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 railroad
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railroad_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railroad_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railroad_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railroad_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_railroad_1"></a>
 <span class="entry">
@@ -15897,37 +15897,37 @@ railroad
 <span class="sense"> 
 <span class="def">to force or persuade someone to do something without giving them enough time to think about it</span><span class="gramexa"><span class="propform">railroad somebody into doing something</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001628480.mp3"><img src="img/spkr_g.png"></a>&nbsp;The workers were railroaded into signing the agreement.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 railroad crossing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railroad crossing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railroad crossing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railroad_crossing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">railroad crossing</span><span class="hyphenation">ˈrailroad ˌcrossing</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/5/ld44railroad_cro.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld44railroad_cro.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_railroad_crossing_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">level crossing</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Railtrack
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Railtrack_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Railtrack_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railtrack"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Railtrack</span><span class="hyphenation">Rail<span class="hs0"></span>track</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪltræk</span><span class="neutral">/</span></span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/2/lpd_railtrack.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/lpd_railtrack.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_railtrack_s1"></a>
 <span class="sense"> 
 <span class="def">a private British railway company, which owned and looked after most of the railway tracks in the UK from 1996 until 2001. It was closed down by the government for not doing its job properly, for not operating the system safely, and for getting into debt.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rail trail
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rail trail_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rail trail_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rail_trail"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rail trail</span><span class="hyphenation">ˈrail trail</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/4/ld42rail_trail.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadrail_trail.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rail_trail_s1"></a>
 <span class="sense"> 
 <span class="def">a path that used to be a railway track but that has been covered with a hard surface for people to walk, run, or ride bicycles on</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 railway
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railway_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railway_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railway"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">railway</span><span class="hyphenation frequent">rail<span class="hs0"></span>way</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪlweɪ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/f/brelasderailway.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/railway.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16249,19 +16249,19 @@ railway
 <span class="sense"> 
 <span class="def">a system of tracks along which trains run, or a system of trains</span><span class="amequiv"> <span class="synopp">SYN</span> railroad<span class="geo"> American English</span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001628488.mp3"><img src="img/spkr_g.png"></a>&nbsp;a railway company</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Railway Children, The
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Railway Children, The_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Railway Children, The_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railway_children_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Railway Children, The</span><span class="hyphenation">ˈRailway ˌChildren, The</span> <a href="sound://hwd/bre/8/p028-000010216.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld5_railway_child.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_railway_children_the_s1"></a>
 <span class="sense"> 
 <span class="def">(1970) a British film, based on the book by E. Nesbit, about three children at the beginning of the 20th century and the adventures they have around the railway near their home</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 railway line
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railway line_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railway line_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railway_line"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">railway line</span><span class="hyphenation">ˈrailway line</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/6/railway_line0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41railway_line.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16365,10 +16365,10 @@ railway line
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a part of the railway system that connects two places</span><span class="amequiv"> <span class="synopp">SYN</span> railroad line<span class="geo"> American English</span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000471534.mp3"><img src="img/spkr_g.png"></a>&nbsp;an old disused railway line</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 railwayman
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railwayman_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railwayman_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railwayman"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">railwayman</span><span class="hyphenation">rail<span class="hs0"></span>way<span class="hs0"></span>man</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪlweɪmən</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>railwaymen</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-mən</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/9/ld41railwayman.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld41railwayman.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16386,10 +16386,10 @@ railwayman
 <li>Was this the shade of a <span class="nodeword">railwayman</span> visiting his former workplace?</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_railwayman_s1"></a>
 <span class="sense"> 
 <span class="def">someone who works on a train or railway</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 railway station
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railway station_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_railway station_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_railway_station"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">railway station</span><span class="hyphenation frequent">ˈrailway ˌstation</span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/ld41railway_statio.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41railway_statio.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16493,10 +16493,10 @@ railway station
 <span class="sense"> <span class="geo">British English</span>
 <span class="def"> a place where trains stop for passengers to get on and off</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;train station</span><span class="amequiv"><span class="normal">, </span>railroad station<span class="geo"> American English</span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001769894.mp3"><img src="img/spkr_g.png"></a>&nbsp;I'll meet you outside the main railway station.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raiment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raiment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raiment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raiment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raiment</span><span class="hyphenation">rai<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪmənt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/8/ld41raiment.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/raiment.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16512,10 +16512,10 @@ raiment
 <li>In its dazzling <span class="nodeword">raiment</span> of spring, the land belies the tragedy that inflicted such sorrow on the people of Oklahoma.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raiment_s1"></a>
 <span class="sense"> <span class="registerlab">literary</span>
 <span class="def"> clothes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rain
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_rain_1"></a>
 <span class="entry">
@@ -17773,19 +17773,19 @@ rain
 <span class="sense"> 
 <span class="def">if an event or activity is rained off or rained out, it has to stop because there is too much rain</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001833027.mp3"><img src="img/spkr_g.png"></a>&nbsp;The match was rained off.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rain boots
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain boots_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain boots_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rain_boots"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rain boots</span><span class="hyphenation">ˈrain boots</span><span class="pos"> noun</span><span class="gram"> [plural]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/7/ldoce6rain_boots.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ldoce6rain_boots.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rain_boots_s1"></a>
 <span class="sense"> 
 <span class="def">rubber boots that stop your feet getting wet</span><span class="brequiv"> <span class="synopp">SYN</span> wellingtons<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rainbow
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainbow_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainbow_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainbow"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rainbow</span><span class="hyphenation frequent">rain<span class="hs0"></span>bow</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪnbəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>-boʊ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/rainbow0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/rainbow.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18217,19 +18217,19 @@ rainbow
 <span class="example"><span class="neutral">· </span>Herbert Wolff, London I <span class="colloinexa">saw</span> a <span class="colloinexa">rainbow</span> earlier this year-perfect except that it was upside-down.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rainbow_s1"></a>
 <span class="sense"> 
 <span class="def">a large curve of different colours that can appear in the sky when there is both sun and rain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Rainbow Warrior
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Rainbow Warrior_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Rainbow Warrior_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainbow_warrior"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Rainbow Warrior</span><span class="hyphenation">ˌRainbow ˈWarrior</span> <a href="sound://hwd/bre/3/p028-000010217.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/p028-000010217.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rainbow_warrior_s1"></a>
 <span class="sense"> 
 <span class="def">a ship belonging to the organization <span class="nondv"><span class="refhwd">greenpeace</span></span>, used for getting information about activities harmful to the environment and trying to prevent them</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rain check
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain check_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain check_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rain_check"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rain check</span><span class="hyphenation">ˈrain check</span><span class="pos"> noun</span> <a href="sound://hwd/bre/0/brelasderain_check.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/rain_check.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18707,10 +18707,10 @@ rain check
 <span class="example"><a href="sound://exa/bre/8/p008-000471684.mp3"><img src="img/spkr_g.png"></a>&nbsp;'Care for a drink?' 'I'll take a rain check, thanks.'</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rain_check_s3"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span><span class="geo"> American English</span>
 <span class="def"> a ticket for an outdoor event, such as a sports game, that you can use again if it rains and the action stops</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 raincoat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raincoat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_raincoat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_raincoat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">raincoat</span><span class="hyphenation frequent">rain<span class="hs0"></span>coat</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪnkəʊt</span><span class="amevarpron"><span class="neutral"> $ </span>-koʊt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/raincoat0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/raincoat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19249,10 +19249,10 @@ raincoat
 <span class="example"><span class="neutral">· </span>To his surprise she was waiting in the large hall, <span class="colloinexa">wearing</span> a mink-lined <span class="colloinexa">raincoat</span> open at the front.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_raincoat_s1"></a>
 <span class="sense"> 
 <span class="def">a coat that you wear to protect yourself from rain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rain drop
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain drop_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain drop_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rain_drop"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rain drop</span><span class="hyphenation">ˈrain drop</span><span class="variant"><span class="neutral">, </span><span class="lexvar">rain‧drop</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">reɪndrɒp</span><span class="amevarpron"><span class="neutral"> $ </span>-drɑːp</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/rain_drop0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/laadrain_drop.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19647,10 +19647,10 @@ rain drop
 <span class="wswd">zephyr, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rain_drop_s1"></a>
 <span class="sense"> 
 <span class="def">a single drop of rain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rainfall
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainfall_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainfall_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainfall"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rainfall</span><span class="hyphenation">rain<span class="hs0"></span>fall</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪnfɔːl</span><span class="amevarpron"><span class="neutral"> $ </span>-fɒːl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/9/rainfall0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/rainfall.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20160,10 +20160,10 @@ rainfall
 <span class="def">the amount of rain that falls on an area in a particular period of time</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000471727.mp3"><img src="img/spkr_g.png"></a>&nbsp;We've had a long period of low rainfall.</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001628522.mp3"><img src="img/spkr_g.png"></a>&nbsp;The city has received only half its average rainfall of four inches.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rain forest
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain forest_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain forest_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rain_forest"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rain forest</span><span class="hyphenation frequent">ˈrain ˌforest</span><span class="variant"><span class="neutral">, </span><span class="lexvar">rain‧for‧est</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪnfɒrɪst</span><span class="amevarpron"><span class="neutral"> $ </span>-fɔː-, -fɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/d/brelasderain_forest.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/rain_forest.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20633,10 +20633,10 @@ rain forest
 <span class="sense"> 
 <span class="def">a tropical forest with tall trees that are very close together, growing in an area where it rains a lot</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000471738.mp3"><img src="img/spkr_g.png"></a>&nbsp;the destruction of the rain forest</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rain gauge
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain gauge_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rain gauge_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rain_gauge"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rain gauge</span><span class="hyphenation">ˈrain gauge</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld41rain_gauge.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/rain_gauge.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21095,28 +21095,28 @@ rain gauge
 <span class="wswd">zoning, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rain_gauge_s1"></a>
 <span class="sense"> 
 <span class="def">an instrument that is used for measuring the amount of rain that falls somewhere</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Rainier, Mount
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Rainier, Mount_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Rainier, Mount_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainier_mount"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Rainier, Mount</span><span class="hyphenation">Rai<span class="hs0"></span>ni<span class="hs0"></span>er, Mount</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪniə</span><span class="amevarpron"><span class="neutral"> $ </span>rəˈnɪər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000010218.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/lpd_rainier.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rainier_mount_s1"></a>
 <span class="sense"> 
 <span class="def">a mountain in the west of the state of Washington, US, the highest mountain in the <span class="nondv"><span class="refhwd">cascade range</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Rainier, Prince
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Rainier, Prince_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Rainier, Prince_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainier_prince"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Rainier, Prince</span><span class="hyphenation">Rai<span class="hs0"></span>ni<span class="hs0"></span>er, Prince</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪnieɪ</span><span class="amevarpron"><span class="neutral"> $ </span>reɪˈnɪər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/8/lpd_rainier.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/lpd_rainier.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rainier_prince_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1923–2005) </span> the Prince of Monaco who married Grace Kelly, a famous film actress from the US, in 1956. He ruled Monaco from 1949.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rainless
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainless_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainless_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rain_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rain</span><span class="hyphenation frequent">rain</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">reɪn</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> noun</span> <a href="sound://hwd/bre/3/brelasderain.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/rain1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -22050,10 +22050,10 @@ rainless
 <span class="def"> the heavy rain that falls between April and October in India and other southern Asian countries</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The monsoon is late this year.</span>
 <span class="example"><span class="neutral">· </span>the monsoon season</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rainproof
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainproof_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainproof_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainproof"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rainproof</span><span class="hyphenation">rain<span class="hs0"></span>proof</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪnpruːf</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/ld41rainproof.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41rainproof.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -22567,10 +22567,10 @@ rainproof
 <span class="sense"> 
 <span class="def">able to keep rain out</span><span class="relatedwd"><span class="neutral"> → </span>waterproof</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000471758.mp3"><img src="img/spkr_g.png"></a>&nbsp;a rainproof jacket</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rainstorm
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainstorm_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainstorm_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainstorm"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rainstorm</span><span class="hyphenation">rain<span class="hs0"></span>storm</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪnstɔːm</span><span class="amevarpron"><span class="neutral"> $ </span>-ɔːrm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/rainstorm0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/rainstorm.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -23036,10 +23036,10 @@ rainstorm
 <span class="wswd">zoning, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rainstorm_s1"></a>
 <span class="sense"> 
 <span class="def">a sudden heavy fall of rain</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;downpour</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rainwater
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainwater_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainwater_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainwater"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rainwater</span><span class="hyphenation">rain<span class="hs0"></span>wa<span class="hs0"></span>ter</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪnwɔːtə</span><span class="amevarpron"><span class="neutral"> $ </span>-wɒːtər, -wɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/a/rainwater0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/rainwater.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -23441,10 +23441,10 @@ rainwater
 <span class="wswd">zephyr, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rainwater_s1"></a>
 <span class="sense"> 
 <span class="def">water that has fallen as rain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rainy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rainy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rainy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rainy</span><span class="hyphenation frequent">rain<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈreɪni</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/rainy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/rainy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -24031,5 +24031,5 @@ rainy
 <span class="def"> if the sky is grey, there are a lot clouds, and it looks like it will rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The next morning, the sky was grey.</span>
 <span class="example"><span class="neutral">· </span>Then, as if by magic, the sun burst through what had until then been a rather grey day.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

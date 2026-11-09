@@ -1,5 +1,5 @@
 pupal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pupal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pupal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pupa"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pupa</span><span class="hyphenation">pu<span class="hs0"></span>pa</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjuːpə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>pupae</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-piː</span><span class="neutral">/</span></span><span class="linkword"> also</span><span class="pluralform"> pupas</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/ld41pupa.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/pupa.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -139,10 +139,10 @@ pupal
 <span class="def">an insect at the stage before it becomes adult, when it is protected by a special cover</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001540091.mp3"><img src="img/spkr_g.png"></a>&nbsp;moth pupae</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>pupal</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000278222.mp3"><img src="img/spkr_g.png"></a>&nbsp;the pupal stage</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pupate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pupate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pupate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pupate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pupate</span><span class="hyphenation">pu<span class="hs0"></span>pate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pjuːˈpeɪt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjuːpeɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/8/pupate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadpupate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -164,10 +164,10 @@ pupate
 <li>When the caterpillar is fully grown it usually hangs upside down from a leaf or plant stem, and begins to <span class="nodeword">pupate</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pupate_s1"></a>
 <span class="sense"> 
 <span class="def">to become a pupa</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pupil
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pupil_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pupil_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pupil"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pupil</span><span class="hyphenation frequent">pu<span class="hs0"></span>pil</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjuːp<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W1</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/pupil0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/pupil1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -941,10 +941,10 @@ pupil
 <span class="example"><a href="sound://exa/bre/4/p008-001540099.mp3"><img src="img/spkr_g.png"></a>&nbsp;a third-grade pupil</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://student#6504937708254a64972bf4d4ccdfcc9d_student_s4"><span class="refhwd">student</span></a></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pupil_s2"></a>
 <span class="sense newline"><span class="sensenum">2</span>
 <span class="def">the small black round area in the middle of your eye</span><span class="relatedwd"><span class="neutral"> → </span>iris</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puppet
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppet_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppet_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puppet"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puppet</span><span class="hyphenation frequent">pup<span class="hs0"></span>pet</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʌpɪt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/puppet0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/puppet.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1102,10 +1102,10 @@ puppet
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a person or organization that allows other people to control them and make their decisions</span><span class="gramexa"><span class="propformprep">puppet of</span>
 <span class="example"><a href="sound://exa/bre/6/p008-000278273.mp3"><img src="img/spkr_g.png"></a>&nbsp;The government is in danger of becoming a mere puppet of the military.</span></span><span class="colloexa"><span class="collo">puppet government/regime/state</span><span class="gloss"><span class="neutral"> (=</span>a government etc controlled by a more powerful country or organization<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puppeteer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppeteer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppeteer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puppeteer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puppeteer</span><span class="hyphenation">pup<span class="hs0"></span>pe<span class="hs0"></span>teer</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpʌpəˈtɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtɪr</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/puppeteer0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/puppeteer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1258,10 +1258,10 @@ puppeteer
 <span class="wswd">wardrobe, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_puppeteer_s1"></a>
 <span class="sense"> 
 <span class="def">someone who performs with puppets</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puppetry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppetry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppetry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puppetry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puppetry</span><span class="hyphenation">pup<span class="hs0"></span>pet<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʌpətri</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/ld42puppetry.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadpuppetry.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1275,10 +1275,10 @@ puppetry
 <li>We allow ourselves to let our minds go when we watch cartoons or <span class="nodeword">puppetry</span> or even the theater.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_puppetry_s1"></a>
 <span class="sense"> 
 <span class="def">the art of performing with puppets</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puppy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puppy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puppy</span><span class="hyphenation frequent">pup<span class="hs0"></span>py</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʌpi</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>puppies</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/puppy_las2_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/puppy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1416,10 +1416,10 @@ puppy
 <span class="sense newline"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_puppy_s3"></a><span class="lexunit"> this/that puppy</span><span class="geo"> American English</span><span class="registerlab"> spoken</span><span class="registerlab"> informal</span>
 <span class="def"> used instead of the name of a thing, especially when you do not know the name</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001540118.mp3"><img src="img/spkr_g.png"></a>&nbsp;How do you turn this puppy off?</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puppy fat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppy fat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppy fat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puppy_fat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puppy fat</span><span class="hyphenation">ˈpuppy fat</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/ld41puppy_fat.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41puppy_fat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -1470,10 +1470,10 @@ puppy fat
 <span class="sense"> <span class="geo">British English</span><span class="registerlab"> informal</span>
 <span class="def"> fat on a child's body, that disappears as they get older</span><span class="amequiv"> <span class="synopp">SYN</span> baby fat<span class="geo"> American English</span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001540109.mp3"><img src="img/spkr_g.png"></a>&nbsp;Carol had shed her puppy fat and was now very elegant.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puppy love
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppy love_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puppy love_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puppy_love"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puppy love</span><span class="hyphenation">ˈpuppy love</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/ld41puppy_love.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/puppy_love.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1512,10 +1512,10 @@ puppy love
 <span class="sense"> 
 <span class="def">a young person's romantic love for someone, which other people do not think is serious</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000278325.mp3"><img src="img/spkr_g.png"></a>&nbsp;a bad case of puppy love</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pup tent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pup tent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pup tent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pup_tent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pup tent</span><span class="hyphenation">ˈpup tent</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/4/ld42pup_tent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/pup_tent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1526,19 +1526,19 @@ pup tent
 <li>You have to set up a <span class="nodeword">pup</span> tent for the time being.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pup_tent_s1"></a>
 <span class="sense"> 
 <span class="def">a small <span class="nondv"><span class="refhwd">tent</span></span> for two people</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Purcell, Henry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Purcell, Henry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Purcell, Henry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purcell_henry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Purcell, Henry</span><span class="hyphenation">Pur<span class="hs0"></span>cell, Henry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːs<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/c/p028-000010096.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/lpd_purcell.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purcell_henry_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1659–95) </span> an English <span class="nondv"><span class="refhwd">composer</span></span> who is remembered especially for his <span class="nondv"><span class="refhwd">opera</span></span><span class="bookfilm">Dido and Aeneas</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purchasable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchasable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchasable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purchase_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purchase</span><span class="hyphenation frequent">pur<span class="hs0"></span>chase</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːtʃɪs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/purchase_las2_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/purchase1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2105,10 +2105,10 @@ purchasable
 <span class="example"><a href="sound://exa/bre/c/p008-001540120.mp3"><img src="img/spkr_g.png"></a>&nbsp;Where did you purchase the car?</span><span class="gramexa"><span class="propformprep">purchase from</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001540123.mp3"><img src="img/spkr_g.png"></a>&nbsp;Tickets may be purchased in advance from the box office.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://buy#6504937708254a64972bf4d4ccdfcc9d_buy_1_s12"><span class="refhwd">buy</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purchasable</span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>purchaser</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001843281.mp3"><img src="img/spkr_g.png"></a>&nbsp;France was the no. 1 purchaser of Iraqi oil.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purchase
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchase_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchase_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchase_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchase_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_purchase_1"></a>
 <span class="entry">
@@ -3203,10 +3203,10 @@ purchase
 <span class="sense"><span class="sensenum">2</span><span class="gram">[singular]</span><span class="registerlab"> formal</span>
 <span class="def"> a firm hold on something</span><span class="colloexa"><span class="collo">gain/get a purchase on something</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001540158.mp3"><img src="img/spkr_g.png"></a>&nbsp;The ice made it impossible to get a purchase on the road.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purchase price
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchase price_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchase price_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purchase_price"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purchase price</span><span class="hyphenation">ˈpurchase price</span><span class="pos"> noun</span><span class="gram"> [singular]</span> <a href="sound://hwd/bre/f/purchase_price0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadpurchase_price.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3374,10 +3374,10 @@ purchase price
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> the price that has to be paid for something, especially a house</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000279024.mp3"><img src="img/spkr_g.png"></a>&nbsp;We borrowed 80% of the purchase price.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purchaser
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchaser_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchaser_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purchase_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purchase</span><span class="hyphenation frequent">pur<span class="hs0"></span>chase</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːtʃɪs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/purchase_las2_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/purchase1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3944,10 +3944,10 @@ purchaser
 <span class="example"><a href="sound://exa/bre/c/p008-001540120.mp3"><img src="img/spkr_g.png"></a>&nbsp;Where did you purchase the car?</span><span class="gramexa"><span class="propformprep">purchase from</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001540123.mp3"><img src="img/spkr_g.png"></a>&nbsp;Tickets may be purchased in advance from the box office.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://buy#6504937708254a64972bf4d4ccdfcc9d_buy_1_s12"><span class="refhwd">buy</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purchasable</span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>purchaser</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001843281.mp3"><img src="img/spkr_g.png"></a>&nbsp;France was the no. 1 purchaser of Iraqi oil.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purchasing power
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchasing power_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purchasing power_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purchasing_power"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purchasing power</span><span class="hyphenation">ˈpurchasing ˌpower</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41purchasing_pow.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/laadpurchasing_power.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4120,10 +4120,10 @@ purchasing power
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the amount that a unit of money can buy</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000279050.mp3"><img src="img/spkr_g.png"></a>&nbsp;The purchasing power of the local currency has halved.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purdah
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purdah_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purdah_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purdah"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purdah</span><span class="hyphenation">pur<span class="hs0"></span>dah</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːdə, -dɑː</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/a/ld44purdah.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/purdah.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4189,10 +4189,10 @@ purdah
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a period of being alone, especially to keep something secret</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001540166.mp3"><img src="img/spkr_g.png"></a>&nbsp;18 months of self-imposed purdah</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pure
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pure_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pure_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pure"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pure</span><span class="hyphenation frequent">pure</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pjʊə</span><span class="amevarpron"><span class="neutral"> $ </span>pjʊr</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/pure0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/pure.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -4979,10 +4979,10 @@ pure
 <span class="example"><span class="neutral">· </span>That excuse you came up with was a flash of pure genius.</span></span>
 <span class="collocate"><span class="colloc collo">pure hell</span>
 <span class="example"><span class="neutral">· </span>He has described this period as 'pure hell'.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purebred
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purebred_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purebred_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purebred"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purebred</span><span class="hyphenation">pure<span class="hs0"></span>bred</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊəbred</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/ld41purebred.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/purebred.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5577,10 +5577,10 @@ purebred
 <span class="sense"> 
 <span class="def">a purebred animal has parents that are both the same breed</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;pedigree</span><span class="relatedwd"><span class="neutral"> → </span>thoroughbred</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000279178.mp3"><img src="img/spkr_g.png"></a>&nbsp;purebred Irish wolfhounds</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purebred</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puree
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puree_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puree_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puree"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puree</span><span class="hyphenation">pu<span class="hs0"></span>ree</span><span class="variant"><span class="neutral">, </span><span class="orthvar">purée</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊəreɪ</span><span class="amevarpron"><span class="neutral"> $ </span>pjʊˈreɪ</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/ld41puree.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41puree.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6360,10 +6360,10 @@ puree
 <span class="example"><a href="sound://exa/bre/5/p008-000279204.mp3"><img src="img/spkr_g.png"></a>&nbsp;Use a processor to puree the apricots.</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001540224.mp3"><img src="img/spkr_g.png"></a>&nbsp;puréed potatoes</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>puree, purée</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001540225.mp3"><img src="img/spkr_g.png"></a>&nbsp;tomato purée</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puree, puree
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puree, purée_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puree, purée_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puree"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puree</span><span class="hyphenation">pu<span class="hs0"></span>ree</span><span class="variant"><span class="neutral">, </span><span class="orthvar">purée</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊəreɪ</span><span class="amevarpron"><span class="neutral"> $ </span>pjʊˈreɪ</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/ld41puree.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41puree.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7143,10 +7143,10 @@ puree, puree
 <span class="example"><a href="sound://exa/bre/5/p008-000279204.mp3"><img src="img/spkr_g.png"></a>&nbsp;Use a processor to puree the apricots.</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001540224.mp3"><img src="img/spkr_g.png"></a>&nbsp;puréed potatoes</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>puree, purée</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001540225.mp3"><img src="img/spkr_g.png"></a>&nbsp;tomato purée</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purely
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purely_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purely_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purely"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purely</span><span class="hyphenation frequent">pure<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊəli</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊrli</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/e/brelasdepurely.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/purely.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7438,10 +7438,10 @@ purely
 <span class="example"><a href="sound://exa/bre/5/p008-001843345.mp3"><img src="img/spkr_g.png"></a>&nbsp;The building was closed <span class="colloinexa">purely on the grounds of</span> safety.</span>
 <span class="example"><a href="sound://exa/bre/f/p008-000279223.mp3"><img src="img/spkr_g.png"></a>&nbsp;It happened <span class="colloinexa">purely by chance</span>.</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001843352.mp3"><img src="img/spkr_g.png"></a>&nbsp;I do it <span class="colloinexa">purely and simply</span> for the money.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purgative
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purgative_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purgative_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purgative"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purgative</span><span class="hyphenation">pur<span class="hs0"></span>ga<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːɡətɪv</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> old-fashioned</span> <a href="sound://hwd/bre/a/ld41purgative.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/purgative.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7605,10 +7605,10 @@ purgative
 <span class="wswd">witch-hazel, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purgative_s1"></a>
 <span class="sense"> 
 <span class="def">a substance that makes your <span class="nondv"><span class="refhwd">bowel</span><span class="suffix">s</span></span> empty</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purgatorial
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purgatorial_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purgatorial_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purgatory"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purgatory</span><span class="hyphenation">pur<span class="hs0"></span>ga<span class="hs0"></span>tory</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːɡət<i>ə</i>ri</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrɡətɔːri</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/c/purgatory0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/purgatory.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7636,10 +7636,10 @@ purgatorial
 <span class="example"><a href="sound://exa/bre/5/p008-000279263.mp3"><img src="img/spkr_g.png"></a>&nbsp;Sewing is relaxation for some, purgatory for others.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purgatory_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_purgatory_s3"></a><span class="lexunit">Purgatory</span>
 <span class="def"> in Roman Catholic belief, a place where the souls of dead people suffer until they are pure enough to enter heaven</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purgatorial</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːɡəˈtɔːriəl◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purgatory
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purgatory_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purgatory_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purgatory"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purgatory</span><span class="hyphenation">pur<span class="hs0"></span>ga<span class="hs0"></span>tory</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːɡət<i>ə</i>ri</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrɡətɔːri</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/c/purgatory0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/purgatory.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7667,10 +7667,10 @@ purgatory
 <span class="example"><a href="sound://exa/bre/5/p008-000279263.mp3"><img src="img/spkr_g.png"></a>&nbsp;Sewing is relaxation for some, purgatory for others.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purgatory_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_purgatory_s3"></a><span class="lexunit">Purgatory</span>
 <span class="def"> in Roman Catholic belief, a place where the souls of dead people suffer until they are pure enough to enter heaven</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purgatorial</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpɜːɡəˈtɔːriəl◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purge
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purge_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purge_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purge_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purge_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_purge_1"></a>
 <span class="entry">
@@ -7788,10 +7788,10 @@ purge
 <span class="example"><a href="sound://exa/bre/d/p008-001843559.mp3"><img src="img/spkr_g.png"></a>&nbsp;a purge on tax dodgers</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purge_2_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a substance used to make you empty your <span class="nondv"><span class="refhwd">bowel</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purification
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purification_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purification_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purify"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purify</span><span class="hyphenation">pu<span class="hs0"></span>ri<span class="hs0"></span>fy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərɪfaɪ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>purified</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>purifying</span><span class="t3perssing"><span class="neutral">, </span><span class="infllab">third person singular </span>purifies</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/e/purify0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/purify.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -8076,10 +8076,10 @@ purification
 <span class="def">to make someone pure by removing evil from their soul</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001843387.mp3"><img src="img/spkr_g.png"></a>&nbsp;They prayed to God to purify them.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purification</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpjʊərɪfɪˈkeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpjʊr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001622200.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">water purification</span> tablets</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purifier
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purifier_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purifier_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purifier"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purifier</span><span class="hyphenation">pu<span class="hs0"></span>ri<span class="hs0"></span>fi<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərəfaɪə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊrɪfaɪər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld42purifer.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld44purifier.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8104,10 +8104,10 @@ purifier
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">purification</span></span><span class="w"><span class="wfwd">purist</span></span><span class="w"><span class="wfwd">purity</span> ≠ <span class="opp"><span class="wfwd">impurity</span></span></span><span class="w"><span class="wfwd">purifier</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">pure</span> ≠ <span class="opp"><span class="wfwd">impure</span></span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">purify</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">purely</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purifier_s1"></a>
 <span class="sense"> 
 <span class="def">something used to remove dirty or harmful substances</span><span class="colloexa"><span class="collo">air/water purifier</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purify
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purify_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purify_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purify"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purify</span><span class="hyphenation">pu<span class="hs0"></span>ri<span class="hs0"></span>fy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərɪfaɪ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>purified</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>purifying</span><span class="t3perssing"><span class="neutral">, </span><span class="infllab">third person singular </span>purifies</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/e/purify0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/purify.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -8392,19 +8392,19 @@ purify
 <span class="def">to make someone pure by removing evil from their soul</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001843387.mp3"><img src="img/spkr_g.png"></a>&nbsp;They prayed to God to purify them.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purification</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpjʊərɪfɪˈkeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpjʊr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001622200.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">water purification</span> tablets</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Purim
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Purim_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Purim_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purim"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Purim</span><span class="hyphenation">Pu<span class="hs0"></span>rim</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊ<i>ə</i>rɪm</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/f/p028-000010097.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/p028-000010097.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purim_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">jewish</span></span> religious holiday which celebrates the time when Esther saved the Jewish people from being killed by their Persian rulers in the 5th century BC. The story of these events is told in the Book of Esther in the Old Testament of the Bible.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purist</span><span class="hyphenation">pur<span class="hs0"></span>ist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərɪst</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/purist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/purist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8439,10 +8439,10 @@ purist
 <span class="def">someone who believes that something should be done in the correct or traditional way, especially in the areas of art, sport, music, and language</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000279373.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">The purists</span> won't like it, but opera on TV certainly brings in the audiences.</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001843392.mp3"><img src="img/spkr_g.png"></a>&nbsp;Architects with <span class="colloinexa">purist views</span> were suspicious of his work.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puritan
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puritan_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puritan_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puritan"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puritan</span><span class="hyphenation">pu<span class="hs0"></span>ri<span class="hs0"></span>tan</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərətən</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/ld41puritan.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/puritan1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8465,10 +8465,10 @@ puritan
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_puritan_s3"></a><span class="lexunit">Puritan</span>
 <span class="def"> a member of a Protestant religious group in the 16th and 17th centuries, who wanted to make religion simpler</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>puritan</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000279400.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Puritan work ethic</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puritanical
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puritanical_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puritanical_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puritanical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puritanical</span><span class="hyphenation">pu<span class="hs0"></span>ri<span class="hs0"></span>tan<span class="hs0"></span>i<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpjʊərəˈtænɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌpjʊr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/puritanical0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/puritanical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8492,10 +8492,10 @@ puritanical
 <span class="def">very strict about moral matters, especially sex – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000279411.mp3"><img src="img/spkr_g.png"></a>&nbsp;a puritanical father who wouldn't let his children watch television</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001843396.mp3"><img src="img/spkr_g.png"></a>&nbsp;The atmosphere at the school was oppressively puritanical.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puritanism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puritanism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puritanism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puritanism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puritanism</span><span class="hyphenation">pu<span class="hs0"></span>ri<span class="hs0"></span>tan<span class="hs0"></span>is<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərətənɪz<i>ə</i>m</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/puritanism0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/puritanism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8514,10 +8514,10 @@ puritanism
 <span class="sense"> 
 <span class="def">strict religious and moral attitudes – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001843397.mp3"><img src="img/spkr_g.png"></a>&nbsp;a harsh and repressive sexual puritanism</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purity"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purity</span><span class="hyphenation frequent">pu<span class="hs0"></span>ri<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərəti</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/purity0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/purity.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8594,10 +8594,10 @@ purity
 <span class="def">the quality or state of being pure</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000279442.mp3"><img src="img/spkr_g.png"></a>&nbsp;the purity of tap water</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001843398.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">spiritual purity</span></span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://impurity#6504937708254a64972bf4d4ccdfcc9d_impurity"> <span class="refhwd">impurity</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purl
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purl_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purl_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purl"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purl</span><span class="hyphenation">purl</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pɜːl</span><span class="amevarpron"><span class="neutral"> $ </span>pɜːrl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41purl.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/pearl.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8659,10 +8659,10 @@ purl
 <span class="wswd">unpick, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purl_s1"></a>
 <span class="sense"> 
 <span class="def">a type of stitch that you use when you <span class="nondv"><span class="refhwd">knit</span><span class="gloss"><span class="neutral"> (=</span>make clothes from wool<span class="neutral">)</span></span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purl</span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purlieus
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purlieus_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purlieus_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purlieus"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purlieus</span><span class="hyphenation">pur<span class="hs0"></span>lieus</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːljuːz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrluːz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/b/purlieus0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/purlieus.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8678,10 +8678,10 @@ purlieus
 <li>They swept along the crimson canal into the <span class="nodeword">purlieus</span> of the new city.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purlieus_s1"></a>
 <span class="sense"> <span class="registerlab">literary</span>
 <span class="def"> the area in and around a place</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purloin
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purloin_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purloin_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purloin"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purloin</span><span class="hyphenation">pur<span class="hs0"></span>loin</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pɜːˈlɔɪn, ˈpɜːlɔɪn</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/ld41purloin.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/purloin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8907,10 +8907,10 @@ purloin
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> to obtain something without permission – often used humorously</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000279498.mp3"><img src="img/spkr_g.png"></a>&nbsp;He must have purloined a key from somewhere.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purple
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purple_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purple_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purple_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purple_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_purple_1"></a>
 <span class="entry">
@@ -9208,10 +9208,10 @@ purple
 <span class="example"><a href="sound://exa/bre/5/p008-001977459.mp3"><img src="img/spkr_g.png"></a>&nbsp;Steve's purple patch continued with a second victory on Tuesday.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purple_2_s6"></a>
 <span class="sense newline"><span class="sensenum">4</span><a name="6504937708254a64972bf4d4ccdfcc9d_purple_2_s7"></a><span class="lexunit">purple prose/passage</span>
 <span class="def"> writing that uses difficult or unusual words – used to show disapproval</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Purple Heart
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Purple Heart_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Purple Heart_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purple_heart"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Purple Heart</span><span class="hyphenation">ˌPurple ˈHeart</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/purple_heart0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/purple_heart.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9534,10 +9534,10 @@ Purple Heart
 <span class="wswd">zero hour, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purple_heart_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">medal</span></span> given to US soldiers who have been wounded</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purplish
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purplish_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purplish_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purplish"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purplish</span><span class="hyphenation">pur<span class="hs0"></span>plish</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːplɪʃ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41purplish.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/purplish.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9761,10 +9761,10 @@ purplish
 <span class="wswd">yellowy, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purplish_s1"></a>
 <span class="sense"> 
 <span class="def">slightly purple</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purport
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purport_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purport_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purport_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purport_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_purport_1"></a>
 <span class="entry">
@@ -9805,10 +9805,10 @@ purport
 <li>Why then did she not inform herself of the <span class="nodeword">purport</span> and effect of the transfer before signing it?</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purport_2_s1"></a>
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> the general meaning of what someone says</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purportedly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purportedly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purportedly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purport_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purport</span><span class="hyphenation">pur<span class="hs0"></span>port</span><span class="homnum">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pɜːˈpɔːt</span><span class="amevarpron"><span class="neutral"> $ </span>pɜːrˈpɔːrt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/0/purport_v0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/l3purport.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -9831,10 +9831,10 @@ purportedly
 <span class="example"><a href="sound://exa/bre/e/p008-001843418.mp3"><img src="img/spkr_g.png"></a>&nbsp;Two undercover officers purporting to be dealers infiltrated the gang.</span></span><span class="gramexa"><span class="propform">be purported to be something</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001843421.mp3"><img src="img/spkr_g.png"></a>&nbsp;The document is purported to be 300 years old.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purportedly</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001843426.mp3"><img src="img/spkr_g.png"></a>&nbsp;a portrait purportedly of Shakespeare</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purpose
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purpose_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purpose_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purpose"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purpose</span><span class="hyphenation frequent">pur<span class="hs0"></span>pose</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpəs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> noun</span> <a href="sound://hwd/bre/e/purpose0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/purpose1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -10634,10 +10634,10 @@ purpose
 <span class="def"> the result that someone is trying to achieve – used especially when you disapprove of what someone is doing</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They are using religion for political ends.</span>
 <span class="example"><span class="neutral">· </span><span class="colloinexa">The ends do not justify the means</span><span class="gloss"><span class="neutral"> (=</span>you should not use violence, cruelty, dishonest behaviour etc to achieve your aims<span class="neutral">)</span></span>.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purpose-built
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purpose-built_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purpose-built_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purpose_built"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purpose-built</span><span class="hyphenation">ˌpurpose-ˈbuilt</span><span class="pos"> adjective</span><span class="geo"> British English</span> <a href="sound://hwd/bre/2/ld41purpose-built.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41purpose-built.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10654,10 +10654,10 @@ purpose-built
 <span class="sense"> 
 <span class="def">designed and made for a particular purpose</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000279708.mp3"><img src="img/spkr_g.png"></a>&nbsp;purpose-built toilets for disabled people</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purposeful
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposeful_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposeful_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purposeful"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purposeful</span><span class="hyphenation">pur<span class="hs0"></span>pose<span class="hs0"></span>ful</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpəsf<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/purposeful0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/purposeful.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10752,10 +10752,10 @@ purposeful
 <span class="example"><a href="sound://exa/bre/a/p008-000279719.mp3"><img src="img/spkr_g.png"></a>&nbsp;a purposeful and consistent foreign policy</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001569695.mp3"><img src="img/spkr_g.png"></a>&nbsp;a purposeful movement</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purposefully</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001569696.mp3"><img src="img/spkr_g.png"></a>&nbsp;He walked purposefully to his desk.</span></span><span class="runon"><span class="deriv"><span>—</span>purposefulness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purposefully
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposefully_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposefully_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purposeful"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purposeful</span><span class="hyphenation">pur<span class="hs0"></span>pose<span class="hs0"></span>ful</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpəsf<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/purposeful0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/purposeful.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10850,10 +10850,10 @@ purposefully
 <span class="example"><a href="sound://exa/bre/a/p008-000279719.mp3"><img src="img/spkr_g.png"></a>&nbsp;a purposeful and consistent foreign policy</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001569695.mp3"><img src="img/spkr_g.png"></a>&nbsp;a purposeful movement</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purposefully</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001569696.mp3"><img src="img/spkr_g.png"></a>&nbsp;He walked purposefully to his desk.</span></span><span class="runon"><span class="deriv"><span>—</span>purposefulness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purposefulness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposefulness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposefulness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purposeful"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purposeful</span><span class="hyphenation">pur<span class="hs0"></span>pose<span class="hs0"></span>ful</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpəsf<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/purposeful0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/purposeful.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10948,10 +10948,10 @@ purposefulness
 <span class="example"><a href="sound://exa/bre/a/p008-000279719.mp3"><img src="img/spkr_g.png"></a>&nbsp;a purposeful and consistent foreign policy</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001569695.mp3"><img src="img/spkr_g.png"></a>&nbsp;a purposeful movement</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purposefully</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001569696.mp3"><img src="img/spkr_g.png"></a>&nbsp;He walked purposefully to his desk.</span></span><span class="runon"><span class="deriv"><span>—</span>purposefulness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purposeless
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposeless_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposeless_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purposeless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purposeless</span><span class="hyphenation">pur<span class="hs0"></span>pose<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpəsləs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41purposeless.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/purposeless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10975,10 +10975,10 @@ purposeless
 <span class="sense"> 
 <span class="def">not having a clear aim or purpose</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;purposeful</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000279737.mp3"><img src="img/spkr_g.png"></a>&nbsp;hours of purposeless activity</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purposelessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>purposelessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purposelessly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposelessly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposelessly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purposeless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purposeless</span><span class="hyphenation">pur<span class="hs0"></span>pose<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpəsləs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41purposeless.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/purposeless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11002,10 +11002,10 @@ purposelessly
 <span class="sense"> 
 <span class="def">not having a clear aim or purpose</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;purposeful</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000279737.mp3"><img src="img/spkr_g.png"></a>&nbsp;hours of purposeless activity</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purposelessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>purposelessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purposelessness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposelessness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposelessness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purposeless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purposeless</span><span class="hyphenation">pur<span class="hs0"></span>pose<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpəsləs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41purposeless.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/purposeless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11029,10 +11029,10 @@ purposelessness
 <span class="sense"> 
 <span class="def">not having a clear aim or purpose</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;purposeful</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000279737.mp3"><img src="img/spkr_g.png"></a>&nbsp;hours of purposeless activity</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purposelessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>purposelessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purposely
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposely_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purposely_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purposely"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purposely</span><span class="hyphenation">pur<span class="hs0"></span>pose<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːpəsli</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/5/purposely0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/purposely.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11058,10 +11058,10 @@ purposely
 <span class="sense"> 
 <span class="def">deliberately</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;on purpose</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000279756.mp3"><img src="img/spkr_g.png"></a>&nbsp;A clause in the contract had been left purposely vague.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purr
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purr_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purr_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purr"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purr</span><span class="hyphenation">purr</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pɜː</span><span class="amevarpron"><span class="neutral"> $ </span>pɜːr</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/5/purr0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/per.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11681,10 +11681,10 @@ purr
 <span class="sense"><span class="sensenum">3</span><span class="gram">[intransitive, transitive]</span>
 <span class="def"> to speak in a soft low <span class="nondv"><span class="refhwd">sexy</span></span> voice</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000279782.mp3"><img src="img/spkr_g.png"></a>&nbsp;'That feels good,' she purred.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purr</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purse
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purse_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purse_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purse_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purse_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_purse_1"></a>
 <span class="entry">
@@ -12012,10 +12012,10 @@ purse
 <span class="sense"> 
 <span class="def">if you purse your lips, you bring them together tightly into a small circle, especially to show disapproval or doubt</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000279866.mp3"><img src="img/spkr_g.png"></a>&nbsp;Mrs Biddell pursed her lips and shook her head.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purser
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purser_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purser_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purser"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purser</span><span class="hyphenation">purs<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːsə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːrsər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/purser0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/purser.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12525,10 +12525,10 @@ purser
 <span class="wswd">zoo-keeper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purser_s1"></a>
 <span class="sense"> 
 <span class="def">an officer on a ship who is responsible for money and the passengers' rooms, comfort etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pursuance
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursuance_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursuance_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pursuance"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pursuance</span><span class="hyphenation">pur<span class="hs0"></span>su<span class="hs0"></span>ance</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsjuːəns</span><span class="amevarpron"><span class="neutral"> $ </span>pərˈsuː-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/2/ld41pursuance.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/pursuance.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12550,10 +12550,10 @@ pursuance
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_pursuance_s2"></a><span class="lexunit">in pursuance of something</span><span class="registerlab"> formal</span>
 <span class="def"> with the aim of doing or achieving something, or while doing something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000279890.mp3"><img src="img/spkr_g.png"></a>&nbsp;In pursuance of this objective, 8,000 letters were sent.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pursuant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursuant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursuant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pursuant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pursuant</span><span class="hyphenation">pur<span class="hs0"></span>su<span class="hs0"></span>ant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsjuːənt</span><span class="amevarpron"><span class="neutral"> $ </span>pərˈsuː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/ld41pursuant.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadpursuant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12572,10 +12572,10 @@ pursuant
 <span class="sense"> <span class="registerlab">formal</span><a name="6504937708254a64972bf4d4ccdfcc9d_pursuant_s2"></a><span class="lexunit"> pursuant to something</span>
 <span class="def"> done according to a particular law, rule, contract etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001771219.mp3"><img src="img/spkr_g.png"></a>&nbsp;The boy was provided with an interpreter, pursuant to the Individuals with Disabilities Act.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pursue
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursue_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursue_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pursue"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pursue</span><span class="hyphenation frequent">pur<span class="hs0"></span>sue</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsjuː</span><span class="amevarpron"><span class="neutral"> $ </span>pərˈsuː</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W2</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/6/pursue0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/pursue.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13135,10 +13135,10 @@ pursue
 <span class="example"><span class="neutral">· </span>David left the company to pursue his political ambitions.</span></span>
 <span class="collocate"><span class="colloc collo">pursue a policy/strategy</span>
 <span class="example"><span class="neutral">· </span>The organization is pursuing a policy of cost cutting.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pursuer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursuer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursuer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pursuer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pursuer</span><span class="hyphenation">pur<span class="hs0"></span>su<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsjuːə</span><span class="amevarpron"><span class="neutral"> $ </span>pərˈsuːər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/pursuer0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/pursuer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13161,10 +13161,10 @@ pursuer
 <span class="sense"> 
 <span class="def">someone who is chasing you</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000280666.mp3"><img src="img/spkr_g.png"></a>&nbsp;They managed to escape their pursuers.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pursuit
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursuit_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pursuit_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pursuit"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pursuit</span><span class="hyphenation frequent">pur<span class="hs0"></span>suit</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pəˈsjuːt</span><span class="amevarpron"><span class="neutral"> $ </span>pərˈsuːt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/8/pursuit0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/pursuit.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13390,10 +13390,10 @@ pursuit
 <span class="sense"><span class="sensenum">3</span><span class="gram">[countable usually plural]</span><span class="registerlab"> formal</span>
 <span class="def"> an activity such as a sport or <span class="nondv"><span class="refhwd">hobby</span></span>, which you spend a lot of time doing</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000280705.mp3"><img src="img/spkr_g.png"></a>&nbsp;pursuits such as swimming and tennis</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purulence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purulence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purulence_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purulent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purulent</span><span class="hyphenation">pu<span class="hs0"></span>ru<span class="hs0"></span>lent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərələnt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/2/ld41purulent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/purulent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14174,10 +14174,10 @@ purulence
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purulent_s1"></a>
 <span class="sense"> 
 <span class="def">containing or producing <span class="nondv"><span class="refhwd">pus</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purulence</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purulent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purulent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purulent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purulent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purulent</span><span class="hyphenation">pu<span class="hs0"></span>ru<span class="hs0"></span>lent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpjʊərələnt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpjʊr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/2/ld41purulent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/purulent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14958,10 +14958,10 @@ purulent
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_purulent_s1"></a>
 <span class="sense"> 
 <span class="def">containing or producing <span class="nondv"><span class="refhwd">pus</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>purulence</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purvey
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purvey_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purvey_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purvey"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purvey</span><span class="hyphenation">pur<span class="hs0"></span>vey</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pɜːˈveɪ</span><span class="amevarpron"><span class="neutral"> $ </span>pɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/ld41purvey.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/purvey.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14984,10 +14984,10 @@ purvey
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> to supply goods, services, information etc to people</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001771108.mp3"><img src="img/spkr_g.png"></a>&nbsp;DJ Dominic purveys a unique brand of music.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purveyor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purveyor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purveyor_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purveyor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purveyor</span><span class="hyphenation">pur<span class="hs0"></span>vey<span class="hs0"></span>or</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pɜːˈveɪə</span><span class="amevarpron"><span class="neutral"> $ </span>pɜːrˈveɪər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually plural]</span> <a href="sound://hwd/bre/c/purveyor0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadpurveyor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15399,10 +15399,10 @@ purveyor
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> a business that supplies goods, services, or information</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/ldoce6exa_00702.mp3"><img src="img/spkr_g.png"></a>&nbsp;purveyors of farmyard-fresh poultry</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 purview
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purview_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_purview_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_purview"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">purview</span><span class="hyphenation">pur<span class="hs0"></span>view</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpɜːvjuː</span><span class="amevarpron"><span class="neutral"> $ </span>ˈpɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/5/ld41purview.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/purview.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15433,10 +15433,10 @@ purview
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_purview_s2"></a><span class="lexunit">within/outside the purview of somebody/something</span><span class="registerlab"> formal</span>
 <span class="def"> within or outside the limits of someone's job, activity, or knowledge</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000280759.mp3"><img src="img/spkr_g.png"></a>&nbsp;This matter comes within the purview of the Department of Health.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pus
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pus_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pus_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pus"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pus</span><span class="hyphenation">pus</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pʌs</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/pus0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/pus.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16222,10 +16222,10 @@ pus
 <span class="sense"> 
 <span class="def">a thick yellowish liquid produced in an infected part of your body</span><span class="relatedwd"><span class="neutral"> → </span>pustule</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000280770.mp3"><img src="img/spkr_g.png"></a>&nbsp;a wound oozing pus</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 push
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_push_1"></a>
 <span class="entry">
@@ -18417,10 +18417,10 @@ push
 <span class="sense newline"><span class="sensenum">8</span><a name="6504937708254a64972bf4d4ccdfcc9d_push_2_s12"></a><span class="lexunit">it'll be a push</span><span class="geo"> British English</span><span class="registerlab"> spoken</span>
 <span class="def"> used to say that something will be difficult because you do not have enough time to do it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000282166.mp3"><img src="img/spkr_g.png"></a>&nbsp;I'll do my best, but it'll be a bit of a push.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 push-bike
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push-bike_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push-bike_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_push_bike"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">push-bike</span><span class="hyphenation">ˈpush-bike</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/push_bike0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41push-bike.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18517,10 +18517,10 @@ push-bike
 <span class="wswd">wheelwright, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_push_bike_s1"></a>
 <span class="sense"> <span class="geo">British English</span><span class="registerlab"> informal</span>
 <span class="def"> a <span class="nondv"><span class="refhwd">bicycle</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 push-button
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push-button_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push-button_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_push_button"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">push-button</span><span class="hyphenation">ˈpush-button</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/1/ld41push-button.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/push-button.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18544,10 +18544,10 @@ push-button
 <span class="sense"> 
 <span class="def">operated by pressing a button with your finger</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000282201.mp3"><img src="img/spkr_g.png"></a>&nbsp;a push-button telephone</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pushcart
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushcart_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushcart_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pushcart"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pushcart</span><span class="hyphenation">push<span class="hs0"></span>cart</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃkɑːt</span><span class="amevarpron"><span class="neutral"> $ </span>-kɑːrt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/ld41pushcart.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/pushcart.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18646,10 +18646,10 @@ pushcart
 <span class="wswd">wheelwright, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pushcart_s1"></a>
 <span class="sense"> 
 <span class="def">a large flat container like a box with wheels, used especially by people who sell goods in the street</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pushchair
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushchair_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushchair_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pushchair"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pushchair</span><span class="hyphenation">push<span class="hs0"></span>chair</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃ-tʃeə</span><span class="amevarpron"><span class="neutral"> $ </span>-tʃer</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/pushchair0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld41pushchair.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18723,10 +18723,10 @@ pushchair
 <span class="wswd">zwieback, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pushchair_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/stroller.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span><span class="geo"> British English</span>
 <span class="def"> a small seat on wheels, in which a young child sits and is pushed along</span><span class="amequiv"> <span class="synopp">SYN</span> stroller<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pushed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushed_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pushed"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pushed</span><span class="hyphenation">pushed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pʊʃt</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [not before noun]</span><span class="geo"> British English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/7/pushed0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41pushed.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18769,10 +18769,10 @@ pushed
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_pushed_s5"></a><span class="lexunit">be (hard) pushed to do something</span>
 <span class="def"> to have a lot of difficulty doing something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000282262.mp3"><img src="img/spkr_g.png"></a>&nbsp;I was hard pushed to keep my mind on my work.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pusher
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pusher_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pusher_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pusher"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pusher</span><span class="hyphenation">push<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/pusher0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/pusher.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18945,10 +18945,10 @@ pusher
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">push</span></span><span class="w"><span class="wfwd">pusher</span></span><span class="w"><span class="wfwd">pushiness</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">pushed</span></span><span class="w"><span class="wfwd">pushy</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">push</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pusher_s1"></a>
 <span class="sense"> <span class="registerlab">informal</span>
 <span class="def"> someone who sells illegal drugs</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pushiness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushiness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushiness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pushy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pushy</span><span class="hyphenation">push<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃi</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/pushy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/pushy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19009,10 +19009,10 @@ pushiness
 <span class="sense"> 
 <span class="def">someone who is pushy does everything they can to get what they want from other people – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000282356.mp3"><img src="img/spkr_g.png"></a>&nbsp;a pushy salesman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>pushiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pushing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pushing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pushing</span><span class="hyphenation">push<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃɪŋ</span><span class="neutral">/</span></span><span class="pos"> preposition</span> <a href="sound://hwd/bre/6/brelasdepushing.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadpushing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Thesaurus</span>
@@ -19117,19 +19117,19 @@ pushing
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_pushing_s2"></a><span class="lexunit">be pushing 40/60 etc</span><span class="registerlab"> spoken</span>
 <span class="def"> to be nearly 40, 60 etc years old – used only about older people</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000282296.mp3"><img src="img/spkr_g.png"></a>&nbsp;Sheila must be pushing 40 by now.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Pushkin, Aleksandr
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Pushkin, Aleksandr_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Pushkin, Aleksandr_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pushkin_aleksandr"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Pushkin, Aleksandr</span><span class="hyphenation">Push<span class="hs0"></span>kin, Al<span class="hs0"></span>ek<span class="hs0"></span>san<span class="hs0"></span>dr</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃkɪn, ˌælɪɡˈzɑːndə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈzændər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/9/p028-000010101.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/lpd_pushkin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pushkin_aleksandr_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1799–1837) </span> one of Russia's greatest writers who wrote novels, plays, and poetry, and greatly influenced the development of Russian literature. His best-known works are<span class="bookfilm"> Eugene Onegin</span> and<span class="bookfilm"> Boris Godunov</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pushover
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushover_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushover_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pushover"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pushover</span><span class="hyphenation">push<span class="hs0"></span>o<span class="hs0"></span>ver</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃˌəʊvə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˌoʊvər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/a/pushover0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/pushover.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19235,10 +19235,10 @@ pushover
 <span class="example"><a href="sound://exa/bre/7/p008-000282312.mp3"><img src="img/spkr_g.png"></a>&nbsp;Tony's a pushover for blondes.</span></span></span><span class="subsense"> <span class="sensenum">b)</span><span class="geo"> British English</span>
 <span class="def"> to be very easy to do or win</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000282316.mp3"><img src="img/spkr_g.png"></a>&nbsp;The exam was a pushover.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 push-start
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push-start_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push-start_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_push_start"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">push-start</span><span class="hyphenation">ˈpush-start</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/c/ld41push-start.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/push-start.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -19692,19 +19692,19 @@ push-start
 <span class="wswd">write-off, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_push_start_s1"></a>
 <span class="sense"> 
 <span class="def">to push a vehicle in order to make the engine start</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>push-start</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 push technology
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push technology_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push technology_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_push_technology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">push technology</span><span class="hyphenation">ˈpush techˌnology</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/6/ldoce6push_technol.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ldoce6push_technol.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_push_technology_s1"></a>
 <span class="sense"> 
 <span class="def">a type of technology by which information or a message is sent from the Internet to someone's computer or <span class="nondv"><span class="refhwd">smartphone</span></span> without them asking for it each time</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 push-up
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push-up_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_push-up_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_push_up"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">push-up</span><span class="hyphenation">ˈpush-up</span><span class="pos"> noun</span><span class="gram"> [countable usually plural]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/6/ld41push-up.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/push-up.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20057,10 +20057,10 @@ push-up
 <span class="wswd">yardarm, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_push_up_s1"></a>
 <span class="sense"> 
 <span class="def">an exercise in which you lie on the floor on your chest and push yourself up with your arms</span><span class="brequiv"> <span class="synopp">SYN</span> press-up<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pushy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pushy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pushy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pushy</span><span class="hyphenation">push<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃi</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/pushy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/pushy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20121,10 +20121,10 @@ pushy
 <span class="sense"> 
 <span class="def">someone who is pushy does everything they can to get what they want from other people – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000282356.mp3"><img src="img/spkr_g.png"></a>&nbsp;a pushy salesman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>pushiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pusillanimity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pusillanimity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pusillanimity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pusillanimous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pusillanimous</span><span class="hyphenation">pu<span class="hs0"></span>sil<span class="hs0"></span>lan<span class="hs0"></span>i<span class="hs0"></span>mous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpjuːsɪˈlænɪməs</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/3/ld41pusillanimous.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/pusillanimous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20141,10 +20141,10 @@ pusillanimity
 <li>The man was not a grey-suit, not a whey-face, not a <span class="nodeword">pusillanimous</span>, coughing politician.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pusillanimous_s1"></a>
 <span class="sense"> 
 <span class="def">frightened of taking even small risks</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;cowardly</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>pusillanimity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpjuːsələˈnɪməti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pusillanimous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pusillanimous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pusillanimous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pusillanimous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pusillanimous</span><span class="hyphenation">pu<span class="hs0"></span>sil<span class="hs0"></span>lan<span class="hs0"></span>i<span class="hs0"></span>mous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpjuːsɪˈlænɪməs</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/3/ld41pusillanimous.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/pusillanimous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20161,19 +20161,19 @@ pusillanimous
 <li>The man was not a grey-suit, not a whey-face, not a <span class="nodeword">pusillanimous</span>, coughing politician.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pusillanimous_s1"></a>
 <span class="sense"> 
 <span class="def">frightened of taking even small risks</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;cowardly</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>pusillanimity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌpjuːsələˈnɪməti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Puskas, Ferenc
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Puskas, Ferenc_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Puskas, Ferenc_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puskas_ferenc"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Puskas, Ferenc</span><span class="hyphenation">Pus<span class="hs0"></span>kas, Fer<span class="hs0"></span>enc</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊʃkæʃ, ˈferentʃ</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/f/ld5_puskas_ferenc.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld5_puskas_ferenc.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_puskas_ferenc_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1927–2006) </span> a Hungarian footballer who is considered to be one of the greatest players of all time. He is known especially for having played for the Hungarian national team that beat England in 1953. They were the first team to beat the English national team in England, and it has become one of the most famous football games ever played.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 puss
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puss_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_puss_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puss"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">puss</span><span class="hyphenation">puss</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">pʊs</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="geo"> British English</span><span class="registerlab"> spoken</span> <a href="sound://hwd/bre/d/ld41puss.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/puss.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20283,19 +20283,19 @@ puss
 <span class="sense"> 
 <span class="def">used to talk to or call a cat</span><span class="amequiv"> <span class="synopp">SYN</span> kitty<span class="geo"> American English</span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000282396.mp3"><img src="img/spkr_g.png"></a>&nbsp;Come here, puss, puss, puss!</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Puss in Boots
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Puss in Boots_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Puss in Boots_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_puss_in_boots"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Puss in Boots</span><span class="hyphenation">ˌPuss in ˈBoots</span> <a href="sound://hwd/bre/5/p028-000010103.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/p028-000010103.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_puss_in_boots_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">fairy tale</span></span> about a clever cat who wore boots and did many tricks in order to make his owner rich. In the UK, the story is often performed as a <span class="nondv"><span class="refhwd">pantomime</span><span class="gloss"><span class="neutral"> (=</span>a humorous play for children at Christmas<span class="neutral">)</span></span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pussy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pussy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pussy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pussy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pussy</span><span class="hyphenation">pus<span class="hs0"></span>sy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊsi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>pussies</span><span class="neutral">)</span></span><span class="gram"> [countable]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/e/ld41pussy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/pussy1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20893,10 +20893,10 @@ pussy
 <span class="def"> a very offensive word meaning a woman's sex organs. Do not use this word.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pussy_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="geo">American English</span><span class="registerlab"> not polite</span>
 <span class="def"> an offensive word for a man who is weak or not brave</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;coward</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pussycat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pussycat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pussycat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pussycat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pussycat</span><span class="hyphenation">pus<span class="hs0"></span>sy<span class="hs0"></span>cat</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊsikæt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/pussycat0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/laadpussycat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20918,10 +20918,10 @@ pussycat
 <span class="sense"><span class="sensenum">2</span><span class="gram">[usually singular]</span>
 <span class="def"> someone who is very nice and gentle – used especially when they do not seem this way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001570018.mp3"><img src="img/spkr_g.png"></a>&nbsp;Greg? He's a pussycat, really.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pussyfoot
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pussyfoot_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pussyfoot_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pussyfoot"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pussyfoot</span><span class="hyphenation">pus<span class="hs0"></span>sy<span class="hs0"></span>foot</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈpʊsifʊt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive]</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> pussyfoot around/about</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/7/pussyfoot0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/pussyfoot.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -20937,10 +20937,10 @@ pussyfoot
 <span class="sense"> <span class="registerlab">informal</span>
 <span class="def"> to be too careful and frightened to do something, such as making firm decisions or telling someone exactly what you think</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000282442.mp3"><img src="img/spkr_g.png"></a>&nbsp;You can't pussyfoot around when it comes to keeping kids safe.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 pussy willow
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pussy willow_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_pussy willow_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_pussy_willow"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">pussy willow</span><span class="hyphenation">ˈpussy ˌwillow</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/a/brelasdepussy_willow.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/pussy_willow.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -21499,5 +21499,5 @@ pussy willow
 <span class="wswd">yucca, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_pussy_willow_s1"></a>
 <span class="sense"> 
 <span class="def">a tree with white flowers that are soft like fur</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

@@ -70,12 +70,12 @@ python run.py --build
 
 Build runs all test suites, merges the current shards into a TXT (kept next to the MDX), packs MDX, and reads it back to compare all records. It never reuses an old TXT and does not require an old TXT, --baseline, or --allow.
 Header settings come from the tracked text file config/mdx-header.xml. The original MDX and merged TXT are not needed for daily builds. A missing header config is an error; --no-reference explicitly opts out. CreationDate uses today's date.
-Default output folder is build/LDOCE6EnEn/. It holds LongmanDictionaryOfContemporaryEnglish6thEnEn.mdx, the merged .txt with the same name, and the resources below. Existing files (MDX or TXT) are protected; move the previous result away or choose a new --output, for example `python run.py --build --output build/fix-002.mdx` (TXT: build/fix-002.txt).
+Default output folder is build/LDOCE6EnEn/. It holds LDOCE6EnEn.mdx, the merged .txt with the same name, and the resources below. Existing files (MDX or TXT) are protected; move the previous result away or choose a new --output, for example `python run.py --build --output build/fix-002.mdx` (TXT: build/fix-002.txt).
 Merge is internal, not a CLI command. Tests and read-back cannot guarantee semantic correctness or reader rendering. Inspect the affected entries in the reader before accepting the fix.
 
 ## Resources
 
-dictionary/resources/ holds LongmanDictionaryOfContemporaryEnglish6thEnEn.css, .js and .jpg (cover). The entries hardcode the css/js file names, so they cannot change. After a successful build, every file there is copied next to the MDX with the same name and relative path. A missing directory or an existing destination file stops the build before merging. The MDD (audio, images) is not in the repository; place it next to the MDX when deploying.
+dictionary/resources/ holds LDOCE6EnEn.css, .js and .jpg (cover). The CSS/JS filenames must match the references in the entry bodies. After a successful build, every file there is copied next to the MDX with the same name and relative path. A missing directory or a differing destination resource stops the build before merging. Identical resources can be reused. The MDD (audio, images) is not tracked by Git. Place LDOCE6EnEn.mdd next to LDOCE6EnEn.mdx when deploying. Its size and SHA-256 are recorded in config/mdd.json. Do not rename internal resource paths or extract the archive into Git. Keep a separate backup of the MDD.
 
 ## TODO
 
@@ -83,8 +83,3 @@ dictionary/resources/ holds LongmanDictionaryOfContemporaryEnglish6thEnEn.css, .
   - Context: In entries with verb inflection tables (e.g., r000078 abase, r000079 abate), `<span class="verb_form ">` contains an extra trailing space in most tense rows (e.g., `<span class="verb_form ">abased</span>`), whereas Future Simple has `<span class="verb_form">abase</span>` without trailing space.
   - Scope: Across verb table templates in the corpus.
   - Note: Needs corpus-wide analysis, baseline scope check, and CSS impact check before bulk repair.
-
-- [ ] Rename output files from LongmanDictionaryOfContemporaryEnglish6thEnEn.* to a shorter name (later)
-  - Context: Every record hardcodes LongmanDictionaryOfContemporaryEnglish6thEnEn.css and .js (e.g. <link href=...> and <script src=...>), so the build output uses this name for mdx, txt, css, js and jpg. dictionary/resources/ holds the same names and build copies them as is.
-  - Scope: Changing the css/js names means editing the link/script tags in all 52,746 records (bodies), plus the file names in dictionary/resources/ and DEFAULT_BUILD_OUTPUT in run.py.
-  - Note: Needs corpus-wide analysis, baseline scope check, and a reader check before a bulk edit. Also check the MDD, in case it contains files under the old names.

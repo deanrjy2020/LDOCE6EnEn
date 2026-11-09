@@ -1,5 +1,5 @@
 amorphous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amorphous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amorphous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amorphous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amorphous</span><span class="hyphenation">a<span class="hs0"></span>mor<span class="hs0"></span>phous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmɔːfəs</span><span class="amevarpron"><span class="neutral"> $ </span>-ɔːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/f/amorphous0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/amorphous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -54,10 +54,10 @@ amorphous
 <span class="sense"> 
 <span class="def">having no definite shape or features</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000939056.mp3"><img src="img/spkr_g.png"></a>&nbsp;an <span class="colloinexa">amorphous mass</span> of twisted metal</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amortization
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amortization_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amortization_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amortize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amortize</span><span class="hyphenation">a<span class="hs0"></span>mor<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> amortise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmɔːtaɪz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈæmərtaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/a196new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadamortize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -137,10 +137,10 @@ amortization
 <span class="wswd">venture capital, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amortize_s1"></a>
 <span class="sense"> <span class="registerlab"> technical</span>
 <span class="def"> to pay a debt by making regular payments</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amortization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">æˌmɔːtaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˌæmərtə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amortize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amortize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amortize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amortize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amortize</span><span class="hyphenation">a<span class="hs0"></span>mor<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> amortise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmɔːtaɪz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈæmərtaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/1/a196new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadamortize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -220,19 +220,19 @@ amortize
 <span class="wswd">venture capital, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amortize_s1"></a>
 <span class="sense"> <span class="registerlab"> technical</span>
 <span class="def"> to pay a debt by making regular payments</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amortization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">æˌmɔːtaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˌæmərtə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Amos and Andy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amos and Andy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amos and Andy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amos_and_andy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Amos and Andy</span><span class="hyphenation">A·mos and An·dy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌeɪmɒs ənd ˈændi</span><span class="amevarpron"><span class="neutral"> $ </span>-məs-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/8/p028-000001532.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/p028-000001532.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amos_and_andy_s1"></a>
 <span class="sense"> 
 <span class="def">two black characters in old US radio and television programmes, who were played by white actors. People now see these programmes as an example of a white <span class="nondv"><span class="refhwd">racist</span></span> view of black people.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amount
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amount_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amount_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amount_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amount_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_amount_1"></a>
 <span class="entry">
@@ -1503,10 +1503,10 @@ amount
 <span class="def"> to not be important, valuable, or successful</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000939145.mp3"><img src="img/spkr_g.png"></a>&nbsp;Her academic achievements don't amount to much.</span>
 <span class="example"><a href="sound://exa/bre/e/p008-001738457.mp3"><img src="img/spkr_g.png"></a>&nbsp;Jim's never going to amount to much.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amour
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amour_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amour_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amour"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amour</span><span class="hyphenation">a<span class="hs0"></span>mour</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmʊə</span><span class="amevarpron"><span class="neutral"> $ </span>əˈmʊr</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/ld41amour.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/amour.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1523,10 +1523,10 @@ amour
 <li>Leaving her <span class="nodeword">amour</span> with strict instructions on how to find her, she retired to bed and waited.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amour_s1"></a>
 <span class="sense"> <span class="registerlab"> literary</span>
 <span class="def"> a sexual relationship, especially a secret one</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amp
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amp_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amp_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amp"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amp</span><span class="hyphenation">amp</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">æmp</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/amp0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/amp.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1621,10 +1621,10 @@ amp
 <span class="example"><a href="sound://exa/bre/0/p008-000980499.mp3"><img src="img/spkr_g.png"></a>&nbsp;a 3-amp fuse</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amp_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">informal</span>
 <span class="def"> an <span class="nondv"><span class="refhwd">amplifier</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ampersand
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ampersand_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ampersand_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ampersand"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ampersand</span><span class="hyphenation">am<span class="hs0"></span>per<span class="hs0"></span>sand</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmpəsænd</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/a198new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ampersand.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1755,10 +1755,10 @@ ampersand
 <span class="sense"> 
 <span class="def">the sign '&amp;' that means 'and'</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000939166.mp3"><img src="img/spkr_g.png"></a>&nbsp;Mills &amp; Boon</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amphetamine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphetamine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphetamine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amphetamine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amphetamine</span><span class="hyphenation">am<span class="hs0"></span>phet<span class="hs0"></span>a<span class="hs0"></span>mine</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">æmˈfetəmiːn, -mɪn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/0/amphetamine0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/amphetamine.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1888,10 +1888,10 @@ amphetamine
 <span class="wswd">withdrawal symptoms, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amphetamine_s1"></a>
 <span class="sense"> 
 <span class="def">a drug that gives you a feeling of excitement and a lot of energy</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amphibian
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphibian_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphibian_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amphibian"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amphibian</span><span class="hyphenation">am<span class="hs0"></span>phib<span class="hs0"></span>i<span class="hs0"></span>an</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">æmˈfɪbiən</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/amphibian0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/amphibian.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2488,10 +2488,10 @@ amphibian
 <span class="wswd">zygote, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amphibian_s1"></a>
 <span class="sense"> 
 <span class="def">an animal such as a <span class="nondv"><span class="refhwd">frog</span></span> that can live both on land and in water</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amphibious
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphibious_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphibious_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amphibious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amphibious</span><span class="hyphenation">am<span class="hs0"></span>phib<span class="hs0"></span>i<span class="hs0"></span>ous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">æmˈfɪbiəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/amphibious0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/l3amphibious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3148,10 +3148,10 @@ amphibious
 <span class="def"> a vehicle that is able to move both on land and in water</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amphibious_s4"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_amphibious_s5"></a><span class="lexunit">amphibious operation/force/assault</span>
 <span class="def"> an amphibious operation etc involves both sea and land vehicles</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amphitheatre
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphitheatre_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphitheatre_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amphitheatre"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amphitheatre</span><span class="hyphenation">am<span class="hs0"></span>phi<span class="hs0"></span>thea<span class="hs0"></span>tre</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">amphitheater</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmfəˌθɪətə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/amphitheatre0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/amphitheater.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3310,10 +3310,10 @@ amphitheatre
 <span class="wswd">wardrobe, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amphitheatre_s1"></a>
 <span class="sense"> 
 <span class="def">a large circular building without a roof and with many rows of seats</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amphora
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphora_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amphora_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amphora"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amphora</span><span class="hyphenation">am<span class="hs0"></span>pho<span class="hs0"></span>ra</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmfərə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld41amphora.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41amphora.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3327,10 +3327,10 @@ amphora
 <li>The Northampton <span class="nodeword">amphora</span>, the best vase in the sale, made a record price of £190,000.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amphora_s1"></a>
 <span class="sense"> 
 <span class="def">a tall clay container for oil or wine, used in ancient times</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ample
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ample_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ample_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ample"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ample</span><span class="hyphenation frequent">am<span class="hs0"></span>ple</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmp<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/ample0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ample.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3551,10 +3551,10 @@ ample
 <span class="def"> large in a way that is attractive or pleasant</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001738471.mp3"><img src="img/spkr_g.png"></a>&nbsp;an ample bosom</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amply</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000939245.mp3"><img src="img/spkr_g.png"></a>&nbsp;Recent US history has amply demonstrated the risks of foreign intervention.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amplification
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amplification_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amplification_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amplify"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amplify</span><span class="hyphenation">am<span class="hs0"></span>pli<span class="hs0"></span>fy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmplɪfaɪ</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>amplified</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>amplifying</span><span class="t3perssing"><span class="neutral">, </span><span class="infllab">third person singular </span>amplifies</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/amplify0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/amplify.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3690,10 +3690,10 @@ amplification
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">formal</span>
 <span class="def"> to explain something that you have said by giving more information about it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000980536.mp3"><img src="img/spkr_g.png"></a>&nbsp;Would you care to amplify that remark?</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amplification</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæmplɪfɪˈkeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amplifier
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amplifier_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amplifier_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amplifier"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amplifier</span><span class="hyphenation">am<span class="hs0"></span>pli<span class="hs0"></span>fi<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmpləfaɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-faɪər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/brelasdeamplifier.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/amplifier.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3819,10 +3819,10 @@ amplifier
 <span class="example"><span class="neutral">· </span>The on/off switch on the front panel should only control the <span class="colloinexa">power amplifiers</span> and display functions.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amplifier_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/amplifier.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a piece of electrical equipment that makes sound louder</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;amp</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amplify
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amplify_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amplify_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amplify"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amplify</span><span class="hyphenation">am<span class="hs0"></span>pli<span class="hs0"></span>fy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmplɪfaɪ</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>amplified</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>amplifying</span><span class="t3perssing"><span class="neutral">, </span><span class="infllab">third person singular </span>amplifies</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/a/amplify0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/amplify.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3958,10 +3958,10 @@ amplify
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">formal</span>
 <span class="def"> to explain something that you have said by giving more information about it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000980536.mp3"><img src="img/spkr_g.png"></a>&nbsp;Would you care to amplify that remark?</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amplification</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæmplɪfɪˈkeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amplitude
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amplitude_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amplitude_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amplitude"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amplitude</span><span class="hyphenation">am<span class="hs0"></span>pli<span class="hs0"></span>tude</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmplɪtjuːd</span><span class="amevarpron"><span class="neutral"> $ </span>-tuːd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/a199new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/amplitude.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4080,10 +4080,10 @@ amplitude
 <span class="example"><span class="neutral">· </span>These <span class="colloinexa">low amplitude</span> propagated contractions are reported to be more frequent.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amplitude_s1"></a>
 <span class="sense"> <span class="registerlab">technical</span>
 <span class="def"> the distance between the middle and the top or bottom of a <span class="nondv"><span class="refhwd">wave</span></span> such as a <span class="nondv"><span class="refhwd">sound wave</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amply
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amply_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amply_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ample"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ample</span><span class="hyphenation frequent">am<span class="hs0"></span>ple</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmp<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/ample0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ample.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4304,10 +4304,10 @@ amply
 <span class="def"> large in a way that is attractive or pleasant</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001738471.mp3"><img src="img/spkr_g.png"></a>&nbsp;an ample bosom</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amply</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000939245.mp3"><img src="img/spkr_g.png"></a>&nbsp;Recent US history has amply demonstrated the risks of foreign intervention.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ampoule
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ampoule_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ampoule_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ampoule"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ampoule</span><span class="hyphenation">am<span class="hs0"></span>poule</span><span class="variant"><span class="neutral">, </span><span class="orthvar">ampule</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmpuːl</span><span class="amevarpron"><span class="neutral"> $ </span>-pjuːl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/ld41ampoule.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41ampoule.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4630,10 +4630,10 @@ ampoule
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ampoule_s1"></a>
 <span class="sense"> 
 <span class="def">a small container for medicine that will be put into someone with a special needle</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amputate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amputate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amputate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amputate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amputate</span><span class="hyphenation">am<span class="hs0"></span>pu<span class="hs0"></span>tate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmpjəteɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/0/amputate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/amputate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5017,10 +5017,10 @@ amputate
 <span class="sense"> 
 <span class="def">to cut off someone's arm, leg, finger etc during a medical operation</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000939283.mp3"><img src="img/spkr_g.png"></a>&nbsp;Two of her toes were amputated because of frostbite.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amputation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæmpjəˈteɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amputation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amputation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amputation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amputate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amputate</span><span class="hyphenation">am<span class="hs0"></span>pu<span class="hs0"></span>tate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmpjəteɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/0/amputate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/amputate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5404,10 +5404,10 @@ amputation
 <span class="sense"> 
 <span class="def">to cut off someone's arm, leg, finger etc during a medical operation</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000939283.mp3"><img src="img/spkr_g.png"></a>&nbsp;Two of her toes were amputated because of frostbite.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amputation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæmpjəˈteɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amputee
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amputee_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amputee_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amputee"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amputee</span><span class="hyphenation">am<span class="hs0"></span>pu<span class="hs0"></span>tee</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæmpjəˈtiː</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/amputee0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/amputee.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6184,56 +6184,56 @@ amputee
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amputee_s1"></a>
 <span class="sense"> 
 <span class="def">someone who has had an arm or a leg amputated</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Amritsar
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amritsar_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amritsar_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amritsar"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Amritsar</span><span class="hyphenation">Am<span class="hs0"></span>rit<span class="hs0"></span>sar</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">æmˈrɪtsə</span><span class="amevarpron"><span class="neutral"> $ </span>-sər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/2/p028-000001533.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/p028-000001533.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amritsar_s1"></a>
 <span class="sense"> 
 <span class="def">a city in the Punjab, in northwest India. It is a holy place for members of the Sikh religion, who visit its famous Golden Temple. In 1919, British soldiers stopped a peaceful political meeting by shooting at the crowd, and 379 people were killed. This event is called the 'Amritsar massacre'.</span><span class="crossref"><span class="neutral"> →</span><a href="entry://Golden Temple#6504937708254a64972bf4d4ccdfcc9d_golden_temple_the"> <span class="refhwd">Golden Temple</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Amsterdam
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amsterdam_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amsterdam_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amsterdam"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Amsterdam</span><span class="hyphenation">Am<span class="hs0"></span>ster<span class="hs0"></span>dam</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmstədæm</span><span class="amevarpron"><span class="neutral"> $ </span>-tər-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/p028-000001534.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/p028-000001534.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amsterdam_s1"></a>
 <span class="sense"> 
 <span class="def">the capital city of the Netherlands, known for its <span class="nondv"><span class="refhwd">canal</span><span class="suffix">s</span><span class="gloss"><span class="neutral"> (=</span>artificial rivers<span class="neutral">)</span></span></span>, its <span class="nondv"><span class="refhwd">museum</span><span class="suffix">s</span></span> and art galleries (<span class="nondv"><span class="refhwd">gallery</span></span> ), and its relaxed attitude to sex and drugs</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Amstrad
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amstrad_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amstrad_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amstrad"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Amstrad</span><span class="hyphenation">Am<span class="hs0"></span>strad</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmstræd</span><span class="neutral">/</span></span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/7/lpd_amstrad.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/lpd_amstrad.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amstrad_s1"></a>
 <span class="sense"> 
 <span class="def">a British company that produces electronic goods, especially goods relating to sending and receiving television signals. The company was known especially in the 1980s for producing <span class="nondv"><span class="refhwd">word processing</span></span> and computer equipment that was not expensive. Amstrad was started by the businessman Sir Alan Sugar, and was bought by BSkyB in 2007.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Amtrak
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amtrak_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amtrak_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amtrak"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Amtrak</span><span class="hyphenation">Am<span class="hs0"></span>trak</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmtræk</span><span class="neutral">/</span></span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/8/p028-000001536.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/p028-000001536.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amtrak_s1"></a>
 <span class="sense"> 
 <span class="def">the company which runs passenger trains in the US</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/ldoce5_exa000065.mp3"><img src="img/spkr_g.png"></a>&nbsp;Will you fly or take Amtrak?</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="crossreftype"> </span><a href="entry://Conrail#6504937708254a64972bf4d4ccdfcc9d_conrail"> <span class="refhwd">Conrail</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amuck
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amuck_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amuck_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amuck"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amuck</span><span class="hyphenation">a<span class="hs0"></span>muck</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmʌk</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/1/a203new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/amuck.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amuck_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="nondv"><span class="refhwd">amok</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amulet
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amulet_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amulet_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amulet"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amulet</span><span class="hyphenation">am<span class="hs0"></span>u<span class="hs0"></span>let</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmjələt, -let</span><span class="amevarpron"><span class="neutral"> $ </span>-lət</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/a204new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/amulet.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6253,19 +6253,19 @@ amulet
 <li>She found bronze cloak pins, clasps, bead <span class="nodeword">amulets</span> and hair-combs.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amulet_s1"></a>
 <span class="sense"> 
 <span class="def">a small piece of jewellery worn to protect against bad luck, disease etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Amundsen, Roald
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amundsen, Roald_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amundsen, Roald_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amundsen_roald"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Amundsen, Roald</span><span class="hyphenation">Am<span class="hs0"></span>und<span class="hs0"></span>sen, Ro<span class="hs0"></span>ald</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmənds<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɑː-,</span><span class="pron"> ˈrəʊəld</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/p028-000001537.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/lpd_amundsen.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amundsen_roald_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1872–1928) </span> a Norwegian <span class="nondv"><span class="refhwd">explorer</span></span>. He was the first person to sail through the Northwest Passage in 1903–06, and in 1911 he beat Captain Robert Scott in the race to become the first person to reach the South Pole.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amuse
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amuse_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amuse_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amuse"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amuse</span><span class="hyphenation frequent">a<span class="hs0"></span>muse</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmjuːz</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/0/amuse0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/amuse.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6395,10 +6395,10 @@ amuse
 <span class="def">to make time pass in an enjoyable way for someone, so that they do not get bored</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;entertain</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000939335.mp3"><img src="img/spkr_g.png"></a>&nbsp;Doing jigsaws would amuse Amy for hours on end.</span>
 <span class="example"><a href="sound://exa/bre/7/p008-000939338.mp3"><img src="img/spkr_g.png"></a>&nbsp;The kids <span class="colloinexa">amused themselves</span> playing hide-and-seek.</span></span><span class="tail"></span><span class="tail"></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amused
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amused_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amused_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amused"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amused</span><span class="hyphenation frequent">a<span class="hs0"></span>mused</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmjuːzd</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/brelasdeamused.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadamused.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6486,10 +6486,10 @@ amused
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_amused_s3"></a><span class="lexunit">keep somebody amused</span>
 <span class="def"> to entertain or interest someone for a long time so that they do not get bored</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000939357.mp3"><img src="img/spkr_g.png"></a>&nbsp;There were puzzles and games to keep the children amused.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amusement
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusement_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusement_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amusement"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amusement</span><span class="hyphenation frequent">a<span class="hs0"></span>muse<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmjuːzmənt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span> <a href="sound://hwd/bre/b/amusement0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/amusement.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6670,10 +6670,10 @@ amusement
 <span class="example"><span class="neutral">· </span>He examined her face with a wry gleam of amusement.</span></span>
 <span class="collocate"><span class="colloc collo">a hint/trace of amusement</span><span class="collgloss"><span class="neutral"> (=</span>a small amount in someone's eyes or voice<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>Was there a hint of amusement in her voice?</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amusement arcade
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusement arcade_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusement arcade_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amusement_arcade"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amusement arcade</span><span class="hyphenation">aˈmusement arˌcade</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/amusement_arca0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41amusement_arca.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6897,10 +6897,10 @@ amusement arcade
 <span class="wswd">zoo, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amusement_arcade_s1"></a>
 <span class="sense"> <span class="geo">British English</span>
 <span class="def"> a place where you play games on machines by putting coins into them</span><span class="amequiv"> <span class="synopp">SYN</span> video arcade<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amusement park
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusement park_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusement park_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amusement_park"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amusement park</span><span class="hyphenation">aˈmusement ˌpark</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/amusement_park0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/amusement_park.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7125,10 +7125,10 @@ amusement park
 <span class="wswd">zoo, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amusement_park_s1"></a>
 <span class="sense"> 
 <span class="def">a large park with many special machines that you can ride on, such as <span class="nondv"><span class="refhwd">roller coaster</span><span class="suffix">s</span></span> and <span class="nondv"><span class="refhwd">merry-go-round</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amusing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amusing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amusing</span><span class="hyphenation frequent">a<span class="hs0"></span>mus<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmjuːzɪŋ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/amusing0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/amusing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7314,10 +7314,10 @@ amusing
 <span class="example"><a href="sound://exa/bre/b/p008-001738535.mp3"><img src="img/spkr_g.png"></a>&nbsp;The book is full of amusing stories about his childhood.</span></span><span class="colloexa"><span class="collo">mildly/vaguely amusing</span><span class="gloss"><span class="neutral"> (=</span>a little amusing, but not very<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/a/p008-001738539.mp3"><img src="img/spkr_g.png"></a>&nbsp;a mildly amusing spectacle</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://funny#6504937708254a64972bf4d4ccdfcc9d_funny_s18"><span class="refhwd">funny</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amusingly</span><span class="pos"> adverb</span></span><span class="f2nbox"><span class="heading">Register</span><span class="expl last">In everyday English, people usually say <span class="expr">funny</span> rather than <span class="expr">amusing</span>:
 <span class="example"><span class="neutral">· </span>Someone told me a really <span class="colloinexa">funny</span> joke.</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 amusingly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusingly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_amusingly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amusing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">amusing</span><span class="hyphenation frequent">a<span class="hs0"></span>mus<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈmjuːzɪŋ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/amusing0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/amusing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7503,10 +7503,10 @@ amusingly
 <span class="example"><a href="sound://exa/bre/b/p008-001738535.mp3"><img src="img/spkr_g.png"></a>&nbsp;The book is full of amusing stories about his childhood.</span></span><span class="colloexa"><span class="collo">mildly/vaguely amusing</span><span class="gloss"><span class="neutral"> (=</span>a little amusing, but not very<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/a/p008-001738539.mp3"><img src="img/spkr_g.png"></a>&nbsp;a mildly amusing spectacle</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://funny#6504937708254a64972bf4d4ccdfcc9d_funny_s18"><span class="refhwd">funny</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>amusingly</span><span class="pos"> adverb</span></span><span class="f2nbox"><span class="heading">Register</span><span class="expl last">In everyday English, people usually say <span class="expr">funny</span> rather than <span class="expr">amusing</span>:
 <span class="example"><span class="neutral">· </span>Someone told me a really <span class="colloinexa">funny</span> joke.</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Amway
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amway_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Amway_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_amway"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Amway</span><span class="hyphenation">Am<span class="hs0"></span>way</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæmweɪ</span><span class="neutral">/</span></span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/d/p028-000001538.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/p028-000001538.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_amway_s1"></a>
@@ -7515,10 +7515,10 @@ Amway
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">products made by this company</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/ldoce5_exa000066.mp3"><img src="img/spkr_g.png"></a>&nbsp;Jill and Bob sell Amway to earn extra cash.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 an
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_an_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_an_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_an"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">an</span><span class="hyphenation frequent">an</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ən</span><span class="pronstrong"><span class="neutral">; </span>strong</span><span class="pron"> æn</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> indefinite article</span><span class="pos"><span class="neutral">, </span>determiner</span> <a href="sound://hwd/bre/b/ld44an.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41an.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_an_s1"></a>
@@ -7526,10 +7526,10 @@ an
 <span class="def">used when the following word begins with a vowel sound</span><span class="relatedwd"><span class="neutral"> → </span>a</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000939431.mp3"><img src="img/spkr_g.png"></a>&nbsp;an orange</span>
 <span class="example"><a href="sound://exa/bre/0/p008-000939432.mp3"><img src="img/spkr_g.png"></a>&nbsp;an X-ray</span></span><span class="tail"></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 -an
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-an_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-an_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d__an"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">-an</span><span class="hyphenation">-an</span><span class="proncodes"><span class="neutral"> /</span><span class="pron"><i>ə</i>n</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> -ean</span><span class="lexvar"><span class="neutral">, </span>-ian</span><span class="neutral">)</span></span><span class="pos"> suffix</span> <a href="sound://hwd/ame/f/_an_suf.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7554,10 +7554,10 @@ an
 <span class="sense"><span class="sensenum">2</span><span class="gram">[in nouns]</span>
 <span class="def"> someone skilled in or studying a particular subject</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000939486.mp3"><img src="img/spkr_g.png"></a>&nbsp;a historian <span class="gloss"><span class="neutral"> (=</span>someone who studies history<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 an-
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_an-_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_an-_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_an_"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">an-</span><span class="hyphenation">an-</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ən, æn</span><span class="neutral">/</span></span><span class="pos"> prefix</span> <a href="sound://hwd/bre/1/lpd_an_.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/an__pre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7572,29 +7572,29 @@ an-
 <span class="def">not</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;without</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000948385.mp3"><img src="img/spkr_g.png"></a>&nbsp;anarchy <span class="gloss"><span class="neutral"> (=</span>without government<span class="neutral">)</span></span></span>
 <span class="example"><a href="sound://exa/bre/a/p008-000939460.mp3"><img src="img/spkr_g.png"></a>&nbsp;anoxia <span class="gloss"><span class="neutral"> (=</span>a condition caused by lack of oxygen<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 -ana
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-ana_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-ana_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d__ana"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">-ana</span><span class="hyphenation">-ana</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɑːnə</span><span class="amevarpron"><span class="neutral"> $ </span>ɑːnə, ænə</span><span class="neutral">/</span></span><span class="pos"> suffix</span><span class="gram"> [in nouns]</span> <a href="sound://hwd/ame/9/_ana_suf.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d__ana_s1"></a>
 <span class="sense"> 
 <span class="def">another form of the suffix <span class="nondv"><span class="refhwd">-iana</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000939502.mp3"><img src="img/spkr_g.png"></a>&nbsp;Americana</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Anabaptist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anabaptist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anabaptist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anabaptist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Anabaptist</span><span class="hyphenation">An<span class="hs0"></span>a<span class="hs0"></span>bap<span class="hs0"></span>tist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈbæptɪst◂</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/f/p028-000001539.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/p028-000001539.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anabaptist_s1"></a>
 <span class="sense"> 
 <span class="def">a member of a group within the Christian religion that thinks that only people who believe (and therefore not very young children) should be baptized (<span class="nondv"><span class="refhwd">baptize</span></span> )</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anabolic steroid
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anabolic steroid_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anabolic steroid_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anabolic_steroid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anabolic steroid</span><span class="hyphenation">an<span class="hs0"></span>a<span class="hs0"></span>bol<span class="hs0"></span>ic ste<span class="hs0"></span>roid</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəbɒlɪk ˈstɪərɔɪd, -ˈster-</span><span class="amevarpron"><span class="neutral"> $ </span>-bɑːlɪk ˈstɪrɔɪd, -ˈster-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/a208new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/anabolic_steroid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7756,10 +7756,10 @@ anabolic steroid
 <span class="wswd">witch-hazel, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anabolic_steroid_s1"></a>
 <span class="sense"> 
 <span class="def">a drug that makes muscles grow quickly, sometimes used illegally by people in sport</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anachronism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anachronism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anachronism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anachronism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anachronism</span><span class="hyphenation">a<span class="hs0"></span>nach<span class="hs0"></span>ro<span class="hs0"></span>nis<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈnækrənɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/anachronism0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/anachronism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7837,10 +7837,10 @@ anachronism
 <span class="def">something in a play, film etc that seems wrong because it did not exist in the period of history in which the play etc is set</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001738545.mp3"><img src="img/spkr_g.png"></a>&nbsp;The film is full of anachronisms.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>anachronistic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˌnækrəˈnɪstɪk◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001738547.mp3"><img src="img/spkr_g.png"></a>&nbsp;His painting style was seen as outdated and anachronistic.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anachronistic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anachronistic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anachronistic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anachronism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anachronism</span><span class="hyphenation">a<span class="hs0"></span>nach<span class="hs0"></span>ro<span class="hs0"></span>nis<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈnækrənɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/anachronism0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/anachronism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7918,10 +7918,10 @@ anachronistic
 <span class="def">something in a play, film etc that seems wrong because it did not exist in the period of history in which the play etc is set</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001738545.mp3"><img src="img/spkr_g.png"></a>&nbsp;The film is full of anachronisms.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>anachronistic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˌnækrəˈnɪstɪk◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001738547.mp3"><img src="img/spkr_g.png"></a>&nbsp;His painting style was seen as outdated and anachronistic.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaconda
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaconda_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaconda_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaconda"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaconda</span><span class="hyphenation">an<span class="hs0"></span>a<span class="hs0"></span>con<span class="hs0"></span>da</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈkɒndə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkɑːn-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld41anaconda.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/anaconda.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8354,10 +8354,10 @@ anaconda
 <span class="wswd">yolk, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anaconda_s1"></a>
 <span class="sense"> 
 <span class="def">a very large South American snake</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaemia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaemia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaemia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaemia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaemia</span><span class="hyphenation">a<span class="hs0"></span>nae<span class="hs0"></span>mi<span class="hs0"></span>a</span><span class="amevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> anemia</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈniːmiə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/d/anaemia0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadanemia.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9174,10 +9174,10 @@ anaemia
 <span class="example"><span class="neutral">· </span>No other cause for <span class="colloinexa">anaemia</span> was <span class="colloinexa">found</span> and anaemia did not recur during follow up.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anaemia_s1"></a>
 <span class="sense"> 
 <span class="def">a medical condition in which there are too few red cells in your blood</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaemic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaemic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaemic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaemic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaemic</span><span class="hyphenation">a<span class="hs0"></span>nae<span class="hs0"></span>mic</span><span class="amevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> anemic</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈniːmɪk</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/ld41anaemic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld41anaemic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9955,10 +9955,10 @@ anaemic
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">written</span>
 <span class="def"> seeming weak and uninteresting</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000939572.mp3"><img src="img/spkr_g.png"></a>&nbsp;an anaemic first novel</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaerobic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaerobic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaerobic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaerobic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaerobic</span><span class="hyphenation">an<span class="hs0"></span>ae<span class="hs0"></span>ro<span class="hs0"></span>bic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈrəʊbɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈroʊ-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/ld41anaerobic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/anaerobic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10408,10 +10408,10 @@ anaerobic
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">without oxygen, or happening without oxygen</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;aerobic</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/ldoce5_exa000068.mp3"><img src="img/spkr_g.png"></a>&nbsp;anaerobic fermentation</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaesthesia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaesthesia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaesthesia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaesthesia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaesthesia</span><span class="hyphenation">an<span class="hs0"></span>aes<span class="hs0"></span>the<span class="hs0"></span>si<span class="hs0"></span>a</span><span class="amevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> anesthesia</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəsˈθiːziə</span><span class="amevarpron"><span class="neutral"> $ </span>-ʒə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/ld41anaesthesia.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/laadanaesthesia.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10756,10 +10756,10 @@ anaesthesia
 <span class="def">the use of anaesthetics in medicine</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anaesthesia_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the state of being unable to feel pain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaesthetic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaesthetic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaesthetic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaesthetic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaesthetic</span><span class="hyphenation frequent">an<span class="hs0"></span>aes<span class="hs0"></span>thet<span class="hs0"></span>ic</span><span class="amevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> anesthetic</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəsˈθetɪk◂</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/d/anaesthetic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/laadanaesthetic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10963,10 +10963,10 @@ anaesthetic
 <span class="example"><a href="sound://exa/bre/1/p008-001738554.mp3"><img src="img/spkr_g.png"></a>&nbsp;Eye surgery is often performed using a <span class="colloinexa">local anaesthetic</span><span class="gloss"><span class="neutral"> (=</span>one that only affects a particular area of your body<span class="neutral">)</span></span>.</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001738559.mp3"><img src="img/spkr_g.png"></a>&nbsp;You will need to have a <span class="colloinexa">general anaesthetic</span><span class="gloss"><span class="neutral"> (=</span>one that makes you completely unconscious<span class="neutral">)</span></span>.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>anaesthetic</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001738568.mp3"><img src="img/spkr_g.png"></a>&nbsp;anaesthetic drugs</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaesthetist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaesthetist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaesthetist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaesthetist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaesthetist</span><span class="hyphenation">a<span class="hs0"></span>naes<span class="hs0"></span>the<span class="hs0"></span>tist</span><span class="amevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> anesthetist</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈniːsθətɪst</span><span class="amevarpron"><span class="neutral"> $ </span>əˈnes-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/anaesthetist_las3_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadanaesthetist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11073,10 +11073,10 @@ anaesthetist
 <span class="wswd">witch-doctor, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anaesthetist_s1"></a>
 <span class="sense"> 
 <span class="def">a doctor or nurse who has been specially trained to give people anaesthetics</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaesthetize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaesthetize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaesthetize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaesthetize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaesthetize</span><span class="hyphenation">a<span class="hs0"></span>naes<span class="hs0"></span>the<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> anaesthetise</span><span class="geo"> British English</span></span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">anesthetize</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈniːsθətaɪz</span><span class="amevarpron"><span class="neutral"> $ </span>əˈnes-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/c/anaesthetize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadanaesthetize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -11415,10 +11415,10 @@ anaesthetize
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anaesthetize_s1"></a>
 <span class="sense"> 
 <span class="def">to give someone an anaesthetic so that they do not feel pain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anagram
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anagram_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anagram_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anagram"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anagram</span><span class="hyphenation frequent">an<span class="hs0"></span>a<span class="hs0"></span>gram</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænəɡræm</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/anagram0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/anagram.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11660,19 +11660,19 @@ anagram
 <span class="sense"> 
 <span class="def">a word or phrase that is made by changing the order of the letters in another word or phrase</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000939658.mp3"><img src="img/spkr_g.png"></a>&nbsp;'Silent' is an anagram of 'listen'.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Anaheim
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anaheim_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anaheim_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaheim"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Anaheim</span><span class="hyphenation">An<span class="hs0"></span>a<span class="hs0"></span>heim</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænəhaɪm</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/p028-000001541.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/p028-000001541.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anaheim_s1"></a>
 <span class="sense"> 
 <span class="def">a city in southern California, near Los Angeles, which many people go to in order to visit Disneyland</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anal</span><span class="hyphenation">a<span class="hs0"></span>nal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈeɪnl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/anal0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/anal.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11686,10 +11686,10 @@ anal
 <span class="sense"><span class="sensenum">2</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> anal retentive</span><span class="neutral">)</span></span>
 <span class="def"> showing too much concern with small details, especially in a way that annoys other people – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000939674.mp3"><img src="img/spkr_g.png"></a>&nbsp;Don't be so anal.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analgesia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analgesia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analgesia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analgesia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analgesia</span><span class="hyphenation">an<span class="hs0"></span>al<span class="hs0"></span>ge<span class="hs0"></span>si<span class="hs0"></span>a</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæn<i>ə</i>lˈdʒiːziə</span><span class="amevarpron"><span class="neutral"> $ </span>-ʒə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ld41analgesia.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/analgesia.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11717,10 +11717,10 @@ analgesia
 <span class="example"><span class="neutral">· </span>No randomised study has ever shown that these negative aspects of childbirth are a result of <span class="colloinexa">epidural analgesia</span>.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_analgesia_s1"></a>
 <span class="sense"> <span class="registerlab">technical</span>
 <span class="def"> the condition of being unable to feel pain while conscious</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analgesic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analgesic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analgesic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analgesic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analgesic</span><span class="hyphenation">an<span class="hs0"></span>al<span class="hs0"></span>ge<span class="hs0"></span>sic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæn<i>ə</i>lˈdʒiːzɪk◂</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/a209new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/analgesic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11739,10 +11739,10 @@ analgesic
 <span class="def"> a drug that reduces pain</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;painkiller</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000980610.mp3"><img src="img/spkr_g.png"></a>&nbsp;Aspirin is a popular analgesic.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>analgesic</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-002010708.mp3"><img src="img/spkr_g.png"></a>&nbsp;drugs that have an analgesic effect on ulcers</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analogous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analogous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analogous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analogous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analogous</span><span class="hyphenation frequent">a<span class="hs0"></span>nal<span class="hs0"></span>o<span class="hs0"></span>gous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈnæləɡəs</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/5/analogous0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/analogous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11766,10 +11766,10 @@ analogous
 <span class="sense"> 
 <span class="def">similar to another situation or thing so that a comparison can be made</span><span class="gramexa"><span class="propformprep">analogous to/with</span>
 <span class="example"><a href="sound://exa/bre/1/p008-000939686.mp3"><img src="img/spkr_g.png"></a>&nbsp;The report's findings are analogous with our own.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analogue
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analogue_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analogue_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analogue"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analogue</span><span class="hyphenation">an<span class="hs0"></span>a<span class="hs0"></span>logue</span><span class="amevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> analog</span><span class="geo"> American English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænəlɒɡ</span><span class="amevarpron"><span class="neutral"> $ </span>-lɒːɡ, -lɑːɡ</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/ld44analogue.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld44analogue.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11793,10 +11793,10 @@ analogue
 <span class="def"> a clock or watch that uses <span class="nondv"><span class="refhwd">pointer</span><span class="suffix">s</span></span>, not changing numbers</span><span class="relatedwd"><span class="neutral"> → </span>digital</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_analogue_s3"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">technical</span>
 <span class="def"> analogue technology uses changing physical quantities such as <span class="nondv"><span class="refhwd">voltage</span></span> to store data</span><span class="relatedwd"><span class="neutral"> → </span>digital</span><span class="colloexa"><span class="collo">analogue computer/circuit/technology</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analogy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analogy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analogy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analogy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analogy</span><span class="hyphenation frequent">a<span class="hs0"></span>nal<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈnælədʒi</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>analogies</span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/7/analogy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/analogy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11914,10 +11914,10 @@ analogy
 <span class="example"><a href="sound://exa/bre/f/p008-000939722.mp3"><img src="img/spkr_g.png"></a>&nbsp;analogies between human and animal behaviour</span></span><span class="colloexa"><span class="collo">draw/make an analogy</span><span class="gloss"><span class="neutral"> (=</span>make a comparison<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/c/p008-001738578.mp3"><img src="img/spkr_g.png"></a>&nbsp;She drew an analogy between childbirth and the creative process.</span></span><span class="gramexa"><span class="propform">by analogy with</span>
 <span class="example"><a href="sound://exa/bre/1/p008-000939726.mp3"><img src="img/spkr_g.png"></a>&nbsp;Dr Wood explained the movement of light by analogy with <span class="gloss"><span class="neutral"> (=</span>using the analogy of<span class="neutral">)</span></span> the movement of water.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analyse
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analyse_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analyse_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analyse"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analyse</span><span class="hyphenation frequent">an<span class="hs0"></span>a<span class="hs0"></span>lyse</span><span class="geo"> British English</span><span class="variant"><span class="neutral">, </span><span class="orthvar">analyze</span></span><span class="geo"> American English</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæn<i>ə</i>l-aɪz</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/6/analyse0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laadanalyse.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -12386,10 +12386,10 @@ analyse
 <span class="example"><a href="sound://exa/bre/a/p008-001738588.mp3"><img src="img/spkr_g.png"></a>&nbsp;The cell samples are analyzed by a lab.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_analyse_s3"></a>
 <span class="sense newline"><span class="sensenum">3</span>
 <span class="def">to examine someone's mental or emotional problems by using <span class="nondv"><span class="refhwd">psychoanalysis</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analysis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analysis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analysis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analysis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analysis</span><span class="hyphenation frequent">a<span class="hs0"></span>nal<span class="hs0"></span>y<span class="hs0"></span>sis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈnælɪsɪs</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>analyses</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-siːz</span><span class="neutral">/</span></span><span class="neutral">)</span></span> <a href="sound://hwd/bre/5/analysis0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/analysis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12950,10 +12950,10 @@ analysis
 <span class="example"><span class="neutral">· </span>DNA analysis shows that the blood and the saliva come from the same person.</span></span>
 <span class="collocate"><span class="colloc collo">an analysis suggests/indicates something</span>
 <span class="example"><span class="neutral">· </span>Our analysis suggests that these problems are widespread.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analyst
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analyst_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analyst_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analyst"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analyst</span><span class="hyphenation frequent">an<span class="hs0"></span>a<span class="hs0"></span>lyst</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæn<i>ə</i>l-ɪst</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/analyst0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/analyst.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13229,10 +13229,10 @@ analyst
 <span class="example"><a href="sound://exa/bre/1/p008-001738624.mp3"><img src="img/spkr_g.png"></a>&nbsp;Cleary has been working as a <span class="colloinexa">computer analyst</span> in Winchester.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_analyst_s2"></a>
 <span class="sense newline"><span class="sensenum">2</span>
 <span class="def">a doctor who helps people who have mental or emotional problems by making them talk about their experiences and relationships</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;psychoanalyst</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://systems analyst#6504937708254a64972bf4d4ccdfcc9d_systems_analyst"> <span class="refhwd">systems analyst</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analytical
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analytical_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analytical_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analytical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analytical</span><span class="hyphenation frequent">an<span class="hs0"></span>a<span class="hs0"></span>lyt<span class="hs0"></span>ical</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæn<i>ə</i>lˈɪtɪk<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> an‧a‧lyt‧ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæn<i>ə</i>lˈɪtɪk◂</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/brelasdeanalytical.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/amelasdeanalytical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13377,10 +13377,10 @@ analytical
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">using scientific analysis to examine something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001738635.mp3"><img src="img/spkr_g.png"></a>&nbsp;analytical chemistry</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>analytically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analytically
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analytically_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analytically_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analytical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analytical</span><span class="hyphenation frequent">an<span class="hs0"></span>a<span class="hs0"></span>lyt<span class="hs0"></span>ical</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæn<i>ə</i>lˈɪtɪk<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> an‧a‧lyt‧ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌæn<i>ə</i>lˈɪtɪk◂</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/brelasdeanalytical.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/amelasdeanalytical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13525,10 +13525,10 @@ analytically
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">using scientific analysis to examine something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001738635.mp3"><img src="img/spkr_g.png"></a>&nbsp;analytical chemistry</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>analytically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 analyze
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analyze_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_analyze_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_analyze"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">analyze</span><span class="hyphenation">an<span class="hs0"></span>a<span class="hs0"></span>lyze</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæn<i>ə</i>l-aɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/analyze0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadanalyze.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13691,10 +13691,10 @@ analyze
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">analysis</span></span><span class="w"><span class="wfwd">analyst</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">analytical</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">analyze</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_analyze_s1"></a>
 <span class="sense"> 
 <span class="def">the American spelling of <span class="nondv"><span class="refhwd">analyse</span></span></span><span class="thesref"><br><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://examine#6504937708254a64972bf4d4ccdfcc9d_examine_s5"><span class="refhwd">examine</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anaphylactic shock
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaphylactic shock_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anaphylactic shock_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anaphylactic_shock"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anaphylactic shock</span><span class="hyphenation">an<span class="hs0"></span>a<span class="hs0"></span>phy<span class="hs0"></span>lac<span class="hs0"></span>tic shock</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəfəlæktɪk ˈʃɒk</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈʃɑːk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> medical</span> <a href="sound://hwd/bre/b/ld42anaphylactic_s.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld42anaphylactic_s.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13706,10 +13706,10 @@ anaphylactic shock
 <li>Whether it was <span class="nodeword">anaphylactic</span> shock from a unique allergy or asphyxiation from catching the peanuts in the throat, this is unknown.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anaphylactic_shock_s1"></a>
 <span class="sense"> 
 <span class="def">a very sudden serious physical reaction that is caused by an <span class="nondv"><span class="refhwd">allergy</span></span> to something such as nuts, eggs, or the <span class="nondv"><span class="refhwd">sting</span></span> of some insects. The reaction causes shock, breathing difficulties, and sometimes death.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anarchic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anarchic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anarchic</span><span class="hyphenation">an<span class="hs0"></span>ar<span class="hs0"></span>chic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">æˈnɑːkɪk</span><span class="amevarpron"><span class="neutral"> $ </span>-ɑːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/a213new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/anarchic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13726,10 +13726,10 @@ anarchic
 <span class="def">lacking any rules or order, or not following the moral rules of society</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000939887.mp3"><img src="img/spkr_g.png"></a>&nbsp;a lawless, anarchic city</span>
 <span class="example"><a href="sound://exa/bre/6/p008-000939888.mp3"><img src="img/spkr_g.png"></a>&nbsp;an anarchic sense of humour</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anarchism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anarchism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anarchism</span><span class="hyphenation">an<span class="hs0"></span>ar<span class="hs0"></span>chis<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænəkɪz<i>ə</i>m</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/a214new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/anarchism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13819,10 +13819,10 @@ anarchism
 <span class="wswd">wheeling and dealing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anarchism_s1"></a>
 <span class="sense"> 
 <span class="def">the political belief that there should be no government and ordinary people should work together to improve society</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anarchist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anarchist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anarchist</span><span class="hyphenation">an<span class="hs0"></span>ar<span class="hs0"></span>chist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænəkɪst</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/anarchist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/anarchist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13911,10 +13911,10 @@ anarchist
 <span class="wswd">wheeling and dealing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anarchist_s1"></a>
 <span class="sense"> 
 <span class="def">someone who believes that governments, laws etc are not necessary</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>anarchistic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈkɪstɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anarchistic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchistic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchistic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anarchist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anarchist</span><span class="hyphenation">an<span class="hs0"></span>ar<span class="hs0"></span>chist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænəkɪst</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/anarchist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/anarchist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14003,10 +14003,10 @@ anarchistic
 <span class="wswd">wheeling and dealing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anarchist_s1"></a>
 <span class="sense"> 
 <span class="def">someone who believes that governments, laws etc are not necessary</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>anarchistic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈkɪstɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anarchy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anarchy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anarchy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anarchy</span><span class="hyphenation frequent">an<span class="hs0"></span>ar<span class="hs0"></span>chy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænəki</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/anarchy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/anarchy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14041,10 +14041,10 @@ anarchy
 <span class="example"><a href="sound://exa/bre/5/p008-001776668.mp3"><img src="img/spkr_g.png"></a>&nbsp;The prison is close to anarchy.</span>
 <span class="example"><a href="sound://exa/bre/3/p008-000939928.mp3"><img src="img/spkr_g.png"></a>&nbsp;The classroom was <span class="colloinexa">in a constant state of anarchy</span>.</span><span class="colloexa"><span class="collo">slide/fall/descend into anarchy</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001738642.mp3"><img src="img/spkr_g.png"></a>&nbsp;The nation is in danger of falling into anarchy.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anathema
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anathema_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anathema_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anathema"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anathema</span><span class="hyphenation">a<span class="hs0"></span>nath<span class="hs0"></span>e<span class="hs0"></span>ma</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈnæθəmə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [singular, uncountable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/5/anathema0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/anathema.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14067,28 +14067,28 @@ anathema
 <span class="sense"> 
 <span class="def">something that is completely the opposite of what you believe in</span><span class="gramexa"><span class="propformprep">anathema to</span>
 <span class="example"><a href="sound://exa/bre/8/p008-000939941.mp3"><img src="img/spkr_g.png"></a>&nbsp;His political views were anathema to me.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Anatolia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anatolia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anatolia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anatolia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Anatolia</span><span class="hyphenation">An<span class="hs0"></span>a<span class="hs0"></span>to<span class="hs0"></span>li<span class="hs0"></span>a</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈtəʊliə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000001542.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000001542.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anatolia_s1"></a>
 <span class="sense"> 
 <span class="def">the main part of Turkey that is east of the Sea of Marmara</span><span class="crossref"><span class="neutral"> →</span><a href="entry://Asia Minor#6504937708254a64972bf4d4ccdfcc9d_asia_minor"> <span class="refhwd">Asia Minor</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Anatolian</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Anatolian
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anatolian_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anatolian_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anatolia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Anatolia</span><span class="hyphenation">An<span class="hs0"></span>a<span class="hs0"></span>to<span class="hs0"></span>li<span class="hs0"></span>a</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈtəʊliə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000001542.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000001542.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anatolia_s1"></a>
 <span class="sense"> 
 <span class="def">the main part of Turkey that is east of the Sea of Marmara</span><span class="crossref"><span class="neutral"> →</span><a href="entry://Asia Minor#6504937708254a64972bf4d4ccdfcc9d_asia_minor"> <span class="refhwd">Asia Minor</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Anatolian</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anatomical
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anatomical_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anatomical_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anatomical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anatomical</span><span class="hyphenation">an<span class="hs0"></span>a<span class="hs0"></span>tom<span class="hs0"></span>i<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈtɒmɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/ld41anatomical.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/anatomical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14598,10 +14598,10 @@ anatomical
 <span class="sense"> 
 <span class="def">relating to the structure of human or animal bodies</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000939952.mp3"><img src="img/spkr_g.png"></a>&nbsp;an anatomical examination</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>anatomically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anatomically
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anatomically_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anatomically_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anatomical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anatomical</span><span class="hyphenation">an<span class="hs0"></span>a<span class="hs0"></span>tom<span class="hs0"></span>i<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌænəˈtɒmɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/ld41anatomical.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/anatomical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15111,10 +15111,10 @@ anatomically
 <span class="sense"> 
 <span class="def">relating to the structure of human or animal bodies</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000939952.mp3"><img src="img/spkr_g.png"></a>&nbsp;an anatomical examination</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>anatomically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anatomist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anatomist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anatomist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anatomist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anatomist</span><span class="hyphenation">a<span class="hs0"></span>nat<span class="hs0"></span>o<span class="hs0"></span>mist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈnætəmɪst</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41anatomist.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/anatomist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15131,10 +15131,10 @@ anatomist
 <li>To the <span class="nodeword">anatomists</span>, the search for order involved the detection of underlying relationships between the structures of different species.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anatomist_s1"></a>
 <span class="sense"> 
 <span class="def">a scientist who studies anatomy</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anatomy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anatomy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anatomy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anatomy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anatomy</span><span class="hyphenation frequent">a<span class="hs0"></span>nat<span class="hs0"></span>o<span class="hs0"></span>my</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈnætəmi</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>anatomies</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/3/anatomy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/anatomy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15315,19 +15315,19 @@ anatomy
 <span class="example"><a href="sound://exa/bre/5/p008-001738803.mp3"><img src="img/spkr_g.png"></a>&nbsp;Elkind's book is an anatomy of one man's discussion with his son about life.</span></span><span class="subsense"> <span class="sensenum">b)</span>
 <span class="def">the structure of an organization, process etc or the way it works</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001738806.mp3"><img src="img/spkr_g.png"></a>&nbsp;For the first time, we have the chance to examine the anatomy of a secret government operation.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ANC
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ANC_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ANC_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anc_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ANC, the</span><span class="hyphenation">ANC, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌeɪ en ˈsiː</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/d/lpd_anc.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/p028-000001543.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anc_the_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="fullform"><span class="neutral">(</span>the African National Congress<span class="neutral">)</span></span> a political group in South Africa that was originally established to fight for political rights for the black population. For many years it was an illegal organization, but it later became a political party, won elections, and became the government of South Africa. Its most famous leader was Nelson Mandela.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 -ance
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-ance_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-ance_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d__ance"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">-ance</span><span class="hyphenation">-ance</span><span class="proncodes"><span class="neutral"> /</span><span class="pron"><i>ə</i>ns</span><span class="neutral">/</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">-ence</span></span><span class="pos"> suffix</span><span class="gram"> [in nouns]</span> <a href="sound://hwd/bre/6/lpd__ance.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/_ance_suf.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15345,10 +15345,10 @@ ANC
 <span class="def">the action, state, or quality of doing something or of being something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000939970.mp3"><img src="img/spkr_g.png"></a>&nbsp;his sudden appearance <span class="gloss"><span class="neutral"> (=</span>he appeared suddenly<span class="neutral">)</span></span></span>
 <span class="example"><a href="sound://exa/bre/c/p008-000939973.mp3"><img src="img/spkr_g.png"></a>&nbsp;her brilliance <span class="gloss"><span class="neutral"> (=</span>she is <span class="nondv"><span class="refhwd">brilliant</span></span><span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ancestor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancestor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancestor_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ancestor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ancestor</span><span class="hyphenation frequent">an<span class="hs0"></span>ces<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænsəstə, -ses-</span><span class="amevarpron"><span class="neutral"> $ </span>-sestər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ancestor0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ancestor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15521,10 +15521,10 @@ ancestor
 <span class="def">the form in which a modern machine, vehicle etc first existed</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;forerunner</span><span class="gramexa"><span class="propformprep">ancestor of</span>
 <span class="example"><a href="sound://exa/bre/4/p008-000939993.mp3"><img src="img/spkr_g.png"></a>&nbsp;Babbage's invention was the ancestor of the modern computer.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>ancestral</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ænˈsestrəl</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000940003.mp3"><img src="img/spkr_g.png"></a>&nbsp;the family's ancestral home</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ancestral
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancestral_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancestral_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ancestor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ancestor</span><span class="hyphenation frequent">an<span class="hs0"></span>ces<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænsəstə, -ses-</span><span class="amevarpron"><span class="neutral"> $ </span>-sestər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ancestor0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ancestor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15697,10 +15697,10 @@ ancestral
 <span class="def">the form in which a modern machine, vehicle etc first existed</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;forerunner</span><span class="gramexa"><span class="propformprep">ancestor of</span>
 <span class="example"><a href="sound://exa/bre/4/p008-000939993.mp3"><img src="img/spkr_g.png"></a>&nbsp;Babbage's invention was the ancestor of the modern computer.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>ancestral</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ænˈsestrəl</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000940003.mp3"><img src="img/spkr_g.png"></a>&nbsp;the family's ancestral home</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ancestry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancestry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancestry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ancestry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ancestry</span><span class="hyphenation">an<span class="hs0"></span>ces<span class="hs0"></span>try</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈænsəstri, -ses-</span><span class="amevarpron"><span class="neutral"> $ </span>-ses-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>ancestries</span><span class="neutral">)</span></span><span class="gram"> [countable usually singular, uncountable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/6/ancestry0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ancestry.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15757,10 +15757,10 @@ ancestry
 <span class="def">the members of your family who lived a long time ago</span><span class="colloexa"><span class="collo">of ... ancestry</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001738657.mp3"><img src="img/spkr_g.png"></a>&nbsp;Her mother is of German ancestry <span class="gloss"><span class="neutral"> (=</span>has German ancestors<span class="neutral">)</span></span>.</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001738664.mp3"><img src="img/spkr_g.png"></a>&nbsp;Helen's family can trace their ancestry back to the 1700s.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anchor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchor_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchor_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchor_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_anchor_1"></a>
 <span class="entry">
@@ -16199,19 +16199,19 @@ anchor
 <span class="sense"><span class="sensenum">5</span><span class="gram">[transitive]</span><span class="geo"> American English</span>
 <span class="def"> to be the person who reads the news and introduces reports on television</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;present</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000980749.mp3"><img src="img/spkr_g.png"></a>&nbsp;Collins anchors the 6 o'clock news.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Anchorage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anchorage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Anchorage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anchorage_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Anchorage</span><span class="hyphenation">Anchorage</span> <a href="sound://hwd/bre/6/p028-000001544.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/anchorage1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anchorage_1_s1"></a>
 <span class="sense"> 
 <span class="def">the largest city in Alaska, US, which is a port and a centre of the oil and gas industries</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anchorage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchorage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchorage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anchorage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anchorage</span><span class="hyphenation">an<span class="hs0"></span>chor<span class="hs0"></span>age</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæŋkərɪdʒ</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/8/ld41anchorage.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/anchorage1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16609,19 +16609,19 @@ anchorage
 <span class="def"> a place where ships can anchor</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anchorage_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable, uncountable]</span>
 <span class="def"> a place where something can be firmly fastened</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anchor baby
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchor baby_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchor baby_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anchor_baby"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anchor baby</span><span class="hyphenation">ˈanchor ˌbaby</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/2/ldoce6anchor_baby.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ldoce6anchor_baby.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anchor_baby_s1"></a>
 <span class="sense"> 
 <span class="def">a child who has the right to be a US citizen because they were born there, but their parents are not US citizens – used to show disapproval</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anchorperson
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchorperson_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchorperson_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anchorperson"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anchorperson</span><span class="hyphenation">an<span class="hs0"></span>chor<span class="hs0"></span>per<span class="hs0"></span>son</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæŋkəˌpɜːs<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-kərˌpɜːr-</span><span class="neutral">/</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">an‧chor‧man</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-mæn</span><span class="neutral">/</span></span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">an‧chor‧wom‧an</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-ˌwʊmən</span><span class="neutral">/</span></span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/anchorperson0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/anchorperson.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -16738,19 +16738,19 @@ anchorperson
 <span class="wswd">zapper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anchorperson_s1"></a>
 <span class="sense"> 
 <span class="def">someone who reads the news on TV and introduces reports</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;anchor</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anchor store
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchor store_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchor store_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anchor_store"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anchor store</span><span class="hyphenation">ˈanchor store</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/a/anchor_store1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/anchor_store1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anchor_store_s1"></a>
 <span class="sense"> 
 <span class="def">a large, well-known, and popular store in a <span class="nondv"><span class="refhwd">shopping mall</span><span class="gloss"><span class="neutral"> (=</span>place containing a lot of shops<span class="neutral">)</span></span></span>, that attracts a lot of customers to the mall and to the other shops. An anchor store is usually part of a successful chain that has stores in many cities.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 anchovy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchovy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_anchovy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_anchovy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">anchovy</span><span class="hyphenation">an<span class="hs0"></span>cho<span class="hs0"></span>vy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈæntʃəvi</span><span class="amevarpron"><span class="neutral"> $ </span>ˈæntʃoʊvi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>anchovies</span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/1/anchovy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/anchovy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16830,10 +16830,10 @@ anchovy
 <span class="wswd">whiting, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_anchovy_s1"></a>
 <span class="sense"> 
 <span class="def">a very small fish that tastes strongly of salt</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ancient
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancient_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancient_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancient_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancient_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_ancient_1"></a>
 <span class="entry">
@@ -17293,19 +17293,19 @@ ancient
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_ancient_2_s2"></a><span class="lexunit">the ancients</span><span class="gram"> [plural]</span>
 <span class="def"> people who lived long ago, especially the Greeks and Romans</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000980840.mp3"><img src="img/spkr_g.png"></a>&nbsp;The ancients believed that the Sun and Moon were planets.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Ancient Mariner
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ancient Mariner_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ancient Mariner_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ancient_mariner"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Ancient Mariner</span><span class="hyphenation">ˌAncient ˈMariner</span> <a href="sound://hwd/bre/9/p028-000001545.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/p028-000001545.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ancient_mariner_s1"></a>
 <span class="sense"> 
 <span class="def">the main character in the poem <span class="bookfilm">The Rime of the Ancient Mariner</span> by Samuel Taylor Coleridge. The Ancient Mariner is an old <span class="nondv"><span class="refhwd">sailor</span></span> who shoots and kills an <span class="nondv"><span class="refhwd">albatross</span><span class="gloss"><span class="neutral"> (=</span>a very large seabird<span class="neutral">)</span></span></span>. The other sailors think that this will bring them bad luck, and they force him to wear the dead albatross on a rope around his neck so that they will not be punished for his crime. However, all the sailors die, and the Ancient Mariner feels guilty and believes he must tell his story to anyone who will listen, to warn them to be kind to all creatures.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ancillary
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancillary_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ancillary_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ancillary"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ancillary</span><span class="hyphenation">an<span class="hs0"></span>cil<span class="hs0"></span>la<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ænˈsɪləri</span><span class="amevarpron"><span class="neutral"> $ </span>ˈænsəleri</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/ld41ancillary.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ancillary.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17372,10 +17372,10 @@ ancillary
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">formal</span>
 <span class="def"> connected with or supporting something else, but less important than it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000940056.mp3"><img src="img/spkr_g.png"></a>&nbsp;Agreement was reached on several ancillary matters.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 -ancy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-ancy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-ancy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d__ancy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">-ancy</span><span class="hyphenation">-ancy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ənsi</span><span class="neutral">/</span></span><span class="variant"><span class="neutral">, </span><span class="orthvar">-ency</span></span><span class="pos"> suffix</span><span class="gram"> [in nouns]</span> <a href="sound://hwd/bre/d/lpd__ancy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/_ancy_suf.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17394,5 +17394,5 @@ ancillary
 <span class="example"><a href="sound://exa/bre/7/p008-000940069.mp3"><img src="img/spkr_g.png"></a>&nbsp;expectancy <span class="gloss"><span class="neutral"> (=</span>state of expecting<span class="neutral">)</span></span></span>
 <span class="example"><a href="sound://exa/bre/1/p008-000940072.mp3"><img src="img/spkr_g.png"></a>&nbsp;hesitancy</span>
 <span class="example"><a href="sound://exa/bre/6/p008-000940073.mp3"><img src="img/spkr_g.png"></a>&nbsp;complacency <span class="gloss"><span class="neutral"> (=</span>being complacent<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

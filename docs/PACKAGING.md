@@ -58,7 +58,7 @@ python run.py --unpack --file "/c/path/to/resources.mdd"
 ## 本项目的打包参数
 
 修改 `config/title.html`, `config/description.html` 和 `config/build.json`, 修改记录纳入 Git.
-默认标题是 Longman Dictionary of Contemporary English 6th edition, 描述为 `faq-index`, UTF-8, 索引块 32 KiB, 记录块 64 KiB.
+默认标题是 LDOCE6 En-En, 描述为 `faq-index`, UTF-8, 索引块 32 KiB, 记录块 64 KiB.
 其余行为来自锁定的 mdict-utils 版本, 不保证逐项等同旧 MdxBuilder 的全部开关.
 
 ## 校验范围与限制
@@ -101,3 +101,9 @@ python run.py --pack \
 打包后仍执行完整正文回读, 并报告原版与新版 MD5, `binary_identical`. 除创建日期外的头信息一致不等于完整文件一致; 压缩流, 排序等仍由固定版 mdict-utils 生成. 未指定 --reference 时保留原来的打包行为.
 
 参考模式回归测试: .venv/Scripts/python.exe tests/reference.py(须使用固定环境).
+
+## Short deployment names
+
+Default build output: `build/LDOCE6EnEn/LDOCE6EnEn.mdx`, with the merged `LDOCE6EnEn.txt` and `LDOCE6EnEn.css`, `.js`, `.jpg` next to it.
+Copy the external MDD to `build/LDOCE6EnEn/LDOCE6EnEn.mdd`. Keep its internal audio/image paths unchanged; no MDD repack is needed for this filename change. `config/mdd.json` records the expected size and SHA-256. MDD files and extracted resources are not tracked by Git.
+The original archive under `build/2024/` and historical baseline metadata retain their original names.

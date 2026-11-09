@@ -1,5 +1,5 @@
 offensive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offensive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offensive_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offensive_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offensive_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_offensive_1"></a>
 <span class="entry">
@@ -1052,10 +1052,10 @@ offensive
 <span class="example"><a href="sound://exa/bre/3/p008-001762121.mp3"><img src="img/spkr_g.png"></a>&nbsp;The international coalition was ready to take the offensive.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_offensive_2_s4"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_offensive_2_s5"></a><span class="lexunit">charm/diplomatic offensive</span>
 <span class="def"> a planned set of actions intended to influence a lot of people</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offensively
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offensively_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offensively_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offensive_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offensive</span><span class="hyphenation frequent">of<span class="hs0"></span>fen<span class="hs0"></span>sive</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈfensɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/offensive_n0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/offensive1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1639,10 +1639,10 @@ offensively
 <span class="def"> relating to getting points and winning a game, rather than stopping the other team from getting points</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;defensive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000260344.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Jets' offensive strategy</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offensively</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001762115.mp3"><img src="img/spkr_g.png"></a>&nbsp;Rick's remarks were offensively racist.</span></span><span class="runon"><span class="deriv"><span>—</span>offensiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offensiveness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offensiveness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offensiveness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offensive_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offensive</span><span class="hyphenation frequent">of<span class="hs0"></span>fen<span class="hs0"></span>sive</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈfensɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/offensive_n0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/offensive1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2226,10 +2226,10 @@ offensiveness
 <span class="def"> relating to getting points and winning a game, rather than stopping the other team from getting points</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;defensive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000260344.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Jets' offensive strategy</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offensively</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001762115.mp3"><img src="img/spkr_g.png"></a>&nbsp;Rick's remarks were offensively racist.</span></span><span class="runon"><span class="deriv"><span>—</span>offensiveness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offer_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offer_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offer_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_offer_1"></a>
 <span class="entry">
@@ -4001,10 +4001,10 @@ offer
 <span class="example"><span class="neutral">· </span>Any offers of help would be appreciated.</span></span>
 <span class="collocate"><span class="colloc collo">I appreciate your offer</span><span class="collgloss"><span class="neutral"> (=</span>I am grateful for it – used especially when politely refusing someone's offer<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>I appreciate your offer, but I don't need any help.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offering
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offering_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offering_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offering"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offering</span><span class="hyphenation">of<span class="hs0"></span>fer<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒf<i>ə</i>rɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒː-, ˈɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/brelasdeoffering.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/offering.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4244,10 +4244,10 @@ offering
 <span class="def">something that is given to God</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_offering_s3"></a>
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">something that is given as a present to please someone</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="reflex"> burnt offering</span><a href="entry://burnt#6504937708254a64972bf4d4ccdfcc9d_burnt_2_s2"> <span class="refhwd"><span class="neutral">at </span>burnt</span><span class="refhomnum">2</span><span class="refsensenum">(2)</span></a><a href="entry://peace offering#6504937708254a64972bf4d4ccdfcc9d_peace_offering"><span class="neutral">, → </span><span class="refhwd">peace offering</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offertory
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offertory_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offertory_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offertory"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offertory</span><span class="hyphenation">of<span class="hs0"></span>fer<span class="hs0"></span>to<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfət<i>ə</i>ri</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːfətɔːri, ˈɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>offertories</span><span class="neutral">)</span></span><span class="gram"> [countable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/c/ld41offertory.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/offertory.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4591,20 +4591,20 @@ offertory
 <span class="def">the money people give during a religious ceremony in church</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;collection</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_offertory_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the offering of the bread and wine to God at a Christian church service</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-grid
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-grid_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-grid_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_grid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-grid</span><span class="hyphenation">off-ˈgrid</span><span class="variant"><span class="neutral">, </span><span class="lexvar">off the grid</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/1/ld5_off_grid.mp3" class="no-sound"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld5_off_grid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_grid_s1"></a>
 <span class="sense"> 
 <span class="def">if you live off-grid, you do not use the normal electricity, gas, or water supply</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-grid</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/ld5_upd04_005.mp3"><img src="img/spkr_g.png"></a>&nbsp;They supply all types of off-grid energy products for caravans and motorhomes.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-guard
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-guard_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-guard_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_guard"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-guard</span><span class="hyphenation">ˌoff-ˈguard</span><span class="pos"> adjective</span><span class="gram"> [not before noun]</span> <a href="sound://hwd/bre/2/off_guard0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld41off-guard.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4621,10 +4621,10 @@ off-guard
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_off_guard_s2"></a><span class="lexunit"> catch/take somebody off-guard</span>
 <span class="def"> to surprise someone by happening when they are not expecting something or prepared for it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001762151.mp3"><img src="img/spkr_g.png"></a>&nbsp;The sudden snow storm caught us all off-guard.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offhand
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offhand_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offhand_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offhand_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offhand_2"> <i>adverb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_offhand_1"></a>
 <span class="entry">
@@ -4707,10 +4707,10 @@ offhand
 <span class="sense"> 
 <span class="def">immediately, without time to think about it or find out about something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000260537.mp3"><img src="img/spkr_g.png"></a>&nbsp;I can't remember offhand where the file is.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offhandedly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offhandedly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offhandedly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offhand_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offhand</span><span class="hyphenation">off<span class="hs0"></span>hand</span><span class="homnum">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒfˈhænd◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɒːf-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/offhand_adj0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/offhand.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4780,10 +4780,10 @@ offhandedly
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">said or done without thinking or planning</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001762157.mp3"><img src="img/spkr_g.png"></a>&nbsp;an offhand remark</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offhandedly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>offhandedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offhandedness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offhandedness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offhandedness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offhand_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offhand</span><span class="hyphenation">off<span class="hs0"></span>hand</span><span class="homnum">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒfˈhænd◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɒːf-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/offhand_adj0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/offhand.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4853,10 +4853,10 @@ offhandedness
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">said or done without thinking or planning</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001762157.mp3"><img src="img/spkr_g.png"></a>&nbsp;an offhand remark</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offhandedly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>offhandedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 office
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_office"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">office</span><span class="hyphenation frequent">of<span class="hs0"></span>fice</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfɪs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒː-, ˈɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> noun</span> <a href="sound://hwd/bre/b/office_las2_br.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/office.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -5497,10 +5497,10 @@ office
 <span class="sense newline"><span class="sensenum">8</span><a name="6504937708254a64972bf4d4ccdfcc9d_office_s11"></a><span class="lexunit">somebody's good offices/the good offices of somebody</span><span class="registerlab"> formal</span>
 <span class="def"> help given by someone who has authority or can influence people</span><span class="gramexa"><span class="propform">through the good offices of somebody</span>
 <span class="example"><a href="sound://exa/bre/6/p008-000260615.mp3"><img src="img/spkr_g.png"></a>&nbsp;I managed to obtain a visa through the good offices of a friend in the Service.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 office boy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office boy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office boy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_office_boy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">office boy</span><span class="hyphenation">ˈoffice ˌboy</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> old-fashioned</span> <a href="sound://hwd/bre/a/ld41office_boy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41office_boy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5512,10 +5512,10 @@ office boy
 <li>No more hiding from the post <span class="nodeword">office</span> boy who brought telegrams from the Somme each day.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_office_boy_s1"></a>
 <span class="sense"> 
 <span class="def">a boy or young man who does simple jobs in an office</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 office building
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office building_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office building_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_office_building"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">office building</span><span class="hyphenation">ˈoffice ˌbuilding</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> ˈoffice block</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/office_buildin0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadoffice_building.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5779,10 +5779,10 @@ office building
 <span class="wswd">workshop, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_office_building_s1"></a>
 <span class="sense"> 
 <span class="def">a large building with many offices in it, especially ones that belong to different companies</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 office holder
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office holder_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office holder_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_office_holder"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">office holder</span><span class="hyphenation">ˈoffice ˌholder</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/ld41office_holder.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/laadoffice_holder.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5986,37 +5986,37 @@ office holder
 <span class="wswd">White House, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_office_holder_s1"></a>
 <span class="sense"> 
 <span class="def">someone who has an official position, especially in the government</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Office of Fair Trading
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Office of Fair Trading_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Office of Fair Trading_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_office_of_fair_trading_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Office of Fair Trading, the</span><span class="hyphenation">ˌOffice of ˌFair ˈTrading, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> OFT</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/2/p028-000009131.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/office_of_fair_tr.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_office_of_fair_trading_the_s1"></a>
 <span class="sense"> 
 <span class="def">a British government organization whose job is to protect people from being cheated by shops and other businesses, and to help customers who have been cheated or treated unfairly</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Office of Management and Budget
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Office of Management and Budget_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Office of Management and Budget_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_office_of_management_and_budget_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Office of Management and Budget, the</span><span class="hyphenation">ˌOffice of ˌManagement and ˈBudget, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> OMB</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/0/p028-000009132.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadoffice_of_management.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_office_of_management_and_budget_the_s1"></a>
 <span class="sense"> 
 <span class="def">a US government organization that provides help for the president in organizing the work of government departments and especially in preparing the <span class="nondv"><span class="refhwd">budget</span><span class="gloss"><span class="neutral"> (=</span>the official plan for how government money will be used<span class="neutral">)</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Office Of Public Sector Information
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Office Of Public Sector Information_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Office Of Public Sector Information_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_office_of_public_sector_information_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Office Of Public Sector Information, the</span><span class="hyphenation">ˌOffice Of ˌPublic ˌSector Inforˈmation, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> OPSI</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/4/ld5_office_of_pub.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld5_office_of_pub.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_office_of_public_sector_information_the_s1"></a>
 <span class="sense"> 
 <span class="def">the organization that is responsible for running Her Majesty's Stationery Office (HMSO) and other public information services in the UK. It is part of The National Archives.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 office party
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office party_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_office party_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_office_party"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">office party</span><span class="hyphenation">ˌoffice ˈparty</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/office_party0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/office_party.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6238,10 +6238,10 @@ office party
 <span class="wswd">zoo, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_office_party_s1"></a>
 <span class="sense"> 
 <span class="def">a party, especially one held before Christmas, in the office of a company, government department etc for the people who work there</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 officer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_officer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">officer</span><span class="hyphenation frequent">of<span class="hs0"></span>fi<span class="hs0"></span>cer</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfəsə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːfəsər, ˈɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/officer0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/officer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6995,10 +6995,10 @@ officer
 <span class="sense newline"><span class="sensenum">4</span><a name="6504937708254a64972bf4d4ccdfcc9d_officer_s5"></a><span class="lexunit">Officer</span><span class="geo"> American English</span>
 <span class="def"> a title for a policeman or policewoman</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001762227.mp3"><img src="img/spkr_g.png"></a>&nbsp;Officer Murdoch</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 official
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_official_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_official_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_official_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_official_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_official_1"></a>
 <span class="entry">
@@ -8216,19 +8216,19 @@ official
 <span class="example"><span class="neutral">· </span>the ambassador's official residence in London</span></span>
 <span class="collocate"><span class="colloc collo">somebody's official capacity</span><span class="collgloss"><span class="neutral"> (=</span>someone's official position or duty<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>He spent Wednesday in Washington acting in his official capacity as Senate majority leader.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Official Birthday
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Official Birthday_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Official Birthday_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_official_birthday_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Official Birthday, the</span><span class="hyphenation">Ofˌficial ˈBirthday, the</span> <a href="sound://hwd/bre/d/p028-000009133.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld5_official_birt.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_official_birthday_the_s1"></a>
 <span class="sense"> 
 <span class="def">the day when the British queen or king's birthday is officially celebrated, especially with the ceremony of <span class="nondv"><span class="refhwd">trooping the colour</span></span> in London. It is not the same as the queen or king's own personal birthday, and it is always on the second Saturday of June.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 officialdom
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officialdom_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officialdom_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_officialdom"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">officialdom</span><span class="hyphenation">of<span class="hs0"></span>fi<span class="hs0"></span>cial<span class="hs0"></span>dom</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈfɪʃ<i>ə</i>ldəm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/officialdom0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/officialdom.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8442,10 +8442,10 @@ officialdom
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">office</span></span><span class="w"><span class="wfwd">officer</span></span><span class="w"><span class="wfwd">official</span></span><span class="w"><span class="wfwd">officialdom</span></span><span class="w"><span class="wfwd">officialese</span></span><span class="w"><span class="wfwd">officiousness</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">official</span> ≠ <span class="opp"><span class="wfwd">unofficial</span></span></span><span class="w"><span class="wfwd">officious</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">officially</span> ≠ <span class="opp"><span class="wfwd">unofficially</span></span></span><span class="w"><span class="wfwd">officiously</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">officiate</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_officialdom_s1"></a>
 <span class="sense"> 
 <span class="def">government departments or the people who work in them – used when you think they are not helpful</span><span class="relatedwd"><span class="neutral"> → </span>bureaucracy</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 officialese
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officialese_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officialese_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_officialese"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">officialese</span><span class="hyphenation">of<span class="hs0"></span>fi<span class="hs0"></span>cial<span class="hs0"></span>ese</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˌfɪʃ<i>ə</i>lˈiːz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/4/ld41officialese.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41officialese.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -8659,10 +8659,10 @@ officialese
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">office</span></span><span class="w"><span class="wfwd">officer</span></span><span class="w"><span class="wfwd">official</span></span><span class="w"><span class="wfwd">officialdom</span></span><span class="w"><span class="wfwd">officialese</span></span><span class="w"><span class="wfwd">officiousness</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">official</span> ≠ <span class="opp"><span class="wfwd">unofficial</span></span></span><span class="w"><span class="wfwd">officious</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">officially</span> ≠ <span class="opp"><span class="wfwd">unofficially</span></span></span><span class="w"><span class="wfwd">officiously</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">officiate</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_officialese_s1"></a>
 <span class="sense"> 
 <span class="def">a way of talking or writing used by government officials, that is unnecessarily difficult to understand</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 officially
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officially_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officially_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_officially"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">officially</span><span class="hyphenation frequent">of<span class="hs0"></span>fi<span class="hs0"></span>cial<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈfɪʃ<i>ə</i>li</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/0/officially0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/officially.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8881,10 +8881,10 @@ officially
 <span class="sense"><span class="sensenum">2</span><span class="gram">[sentence adverb]</span>
 <span class="def"> according to what someone says publicly, even though this may not be true</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000260795.mp3"><img src="img/spkr_g.png"></a>&nbsp;Officially, the talks never took place.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 official receiver
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_official receiver_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_official receiver_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_official_receiver"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">official receiver</span><span class="hyphenation">ofˌficial reˈceiver</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/6/official_recei0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld41official_recei.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8957,19 +8957,19 @@ official receiver
 <span class="wswd">venture capital, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_official_receiver_s1"></a>
 <span class="sense"> 
 <span class="def">someone whose job is to take care of the financial affairs of a company or a person that is <span class="nondv"><span class="refhwd">bankrupt</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Official Secrets Act
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Official Secrets Act_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Official Secrets Act_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_official_secrets_act_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Official Secrets Act, the</span><span class="hyphenation">Ofˌficial ˈSecrets ˌAct, the</span> <a href="sound://hwd/bre/8/p028-000009134.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/official_secrets_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_official_secrets_act_the_s1"></a>
 <span class="sense"> 
 <span class="def">a UK law by which people who work for the government are not allowed to discuss their work with people who do not work for the government or to make known information which should be kept secret. Government workers must 'sign the Official Secrets Act'<span class="gloss"><span class="neutral"> (=</span>agree to obey this law<span class="neutral">)</span></span>, and they can be put in prison if they break this agreement.</span><span class="crossref"><span class="neutral"> →</span><a href="entry://Freedom of Information Act#6504937708254a64972bf4d4ccdfcc9d_freedom_of_information_act_the"> <span class="refhwd">Freedom of Information Act</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 officiate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officiate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officiate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_officiate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">officiate</span><span class="hyphenation">of<span class="hs0"></span>fi<span class="hs0"></span>ci<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈfɪʃieɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive]</span> <a href="sound://hwd/bre/0/officiate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/officiate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -9275,10 +9275,10 @@ officiate
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">office</span></span><span class="w"><span class="wfwd">officer</span></span><span class="w"><span class="wfwd">official</span></span><span class="w"><span class="wfwd">officialdom</span></span><span class="w"><span class="wfwd">officialese</span></span><span class="w"><span class="wfwd">officiousness</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">official</span> ≠ <span class="opp"><span class="wfwd">unofficial</span></span></span><span class="w"><span class="wfwd">officious</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">officially</span> ≠ <span class="opp"><span class="wfwd">unofficially</span></span></span><span class="w"><span class="wfwd">officiously</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">officiate</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_officiate_s1"></a>
 <span class="sense"> 
 <span class="def">to perform official duties, especially at a religious ceremony</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 officious
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officious_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officious_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_officious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">officious</span><span class="hyphenation">of<span class="hs0"></span>fi<span class="hs0"></span>cious</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈfɪʃəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/ld41officious.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/officious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9329,10 +9329,10 @@ officious
 <span class="sense"> 
 <span class="def">too eager to tell people what to do – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000260829.mp3"><img src="img/spkr_g.png"></a>&nbsp;an officious traffic warden</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>officiously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>officiousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 officiously
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officiously_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officiously_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_officious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">officious</span><span class="hyphenation">of<span class="hs0"></span>fi<span class="hs0"></span>cious</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈfɪʃəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/ld41officious.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/officious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9383,10 +9383,10 @@ officiously
 <span class="sense"> 
 <span class="def">too eager to tell people what to do – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000260829.mp3"><img src="img/spkr_g.png"></a>&nbsp;an officious traffic warden</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>officiously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>officiousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 officiousness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officiousness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_officiousness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_officious"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">officious</span><span class="hyphenation">of<span class="hs0"></span>fi<span class="hs0"></span>cious</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əˈfɪʃəs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/ld41officious.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/officious.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9437,10 +9437,10 @@ officiousness
 <span class="sense"> 
 <span class="def">too eager to tell people what to do – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000260829.mp3"><img src="img/spkr_g.png"></a>&nbsp;an officious traffic warden</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>officiously</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>officiousness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offing</span><span class="hyphenation">off<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒː-, ˈɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/4/offing0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/offing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9521,10 +9521,10 @@ offing
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_offing_s2"></a><span class="lexunit">be in the offing</span>
 <span class="def"> to be likely to happen soon</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001566018.mp3"><img src="img/spkr_g.png"></a>&nbsp;Big changes were in the offing.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-key
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-key_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-key_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_key"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-key</span><span class="hyphenation">ˌoff-ˈkey</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/off_key0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/off-key.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10138,10 +10138,10 @@ off-key
 <span class="def">wrong or not suitable for the situation</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/ldoce6exa_00628.mp3"><img src="img/spkr_g.png"></a>&nbsp;The jokes during the violent action scenes seemed off-key.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-key</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000260879.mp3"><img src="img/spkr_g.png"></a>&nbsp;Someone upstairs was singing off-key.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-kilter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-kilter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-kilter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_kilter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-kilter</span><span class="hyphenation">ˌoff-ˈkilter</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/ld41off-kilter.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadoff-kilter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10156,10 +10156,10 @@ off-kilter
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">unusual in a strange or interesting way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001762394.mp3"><img src="img/spkr_g.png"></a>&nbsp;her off-kilter sense of humour</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-licence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-licence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-licence_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_licence"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-licence</span><span class="hyphenation">ˈoff-ˌlicence</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/5/off_licence0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41off-licence.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10566,10 +10566,10 @@ off-licence
 <span class="wswd">yeast, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_licence_s1"></a>
 <span class="sense"> 
 <span class="def">a shop that sells wine, beer, and other alcoholic drinks, in bottles or cans</span><span class="amequiv"> <span class="synopp">SYN</span> liquor store<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off limits
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off limits_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off limits_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_limits"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off limits</span><span class="hyphenation">ˌoff ˈlimits</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/off_limits0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadoff_limits.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Phrases</span>
@@ -10590,10 +10590,10 @@ off limits
 <span class="example"><a href="sound://exa/bre/6/p008-001762409.mp3"><img src="img/spkr_g.png"></a>&nbsp;Footpaths are, of course, off limits to bikers.</span></span></span><span class="subsense"> <span class="sensenum">b)</span>
 <span class="def">if a subject is off limits, you are not allowed to talk about it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001762412.mp3"><img src="img/spkr_g.png"></a>&nbsp;Unlike most group discussions, nothing was off limits.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offline
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offline_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offline_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offline"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offline</span><span class="hyphenation">off<span class="hs0"></span>line</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒfˈlaɪn◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɒːf-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/7/ld41offline.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/offline.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11698,10 +11698,10 @@ offline
 <span class="def">if computer equipment is offline, it is not directly connected to the computer</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;online</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001988478.mp3"><img src="img/spkr_g.png"></a>&nbsp;The printer was offline all morning.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offline</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001762263.mp3"><img src="img/spkr_g.png"></a>&nbsp;offline storage</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offload
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offload_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offload_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offload"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offload</span><span class="hyphenation">off<span class="hs0"></span>load</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒfˈləʊd</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɒːfˈloʊd</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/a/ld41offload.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadoffload.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -11761,19 +11761,19 @@ offload
 <span class="sense"><span class="sensenum">3</span><span class="gram">[transitive]</span>
 <span class="def"> to take something off a truck or ship</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001762272.mp3"><img src="img/spkr_g.png"></a>&nbsp;The men offloaded their cargo.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-message
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-message_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-message_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_message"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-message</span><span class="hyphenation">ˌoff-ˈmessage</span><span class="pos"> adjective</span><span class="pos"><span class="neutral">, </span>adverb</span> <a href="sound://hwd/bre/e/ld41off-message.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41off-message.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_message_s1"></a>
 <span class="sense"> 
 <span class="def">a politician who is off-message says things that are different from the ideas of the political party they belong to</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;on-message</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-peak
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-peak_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-peak_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_peak"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-peak</span><span class="hyphenation">ˌoff-ˈpeak</span><span class="pos"> adjective</span><span class="geo"> especially British English</span> <a href="sound://hwd/bre/c/off_peak0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/off-peak.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11832,10 +11832,10 @@ off-peak
 <span class="example"><a href="sound://exa/bre/d/p008-000260954.mp3"><img src="img/spkr_g.png"></a>&nbsp;Telephone charges are lower during <span class="colloinexa">off-peak periods</span>.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_peak_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">off-peak travel, electricity etc is cheaper because it is done or used at less busy times</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;peak</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-peak</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-piste
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-piste_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-piste_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_piste"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-piste</span><span class="hyphenation">ˌoff-ˈpiste</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/ld41off-piste.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadoff-piste.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11852,10 +11852,10 @@ off-piste
 <span class="sense"> 
 <span class="def">not on the usual <span class="nondv"><span class="refhwd">ski</span></span> slopes</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001762439.mp3"><img src="img/spkr_g.png"></a>&nbsp;off-piste skiing</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-piste</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offprint
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offprint_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offprint_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offprint"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offprint</span><span class="hyphenation">off<span class="hs0"></span>print</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfprɪnt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/f/ld41offprint.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/offprint.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -12241,10 +12241,10 @@ offprint
 <span class="wswd">write-up, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_offprint_s1"></a>
 <span class="sense"> 
 <span class="def">an article from a magazine that is printed and sold separately</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-putting
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-putting_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-putting_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_putting"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-putting</span><span class="hyphenation">ˈoff-ˌputting</span><span class="pos"> adjective</span><span class="geo"> British English</span> <a href="sound://hwd/bre/1/ld41off-putting.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41off-putting.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12262,10 +12262,10 @@ off-putting
 <span class="sense"> 
 <span class="def">if someone's behaviour or the appearance of something is off-putting, you do not like it or you think it is unattractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000260977.mp3"><img src="img/spkr_g.png"></a>&nbsp;Some women found the competitive style of the discussions off-putting.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-puttingly</span><span class="pos"> adverb</span></span><span class="crossref"><span class="neutral"> →</span><span class="reflex"> put somebody/something off</span><a href="entry://put#6504937708254a64972bf4d4ccdfcc9d_put"> <span class="refhwd"><span class="neutral">at </span>put</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-puttingly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-puttingly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-puttingly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_putting"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-putting</span><span class="hyphenation">ˈoff-ˌputting</span><span class="pos"> adjective</span><span class="geo"> British English</span> <a href="sound://hwd/bre/1/ld41off-putting.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41off-putting.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12283,10 +12283,10 @@ off-puttingly
 <span class="sense"> 
 <span class="def">if someone's behaviour or the appearance of something is off-putting, you do not like it or you think it is unattractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000260977.mp3"><img src="img/spkr_g.png"></a>&nbsp;Some women found the competitive style of the discussions off-putting.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-puttingly</span><span class="pos"> adverb</span></span><span class="crossref"><span class="neutral"> →</span><span class="reflex"> put somebody/something off</span><a href="entry://put#6504937708254a64972bf4d4ccdfcc9d_put"> <span class="refhwd"><span class="neutral">at </span>put</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-ramp
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-ramp_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-ramp_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_ramp"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-ramp</span><span class="hyphenation">ˈoff-ramp</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/8/off_ramp0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadoff-ramp.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12508,10 +12508,10 @@ off-ramp
 <span class="wswd">zebra crossing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_ramp_s1"></a>
 <span class="sense"> 
 <span class="def">a road for driving off a <span class="nondv"><span class="refhwd">freeway</span></span></span><span class="brequiv"> <span class="synopp">SYN</span> slip road<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-road
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-road_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-road_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_road"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-road</span><span class="hyphenation">ˌoff-ˈroad</span><span class="pos"> adjective</span><span class="gram"> [usually before noun]</span> <a href="sound://hwd/bre/a/ld41off-road.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41off-road.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12755,10 +12755,10 @@ off-road
 <span class="def">going over rough ground</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001762279.mp3"><img src="img/spkr_g.png"></a>&nbsp;off-road cycling</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001762280.mp3"><img src="img/spkr_g.png"></a>&nbsp;off-road tracks</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-road</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-screen
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-screen_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-screen_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_screen"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-screen</span><span class="hyphenation">ˌoff-ˈscreen</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/c/off_screen0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadoff-screen.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12891,10 +12891,10 @@ off-screen
 <span class="def">when a film actor is not acting</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;on-screen</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000261021.mp3"><img src="img/spkr_g.png"></a>&nbsp;What's he like off-screen?</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-screen</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000261026.mp3"><img src="img/spkr_g.png"></a>&nbsp;off-screen romances</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-season
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-season_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-season_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_season"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-season</span><span class="hyphenation">ˈoff-seaˌson</span><span class="pos"> noun</span> <a href="sound://hwd/bre/c/off_season0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadoff-season.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12948,10 +12948,10 @@ off-season
 <span class="example"><a href="sound://exa/bre/f/p008-001762285.mp3"><img src="img/spkr_g.png"></a>&nbsp;Most hotels are closed in the off-season.</span></span></span><span class="subsense"> <span class="sensenum">b)</span><span class="geo">American English</span>
 <span class="def"> the time of year when a sport is not usually played</span><span class="brequiv"> <span class="synopp">SYN</span> close season<span class="geo"> British English</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>ˌoff-ˈseason</span><span class="pos"> adjective</span><span class="pos"><span class="neutral">, </span>adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000261042.mp3"><img src="img/spkr_g.png"></a>&nbsp;Take advantage of our special off-season fares.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offset
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offset_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offset_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offset_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offset_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_offset_1"></a>
 <span class="entry">
@@ -13574,19 +13574,19 @@ offset
 <span class="wswd">write-up, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_offset_2_s1"></a>
 <span class="sense"> 
 <span class="def">relating to a method of printing in which ink is put onto <span class="nondv"><span class="refhwd">roller</span><span class="suffix">s</span></span> and the paper then passes between the rollers</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offset</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offset mortgage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offset mortgage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offset mortgage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offset_mortgage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offset mortgage</span><span class="hyphenation">ˈoffset ˌmortgage</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/offset_mortgag1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/offset_mortgag1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_offset_mortgage_s1"></a>
 <span class="sense"> 
 <span class="def">a type of <span class="nondv"><span class="refhwd">mortgage</span></span> given by banks, in which the money someone has in their bank account is taken away from the amount they owe, reducing the total amount of interest they have to pay</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offshoot
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offshoot_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offshoot_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offshoot"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offshoot</span><span class="hyphenation">off<span class="hs0"></span>shoot</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfʃuːt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/offshoot0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/offshoot.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14164,10 +14164,10 @@ offshoot
 <span class="example"><a href="sound://exa/bre/3/p008-001762299.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Mafia and its offshoots</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_offshoot_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a new stem or branch on a plant</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offshore
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offshore_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offshore_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offshore_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offshore_2"><span class="deriv">offshore</span> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_offshore"></a>
 <span class="entry">
@@ -14697,20 +14697,20 @@ offshore
 <span class="sense"> 
 <span class="def">the business practice of getting work done in another country in order to save money</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offshore</span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/ldoce6exa_00630.mp3"><img src="img/spkr_g.png"></a>&nbsp;Many IT jobs have been offshored.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offshoring
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offshoring_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offshoring_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offshoring"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offshoring</span><span class="hyphenation">off<span class="hs0"></span>shor<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfʃɔːrɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ldoce6offshoring.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ldoce6offshoring.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_offshoring_s1"></a>
 <span class="sense"> 
 <span class="def">the business practice of getting work done in another country in order to save money</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offshore</span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/ldoce6exa_00630.mp3"><img src="img/spkr_g.png"></a>&nbsp;Many IT jobs have been offshored.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offside
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offside_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offside_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offside_1"> <i>adjective, adverb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offside_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_offside_1"></a>
 <span class="entry">
@@ -15156,10 +15156,10 @@ offside
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_offside_2_s2"></a><span class="lexunit">the offside</span><span class="geo"> British English</span>
 <span class="def"> the side of a car that is nearest to the middle of the road when you are driving it</span><span class="relatedwd"><span class="neutral"> → </span>nearside</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offside</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000261172.mp3"><img src="img/spkr_g.png"></a>&nbsp;the offside headlight</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-site
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-site_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-site_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_site"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-site</span><span class="hyphenation">ˌoff-ˈsite</span><span class="pos"> adjective</span><span class="pos"><span class="neutral">, </span>adverb</span> <a href="sound://hwd/bre/0/ld41off-site.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadoff-site.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15172,10 +15172,10 @@ off-site
 <span class="def">happening away from a particular place, especially a place of work</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;on-site</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001762456.mp3"><img src="img/spkr_g.png"></a>&nbsp;the off-site disposal of harmful waste</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001762457.mp3"><img src="img/spkr_g.png"></a>&nbsp;A small team worked off-site on the project.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offspring
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offspring_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offspring_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offspring"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offspring</span><span class="hyphenation frequent">off<span class="hs0"></span>spring</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfˌsprɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>offspring</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/offspring0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/offspring.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15842,10 +15842,10 @@ offspring
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">an animal's baby or babies</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;young</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001566045.mp3"><img src="img/spkr_g.png"></a>&nbsp;a lion and its offspring</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offstage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offstage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offstage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offstage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offstage</span><span class="hyphenation">off<span class="hs0"></span>stage</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌɒfˈsteɪdʒ◂</span><span class="amevarpron"><span class="neutral"> $ </span>ˌɒːf-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/7/offstage0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/offstage.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16009,10 +16009,10 @@ offstage
 <span class="def">when an actor is not acting</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000261202.mp3"><img src="img/spkr_g.png"></a>&nbsp;Offstage, Peter seemed a shy sort of person.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>offstage</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001762305.mp3"><img src="img/spkr_g.png"></a>&nbsp;offstage noises</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-street
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-street_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-street_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_street"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-street</span><span class="hyphenation">ˈoff-street</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/ld41off-street.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/off-street.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16035,10 +16035,10 @@ off-street
 <li>Without the creation of new <span class="nodeword">off</span>-street parking areas, this problem is likely to intensify.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_street_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_off_street_s2"></a><span class="lexunit">off-street parking</span>
 <span class="def"> places for parking that are not on public streets</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-the-cuff
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-cuff_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-cuff_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_cuff"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-the-cuff</span><span class="hyphenation">ˌoff-the-ˈcuff</span><span class="pos"> adjective</span><span class="gram"> [usually before noun]</span> <a href="sound://hwd/bre/9/ld41off-the-cuff.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadoff-the-cuff.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16096,10 +16096,10 @@ off-the-cuff
 <span class="example"><span class="neutral">· </span>The press officer said that the president's statement was an off-the-cuff remark, not as an official statement of policy.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_cuff_s1"></a>
 <span class="sense"> 
 <span class="def">an off-the-cuff remark, reply etc is one that you make without thinking about it first</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;spontaneous</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-the-cuff</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-the-peg
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-peg_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-peg_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_peg"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-the-peg</span><span class="hyphenation">ˌoff-the-ˈpeg</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="lexvar">ˌoff the ˈrack</span><span class="geo"> American English</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/off_the_peg0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41off-the-peg.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16263,30 +16263,30 @@ off-the-peg
 <span class="sense"> 
 <span class="def">off-the-peg clothes are made in standard sizes, not made especially to fit one person</span><span class="relatedwd"><span class="neutral"> → </span>made-to-measure</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-the-peg</span><span class="variant"><span class="neutral">, </span><span class="lexvar">off the rack</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000261255.mp3"><img src="img/spkr_g.png"></a>&nbsp;It was only a cheap suit, bought off-the-peg.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-the-record
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-record_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-record_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_record"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-the-record</span><span class="hyphenation">ˌoff-the-ˈrecord</span><span class="variant"><span class="neutral">, </span><span class="orthvar">off the record</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/ld41off-the-record.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41off-the-record.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_record_s1"></a>
 <span class="sense"> 
 <span class="def">an off-the-record remark is unofficial and is not supposed to be made public</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000261277.mp3"><img src="img/spkr_g.png"></a>&nbsp;The prime minister's remarks were strictly off the record.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off the record</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off the record
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off the record_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off the record_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_record"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-the-record</span><span class="hyphenation">ˌoff-the-ˈrecord</span><span class="variant"><span class="neutral">, </span><span class="orthvar">off the record</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/ld41off-the-record.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41off-the-record.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_record_s1"></a>
 <span class="sense"> 
 <span class="def">an off-the-record remark is unofficial and is not supposed to be made public</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000261277.mp3"><img src="img/spkr_g.png"></a>&nbsp;The prime minister's remarks were strictly off the record.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off the record</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-the-shelf
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-shelf_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-shelf_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_shelf"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-the-shelf</span><span class="hyphenation">ˌoff-the-ˈshelf</span><span class="pos"> adjective</span><span class="pos"><span class="neutral">, </span>adverb</span> <a href="sound://hwd/bre/e/off_the_shelf0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/off-the-shelf.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16687,10 +16687,10 @@ off-the-shelf
 <span class="sense"> 
 <span class="def">already made and available in shops rather than being designed especially for a customer</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000261292.mp3"><img src="img/spkr_g.png"></a>&nbsp;off-the-shelf database software</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-the-wall
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-wall_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-the-wall_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_the_wall"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-the-wall</span><span class="hyphenation">ˌoff-the-ˈwall</span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/a/ld41off-the-wall.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/off-the-wall.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16707,10 +16707,10 @@ off-the-wall
 <span class="sense"> 
 <span class="def">very strange or unusual, often in an amusing way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000261303.mp3"><img src="img/spkr_g.png"></a>&nbsp;an off-the-wall concept</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 offtrack
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offtrack_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_offtrack_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_offtrack"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">offtrack</span><span class="hyphenation">off<span class="hs0"></span>track</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒftræk</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="geo"> American English</span> <a href="sound://hwd/bre/4/offtrack0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/offtrack.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -16762,10 +16762,10 @@ offtrack
 <span class="sense"> 
 <span class="def">away from a place where horses race</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000261315.mp3"><img src="img/spkr_g.png"></a>&nbsp;Few states allow <span class="colloinexa">offtrack betting</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-white
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-white_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-white_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_white"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-white</span><span class="hyphenation">ˌoff-ˈwhite</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/ld41off-white.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/off-white.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16981,10 +16981,10 @@ off-white
 <span class="sense"> 
 <span class="def">a white colour that has some yellow or grey in it</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>off-white</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-000261330.mp3"><img src="img/spkr_g.png"></a>&nbsp;an off-white blouse</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 off-year
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-year_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_off-year_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_off_year"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">off-year</span><span class="hyphenation">ˈoff-year</span><span class="pos"> noun</span><span class="gram"> [countable usually singular]</span> <a href="sound://hwd/bre/a/off_year0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/laadoff-year.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17096,37 +17096,37 @@ off-year
 <span class="example"><a href="sound://exa/bre/d/p008-000261343.mp3"><img src="img/spkr_g.png"></a>&nbsp;an off-year for car sales</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_off_year_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo">American English</span>
 <span class="def"> a year in which no national political elections happen</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Ofgem
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ofgem_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ofgem_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ofgem"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Ofgem</span><span class="hyphenation">Of<span class="hs0"></span>gem</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfɡæs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/5/lpd_ofgem.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/lpd_ofgem.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ofgem_s1"></a>
 <span class="sense"> 
 <span class="def">the British government organization whose job is to make sure that the UK gas and electricity industry operates safely and does not charge unfair prices</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Of Mice and Men
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Of Mice and Men_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Of Mice and Men_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_of_mice_and_men"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Of Mice and Men</span><span class="hyphenation">Of ˌMice and ˈMen</span> <a href="sound://hwd/bre/7/ld5_of_mice_and_m.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld5_of_mice_and_m.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_of_mice_and_men_s1"></a>
 <span class="sense"> 
 <span class="def">a famous short story by John Steinbeck about the friendship between Lennie and George, two poor, working men who want a better life and have plans to own their own farm. Lennie is a big powerful man with the mind of a child. He does not know how to control his emotions or his strength, and accidentally kills first a <span class="nondv"><span class="refhwd">puppy</span></span> and then later a woman. At the end of the story, George shoots Lennie and their dream of owning farm where Lennie can look after rabbits dies too.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Ofsted
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ofsted_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ofsted_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ofsted"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Ofsted</span><span class="hyphenation">Of<span class="hs0"></span>sted</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfsted</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/d/p028-000009136.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/lpd_ofsted.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ofsted_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="fullform"><span class="neutral">(</span>he Office for Standards in Education<span class="neutral">)</span></span> the government organization that is responsible for checking the quality of education in British schools</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oft
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oft_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oft_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oft"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oft</span><span class="hyphenation">oft</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɒft</span><span class="amevarpron"><span class="neutral"> $ </span>ɒːft</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/1/ld41oft.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/oft.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17154,19 +17154,19 @@ oft
 <span class="sense"> 
 <span class="def">often</span><span class="colloexa"><span class="collo">oft-repeated/quoted etc</span>
 <span class="example"><a href="sound://exa/bre/f/p008-000261360.mp3"><img src="img/spkr_g.png"></a>&nbsp;oft-repeated advice</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Oftel
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Oftel_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Oftel_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oftel"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Oftel</span><span class="hyphenation">Of<span class="hs0"></span>tel</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒftel</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɔːf-</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> Office of Telecommunications</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/e/p028-000009137.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/lpd_oftel.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oftel_s1"></a>
 <span class="sense"> 
 <span class="def">the former British government organization whose job was to make sure that the UK telephone industry treated its customers fairly and did not charge unfair prices. It was replaced in 2003 by Ofcom.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 often
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_often_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_often_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_often"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">often</span><span class="hyphenation frequent">of<span class="hs0"></span>ten</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒf<i>ə</i>n, ˈɒft<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/3/often0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/often.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17788,10 +17788,10 @@ often
 <span class="example"><span class="neutral">· </span>Some older computer systems were prone to go wrong.</span>
 <span class="example"><span class="neutral">· </span>The fitter you are, the less you are prone to injury.</span>
 <span class="example"><span class="neutral">· </span>plants that are prone to disease</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oftentimes
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oftentimes_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oftentimes_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oftentimes"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oftentimes</span><span class="hyphenation">of<span class="hs0"></span>ten<span class="hs0"></span>times</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒf<i>ə</i>ntaɪmz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɒːf-</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="geo"> American English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/1/oftentimes0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadoftentimes.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17809,19 +17809,19 @@ oftentimes
 <span class="sense"> 
 <span class="def">often</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/ldoce5_exa020142.mp3"><img src="img/spkr_g.png"></a>&nbsp;Oftentimes I have to wait more than 20 minutes for a bus.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Ofwat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ofwat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ofwat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ofwat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Ofwat</span><span class="hyphenation">Of<span class="hs0"></span>wat</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɒfwɒt</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɔːfwɔːt</span><span class="pron"> -wɑːt</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/p028-000009138.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/lpd_ofwat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ofwat_s1"></a>
 <span class="sense"> 
 <span class="def">the British government organization whose job is to make sure that the UK water industry provides safe water, protects the environment, and does not charge unfair prices</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ogle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ogle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ogle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ogle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ogle</span><span class="hyphenation">o<span class="hs0"></span>gle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈəʊɡ<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈoʊ-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/7/ogle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ogle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17878,19 +17878,19 @@ ogle
 <span class="sense"> 
 <span class="def">to look at someone in a way that shows you think they are sexually attractive – used to show disapproval</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;leer</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000261439.mp3"><img src="img/spkr_g.png"></a>&nbsp;I didn't like the way he was ogling me.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 OGM
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_OGM_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_OGM_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ogm"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">OGM</span><span class="hyphenation">OGM</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌəʊ dʒiː ˈem</span><span class="amevarpron"><span class="neutral"> $ </span>ˌoʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld42ogm.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld42ogm.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ogm_s1"></a>
 <span class="sense"> <span class="fullform"><span class="neutral">(</span>outgoing message<span class="neutral">)</span></span>
 <span class="def"> the message that you record on your telephone and that people will hear if they telephone you and you do not answer the call</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 O grade
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_O grade_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_O grade_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_o_grade"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">O grade</span><span class="hyphenation">O grade</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈəʊ ɡreɪd</span><span class="amevarpron"><span class="neutral"> $ </span>ˈoʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/a/o_grade0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41o_grade.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18078,10 +18078,10 @@ O grade
 <span class="wswd">valedictorian, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_o_grade_s1"></a>
 <span class="sense"> 
 <span class="def">an examination in a particular subject which children take in schools in Scotland, usually at the age of 16</span><span class="relatedwd"><span class="neutral"> → </span>higher</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://O level#6504937708254a64972bf4d4ccdfcc9d_o_level"> <span class="refhwd">O level</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ogre
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ogre_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ogre_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ogre"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ogre</span><span class="hyphenation">o<span class="hs0"></span>gre</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈəʊɡə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈoʊɡər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/ogre0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ogre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18175,19 +18175,19 @@ ogre
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">someone who seems cruel and frightening</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000261469.mp3"><img src="img/spkr_g.png"></a>&nbsp;Her father sounded like a real ogre.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 OH
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_OH_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_OH_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oh_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">OH</span><span class="hyphenation">OH</span><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oh_1_s1"></a>
 <span class="sense"> 
 <span class="def">the written abbreviation of <span class="nondv"><span class="refhwd">Ohio</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oh
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oh_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oh_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oh"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oh</span><span class="hyphenation">oh</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əʊ</span><span class="amevarpron"><span class="neutral"> $ </span>oʊ</span><span class="neutral">/</span></span><span class="pos"> interjection</span> <a href="sound://hwd/bre/1/oh0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/o1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18278,28 +18278,28 @@ oh
 <span class="def">used to show that you are surprised about something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000261496.mp3"><img src="img/spkr_g.png"></a>&nbsp;'Frances has left her husband, you know.' 'Oh, has she?'</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001567634.mp3"><img src="img/spkr_g.png"></a>&nbsp;Oh, I didn't know that.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 O'Hara, Scarlett
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_O'Hara, Scarlett_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_O'Hara, Scarlett_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_o_hara_scarlett"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">O'Hara, Scarlett</span><span class="hyphenation">O'Ha<span class="hs0"></span>ra, Scar<span class="hs0"></span>lett</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əʊˈhɑːrə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈhæ- ˈskɑːlɪtǁˈskɑːr-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/8/p028-000009142.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/o_hara__scarlett_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_o_hara_scarlett_s1"></a>
 <span class="sense"> 
 <span class="def">the main female character in the book <span class="nondv"><span class="refhwd">gone with the wind</span></span>, who was played by the actress Vivien <span class="nondv"><span class="refhwd">leigh</span></span> in the film. She is a beautiful, determined, and clever woman.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 O'Hare
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_O'Hare_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_O'Hare_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_o_hare"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">O'Hare</span><span class="hyphenation">O'Hare</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əʊˈheə</span><span class="amevarpron"><span class="neutral"> $ </span>oʊˈher</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> O'Hare ˌInternational ˈAirport</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/2/p028-000186743.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/p028-000186743.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_o_hare_s1"></a>
 <span class="sense"> 
 <span class="def">the main airport in Chicago, which is the busiest airport in the US</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Ohio
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ohio_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Ohio_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ohio"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Ohio</span><span class="hyphenation">O<span class="hs0"></span>hi<span class="hs0"></span>o</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əʊˈhaɪəʊ</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/8/p028-000009144.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/p028-000009144.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Phrases</span>
@@ -18320,10 +18320,10 @@ Ohio
 <span class="def"> a state in the <span class="nondv"><span class="refhwd">midwest</span></span> of the US, known especially for its engineering, coal mining, and farming. Its largest city is Cleveland.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ohio_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a long river in the central US, which used to carry a lot of industrial goods</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 ohm
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ohm_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_ohm_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ohm"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">ohm</span><span class="hyphenation">ohm</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əʊm</span><span class="amevarpron"><span class="neutral"> $ </span>oʊm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/ohm0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ohm.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18407,19 +18407,19 @@ ohm
 <span class="wswd">voltmeter, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ohm_s1"></a>
 <span class="sense"> 
 <span class="def">a unit for measuring electrical <span class="nondv"><span class="refhwd">resistance</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oho
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oho_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oho_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oho"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oho</span><span class="hyphenation">o<span class="hs0"></span>ho</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">əʊˈhəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>oʊˈhoʊ</span><span class="neutral">/</span></span><span class="pos"> interjection</span><span class="registerlab"> old-fashioned</span> <a href="sound://hwd/bre/3/ld41oho.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld41oho.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oho_s1"></a>
 <span class="sense"> 
 <span class="def">used to show that you are surprised or happy about something</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 OHP
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_OHP_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_OHP_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_ohp"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">OHP</span><span class="hyphenation">OHP</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌəʊ eɪtʃ ˈpiː</span><span class="amevarpron"><span class="neutral"> $ </span>ˌoʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/a/ld41ohp.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41ohp.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18433,47 +18433,47 @@ OHP
 <li>Tendency to read out <span class="nodeword">OHP</span> captions.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_ohp_s1"></a>
 <span class="sense"> 
 <span class="def">the abbreviation of</span><span class="fullform"> overhead projector</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Oh Susanna
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Oh Susanna_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Oh Susanna_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oh_susanna"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Oh Susanna</span><span class="hyphenation">Oh Su<span class="hs0"></span>san<span class="hs0"></span>na</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌəʊ suːˈzænə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/2/p028-000009146.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/p028-000009146.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oh_susanna_s1"></a>
 <span class="sense"> 
 <span class="def">a 19th century US <span class="nondv"><span class="refhwd">folk song</span></span> written by Stephen Foster:<span class="bookfilm"> Oh, Susanna! Now don't you cry for me / For I've come from Alabama / With my banjo on my knee.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oi
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oi_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oi_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oi"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oi</span><span class="hyphenation">oi</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɔɪ</span><span class="neutral">/</span></span><span class="pos"> interjection</span><span class="geo"> British English</span><span class="registerlab"> spoken</span> <a href="sound://hwd/bre/8/ld41oi.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld41oi.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oi_s1"></a>
 <span class="sense"> 
 <span class="def">used to call someone or attract their attention in a way that is not very polite</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001567581.mp3"><img src="img/spkr_g.png"></a>&nbsp;Oi, you, come over here a minute!</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oik
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oik_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oik_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oik"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oik</span><span class="hyphenation">oik</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɔɪk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span><span class="registerlab"> informal</span><span class="registerlab"> not polite</span> <a href="sound://hwd/bre/7/oik0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41oik.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oik_s1"></a>
 <span class="sense"> 
 <span class="def">an offensive word for someone who you think is not intelligent or well educated, and who speaks or behaves in a rough way</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>oikish</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oikish
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oikish_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oikish_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oik"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oik</span><span class="hyphenation">oik</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɔɪk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span><span class="registerlab"> informal</span><span class="registerlab"> not polite</span> <a href="sound://hwd/bre/7/oik0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41oik.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oik_s1"></a>
 <span class="sense"> 
 <span class="def">an offensive word for someone who you think is not intelligent or well educated, and who speaks or behaves in a rough way</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>oikish</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oil
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_oil_1"></a>
 <span class="entry">
@@ -19917,10 +19917,10 @@ oil
 <span class="example"><a href="sound://exa/bre/5/p008-001567651.mp3"><img src="img/spkr_g.png"></a>&nbsp;I asked Simon to oil my back for me.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oil_2_s3"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_oil_2_s4"></a><span class="lexunit">oil the wheels</span><span class="geo"> British English</span>
 <span class="def"> to help something to be done in business or politics successfully and easily</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oil-based
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil-based_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil-based_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oil_based"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oil-based</span><span class="hyphenation">ˈoil-based</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41oil-based.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadoil-based.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19943,10 +19943,10 @@ oil-based
 <span class="sense"> 
 <span class="def">made with oil as the main substance</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001761653.mp3"><img src="img/spkr_g.png"></a>&nbsp;oil-based paints</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oil-bearing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil-bearing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil-bearing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oil_bearing"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oil-bearing</span><span class="hyphenation">ˈoil-ˌbearing</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/ld41oil-bearing.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/oil-bearing.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20026,10 +20026,10 @@ oil-bearing
 <span class="wswd">wildcat, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oil_bearing_s1"></a>
 <span class="sense"> 
 <span class="def">oil-bearing rock contains oil</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oilcan
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oilcan_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oilcan_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oilcan"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oilcan</span><span class="hyphenation">oil<span class="hs0"></span>can</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɔɪlkæn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/5/ld41oilcan.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41oilcan.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -20447,10 +20447,10 @@ oilcan
 <span class="wswd">writing paper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oilcan_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/oil_can.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a metal container for oil with a long thin tube for pouring the oil out</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oilcloth
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oilcloth_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oilcloth_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oilcloth"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oilcloth</span><span class="hyphenation">oil<span class="hs0"></span>cloth</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɔɪlklɒθ</span><span class="amevarpron"><span class="neutral"> $ </span>-klɒːθ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/8/ld41oilcloth.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/oilcloth.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20806,10 +20806,10 @@ oilcloth
 <span class="wswd">yard sale, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oilcloth_s1"></a>
 <span class="sense"> 
 <span class="def">special cloth that has had oil put on it so that it has a smooth surface and water cannot go through it</span><span class="crossref"><span class="neutral"> →</span><a href="entry://oilskin#6504937708254a64972bf4d4ccdfcc9d_oilskin"> <span class="refhwd">oilskin</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oiled
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oiled_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oiled_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oiled"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oiled</span><span class="hyphenation">oiled</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ɔɪld</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/oiled0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/laadoiled.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20846,10 +20846,10 @@ oiled
 <span class="sense"> 
 <span class="def">covered with a layer of oil</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001567654.mp3"><img src="img/spkr_g.png"></a>&nbsp;Place the sausages on an oiled baking tray.</span><span class="crossref"><span class="neutral"> →</span><a href="entry://well-oiled#6504937708254a64972bf4d4ccdfcc9d_well_oiled"> <span class="refhwd">well-oiled</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oilfield
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oilfield_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oilfield_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oilfield"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oilfield</span><span class="hyphenation">oil<span class="hs0"></span>field</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɔɪlfiːld</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld41oilfield.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/oilfield.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20933,10 +20933,10 @@ oilfield
 <span class="wswd">wildcat, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oilfield_s1"></a>
 <span class="sense"> 
 <span class="def">an area of land or sea under which there is oil</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oil-fired
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil-fired_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil-fired_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oil_fired"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oil-fired</span><span class="hyphenation">ˈoil-fired</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/ld41oil-fired.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/oil-fired.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21014,10 +21014,10 @@ oil-fired
 <span class="wswd">wildcat, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_oil_fired_s1"></a>
 <span class="sense"> 
 <span class="def">an oil-fired heating system burns oil to produce heat</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 oil-free
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil-free_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_oil-free_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_oil_free"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">oil-free</span><span class="hyphenation">ˌoil-ˈfree</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/ld41oil-free.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41oil-free.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21030,5 +21030,5 @@ oil-free
 <span class="sense"> 
 <span class="def">an oil-free liquid, skin treatment etc contains no oil</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001761665.mp3"><img src="img/spkr_g.png"></a>&nbsp;an oil-free sun lotion</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

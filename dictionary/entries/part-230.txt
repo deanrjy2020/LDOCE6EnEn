@@ -1,5 +1,5 @@
 hearth
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hearth_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hearth_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hearth"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hearth</span><span class="hyphenation">hearth</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">hɑːθ</span><span class="amevarpron"><span class="neutral"> $ </span>hɑːrθ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/hearth0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/hearth.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -183,10 +183,10 @@ hearth
 <span class="def">the area of floor around a <span class="nondv"><span class="refhwd">fireplace</span></span> in a house</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hearth_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_hearth_s3"></a><span class="lexunit">hearth and home</span><span class="registerlab"> literary</span>
 <span class="def"> your home and family</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartily
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartily_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartily_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartily"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartily</span><span class="hyphenation">heart<span class="hs0"></span>i<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtəli</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːr-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/4/brelasdeheartily.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/heartily.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -277,10 +277,10 @@ heartily
 <span class="example"><a href="sound://exa/bre/e/p008-001758022.mp3"><img src="img/spkr_g.png"></a>&nbsp;Madge had become <span class="colloinexa">heartily sick of</span> the city.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heartily_s3"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_heartily_s4"></a><span class="lexunit">eat heartily</span>
 <span class="def"> to eat a large amount</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartiness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartiness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartiness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hearty"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hearty</span><span class="hyphenation">heart<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːti</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrti</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/hearty0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/hearty.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1105,10 +1105,10 @@ heartiness
 <span class="def">a hearty meal is very large</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hearty_s4"></a>
 <span class="sense"><span class="sensenum">4</span><span class="geo">especially British English</span>
 <span class="def"> with a friendly, noisy, and happy manner that is not sincere</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heartiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="crossref"><span class="neutral"> →</span><a href="entry://heartily#6504937708254a64972bf4d4ccdfcc9d_heartily"> <span class="refhwd">heartily</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartland
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartland_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartland_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartland"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartland</span><span class="hyphenation">heart<span class="hs0"></span>land</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtlənd</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrt-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/heartland0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/heartland.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1596,10 +1596,10 @@ heartland
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the most important part of a country or area for a particular activity, or the part where a political group has most support</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001351557.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Democratic heartlands of the Deep South</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartless
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartless_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartless_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartless</span><span class="hyphenation">heart<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtləs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrt-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/heartless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/heartless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1714,10 +1714,10 @@ heartless
 <span class="sense"> 
 <span class="def">cruel and not feeling any pity</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001351567.mp3"><img src="img/spkr_g.png"></a>&nbsp;How can you be so heartless?</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://cruel#6504937708254a64972bf4d4ccdfcc9d_cruel_s5"><span class="refhwd">cruel</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heartlessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>heartlessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartlessly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartlessly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartlessly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartless</span><span class="hyphenation">heart<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtləs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrt-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/heartless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/heartless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1832,10 +1832,10 @@ heartlessly
 <span class="sense"> 
 <span class="def">cruel and not feeling any pity</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001351567.mp3"><img src="img/spkr_g.png"></a>&nbsp;How can you be so heartless?</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://cruel#6504937708254a64972bf4d4ccdfcc9d_cruel_s5"><span class="refhwd">cruel</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heartlessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>heartlessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartlessness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartlessness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartlessness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartless</span><span class="hyphenation">heart<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtləs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrt-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/heartless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/heartless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1950,10 +1950,10 @@ heartlessness
 <span class="sense"> 
 <span class="def">cruel and not feeling any pity</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001351567.mp3"><img src="img/spkr_g.png"></a>&nbsp;How can you be so heartless?</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://cruel#6504937708254a64972bf4d4ccdfcc9d_cruel_s5"><span class="refhwd">cruel</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heartlessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>heartlessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heart-lung machine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heart-lung machine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heart-lung machine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heart_lung_machine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heart-lung machine</span><span class="hyphenation">ˌheart-ˈlung maˌchine</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/heart_lung_mac0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/heart-lung_machine.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -2267,28 +2267,28 @@ heart-lung machine
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heart_lung_machine_s1"></a>
 <span class="sense"> 
 <span class="def">a machine that pumps blood and oxygen around someone's body during a medical operation</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Heart of Darkness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heart of Darkness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heart of Darkness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heart_of_darkness"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Heart of Darkness</span><span class="hyphenation">ˌHeart of ˈDarkness</span> <a href="sound://hwd/bre/8/p028-000005936.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/heart_of_darkness.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heart_of_darkness_s1"></a>
 <span class="sense"> 
 <span class="def">a book by Joseph Conrad, published in 1902, in which the main character, Marlow, travels on a river through Africa until he meets Kurtz, an educated white man who has stopped accepting Western values and has become the violent, powerful ruler of an African community. People sometimes use the phrase 'heart of darkness' to describe a terrible place.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Heart of England
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heart of England_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heart of England_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heart_of_england_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Heart of England, the</span><span class="hyphenation">ˌHeart of ˈEngland, the</span> <a href="sound://hwd/bre/5/p028-000005937.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld5_heart_of_engl.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heart_of_england_the_s1"></a>
 <span class="sense"> 
 <span class="def">the central area of England, which is very industrial. This expression is used especially to make the area sound more attractive to tourists.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartrending
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartrending_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartrending_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartrending"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartrending</span><span class="hyphenation">heart<span class="hs0"></span>rend<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtˌrendɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrt-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/heartrending0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/heartrending.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2304,10 +2304,10 @@ heartrending
 <span class="sense"> 
 <span class="def">making you feel great pity</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;heartbreaking</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001351595.mp3"><img src="img/spkr_g.png"></a>&nbsp;heartrending stories of children being taken from their parents</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heart-searching
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heart-searching_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heart-searching_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heart_searching"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heart-searching</span><span class="hyphenation">ˈheart-ˌsearching</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/d/ld41heart-searchin.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41heart-searchin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2320,10 +2320,10 @@ heart-searching
 <li>They are, in their way, a national <span class="nodeword">heart</span>-searching as well as an economic balance-sheet.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heart_searching_s1"></a>
 <span class="sense"> 
 <span class="def">the process of examining very carefully your feelings about something or your reasons for doing something</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;soul-searching</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heart-stopping
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heart-stopping_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heart-stopping_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heart_stopping"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heart-stopping</span><span class="hyphenation">ˈheart-ˌstopping</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/ld41heart-stopping.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41heart-stopping.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2340,10 +2340,10 @@ heart-stopping
 <li>There were some <span class="nodeword">heart</span>-stopping moments in the Town goalmouth, but they survived and nearly ran off with a win.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heart_stopping_s1"></a>
 <span class="sense"> 
 <span class="def">very exciting or frightening</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartstrings
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartstrings_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartstrings_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartstrings"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartstrings</span><span class="hyphenation">heart<span class="hs0"></span>strings</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtˌstrɪŋz</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrt-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/2/heartstrings0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/heartstrings.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2373,10 +2373,10 @@ heartstrings
 <li>Charity had felt something <span class="nodeword">tug</span> at her heart the moment she had first seen this cove.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heartstrings_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_heartstrings_s2"></a><span class="lexunit">tug/tear/pull at somebody's heartstrings</span>
 <span class="def"> to make someone feel strong love or sympathy</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartthrob
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartthrob_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartthrob_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartthrob"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartthrob</span><span class="hyphenation">heart<span class="hs0"></span>throb</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtθrɒb</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrtθrɑːb</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41heartthrob.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/heartthrob.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2517,10 +2517,10 @@ heartthrob
 <span class="wswd">wooden, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heartthrob_s1"></a>
 <span class="sense"> 
 <span class="def">a famous actor, singer etc who is very attractive to women</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heart-to-heart
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heart-to-heart_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heart-to-heart_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heart_to_heart"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heart-to-heart</span><span class="hyphenation">ˌheart-to-ˈheart</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/brelasdeheart-to-heart.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/heart-to-heart.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2605,10 +2605,10 @@ heart-to-heart
 <span class="def">a conversation in which two people say honestly and sincerely what they really feel about something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001351647.mp3"><img src="img/spkr_g.png"></a>&nbsp;Why don't you <span class="colloinexa">have a heart-to-heart with</span> him and sort out your problems?</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heart-to-heart</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001758029.mp3"><img src="img/spkr_g.png"></a>&nbsp;a heart-to-heart talk</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartwarming
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartwarming_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartwarming_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartwarming"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartwarming</span><span class="hyphenation">heart<span class="hs0"></span>warm<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtˌwɔːmɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrtˌwɔːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/heartwarming0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/heartwarming.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2649,10 +2649,10 @@ heartwarming
 <span class="sense"> 
 <span class="def">making you feel happy because you see other people being happy or kind to each other</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001351661.mp3"><img src="img/spkr_g.png"></a>&nbsp;a heartwarming sight</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heartwarmingly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heartwarmingly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartwarmingly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heartwarmingly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heartwarming"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heartwarming</span><span class="hyphenation">heart<span class="hs0"></span>warm<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːtˌwɔːmɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrtˌwɔːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/heartwarming0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/heartwarming.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2693,10 +2693,10 @@ heartwarmingly
 <span class="sense"> 
 <span class="def">making you feel happy because you see other people being happy or kind to each other</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001351661.mp3"><img src="img/spkr_g.png"></a>&nbsp;a heartwarming sight</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heartwarmingly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hearty
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hearty_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hearty_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hearty"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hearty</span><span class="hyphenation">heart<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhɑːti</span><span class="amevarpron"><span class="neutral"> $ </span>ˈhɑːrti</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/hearty0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/hearty.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3521,10 +3521,10 @@ hearty
 <span class="def">a hearty meal is very large</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hearty_s4"></a>
 <span class="sense"><span class="sensenum">4</span><span class="geo">especially British English</span>
 <span class="def"> with a friendly, noisy, and happy manner that is not sincere</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heartiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="crossref"><span class="neutral"> →</span><a href="entry://heartily#6504937708254a64972bf4d4ccdfcc9d_heartily"> <span class="refhwd">heartily</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_heat_1"></a>
 <span class="entry">
@@ -5048,10 +5048,10 @@ heat
 <span class="example"><a href="sound://exa/bre/1/p008-001758098.mp3"><img src="img/spkr_g.png"></a>&nbsp;I heated up the remains of last night's supper.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heat_2_s6"></a>
 <span class="sense newline"><span class="sensenum">2</span>
 <span class="def">if a situation heats up, it becomes dangerous or full of problems</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heated
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heated_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heated_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heated"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heated</span><span class="hyphenation frequent">heat<span class="hs0"></span>ed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːtɪd</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/brelasdeheated.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/heated.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5199,10 +5199,10 @@ heated
 <span class="def">a heated <span class="nondv"><span class="refhwd">swimming pool</span></span>, room etc is made warm using a heater</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heated_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_heated_s3"></a><span class="lexunit">heated argument/debate/discussion etc</span>
 <span class="def"> an argument etc that is full of angry and excited feelings</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heatedly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heatedly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heatedly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heatedly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heated"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heated</span><span class="hyphenation frequent">heat<span class="hs0"></span>ed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːtɪd</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/brelasdeheated.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/heated.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5350,10 +5350,10 @@ heatedly
 <span class="def">a heated <span class="nondv"><span class="refhwd">swimming pool</span></span>, room etc is made warm using a heater</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heated_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_heated_s3"></a><span class="lexunit">heated argument/debate/discussion etc</span>
 <span class="def"> an argument etc that is full of angry and excited feelings</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heatedly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heater
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heater_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heater_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heater"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heater</span><span class="hyphenation frequent">heat<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːtə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/heater0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/heater.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5521,10 +5521,10 @@ heater
 <span class="sense"> 
 <span class="def">a machine for making air or water hotter</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001351867.mp3"><img src="img/spkr_g.png"></a>&nbsp;Did you turn the heater off?</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heat exhaustion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat exhaustion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat exhaustion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heat_exhaustion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heat exhaustion</span><span class="hyphenation">ˈheat exˌhaustion</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/ld41heat_exhaustio.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/heat_exhaustion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6301,10 +6301,10 @@ heat exhaustion
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heat_exhaustion_s1"></a>
 <span class="sense"> 
 <span class="def">weakness and sickness caused by doing too much work, exercise etc in hot weather</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heath
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heath_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heath_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heath"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heath</span><span class="hyphenation">heath</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">hiːθ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/brelasdeheath.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/heath.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6710,19 +6710,19 @@ heath
 <span class="wswd">zephyr, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heath_s1"></a>
 <span class="sense"> 
 <span class="def">an area of open land where grass, bushes, and other small plants grow, especially in Britain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Heathcliff
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heathcliff_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heathcliff_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heathcliff"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Heathcliff</span><span class="hyphenation">Heath<span class="hs0"></span>cliff</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːθklɪf</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/p028-000005939.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/p028-000005939.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heathcliff_s1"></a>
 <span class="sense"> 
 <span class="def">one of the main characters in the book <span class="nondv"><span class="refhwd">wuthering heights</span></span> (1847) by Emily <span class="nondv"><span class="refhwd">brontë</span></span>. He is an attractive, proud, and often angry man with very strong emotions. He loves Catherine Earnshaw and she loves him, but they are prevented from marrying. As a result, he decides to punish the other members of her family because he believes that they are responsible for his unhappy life.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heathen
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heathen_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heathen_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heathen_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heathen_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_heathen_1"></a>
 <span class="entry">
@@ -7186,10 +7186,10 @@ heathen
 <span class="def">someone who is not connected with the Christian religion or any of the large established religions – used to show disapproval</span><span class="relatedwd"><span class="neutral"> → </span>pagan</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heathen_2_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">someone who refuses to believe in something – often used humorously</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heather
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heather_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heather_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heather"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heather</span><span class="hyphenation">heath<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈheðə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/heather0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/heather.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7605,10 +7605,10 @@ heather
 <span class="example"><span class="neutral">· </span>We turned left on to it, through an undulating sea of <span class="colloinexa">purple heather</span> up to Golden Heights.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heather_s1"></a>
 <span class="sense"> 
 <span class="def">a low plant with small purple, pink, or white flowers which grows on hills</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Heath Robinson
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heath Robinson_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heath Robinson_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heath_robinson"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Heath Robinson</span><span class="hyphenation">Heath Rob<span class="hs0"></span>in<span class="hs0"></span>son</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhiːθ ˈrɒbəns<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈrɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="geo"> British English</span> <a href="sound://hwd/bre/a/ld41heath_robinson.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41heath_robinson.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7618,28 +7618,28 @@ Heath Robinson
 <div class="etymology"><b>Origin:</b></div><span class="etymsense"><span class="d"></span><span class="etymcentury">1900-2000</span> William <span class="etymorigin">Heath Robinson</span> (1872-194), English humorous artist who drew pictures of very complicated machines</span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heath_robinson_s1"></a>
 <span class="sense"> 
 <span class="def">a Heath Robinson machine, system etc is very complicated in an amusing way but not at all practical</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Heathrow Airport
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heathrow Airport_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heathrow Airport_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heathrow_airport"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Heathrow Airport</span><span class="hyphenation">Heath<span class="hs0"></span>row Air<span class="hs0"></span>port</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhiːθrəʊ ˈeəpɔːt</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈeərpɔːrt</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> Heathrow</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/6/p028-000005941.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/p028-000005941.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heathrow_airport_s1"></a>
 <span class="sense"> 
 <span class="def">one of the four international airports serving London. The other three are Gatwick, Stansted, and London City Airport. Heathrow is the largest airport in the UK, and it is 20 miles to the west of central London.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Heath, Sir Edward
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heath, Sir Edward_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heath, Sir Edward_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heath_sir_edward"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Heath, Sir Edward</span><span class="hyphenation">Heath, Sir Edward</span> <a href="sound://hwd/bre/5/p028-000005938.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/p028-000005938.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heath_sir_edward_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1916–2005) </span> a British politician in the Conservative Party, who was prime minister from 1970 to 1974. He was known for disagreeing with Margaret Thatcher, who followed him as Conservative leader, and for his strong support for the European Union and the idea of a single European <span class="nondv"><span class="refhwd">currency</span><span class="gloss"><span class="neutral"> (=</span>system of money<span class="neutral">)</span></span></span>. He was also a respected musician and used to sail a <span class="nondv"><span class="refhwd">yacht</span><span class="gloss"><span class="neutral"> (=</span>sailing boat used in races<span class="neutral">)</span></span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heating
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heating_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heating_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heating"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heating</span><span class="hyphenation frequent">heat<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːtɪŋ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/brelasdeheating.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/heating.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7918,10 +7918,10 @@ heating
 <span class="secheading no_convert">heating + NOUN</span>
 <span class="collocate"><span class="colloc collo">a heating system</span>
 <span class="example"><span class="neutral">· </span>The gas leak was caused by a faulty heating system.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heatproof
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heatproof_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heatproof_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heatproof"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heatproof</span><span class="hyphenation">heat<span class="hs0"></span>proof</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːtpruːf</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/heatproof0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/heatproof.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8275,10 +8275,10 @@ heatproof
 <span class="wswd">yard sale, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heatproof_s1"></a>
 <span class="sense"> 
 <span class="def">heatproof material cannot be damaged by heat</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heat pump
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat pump_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat pump_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heat_pump"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heat pump</span><span class="hyphenation">ˈheat pump</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/heat_pump0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/heat_pump.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8353,10 +8353,10 @@ heat pump
 <span class="wswd">windlass, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heat_pump_s1"></a>
 <span class="sense"> 
 <span class="def">part of a machine that takes heat from one place to another</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heat rash
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat rash_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat rash_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heat_rash"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heat rash</span><span class="hyphenation">ˈheat rash</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/0/heat_rash0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/heat_rash.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9127,10 +9127,10 @@ heat rash
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heat_rash_s1"></a>
 <span class="sense"> 
 <span class="def">painful or <span class="nondv"><span class="refhwd">itchy</span></span> red spots on someone's skin caused by heat</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heat-resistant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat-resistant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat-resistant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heat_resistant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heat-resistant</span><span class="hyphenation">ˈheat-reˌsistant</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/heat_resistant0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/heat-resistant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9484,10 +9484,10 @@ heat-resistant
 <span class="wswd">yard sale, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heat_resistant_s1"></a>
 <span class="sense"> 
 <span class="def">not easily damaged by heat</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heat-seeking
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat-seeking_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat-seeking_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heat_seeking"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heat-seeking</span><span class="hyphenation">ˈheat-ˌseeking</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/ld41heat-seeking.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/heat-seeking.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9764,10 +9764,10 @@ heat-seeking
 <span class="example"><span class="neutral">· </span>The only alternative is a <span class="colloinexa">heat-seeking missile</span>.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heat_seeking_s1"></a>
 <span class="sense"> 
 <span class="def">a heat-seeking weapon is able to find and move towards the hot gases from an aircraft or <span class="nondv"><span class="refhwd">rocket</span></span> and destroy it</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heatstroke
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heatstroke_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heatstroke_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heatstroke"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heatstroke</span><span class="hyphenation">heat<span class="hs0"></span>stroke</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːtstrəʊk</span><span class="amevarpron"><span class="neutral"> $ </span>-stroʊk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/ld41heatstroke.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/heatstroke.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10539,10 +10539,10 @@ heatstroke
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heatstroke_s1"></a>
 <span class="sense"> 
 <span class="def">fever and weakness caused by being outside in the heat of the sun for too long</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://sunstroke#6504937708254a64972bf4d4ccdfcc9d_sunstroke"> <span class="refhwd">sunstroke</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heat wave
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat wave_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heat wave_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heat_wave"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heat wave</span><span class="hyphenation">ˈheat wave</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld41heat_wave.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/heat_wave.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10942,10 +10942,10 @@ heat wave
 <span class="wswd">zephyr, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heat_wave_s1"></a>
 <span class="sense"> 
 <span class="def">a period of unusually hot weather, especially one that continues for a long time</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;cold spell</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heave
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heave_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heave_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heave_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heave_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_heave_1"></a>
 <span class="entry">
@@ -12009,10 +12009,10 @@ heave
 <span class="example"><a href="sound://exa/bre/3/p008-001352130.mp3"><img src="img/spkr_g.png"></a>&nbsp;He gave the door a good heave.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heave_2_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[uncountable]</span><span class="registerlab"> literary</span>
 <span class="def"> a strong rising or falling movement</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heave-ho
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heave-ho_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heave-ho_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heave_ho"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heave-ho</span><span class="hyphenation">ˌheave-ˈho</span><span class="pos"> interjection</span><span class="pos"><span class="neutral">, </span>noun</span> <a href="sound://hwd/bre/6/ld44heave-ho.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld44heave-ho.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heave_ho_s1"></a>
@@ -12020,10 +12020,10 @@ heave-ho
 <span class="def"> used as an encouragement to a person or group of people who are pulling something, especially on ships</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heave_ho_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_heave_ho_s3"></a><span class="lexunit">give someone the (old) heave-ho</span><span class="registerlab"> informal</span>
 <span class="def"> to end a relationship with someone, or to make someone leave their job</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heaven
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heaven_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heaven_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heaven"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heaven</span><span class="hyphenation frequent">heav<span class="hs0"></span>en</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhev<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/d/heaven0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/heaven1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -12515,10 +12515,10 @@ heaven
 <span class="sense newline"><span class="sensenum">9</span><a name="6504937708254a64972bf4d4ccdfcc9d_heaven_s16"></a><span class="lexunit">move heaven and earth</span>
 <span class="def"> to try very hard to achieve something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001758148.mp3"><img src="img/spkr_g.png"></a>&nbsp;I would move heaven and earth to help her.</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="reflex"> be in seventh heaven</span><a href="entry://seventh#6504937708254a64972bf4d4ccdfcc9d_seventh_1_s2"> <span class="refhwd"><span class="neutral">at </span>seventh</span><span class="refhomnum">1</span><span class="refsensenum">(2)</span></a><span class="reflex"><span class="neutral">, → </span>thank heaven(s)</span><a href="entry://thank#6504937708254a64972bf4d4ccdfcc9d_thank_s2"> <span class="refhwd"><span class="neutral">at </span>thank</span><span class="refsensenum">(2)</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavenly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavenly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavenly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavenly"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavenly</span><span class="hyphenation frequent">heav<span class="hs0"></span>en<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhev<i>ə</i>nli</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/heavenly0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/heavenly.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12800,28 +12800,28 @@ heavenly
 <span class="sense"><span class="sensenum">3</span><span class="registerlab">literary</span>
 <span class="def"> existing in or relating to the sky or stars</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001758150.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">heavenly bodies</span><span class="gloss"><span class="neutral"> (=</span>the Moon,<span class="nondv"> <span class="refhwd">planet</span><span class="suffix">s,</span></span> and stars<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Heavenly Twins
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heavenly Twins_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heavenly Twins_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavenly_twins_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Heavenly Twins, the</span><span class="hyphenation">ˌHeavenly ˈTwins, the</span> <a href="sound://hwd/bre/7/p028-000005942.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/p028-000005942.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavenly_twins_the_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://Castor and Pollux#6504937708254a64972bf4d4ccdfcc9d_castor_and_pollux"> <span class="refhwd">Castor and Pollux</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Heavens!
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heavens!_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Heavens!_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavens_"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Heavens!</span><span class="hyphenation">Heav<span class="hs0"></span>ens!</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhev<i>ə</i>nz</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> Good Heavens!</span><span class="lexvar"><span class="neutral">, </span>ˌHeavens aˈbove!</span><span class="neutral">)</span></span><span class="pos"> interjection</span> <a href="sound://hwd/bre/5/heavens_0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41heavens_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavens__s1"></a>
 <span class="sense"> 
 <span class="def">used to express surprise, especially when you are annoyed</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001352310.mp3"><img src="img/spkr_g.png"></a>&nbsp;Good Heavens, what a mess!</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heaven-sent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heaven-sent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heaven-sent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heaven_sent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heaven-sent</span><span class="hyphenation">ˌheaven-ˈsent</span><span class="proncodes"><span class="neutral"> /</span><span class="amevarpron"><span class="neutral"> $ </span>ˈ‧‧ ‧</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/b/ld41heaven-sent.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/heaven-sent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12833,10 +12833,10 @@ heaven-sent
 <span class="sense"> 
 <span class="def">happening fortunately at exactly the right time</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001352320.mp3"><img src="img/spkr_g.png"></a>&nbsp;a heaven-sent opportunity</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavenward
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavenward_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavenward_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavenward"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavenward</span><span class="hyphenation">heav<span class="hs0"></span>en<span class="hs0"></span>ward</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhev<i>ə</i>nwəd</span><span class="amevarpron"><span class="neutral"> $ </span>-wərd</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> heav‧en‧wards</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-wədz</span><span class="amevarpron"><span class="neutral"> $ </span>-wərdz</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="pos"> adverb</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/1/heavenward0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadheavenward.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12849,10 +12849,10 @@ heavenward
 <li>The bows, with the woman and the goat, rose <span class="nodeword">heavenward</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavenward_s1"></a>
 <span class="sense"> 
 <span class="def">towards the sky</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavily
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavily_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavily_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavily"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavily</span><span class="hyphenation frequent">heav<span class="hs0"></span>ily</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhevəli</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span><span class="pos"> adverb</span> <a href="sound://hwd/bre/3/brelasdeheavily.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadheavily.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13384,10 +13384,10 @@ heavily
 <span class="sense newline"><span class="sensenum">6</span><a name="6504937708254a64972bf4d4ccdfcc9d_heavily_s10"></a><span class="lexunit">be heavily into something</span><span class="registerlab"> informal</span>
 <span class="def"> to do something a lot or be very interested in it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001352376.mp3"><img src="img/spkr_g.png"></a>&nbsp;Sid was heavily into drugs by the time he left school.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heaviness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heaviness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heaviness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy</span><span class="hyphenation frequent">heav<span class="hs0"></span>y</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhevi</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>heavier</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>heaviest</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/0/brelasdeheavy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/heavy1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -14901,10 +14901,10 @@ heaviness
 <span class="example"><a href="sound://exa/bre/0/p008-001352580.mp3"><img src="img/spkr_g.png"></a>&nbsp;It was with a heavy heart that Kate said goodbye.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_1_s41"></a>
 <span class="sense newline"><span class="sensenum">28</span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_1_s42"></a><span class="lexunit">heavy date</span><span class="geo"> American English</span>
 <span class="def"> a very important <span class="nondv"><span class="refhwd">date</span><span class="gloss"><span class="neutral"> (=</span>an occasion when you meet someone you like in a romantic way<span class="neutral">)</span></span></span> with a <span class="nondv"><span class="refhwd">boyfriend</span></span> or <span class="nondv"><span class="refhwd">girlfriend</span></span> – usually used humorously</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heaviness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heaving
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heaving_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heaving_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heaving"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heaving</span><span class="hyphenation">heav<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːvɪŋ</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="geo"> British English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/c/heaving0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41heaving.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14916,10 +14916,10 @@ heaving
 <span class="sense"> 
 <span class="def">very busy or full of people</span><span class="gramexa"><span class="propformprep">heaving with</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001352396.mp3"><img src="img/spkr_g.png"></a>&nbsp;The city was heaving with shoppers.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy_2"> <i>adverb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy_3"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_1"></a>
 <span class="entry">
@@ -16891,10 +16891,10 @@ heavy
 <li>You can make hard <span class="nodeword">work</span> of an easy job if you don't know the right way to go.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_3_s1"></a>
 <span class="sense"> <span class="registerlab">informal</span>
 <span class="def"> a large strong man who is paid to protect someone or to threaten other people</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy breather
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy breather_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy breather_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_breather"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy breather</span><span class="hyphenation">ˌheavy ˈbreather</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/heavy_breather0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41heavy_breather.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16905,10 +16905,10 @@ heavy breather
 <li>She had reduced the voice to something on the same level of annoyance as a <span class="nodeword">heavy</span> breather.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_breather_s1"></a>
 <span class="sense"> 
 <span class="def">a man who telephones a woman and does not speak, but breathes loudly, in order to get sexual pleasure</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heavy breathing</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy breathing
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy breathing_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy breathing_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_breather"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy breather</span><span class="hyphenation">ˌheavy ˈbreather</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/heavy_breather0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41heavy_breather.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16919,10 +16919,10 @@ heavy breathing
 <li>She had reduced the voice to something on the same level of annoyance as a <span class="nodeword">heavy</span> breather.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_breather_s1"></a>
 <span class="sense"> 
 <span class="def">a man who telephones a woman and does not speak, but breathes loudly, in order to get sexual pleasure</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heavy breathing</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy cream
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy cream_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy cream_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_cream"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy cream</span><span class="hyphenation">ˌheavy ˈcream</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/d/heavy_cream0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld41heavy_cream.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17332,10 +17332,10 @@ heavy cream
 <span class="wswd">Yorkshire pudding, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_cream_s1"></a>
 <span class="sense"> 
 <span class="def">thick cream</span><span class="brequiv"> <span class="synopp">SYN</span> double cream<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy-duty
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-duty_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-duty_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_duty"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy-duty</span><span class="hyphenation">ˌheavy-ˈduty</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/heavy_duty0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/heavy-duty.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17795,10 +17795,10 @@ heavy-duty
 <span class="sense"><span class="sensenum">3</span><span class="geo">especially American English</span><span class="registerlab"> informal</span>
 <span class="def"> very complicated, serious, or extreme</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001352707.mp3"><img src="img/spkr_g.png"></a>&nbsp;Today, she was going to do some heavy-duty cleaning.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy goods vehicle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy goods vehicle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy goods vehicle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_goods_vehicle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy goods vehicle</span><span class="hyphenation">ˌheavy ˈgoods ˌvehicle</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/heavy_goods_ve0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41heavy_goods_ve.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18254,10 +18254,10 @@ heavy goods vehicle
 <span class="wswd">write-off, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_goods_vehicle_s1"></a>
 <span class="sense"> 
 <span class="def">an <span class="nondv"><span class="refhwd">HGV</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy-handed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-handed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-handed_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_handed"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy-handed</span><span class="hyphenation">ˌheavy-ˈhanded</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/heavy_handed0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/heavy-handed.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18281,10 +18281,10 @@ heavy-handed
 <span class="sense"> 
 <span class="def">taking too much action or extreme action, especially without thinking about other people's feelings</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001352730.mp3"><img src="img/spkr_g.png"></a>&nbsp;a heavy-handed style of management</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heavy-handedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy-handedness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-handedness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-handedness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_handed"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy-handed</span><span class="hyphenation">ˌheavy-ˈhanded</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/heavy_handed0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/heavy-handed.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18308,19 +18308,19 @@ heavy-handedness
 <span class="sense"> 
 <span class="def">taking too much action or extreme action, especially without thinking about other people's feelings</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001352730.mp3"><img src="img/spkr_g.png"></a>&nbsp;a heavy-handed style of management</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heavy-handedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy-hearted
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-hearted_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-hearted_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_hearted"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy-hearted</span><span class="hyphenation">heavy-heart<span class="hs0"></span>ed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhevi ˈhɑːtɪd</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈhɑːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/3/heavy_hearted0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadheavy-hearted.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_hearted_s1"></a>
 <span class="sense"> 
 <span class="def">very sad</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy hitter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy hitter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy hitter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_hitter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy hitter</span><span class="hyphenation">ˌheavy ˈhitter</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/9/heavy_hitter0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/heavy_hitter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18397,10 +18397,10 @@ heavy hitter
 <span class="def">a person or company that has a lot of power, especially in business or politics</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_hitter_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a <span class="nondv"><span class="refhwd">baseball</span></span> player who hits the ball very hard</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy industry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy industry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy industry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_industry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy industry</span><span class="hyphenation">ˌheavy ˈindustry</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/b/ld41heavy_industry.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/heavy_industry.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18414,10 +18414,10 @@ heavy industry
 <li>The result - <span class="nodeword">heavy</span> industry and low value added production kept going long past its time, ineffectually, by subsidy.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_industry_s1"></a>
 <span class="sense"> 
 <span class="def">industry that produces large goods such as cars and machines, or materials such as coal, steel, or chemicals</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://light industry#6504937708254a64972bf4d4ccdfcc9d_light_industry"> <span class="refhwd">light industry</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy metal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy metal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy metal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_metal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy metal</span><span class="hyphenation">ˌheavy ˈmetal</span><span class="pos"> noun</span> <a href="sound://hwd/bre/3/brelasdeheavy_metal.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/heavy_metal.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19024,10 +19024,10 @@ heavy metal
 <span class="def"> a type of <span class="nondv"><span class="refhwd">rock</span></span> music with a strong beat, played very loudly on electric <span class="nondv"><span class="refhwd">guitar</span><span class="suffix">s</span></span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_metal_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span><span class="registerlab"> technical</span>
 <span class="def"> a metal that has a high <span class="nondv"><span class="refhwd">density</span></span>, such as gold,<span class="nondv"> <span class="refhwd">mercury</span></span>, or <span class="nondv"> <span class="refhwd">lead</span></span>. Many heavy metals are poisonous.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy petting
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy petting_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy petting_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_petting"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy petting</span><span class="hyphenation">ˌheavy ˈpetting</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> old-fashioned</span> <a href="sound://hwd/bre/d/ld41heavy_petting.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/heavy_petting.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19039,10 +19039,10 @@ heavy petting
 <li>She hadn't enjoyed the <span class="nodeword">heavy</span> petting that her peers took for granted.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_petting_s1"></a>
 <span class="sense"> 
 <span class="def">sexual activities that do not involve actually having sex</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavy-set
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-set_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavy-set_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_set"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavy-set</span><span class="hyphenation">ˌheavy-ˈset</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/ld41heavy-set.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/heavy-set.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19056,10 +19056,10 @@ heavy-set
 <li>Rhys was a tall <span class="nodeword">heavy</span>-set man with greying hair and gentle eyes.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavy_set_s1"></a>
 <span class="sense"> 
 <span class="def">someone who is heavy-set is large and looks strong or fat</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heavyweight
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavyweight_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heavyweight_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heavyweight"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heavyweight</span><span class="hyphenation">heav<span class="hs0"></span>y<span class="hs0"></span>weight</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈheviweɪt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/heavyweight0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/heavyweight.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19529,10 +19529,10 @@ heavyweight
 <span class="example"><a href="sound://exa/bre/2/p008-001352858.mp3"><img src="img/spkr_g.png"></a>&nbsp;one of the heavyweights of the movie industry</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heavyweight_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a <span class="nondv"><span class="refhwd">boxer</span></span> who weighs more than 91 kilograms, and who belongs to the heaviest weight class of boxers</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Hebraic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hebraic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hebraic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hebraic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Hebraic</span><span class="hyphenation">He<span class="hs0"></span>bra<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">hɪˈbreɪ-ɪk</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/9/ld41hebraic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/hebraic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19621,10 +19621,10 @@ Hebraic
 <span class="sense"> 
 <span class="def">connected with the Hebrew language or people</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001352877.mp3"><img src="img/spkr_g.png"></a>&nbsp;Hebraic literature</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Hebrew
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hebrew_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hebrew_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hebrew"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Hebrew</span><span class="hyphenation">He<span class="hs0"></span>brew</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːbruː</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/5/ld41hebrew.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/hebrew.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19669,28 +19669,28 @@ Hebrew
 <span class="def"> the language traditionally used by the Jewish people</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hebrew_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span>
 <span class="def"> a member of the Jewish people in ancient times</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Hebrew</span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Hebridean
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hebridean_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hebridean_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hebrides_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Hebrides, the</span><span class="hyphenation">Heb<span class="hs0"></span>ri<span class="hs0"></span>des, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhebrədiz</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/d/p028-000005946.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/p028-000005946.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hebrides_the_s1"></a>
 <span class="sense"> 
 <span class="def">a group of islands off the west coast of Scotland, consisting of the <span class="nondv"><span class="refhwd">inner hebrides</span></span> and <span class="nondv"><span class="refhwd">outer hebrides</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Hebridean</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhebrəˈdiːən◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Hebrides
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hebrides_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hebrides_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hebrides_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Hebrides, the</span><span class="hyphenation">Heb<span class="hs0"></span>ri<span class="hs0"></span>des, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhebrədiz</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/d/p028-000005946.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/p028-000005946.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hebrides_the_s1"></a>
 <span class="sense"> 
 <span class="def">a group of islands off the west coast of Scotland, consisting of the <span class="nondv"><span class="refhwd">inner hebrides</span></span> and <span class="nondv"><span class="refhwd">outer hebrides</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Hebridean</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhebrəˈdiːən◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heck
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heck_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heck_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heck_1"> <i>interjection</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heck_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_heck_1"></a>
 <span class="entry">
@@ -19762,10 +19762,10 @@ heck
 <span class="example"><a href="sound://exa/bre/c/p008-001734667.mp3"><img src="img/spkr_g.png"></a>&nbsp;It's rather expensive, but what the heck.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heck_2_s4"></a>
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_heck_2_s5"></a><span class="lexunit">for the heck of it</span>
 <span class="def"> for fun, or for no particular reason</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heckle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heckle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heckle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heckle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heckle</span><span class="hyphenation">heck<span class="hs0"></span>le</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhek<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/3/heckle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/heckle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19831,10 +19831,10 @@ heckle
 <span class="example"><span class="neutral">· </span>The politician was barracked by students at the back of the hall.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heckle_s1"></a>
 <span class="sense"> 
 <span class="def">to interrupt and try to embarrass someone who is speaking or performing in public</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heckler</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>heckling</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heckler
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heckler_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heckler_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heckle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heckle</span><span class="hyphenation">heck<span class="hs0"></span>le</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhek<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/3/heckle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/heckle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19900,10 +19900,10 @@ heckler
 <span class="example"><span class="neutral">· </span>The politician was barracked by students at the back of the hall.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heckle_s1"></a>
 <span class="sense"> 
 <span class="def">to interrupt and try to embarrass someone who is speaking or performing in public</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heckler</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>heckling</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heckling
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heckling_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heckling_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heckle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heckle</span><span class="hyphenation">heck<span class="hs0"></span>le</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhek<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/3/heckle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/heckle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19969,10 +19969,10 @@ heckling
 <span class="example"><span class="neutral">· </span>The politician was barracked by students at the back of the hall.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_heckle_s1"></a>
 <span class="sense"> 
 <span class="def">to interrupt and try to embarrass someone who is speaking or performing in public</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heckler</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>heckling</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hectare
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hectare_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hectare_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hectare"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hectare</span><span class="hyphenation">hec<span class="hs0"></span>tare</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhektɑː, -teə</span><span class="amevarpron"><span class="neutral"> $ </span>-ter</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="variant"><span class="neutral"> (</span><span class="linkword">written abbreviation</span><span class="abbr"> ha</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/f/hectare0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/hectare.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20212,10 +20212,10 @@ hectare
 <span class="example"><span class="neutral">· </span>The Inlet <span class="colloinexa">covers 6,500 hectares</span> of inter-tidal land between the Gower Peninsula and Llanelli.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hectare_s1"></a>
 <span class="sense"> 
 <span class="def">a unit for measuring area, equal to 10,000 square metres</span><span class="relatedwd"><span class="neutral"> → </span>acre</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hectic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hectic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hectic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hectic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hectic</span><span class="hyphenation">hec<span class="hs0"></span>tic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhektɪk</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/hectic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/hectic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20367,19 +20367,19 @@ hectic
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">written</span>
 <span class="def"> if your face is a hectic colour, it is very pink</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001734524.mp3"><img src="img/spkr_g.png"></a>&nbsp;the hectic flush on her cheeks</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Hector
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hector_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hector_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hector_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Hector</span><span class="hyphenation">Hector</span> <a href="sound://hwd/bre/5/p028-000005947.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/hector_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hector_1_s1"></a>
 <span class="sense"> 
 <span class="def">in ancient Greek stories, the leader of the Trojans in the <span class="nondv"><span class="refhwd">trojan war</span></span>. He was killed by the Greek <span class="nondv"><span class="refhwd">achilles</span></span>, who then tied his body to the back of his <span class="nondv"><span class="refhwd">chariot</span></span> and drove around the walls of <span class="nondv"><span class="refhwd">troy</span></span> to show the Trojans that he had killed their leader.</span><span class="crossref"><span class="neutral"> →</span><a href="entry://Iliad, The#6504937708254a64972bf4d4ccdfcc9d_iliad_the"> <span class="refhwd">Iliad</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hector
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hector_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hector_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hector"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hector</span><span class="hyphenation">hec<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhektə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/8/ld41hector.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/hector1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20410,19 +20410,19 @@ hector
 <span class="sense"> 
 <span class="def">to speak to someone in an angry threatening way</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001353008.mp3"><img src="img/spkr_g.png"></a>&nbsp;a hectoring tone of voice</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Hecuba
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hecuba_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Hecuba_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hecuba"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Hecuba</span><span class="hyphenation">Hec<span class="hs0"></span>u<span class="hs0"></span>ba</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhekjəbə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/b/p028-000005948.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/hecuba_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hecuba_s1"></a>
 <span class="sense"> 
 <span class="def">in ancient Greek stories, the wife of Priam and the mother of Hector and Paris. She appears in ancient Greek literature as a typical example of an unlucky mother who experiences suffering.</span><span class="crossref"><span class="neutral"> →</span><a href="entry://Iliad, The#6504937708254a64972bf4d4ccdfcc9d_iliad_the"> <span class="refhwd">Iliad</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 he'd
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_he'd_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_he'd_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_he_d"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">he'd</span><span class="hyphenation">he'd</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">id, hid</span><span class="pronstrong"><span class="neutral">; </span>strong</span><span class="pron"> hiːd</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/2/ld43he_d.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/he_d.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_he_d_s1"></a>
@@ -20432,10 +20432,10 @@ he'd
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the short form of 'he would'</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001353021.mp3"><img src="img/spkr_g.png"></a>&nbsp;I'm sure he'd help if he could.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hedge
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedge_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedge_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedge_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedge_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_hedge_1"></a>
 <span class="entry">
@@ -20782,19 +20782,19 @@ hedge
 <span class="example"><a href="sound://exa/bre/7/p008-001353072.mp3"><img src="img/spkr_g.png"></a>&nbsp;The building was hedged in by trees.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hedge_2_s8"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">if you feel hedged in by something, you feel that your freedom is restricted by it</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hedge fund
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedge fund_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedge fund_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hedge_fund"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hedge fund</span><span class="hyphenation">ˈhedge ˌfund</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld5_hedge_fund.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld5_hedge_fund.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hedge_fund_s1"></a>
 <span class="sense"> 
 <span class="def">an organization that makes <span class="nondv"><span class="refhwd">investment</span><span class="suffix">s</span></span> for people and organizations with large amounts of money, not the general public, in ways that often involve big risks</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hedgehog
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedgehog_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedgehog_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hedgehog"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hedgehog</span><span class="hyphenation">hedge<span class="hs0"></span>hog</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhedʒhɒɡ</span><span class="amevarpron"><span class="neutral"> $ </span>-hɑːɡ, -hɒːɡ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/hedgehog0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/hedgehog.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21406,10 +21406,10 @@ hedgehog
 <span class="example"><span class="neutral">· </span>Surely the <span class="colloinexa">young hedgehog</span> would be killed.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hedgehog_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/hedgehog.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span><span class="imgholder"><img src="img/ldoce_152.png" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a small brown European animal whose body is round and covered with sharp needle-like <span class="nondv"><span class="refhwd">spine</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hedgerow
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedgerow_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedgerow_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hedgerow"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hedgerow</span><span class="hyphenation">hedge<span class="hs0"></span>row</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhedʒrəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>-roʊ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/6/hedgerow0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/hedgerow.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21979,10 +21979,10 @@ hedgerow
 <span class="wswd">yucca, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hedgerow_s1"></a>
 <span class="sense"> 
 <span class="def">a line of bushes growing along the edge of a field or road</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hedonism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedonism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedonism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hedonist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hedonist</span><span class="hyphenation">he<span class="hs0"></span>don<span class="hs0"></span>ist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːd<i>ə</i>n-ɪst</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/hedonist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadhedonist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -22002,10 +22002,10 @@ hedonism
 <li>To Lucien, he was a <span class="nodeword">hedonist</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hedonist_s1"></a>
 <span class="sense"> 
 <span class="def">someone who believes that pleasure is the most important thing in life</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>hedonism</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="runon"><span class="deriv"><span>—</span>hedonistic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhiːd<i>ə</i>nˈɪstɪk◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hedonist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedonist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedonist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hedonist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hedonist</span><span class="hyphenation">he<span class="hs0"></span>don<span class="hs0"></span>ist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːd<i>ə</i>n-ɪst</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/hedonist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadhedonist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -22025,10 +22025,10 @@ hedonist
 <li>To Lucien, he was a <span class="nodeword">hedonist</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hedonist_s1"></a>
 <span class="sense"> 
 <span class="def">someone who believes that pleasure is the most important thing in life</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>hedonism</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="runon"><span class="deriv"><span>—</span>hedonistic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhiːd<i>ə</i>nˈɪstɪk◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 hedonistic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedonistic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_hedonistic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_hedonist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">hedonist</span><span class="hyphenation">he<span class="hs0"></span>don<span class="hs0"></span>ist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːd<i>ə</i>n-ɪst</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/hedonist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadhedonist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -22048,10 +22048,10 @@ hedonistic
 <li>To Lucien, he was a <span class="nodeword">hedonist</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_hedonist_s1"></a>
 <span class="sense"> 
 <span class="def">someone who believes that pleasure is the most important thing in life</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>hedonism</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span><span class="runon"><span class="deriv"><span>—</span>hedonistic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhiːd<i>ə</i>nˈɪstɪk◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heebie-jeebies
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heebie-jeebies_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heebie-jeebies_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heebie_jeebies"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heebie-jeebies</span><span class="hyphenation">hee<span class="hs0"></span>bie-jee<span class="hs0"></span>bies</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌhiː bi ˈdʒiːbiz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/8/ldoce6heebie_jeebi.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/heebie-jeebies.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -22064,10 +22064,10 @@ heebie-jeebies
 <span class="sense"> 
 <span class="def">a nervous or frightened feeling</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/ldoce6exa_00436.mp3"><img src="img/spkr_g.png"></a>&nbsp;Looking into the dark cave <span class="colloinexa">gave</span> me <span class="colloinexa">the heebie-jeebies</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heed_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heed_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heed_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_heed_1"></a>
 <span class="entry">
@@ -22192,10 +22192,10 @@ heed
 <span class="def"> to pay attention to something, especially something someone says, and seriously consider it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001734534.mp3"><img src="img/spkr_g.png"></a>&nbsp;The government was taking little heed of these threats.</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001353186.mp3"><img src="img/spkr_g.png"></a>&nbsp;Tom paid no heed to her warning.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heedless
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heedless_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heedless_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heedless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heedless</span><span class="hyphenation">heed<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːdləs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/heedless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadheedless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -22214,10 +22214,10 @@ heedless
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_heedless_s2"></a><span class="lexunit">heedless of something</span><span class="registerlab"> literary</span>
 <span class="def"> not paying attention to something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001353197.mp3"><img src="img/spkr_g.png"></a>&nbsp;O'Hara rode on, heedless of danger.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heedlessly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 heedlessly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heedlessly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_heedlessly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_heedless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">heedless</span><span class="hyphenation">heed<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈhiːdləs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/heedless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadheedless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -22236,5 +22236,5 @@ heedlessly
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_heedless_s2"></a><span class="lexunit">heedless of something</span><span class="registerlab"> literary</span>
 <span class="def"> not paying attention to something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001353197.mp3"><img src="img/spkr_g.png"></a>&nbsp;O'Hara rode on, heedless of danger.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>heedlessly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

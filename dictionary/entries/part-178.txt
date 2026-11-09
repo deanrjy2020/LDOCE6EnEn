@@ -1,5 +1,5 @@
 fear
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fear_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fear_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fear_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fear_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_fear_1"></a>
 <span class="entry">
@@ -1088,10 +1088,10 @@ fear
 <span class="sense newline"><span class="sensenum">5</span><a name="6504937708254a64972bf4d4ccdfcc9d_fear_2_s8"></a><span class="lexunit">fear not/never fear</span><span class="registerlab"> formal</span>
 <span class="def"> used to tell someone not to worry</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001237200.mp3"><img src="img/spkr_g.png"></a>&nbsp;Never fear, he'll be with us soon.</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://God-fearing#6504937708254a64972bf4d4ccdfcc9d_god_fearing"> <span class="refhwd">God-fearing</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fearful
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearful_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearful_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fearful"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fearful</span><span class="hyphenation frequent">fear<span class="hs0"></span>ful</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfɪəf<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfɪr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/fearful0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/fearful.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1214,10 +1214,10 @@ fearful
 <span class="sense"><span class="sensenum">3</span><span class="gram">[only before noun]</span><span class="registerlab"> written</span>
 <span class="def"> very frightening</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;terrifying</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001237736.mp3"><img src="img/spkr_g.png"></a>&nbsp;a fearful creature</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fearfulness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fearfully
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearfully_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearfully_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fearfully"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fearfully</span><span class="hyphenation">fear<span class="hs0"></span>ful<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfɪəf<i>ə</i>li</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfɪr-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/6/fearfully0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadfearfully.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1253,10 +1253,10 @@ fearfully
 <span class="sense"><span class="sensenum">2</span><span class="gram">[+adjective/adverb]</span><span class="geo"> British English</span><span class="registerlab"> old-fashioned</span>
 <span class="def"> extremely</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001237757.mp3"><img src="img/spkr_g.png"></a>&nbsp;She's fearfully clever.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fearfulness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearfulness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearfulness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fearful"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fearful</span><span class="hyphenation frequent">fear<span class="hs0"></span>ful</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfɪəf<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfɪr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/fearful0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/fearful.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1379,10 +1379,10 @@ fearfulness
 <span class="sense"><span class="sensenum">3</span><span class="gram">[only before noun]</span><span class="registerlab"> written</span>
 <span class="def"> very frightening</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;terrifying</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001237736.mp3"><img src="img/spkr_g.png"></a>&nbsp;a fearful creature</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fearfulness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fearless
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearless_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearless_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fearless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fearless</span><span class="hyphenation">fear<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfɪələs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfɪr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/fearless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/fearless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1479,10 +1479,10 @@ fearless
 <span class="def">not afraid of anything</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001237767.mp3"><img src="img/spkr_g.png"></a>&nbsp;These dogs are absolutely fearless.</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001644018.mp3"><img src="img/spkr_g.png"></a>&nbsp;a fearless explorer</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://brave#6504937708254a64972bf4d4ccdfcc9d_brave_1_s8"><span class="refhwd">brave</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fearlessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>fearlessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fearlessly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearlessly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearlessly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fearless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fearless</span><span class="hyphenation">fear<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfɪələs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfɪr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/fearless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/fearless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1579,10 +1579,10 @@ fearlessly
 <span class="def">not afraid of anything</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001237767.mp3"><img src="img/spkr_g.png"></a>&nbsp;These dogs are absolutely fearless.</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001644018.mp3"><img src="img/spkr_g.png"></a>&nbsp;a fearless explorer</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://brave#6504937708254a64972bf4d4ccdfcc9d_brave_1_s8"><span class="refhwd">brave</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fearlessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>fearlessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fearlessness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearlessness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearlessness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fearless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fearless</span><span class="hyphenation">fear<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfɪələs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfɪr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/fearless0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/fearless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1679,10 +1679,10 @@ fearlessness
 <span class="def">not afraid of anything</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001237767.mp3"><img src="img/spkr_g.png"></a>&nbsp;These dogs are absolutely fearless.</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001644018.mp3"><img src="img/spkr_g.png"></a>&nbsp;a fearless explorer</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://brave#6504937708254a64972bf4d4ccdfcc9d_brave_1_s8"><span class="refhwd">brave</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fearlessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>fearlessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fearsome
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearsome_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fearsome_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fearsome"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fearsome</span><span class="hyphenation">fear<span class="hs0"></span>some</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfɪəs<i>ə</i>m</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfɪr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/fearsome0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/fearsome.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1704,10 +1704,10 @@ fearsome
 <span class="sense"> 
 <span class="def">very frightening</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001237785.mp3"><img src="img/spkr_g.png"></a>&nbsp;a fearsome weapon</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feasibility
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feasibility_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feasibility_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feasible"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feasible</span><span class="hyphenation frequent">fea<span class="hs0"></span>si<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːzəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/feasible0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/feasible.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1923,10 +1923,10 @@ feasibility
 <span class="example"><a href="sound://exa/bre/1/p008-001644019.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feasible solution</span><span class="colloexa"><span class="collo">economically/technically/politically etc feasible</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001644022.mp3"><img src="img/spkr_g.png"></a>&nbsp;It was no longer financially feasible to keep the community centre open.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://possible#6504937708254a64972bf4d4ccdfcc9d_possible_1_s10"><span class="refhwd">possible</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>feasibly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>feasibility</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌfiːzəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001237806.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feasibility study</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feasible
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feasible_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feasible_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feasible"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feasible</span><span class="hyphenation frequent">fea<span class="hs0"></span>si<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːzəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/feasible0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/feasible.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2142,10 +2142,10 @@ feasible
 <span class="example"><a href="sound://exa/bre/1/p008-001644019.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feasible solution</span><span class="colloexa"><span class="collo">economically/technically/politically etc feasible</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001644022.mp3"><img src="img/spkr_g.png"></a>&nbsp;It was no longer financially feasible to keep the community centre open.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://possible#6504937708254a64972bf4d4ccdfcc9d_possible_1_s10"><span class="refhwd">possible</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>feasibly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>feasibility</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌfiːzəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001237806.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feasibility study</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feasibly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feasibly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feasibly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feasible"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feasible</span><span class="hyphenation frequent">fea<span class="hs0"></span>si<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːzəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/feasible0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/feasible.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2361,10 +2361,10 @@ feasibly
 <span class="example"><a href="sound://exa/bre/1/p008-001644019.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feasible solution</span><span class="colloexa"><span class="collo">economically/technically/politically etc feasible</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001644022.mp3"><img src="img/spkr_g.png"></a>&nbsp;It was no longer financially feasible to keep the community centre open.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://possible#6504937708254a64972bf4d4ccdfcc9d_possible_1_s10"><span class="refhwd">possible</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>feasibly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>feasibility</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌfiːzəˈbɪləti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001237806.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feasibility study</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feast
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feast_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feast_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feast_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feast_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_feast_1"></a>
 <span class="entry">
@@ -2793,27 +2793,27 @@ feast
 <span class="example"><a href="sound://exa/bre/a/p008-001237858.mp3"><img src="img/spkr_g.png"></a>&nbsp;If you like luxury cars, feast your eyes on these.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feast_2_s5"></a>
 <span class="sense"><span class="sensenum">3</span><span class="gram">[intransitive]</span>
 <span class="def"> to eat and drink a lot to celebrate something</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Feast of Tabernacles
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feast of Tabernacles_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feast of Tabernacles_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feast_of_tabernacles"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Feast of Tabernacles</span><span class="hyphenation">ˌFeast of ˈTabernacles</span><span class="pos"> noun</span> <a href="sound://hwd/bre/d/p028-000004853.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/p028-000004853.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feast_of_tabernacles_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><span class="crossreftype"> </span><a href="entry://Sukkot#6504937708254a64972bf4d4ccdfcc9d_sukkot"> <span class="refhwd">Sukkot</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Feast of Weeks
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feast of Weeks_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feast of Weeks_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feast_of_weeks_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Feast of Weeks, the</span><span class="hyphenation">ˌFeast of ˈWeeks, the</span> <a href="sound://hwd/bre/c/p028-000004854.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/p028-000004854.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feast_of_weeks_the_s1"></a>
 <span class="sense"> 
 <span class="def">a Jewish religious holiday</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feat</span><span class="hyphenation frequent">feat</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">fiːt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/feat0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/feat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3088,10 +3088,10 @@ feat
 <span class="example"><a href="sound://exa/bre/5/p008-001237880.mp3"><img src="img/spkr_g.png"></a>&nbsp;an incredible feat of engineering</span></span><span class="colloexa"><span class="collo">perform/accomplish/achieve a feat</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001237883.mp3"><img src="img/spkr_g.png"></a>&nbsp;the woman who performed the feat of sailing around the world alone</span></span><span class="colloexa"><span class="collo">no mean feat</span><span class="gloss"><span class="neutral"> (=</span>something that is difficult to do<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/e/p008-001237887.mp3"><img src="img/spkr_g.png"></a>&nbsp;It is no mean feat to perform such a difficult piece.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feather
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_feather_1"></a>
 <span class="entry">
@@ -3803,10 +3803,10 @@ feather
 <span class="def"> to get money by dishonest methods</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feather_2_s3"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to put feathers on an <span class="nondv"><span class="refhwd">arrow</span></span></span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><span class="reflex"> tar and feather somebody</span><a href="entry://tar#6504937708254a64972bf4d4ccdfcc9d_tar_2_s4"> <span class="refhwd"><span class="neutral">at </span>tar</span><span class="refhomnum">2</span><span class="refsensenum">(3)</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feather bedding
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather bedding_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather bedding_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feather_bedding"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feather bedding</span><span class="hyphenation">ˌfeather ˈbedding</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/d/feather_beddin0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadfeather_bedding.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -3855,10 +3855,10 @@ feather bedding
 <span class="wswd">work-to-rule, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feather_bedding_s1"></a>
 <span class="sense"> 
 <span class="def">the practice of letting workers keep their jobs even if they are not needed or do not work well</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feather boa
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather boa_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather boa_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feather_boa"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feather boa</span><span class="hyphenation">ˌfeather ˈboa</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41feather_boa.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/feather_boa.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4379,19 +4379,19 @@ feather boa
 <span class="wswd">zoot suit, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feather_boa_s1"></a>
 <span class="sense"> 
 <span class="def">a long <span class="nondv"><span class="refhwd">scarf</span></span> made of feathers and worn around a woman's neck</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 featherbrained
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_featherbrained_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_featherbrained_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_featherbrained"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">featherbrained</span><span class="hyphenation">feath<span class="hs0"></span>er<span class="hs0"></span>brained</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfeðəbreɪnd</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/ld41featherbrained.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41featherbrained.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_featherbrained_s1"></a>
 <span class="sense"> 
 <span class="def">extremely silly</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feather duster
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather duster_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feather duster_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feather_duster"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feather duster</span><span class="hyphenation">ˌfeather ˈduster</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/ld41feather_duster.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/feather_duster.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4515,10 +4515,10 @@ feather duster
 <span class="wswd">wringer, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feather_duster_s1"></a>
 <span class="sense"> 
 <span class="def">a stick with feathers on the end that you use to remove dust</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feathered
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feathered_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feathered_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feathered"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feathered</span><span class="hyphenation">feath<span class="hs0"></span>ered</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfeðəd</span><span class="amevarpron"><span class="neutral"> $ </span>-ərd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/feathered0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadfeathered.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5050,10 +5050,10 @@ feathered
 <span class="def">having feathers, or made from feathers</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feathered_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_feathered_s3"></a><span class="lexunit">feathered friend</span><span class="registerlab"> informal</span>
 <span class="def"> a bird – used humorously</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 featherweight
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_featherweight_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_featherweight_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_featherweight"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">featherweight</span><span class="hyphenation">feath<span class="hs0"></span>er<span class="hs0"></span>weight</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfeðəweɪt</span><span class="amevarpron"><span class="neutral"> $ </span>-ər-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41featherweight.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/featherweight.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5410,10 +5410,10 @@ featherweight
 <span class="example"><span class="neutral">· </span>Graham's reign as middleweight champion ended last night.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_featherweight_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">boxer</span></span> who weighs less than 57.15 kilograms, and who is heavier than a <span class="nondv"><span class="refhwd">bantamweight</span></span> but lighter than a <span class="nondv"><span class="refhwd">lightweight</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feathery
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feathery_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feathery_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feathery"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feathery</span><span class="hyphenation">feath<span class="hs0"></span>er<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfeðəri</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/feathery0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/feathery.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5505,10 +5505,10 @@ feathery
 <span class="sense"> 
 <span class="def">looking or feeling light and soft, like a feather</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001238045.mp3"><img src="img/spkr_g.png"></a>&nbsp;The plant has feathery leaves.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feature
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feature_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feature_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feature_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feature_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_feature_1"></a>
 <span class="entry">
@@ -6541,19 +6541,19 @@ feature
 <span class="sense newline"><span class="sensenum">2</span><span class="gram">[transitive]</span>
 <span class="def"> to show a film, play etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001238121.mp3"><img src="img/spkr_g.png"></a>&nbsp;The Retro Theatre is featuring films by Frank Capra this week.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feature creep
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feature creep_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feature creep_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feature_creep"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feature creep</span><span class="hyphenation">ˈfeature creep</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/2/feature_creep1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/feature_creep1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feature_creep_s1"></a>
 <span class="sense"> 
 <span class="def">the tendency to keep adding extra features onto a piece of electronic equipment, so that the original product gets more complicated and more difficult to use rather than better – used to show disapproval</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feature film
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feature film_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feature film_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feature_film"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feature film</span><span class="hyphenation">ˈfeature ˌfilm</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/feature_film0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/feature_film.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6688,10 +6688,10 @@ feature film
 <span class="wswd">X-rated, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feature_film_s1"></a>
 <span class="sense"> 
 <span class="def">a full-length film that has a story and is acted by professional actors, and which is usually shown in a cinema</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 featureless
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_featureless_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_featureless_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_featureless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">featureless</span><span class="hyphenation">fea<span class="hs0"></span>ture<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːtʃələs</span><span class="amevarpron"><span class="neutral"> $ </span>-tʃər-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/ld41featureless.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/featureless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6748,19 +6748,19 @@ featureless
 <span class="sense"> 
 <span class="def">a featureless place has no interesting parts to notice</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001238778.mp3"><img src="img/spkr_g.png"></a>&nbsp;featureless plains</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Feb.
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feb._1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feb._1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feb_"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Feb.</span><span class="hyphenation">Feb.</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> Feb</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feb__s1"></a>
 <span class="sense"> 
 <span class="def">the written abbreviation of</span><span class="fullform"> February</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 febrile
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_febrile_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_febrile_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_febrile"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">febrile</span><span class="hyphenation">fe<span class="hs0"></span>brile</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːbraɪl</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfebrəl</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/ld41febrile.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/febrile.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6783,10 +6783,10 @@ febrile
 <span class="example"><a href="sound://exa/bre/9/p008-001238796.mp3"><img src="img/spkr_g.png"></a>&nbsp;a febrile imagination</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_febrile_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">medical</span>
 <span class="def"> relating to or caused by a fever</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 February
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_February_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_February_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_february"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">February</span><span class="hyphenation frequent">Feb<span class="hs0"></span>ru<span class="hs0"></span>a<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfebruəri, ˈfebjʊri</span><span class="amevarpron"><span class="neutral"> $ </span>ˈfebjueri</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="variant"><span class="neutral"> (</span><span class="linkword">written abbreviation</span><span class="abbr"> Feb.</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/2/february0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/february.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7115,10 +7115,10 @@ February
 <span class="example"><a href="sound://exa/bre/0/p008-001796049.mp3"><img src="img/spkr_g.png"></a>&nbsp;She was allowed home on February 6th.</span></span><span class="gramexa"><span class="propform">on 6th February<span class="geo"> British English</span></span>
 <span class="example"><a href="sound://exa/bre/0/p008-001796053.mp3"><img src="img/spkr_g.png"></a>&nbsp;Francis was born on 6th February 1928.</span></span><span class="gramexa"><span class="propform">February 6<span class="geo"> American English</span></span>
 <span class="example"><a href="sound://exa/bre/7/p008-001796057.mp3"><img src="img/spkr_g.png"></a>&nbsp;I finally arrived February 6.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fecal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feces"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feces</span><span class="hyphenation">fe<span class="hs0"></span>ces</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːsiːz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/f/ld41feces.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/feces.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7557,10 +7557,10 @@ fecal
 <span class="wswd">yolk, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feces_s1"></a>
 <span class="sense"> 
 <span class="def">the American spelling of <span class="nondv"><span class="refhwd">faeces</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fecal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːk<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feces
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feces_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feces_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feces"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feces</span><span class="hyphenation">fe<span class="hs0"></span>ces</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːsiːz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/f/ld41feces.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/feces.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7999,10 +7999,10 @@ feces
 <span class="wswd">yolk, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feces_s1"></a>
 <span class="sense"> 
 <span class="def">the American spelling of <span class="nondv"><span class="refhwd">faeces</span></span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fecal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːk<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feckless
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feckless_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feckless_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feckless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feckless</span><span class="hyphenation">feck<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfekləs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41feckless.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/feckless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8026,10 +8026,10 @@ feckless
 <span class="sense"> 
 <span class="def">lacking determination, and not achieving anything in your life</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001238828.mp3"><img src="img/spkr_g.png"></a>&nbsp;Alice's feckless younger brother</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fecklessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>fecklessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fecklessly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecklessly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecklessly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feckless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feckless</span><span class="hyphenation">feck<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfekləs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41feckless.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/feckless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8053,10 +8053,10 @@ fecklessly
 <span class="sense"> 
 <span class="def">lacking determination, and not achieving anything in your life</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001238828.mp3"><img src="img/spkr_g.png"></a>&nbsp;Alice's feckless younger brother</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fecklessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>fecklessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fecklessness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecklessness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecklessness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feckless"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feckless</span><span class="hyphenation">feck<span class="hs0"></span>less</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfekləs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/ld41feckless.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/feckless.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8080,10 +8080,10 @@ fecklessness
 <span class="sense"> 
 <span class="def">lacking determination, and not achieving anything in your life</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001238828.mp3"><img src="img/spkr_g.png"></a>&nbsp;Alice's feckless younger brother</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fecklessly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>fecklessness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fecund
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecund_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecund_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fecund"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fecund</span><span class="hyphenation">fec<span class="hs0"></span>und</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfekənd, ˈfiːkənd</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/c/ld41fecund.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/fecund.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8108,10 +8108,10 @@ fecund
 <li>You can smell the <span class="nodeword">fecund</span> rot of the jungle in every headline.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_fecund_s1"></a>
 <span class="sense"> 
 <span class="def">able to produce many children, young animals, or crops</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;fertile</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fecundity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">fɪˈkʌndəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fecundity
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecundity_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fecundity_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fecund"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fecund</span><span class="hyphenation">fec<span class="hs0"></span>und</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfekənd, ˈfiːkənd</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/c/ld41fecund.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/fecund.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8136,10 +8136,10 @@ fecundity
 <li>You can smell the <span class="nodeword">fecund</span> rot of the jungle in every headline.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_fecund_s1"></a>
 <span class="sense"> 
 <span class="def">able to produce many children, young animals, or crops</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;fertile</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>fecundity</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">fɪˈkʌndəti</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Fed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Fed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Fed_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Fed_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Fed_2"> </a></div><a name="6504937708254a64972bf4d4ccdfcc9d_fed"></a>
 <span class="entry">
@@ -8156,10 +8156,10 @@ Fed
 <span class="def">the <span class="nondv"><span class="refhwd">federal reserve bank</span></span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_fed_the_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the <span class="nondv"><span class="refhwd">federal reserve system</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fed_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fed_1"> </a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fed_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_fed_1"></a>
 <span class="entry">
@@ -8313,10 +8313,10 @@ fed
 <span class="example"><a href="sound://exa/bre/f/p008-001238985.mp3"><img src="img/spkr_g.png"></a>&nbsp;Anna <span class="colloinexa">got fed up</span> with waiting.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_fed_2_s1"></a>
 <span class="sense"> 
 <span class="def">a police officer in the <span class="nondv"><span class="refhwd">FBI</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 federal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_federal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_federal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">federal</span><span class="hyphenation frequent">fed<span class="hs0"></span>e<span class="hs0"></span>ral</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfed<i>ə</i>rəl</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">W1</span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/federal0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/federal.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8843,19 +8843,19 @@ federal
 <span class="def">relating to the central government of a country such as the US, rather than the government of one of its states</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001238903.mp3"><img src="img/spkr_g.png"></a>&nbsp;federal law</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001644082.mp3"><img src="img/spkr_g.png"></a>&nbsp;federal taxes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federal Aviation Administration
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Aviation Administration_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Aviation Administration_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal_aviation_administration_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federal Aviation Administration, the</span><span class="hyphenation">ˌFederal Aviˈation Adminiˌstration, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> the FAA</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/8/p028-000004859.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadfederal_aviation_admin.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federal_aviation_administration_the_s1"></a>
 <span class="sense"> 
 <span class="def">a US government organization which is responsible for making sure that aircraft and <span class="nondv"><span class="refhwd">airport</span><span class="suffix">s</span></span> are safe for people to use. There is a similar organization in the UK called the <span class="nondv"><span class="refhwd">civil aviation authority</span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federal Bureau of Investigation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Bureau of Investigation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Bureau of Investigation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal_bureau_of_investigation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federal Bureau of Investigation</span><span class="hyphenation">ˌFederal ˌBureau of Investiˈgation</span><span class="pos"> noun</span> <a href="sound://hwd/bre/4/federal_bureau0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/amelasdefederal_bureau_of_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8942,28 +8942,28 @@ Federal Bureau of Investigation
 <span class="wswd">wrongdoing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federal_bureau_of_investigation_s1"></a>
 <span class="sense"> 
 <span class="def">the <span class="nondv"><span class="refhwd">FBI</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federal Communications Commission
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Communications Commission_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Communications Commission_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal_communications_commission_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federal Communications Commission, the</span><span class="hyphenation">ˌFederal Communiˈcations Comˌmission, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> the FCC</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/0/p028-000004861.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadfederal_communications.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federal_communications_commission_the_s1"></a>
 <span class="sense"> 
 <span class="def">a US government organization which makes rules that control broadcasting on radio, television,<span class="nondv"> <span class="refhwd">cable</span></span>, and <span class="nondv"> <span class="refhwd">satellite television</span></span> in the US</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federal Deposit Insurance Corporation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Deposit Insurance Corporation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Deposit Insurance Corporation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal_deposit_insurance_corporation_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federal Deposit Insurance Corporation, the</span><span class="hyphenation">Federal Deposit Insurance Corporation, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">abbreviation</span><span class="abbr"> FDIC</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/f/ld5_federal_depos.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld5_federal_depos.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federal_deposit_insurance_corporation_the_s1"></a>
 <span class="sense"> 
 <span class="def">an independent organization of the US government which <span class="nondv"><span class="refhwd">regulate</span><span class="suffix">s</span></span> about 5300 banks in the US. Its aim to make sure that the public have confidence in the banking system. It does this by providing insurance for people who put money in a bank. If the bank fails, account holders will be given up to $100,000.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 federalism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_federalism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_federalism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federalism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">federalism</span><span class="hyphenation">fed<span class="hs0"></span>e<span class="hs0"></span>ral<span class="hs0"></span>is<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfed<i>ə</i>rəlɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/federalism0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/federalism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9267,46 +9267,46 @@ federalism
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">federalism</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">federal</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federalism_s1"></a>
 <span class="sense"> 
 <span class="def">belief in or support for a federal system of government</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federal Republic of Yugoslavia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Republic of Yugoslavia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Republic of Yugoslavia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal_republic_of_yugoslavia_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federal Republic of Yugoslavia, the</span><span class="hyphenation">ˌFederal Reˌpublic of Yugoˈslavia, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the FRY</span><span class="lexvar"><span class="neutral">, </span>the Republic of Yugoslavia (Serbia and Montenegro)</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/1/p028-000004863.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld5_federal_repub.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federal_republic_of_yugoslavia_the_s1"></a>
 <span class="sense"> 
 <span class="def">the former name of a country in Eastern Europe, between Romania and Bosnia-Herzegovina, that included part of the former country of Yugoslavia, and was involved in the Bosnian War in the 1990s. It became a country in 1992, and its population is mainly Serbian. In 2003 it changed its name to Serbia and Montenegro. in 2006 Montenegro left the federation.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federal Reserve Bank
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Reserve Bank_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Reserve Bank_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal_reserve_bank_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federal Reserve Bank, the</span><span class="hyphenation">ˌFederal Reˈserve ˌBank, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the FRB</span><span class="lexvar"><span class="neutral">, </span>the Fed</span><span class="registerlab"> informal</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/e/p028-000004864.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/p028-000004864.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federal_reserve_bank_the_s1"></a>
 <span class="sense"> 
 <span class="def">the US <span class="nondv"><span class="refhwd">central bank</span></span> which is divided into twelve banks each operating in a different area of the US according to the Federal Reserve System. The 'Fed' has an important influence on US economic policy, because it fixes the rate of <span class="nondv"><span class="refhwd">interest</span></span> that banks must pay when they borrow money.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federal Reserve System
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Reserve System_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Reserve System_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal_reserve_system_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federal Reserve System, the</span><span class="hyphenation">ˌFederal Reˈserve ˌSystem, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the Fed</span><span class="registerlab"> informal</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/c/p028-000004865.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/p028-000004865.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federal_reserve_system_the_s1"></a>
 <span class="sense"> 
 <span class="def">the national banking system in the US, according to which the Federal Reserve Bank operates</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federal Trade Commission
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Trade Commission_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federal Trade Commission_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federal_trade_commission_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federal Trade Commission, the</span><span class="hyphenation">ˌFederal ˈTrade Comˌmission, the</span> <a href="sound://hwd/bre/5/p028-000004866.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/p028-000004866.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federal_trade_commission_the_s1"></a>
 <span class="sense"> 
 <span class="def">the full name of the <span class="nondv"><span class="refhwd">ftc</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 federate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_federate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_federate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">federate</span><span class="hyphenation">fed<span class="hs0"></span>e<span class="hs0"></span>rate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfedəreɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive + with]</span> <a href="sound://hwd/bre/7/ld41federate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/federate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -9433,10 +9433,10 @@ federate
 <span class="wswd">wing, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federate_s1"></a>
 <span class="sense"> 
 <span class="def">if a group of states federate, they join together to form a federation</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 federation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_federation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_federation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">federation</span><span class="hyphenation">fed<span class="hs0"></span>e<span class="hs0"></span>ra<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌfedəˈreɪʃ<i>ə</i>n</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/d/federation0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/federation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9653,28 +9653,28 @@ federation
 <span class="example"><a href="sound://exa/bre/2/p008-001238962.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Russian Federation</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federation_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="gram">[uncountable]</span>
 <span class="def"> when groups of people, states etc join together to form a larger group</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Federer, Roger
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federer, Roger_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Federer, Roger_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_federer_roger"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Federer, Roger</span><span class="hyphenation">Federer, Roger</span> <a href="sound://hwd/bre/2/lpd_federer.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/lpd_federer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_federer_roger_s1"></a>
 <span class="sense"> 
 <span class="def">(1981-) a Swiss tennis player who is considered to be one of the best in the history of the sport. He has won many <span class="nondv"><span class="refhwd">singles</span></span> titles, including Wimbledon, the Australian Open three times, and the US Open.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Fedex
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Fedex_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Fedex_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fedex"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Fedex</span><span class="hyphenation">Fedex</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfedeks</span><span class="neutral">/</span></span><span class="registerlab"> trademark</span> <a href="sound://hwd/bre/5/lpd_fedex.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/lpd_fedex__fedex.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_fedex_s1"></a>
 <span class="sense"> 
 <span class="def">a US <span class="nondv"><span class="refhwd">courier</span></span> company <span class="gloss"><span class="neutral"> (=</span>a company which is paid to take packages somewhere<span class="neutral">)</span></span> which operates internationally</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fedora
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fedora_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fedora_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fedora"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fedora</span><span class="hyphenation">fe<span class="hs0"></span>do<span class="hs0"></span>ra</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">fəˈdɔːrə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld41fedora.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41fedora.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9691,10 +9691,10 @@ fedora
 <li>Lou Rigatoni laughed and doffed his hat, which Madame Astarti thought was a <span class="nodeword">fedora</span> but wasn't sure.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_fedora_s1"></a>
 <span class="sense"> 
 <span class="def">a soft hat with a <span class="nondv"><span class="refhwd">brim</span></span> that curls upwards slightly</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Feds
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feds_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feds_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feds_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Feds, the</span><span class="hyphenation">Feds, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">fedz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span><span class="geo"> American English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/7/ld5_feds_the.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld5_feds_the.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feds_the_s1"></a>
@@ -9702,10 +9702,10 @@ Feds
 <span class="def">a name for the <span class="nondv"><span class="refhwd">fbi</span></span> used especially by criminals</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feds_the_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a name for any US government department, such as the <span class="nondv"><span class="refhwd">irs</span><span class="gloss"><span class="neutral"> (=</span>the department that collects taxes<span class="neutral">)</span></span></span>, used by people when they are annoyed by it</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fed up
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fed up_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fed up_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fed_up"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fed up</span><span class="hyphenation">ˌfed ˈup</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/brelasdefed_up.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/fed_up.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Thesaurus</span>
@@ -9744,10 +9744,10 @@ fed up
 <span class="example"><a href="sound://exa/bre/6/p008-001238982.mp3"><img src="img/spkr_g.png"></a>&nbsp;She felt tired and a bit fed up.</span><span class="gramexa"><span class="propformprep">fed up with</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001238981.mp3"><img src="img/spkr_g.png"></a>&nbsp;I'm really fed up with this constant rain.</span></span>
 <span class="example"><a href="sound://exa/bre/f/p008-001238985.mp3"><img src="img/spkr_g.png"></a>&nbsp;Anna <span class="colloinexa">got fed up</span> with waiting.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fee
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fee_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fee_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fee"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fee</span><span class="hyphenation frequent">fee</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">fiː</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/fee0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/fee.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10434,10 +10434,10 @@ fee
 <span class="example"><span class="neutral">· </span>The accountant charged a big fee for his services.</span></span>
 <span class="collocate"><span class="colloc collo">pay a fee</span>
 <span class="example"><span class="neutral">· </span>You have to pay a small fee to rent a locker.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeble
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeble_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeble_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeble"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeble</span><span class="hyphenation frequent">fee<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːb<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/feeble0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/feeble.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10601,10 +10601,10 @@ feeble
 <span class="def">not very good or effective</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;weak</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001239050.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feeble excuse</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001644108.mp3"><img src="img/spkr_g.png"></a>&nbsp;a rather feeble committee</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeble-minded
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeble-minded_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeble-minded_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeble_minded"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeble-minded</span><span class="hyphenation">ˌfeeble-ˈminded</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/ld41feeble-minded.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadfeeble-minded.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10619,10 +10619,10 @@ feeble-minded
 <span class="example"><a href="sound://exa/bre/b/p008-001239063.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feeble-minded policy</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feeble_minded_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">old use</span>
 <span class="def"> having much less than average intelligence</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>feeble-mindedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeble-mindedness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeble-mindedness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeble-mindedness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeble_minded"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeble-minded</span><span class="hyphenation">ˌfeeble-ˈminded</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/ld41feeble-minded.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadfeeble-minded.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10637,10 +10637,10 @@ feeble-mindedness
 <span class="example"><a href="sound://exa/bre/b/p008-001239063.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feeble-minded policy</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feeble_minded_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">old use</span>
 <span class="def"> having much less than average intelligence</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>feeble-mindedness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feed
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feed_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feed_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feed_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feed_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_feed_1"></a>
 <span class="entry">
@@ -12137,10 +12137,10 @@ feed
 <span class="example"><a href="sound://exa/bre/c/p008-001644193.mp3"><img src="img/spkr_g.png"></a>&nbsp;a live satellite feed from the space station</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feed_2_s5"></a>
 <span class="sense newline"><span class="sensenum">5</span><span class="signpost">meal</span><span class="gram"> [countable]</span><span class="registerlab"> old-fashioned</span>
 <span class="def"> a big meal</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feedback
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feedback_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feedback_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feedback"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feedback</span><span class="hyphenation frequent">feed<span class="hs0"></span>back</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːdbæk</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/feedback0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/feedback.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12380,19 +12380,19 @@ feedback
 <span class="example"><a href="sound://exa/bre/3/p008-001644200.mp3"><img src="img/spkr_g.png"></a>&nbsp;Try to <span class="colloinexa">give</span> each student some <span class="colloinexa">feedback</span> on the task.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feedback_s2"></a>
 <span class="sense newline"><span class="sensenum">2</span>
 <span class="def">a very unpleasant high noise, caused when a <span class="nondv"><span class="refhwd">microphone</span></span> is too close to an <span class="nondv"><span class="refhwd">amplifier</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feedbag
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feedbag_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feedbag_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feedbag"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feedbag</span><span class="hyphenation">feed<span class="hs0"></span>bag</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːdbæɡ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/4/ld41feedbag.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/feedbag.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feedbag_s1"></a>
 <span class="sense"> 
 <span class="def">a bag put around a horse's head containing food</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;nosebag</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeder
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeder_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeder_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeder"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeder</span><span class="hyphenation">feed<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːdə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41feeder.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/feeder.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12873,10 +12873,10 @@ feeder
 <span class="example"><a href="sound://exa/bre/0/p008-001644221.mp3"><img src="img/spkr_g.png"></a>&nbsp;Catfish are bottom feeders<span class="gloss"><span class="neutral"> (=</span>they feed at the bottom of rivers<span class="neutral">)</span></span>.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feeder_s5"></a>
 <span class="sense"><span class="sensenum">5</span>
 <span class="def">a small road, railway line, or <span class="nondv"><span class="refhwd">airline</span></span> service that takes traffic to a main road, line, or service</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeder school
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeder school_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeder school_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeder_school"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeder school</span><span class="hyphenation">ˈfeeder ˌschool</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/feeder_school0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadfeeder_school.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -13059,10 +13059,10 @@ feeder school
 <span class="wswd">valedictorian, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feeder_school_s1"></a>
 <span class="sense"> 
 <span class="def">a school from which many students go to a <span class="nondv"><span class="refhwd">secondary school</span></span> in the same area</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeding-bottle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeding-bottle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeding-bottle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeding_bottle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeding-bottle</span><span class="hyphenation">ˈfeeding-ˌbottle</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/feeding_bottle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41feeding-bottle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -13124,10 +13124,10 @@ feeding-bottle
 <span class="wswd">zwieback, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feeding_bottle_s1"></a>
 <span class="sense"> 
 <span class="def">a plastic bottle used for giving milk to a baby or young animal</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeding ground
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeding ground_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeding ground_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeding_ground"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeding ground</span><span class="hyphenation">ˈfeeding ground</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/feeding_ground0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/feeding_ground.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13138,29 +13138,29 @@ feeding ground
 <li>I saw fresh moose and deer trails leading from the forest below into this new <span class="nodeword">feeding</span> ground.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feeding_ground_s1"></a>
 <span class="sense"> 
 <span class="def">a place where a group of animals or birds find food to eat</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Feeding of the Five Thousand
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feeding of the Five Thousand_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Feeding of the Five Thousand_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeding_of_the_five_thousand_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Feeding of the Five Thousand, the</span><span class="hyphenation">ˌFeeding of the ˌFive ˈThousand, the</span> <a href="sound://hwd/bre/c/p028-000004868.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld5_feeding_of_th.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feeding_of_the_five_thousand_the_s1"></a>
 <span class="sense"> 
 <span class="def">a story from the Bible in which Jesus performs a <span class="nondv"><span class="refhwd">miracle</span></span> by providing food for 5000 people with only five loaves (<span class="nondv"><span class="refhwd">loaf</span></span>) of bread and two fish. People sometimes use this phrase humorously to talk about a situation in which they have to provide a meal for a lot of people</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/ldoce5_exa000570.mp3"><img src="img/spkr_g.png"></a>&nbsp;We have both families coming for Christmas, so it'll be like the Feeding of the Five Thousand.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feed-in tariff
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feed-in tariff_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feed-in tariff_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feed_in_tariff"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feed-in tariff</span><span class="hyphenation">ˈfeed-in ˌtariff</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ldoce6feed_in_tari.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ldoce6feed_in_tari.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feed_in_tariff_s1"></a>
 <span class="sense"> 
 <span class="def">money that you are paid for <span class="nondv"><span class="refhwd">renewable</span></span> energy that you produce, for example with <span class="nondv"><span class="refhwd">solar panel</span><span class="suffix">s</span></span> or <span class="nondv"><span class="refhwd">wind turbine</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feel
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feel_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feel_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feel_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feel_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_feel_1"></a>
 <span class="entry">
@@ -16242,10 +16242,10 @@ feel
 <span class="sense"><span class="sensenum">4</span><span class="gram">[uncountable]</span>
 <span class="def"> when you use your hands, body etc to feel something</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;touch</span><span class="gramexa"><span class="propform">by feel</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001644293.mp3"><img src="img/spkr_g.png"></a>&nbsp;She found the light switch by feel.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeler
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeler_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeler_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeler"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeler</span><span class="hyphenation">feel<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈfiːlə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually plural]</span> <a href="sound://hwd/bre/1/ld41feeler.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/feeler.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16862,10 +16862,10 @@ feeler
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_feeler_s3"></a><span class="lexunit">put out feelers</span>
 <span class="def"> to carefully try to discover what people think about something that you want to do</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001243955.mp3"><img src="img/spkr_g.png"></a>&nbsp;They seem interested in a peace settlement and have begun putting out feelers.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feel-good
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feel-good_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feel-good_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feel_good"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feel-good</span><span class="hyphenation">ˈfeel-good</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/feel_good0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/laadfeel-good.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16904,10 +16904,10 @@ feel-good
 <span class="def"> a film etc whose main purpose is to make you feel happy</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_feel_good_s3"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_feel_good_s4"></a><span class="lexunit">feel-good factor</span><span class="geo"> especially British English</span>
 <span class="def"> a feeling among ordinary people that everything is going well, and that they do not need to worry about losing their jobs or spending money</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feeling
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeling_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeling_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeling_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feeling_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_feeling_1"></a>
 <span class="entry">
@@ -18055,10 +18055,10 @@ feeling
 <span class="sense"> 
 <span class="def">showing strong feelings</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001244110.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feeling look</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>feelingly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 feelingly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feelingly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_feelingly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_feeling_2"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">feeling</span><span class="hyphenation">feeling</span><span class="homnum">2</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/feeling_adj0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/feeling1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18334,10 +18334,10 @@ feelingly
 <span class="sense"> 
 <span class="def">showing strong feelings</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001244110.mp3"><img src="img/spkr_g.png"></a>&nbsp;a feeling look</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>feelingly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fee-paying
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fee-paying_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_fee-paying_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_fee_paying"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">fee-paying</span><span class="hyphenation">ˈfee-ˌpaying</span><span class="pos"> adjective</span><span class="geo"> British English</span> <a href="sound://hwd/bre/7/ld41fee-paying.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41fee-paying.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18376,5 +18376,5 @@ fee-paying
 <span class="def"> a school which you have to pay to go to</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_fee_paying_s3"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_fee_paying_s4"></a><span class="lexunit"> fee-paying student/patient</span>
 <span class="def"> a student or <span class="nondv"><span class="refhwd">patient</span></span> who pays for their education or medical treatment</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

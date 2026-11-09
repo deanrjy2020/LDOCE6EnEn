@@ -1,5 +1,5 @@
 stiffly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiffly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiffly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stiff_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stiff</span><span class="hyphenation frequent">stiff</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">stɪf</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>stiffer</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>stiffest</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/4/brelasdestiff.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/stiff1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -487,10 +487,10 @@ stiffly
 <span class="sense newline"><span class="sensenum">11</span><a name="6504937708254a64972bf4d4ccdfcc9d_stiff_1_s14"></a><span class="lexunit">stiff upper lip</span>
 <span class="def"> the ability to stay calm and not show your feelings in a difficult or upsetting situation</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001624897.mp3"><img src="img/spkr_g.png"></a>&nbsp;Men were taught to <span class="colloinexa">keep a stiff upper lip</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stiffly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>stiffness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stiff-necked
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiff-necked_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiff-necked_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stiff_necked"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stiff-necked</span><span class="hyphenation">ˌstiff-ˈnecked</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/ld41stiff-necked.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/stiff-necked.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -503,10 +503,10 @@ stiff-necked
 <li>Stubborn, proud, and often <span class="nodeword">stiff</span>-necked and argumentative.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stiff_necked_s1"></a>
 <span class="sense"> 
 <span class="def">too proud, and refusing to change or obey</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;stubborn</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stiffness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiffness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiffness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stiff_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stiff</span><span class="hyphenation frequent">stiff</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">stɪf</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>stiffer</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>stiffest</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/4/brelasdestiff.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/stiff1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Entry menu</span>
@@ -994,19 +994,19 @@ stiffness
 <span class="sense newline"><span class="sensenum">11</span><a name="6504937708254a64972bf4d4ccdfcc9d_stiff_1_s14"></a><span class="lexunit">stiff upper lip</span>
 <span class="def"> the ability to stay calm and not show your feelings in a difficult or upsetting situation</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001624897.mp3"><img src="img/spkr_g.png"></a>&nbsp;Men were taught to <span class="colloinexa">keep a stiff upper lip</span>.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stiffly</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>stiffness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stiffy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiffy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiffy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stiffy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stiffy</span><span class="hyphenation">stiff<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪfi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>stiffies</span><span class="neutral">)</span></span><span class="gram"> [countable]</span><span class="registerlab"> informal</span><span class="registerlab"> not polite</span> <a href="sound://hwd/bre/3/ld42stiffy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld42stiffy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stiffy_s1"></a>
 <span class="sense"> 
 <span class="def">an <span class="nondv"><span class="refhwd">erection</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stifle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stifle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stifle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stifle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stifle</span><span class="hyphenation">sti<span class="hs0"></span>fle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstaɪf<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/c/stifle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/stifle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1140,10 +1140,10 @@ stifle
 <span class="def"> if you are stifled by something, it stops you breathing comfortably</span><span class="relatedwd"><span class="neutral"> → </span>suffocate</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000645686.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was almost stifled by the fumes.</span>
 <span class="example"><a href="sound://exa/bre/f/ldoce6exa_00845.mp3"><img src="img/spkr_g.png"></a>&nbsp;I felt like I was stifling in the humid air.</span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Stifle</span> is usually passive in this meaning, when used as a transitive verb.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stifling
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stifling_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stifling_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stifling"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stifling</span><span class="hyphenation">stif<span class="hs0"></span>ling</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstaɪflɪŋ</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/brelasdestifling.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadstifling.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1270,10 +1270,10 @@ stifling
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a situation that is stifling stops you from developing your own ideas and character</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000645713.mp3"><img src="img/spkr_g.png"></a>&nbsp;an emotionally stifling relationship</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stigma
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stigma_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stigma_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stigma"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stigma</span><span class="hyphenation frequent">stig<span class="hs0"></span>ma</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪɡmə</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span> <a href="sound://hwd/bre/4/stigma0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/stigma.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1951,10 +1951,10 @@ stigma
 <span class="example"><a href="sound://exa/bre/f/p008-000645724.mp3"><img src="img/spkr_g.png"></a>&nbsp;In the US, smoking <span class="colloinexa">carries</span> a <span class="colloinexa">stigma</span>.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://shame#6504937708254a64972bf4d4ccdfcc9d_shame_1_s9"><span class="refhwd">shame</span><span class="refhomnum"></span></a></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stigma_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span><span class="registerlab"> technical</span>
 <span class="def"> the top of the centre part of a flower that receives the <span class="nondv"><span class="refhwd">pollen</span></span> which allows it to form new seeds</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stigmata
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stigmata_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stigmata_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stigmata"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stigmata</span><span class="hyphenation">stig<span class="hs0"></span>ma<span class="hs0"></span>ta</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪɡmətə, stɪɡˈmɑːtə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span> <a href="sound://hwd/bre/7/stigmata0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/stigmata.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -2295,10 +2295,10 @@ stigmata
 <span class="wswd">Xmas, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stigmata_s1"></a>
 <span class="sense"> 
 <span class="def">marks that appear on the hands and feet of some holy people, and which look like the wounds made by nails on the body of Christ</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stigmatization
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stigmatization_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stigmatization_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stigmatize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stigmatize</span><span class="hyphenation">stig<span class="hs0"></span>ma<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> stigmatise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪɡmətaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/7/ld41stigmatize.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/stigmatize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -2332,10 +2332,10 @@ stigmatization
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_stigmatize_s2"></a><span class="lexunit">be stigmatized</span>
 <span class="def"> to be treated by society as if you should feel ashamed of your situation or behaviour</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000645761.mp3"><img src="img/spkr_g.png"></a>&nbsp;Single mothers often feel that they are stigmatized by society.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stigmatization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌstɪɡmətaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-tə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stigmatize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stigmatize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stigmatize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stigmatize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stigmatize</span><span class="hyphenation">stig<span class="hs0"></span>ma<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> stigmatise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪɡmətaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/7/ld41stigmatize.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/stigmatize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -2369,10 +2369,10 @@ stigmatize
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_stigmatize_s2"></a><span class="lexunit">be stigmatized</span>
 <span class="def"> to be treated by society as if you should feel ashamed of your situation or behaviour</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000645761.mp3"><img src="img/spkr_g.png"></a>&nbsp;Single mothers often feel that they are stigmatized by society.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stigmatization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌstɪɡmətaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-tə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stile
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stile_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stile_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stile"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stile</span><span class="hyphenation">stile</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">staɪl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/stile0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/stile.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2408,10 +2408,10 @@ stile
 <span class="example"><span class="neutral">· </span>Track <span class="colloinexa">crosses</span> bridge, then immediately turn right to leave track and cross <span class="colloinexa">stile</span>; cross another field to stile ahead.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stile_s1"></a>
 <span class="sense"> 
 <span class="def">a set of steps that helps people climb over a fence in the countryside</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stiletto
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiletto_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiletto_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stiletto"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stiletto</span><span class="hyphenation">sti<span class="hs0"></span>let<span class="hs0"></span>to</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">stəˈletəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>-toʊ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>stilettos</span><span class="linkword"> or</span><span class="pluralform"> stilettoes</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/stiletto0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/l3stiletto.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2951,10 +2951,10 @@ stiletto
 <span class="def">the heel of a stiletto shoe</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stiletto_s3"></a>
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">a small knife with a thin blade</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 still
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_still_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_still_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_still_1"> <i>adverb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_still_2"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_still_3"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_still_4"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_still_1"></a>
 <span class="entry">
@@ -4595,10 +4595,10 @@ still
 <span class="example"><a href="sound://exa/bre/3/p008-001615083.mp3"><img src="img/spkr_g.png"></a>&nbsp;He stilled their protests with a wave of his hands.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_still_4_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="gram">[transitive]</span>
 <span class="def"> if a doubt or fear is stilled, it becomes weaker or goes away</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stillbirth
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stillbirth_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stillbirth_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stillbirth"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stillbirth</span><span class="hyphenation">still<span class="hs0"></span>birth</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪlbɜːθ, ˌstɪlˈbɜːθ</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːrθ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/0/ld41stillbirth.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/stillbirth.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4717,10 +4717,10 @@ stillbirth
 <span class="wswd">zygote, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stillbirth_s1"></a>
 <span class="sense"> 
 <span class="def">a birth in which the baby is born dead</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stillborn
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stillborn_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stillborn_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stillborn"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stillborn</span><span class="hyphenation">still<span class="hs0"></span>born</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪlbɔːn, ˌstɪlˈbɔːn</span><span class="amevarpron"><span class="neutral"> $ </span>-ɔːrn</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/stillborn0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/stillborn.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4881,10 +4881,10 @@ stillborn
 <span class="sense"><span class="sensenum">2</span><span class="registerlab"> written</span>
 <span class="def"> completely unsuccessful from the beginning and not developing at all</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000645983.mp3"><img src="img/spkr_g.png"></a>&nbsp;a stillborn romance</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 still life
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_still life_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_still life_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_still_life"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">still life</span><span class="hyphenation">ˌstill ˈlife</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>still lifes</span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/9/brelasdestill_life.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/still_life.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4998,10 +4998,10 @@ still life
 <span class="wswd">watercolour, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_still_life_s1"></a>
 <span class="sense"> 
 <span class="def">a picture of an arrangement of objects, for example flowers or fruit</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stillness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stillness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stillness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_still_2"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">still</span><span class="hyphenation frequent">still</span><span class="homnum frequent">2</span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/c/brelasdestill.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/still1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5657,10 +5657,10 @@ stillness
 <span class="sense newline"><span class="sensenum">5</span><a name="6504937708254a64972bf4d4ccdfcc9d_still_2_s6"></a><span class="lexunit">still waters run deep</span>
 <span class="def"> used to say that someone who is quiet may have very strong feelings or a lot of knowledge</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stillness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001615074.mp3"><img src="img/spkr_g.png"></a>&nbsp;Somewhere in the <span class="colloinexa">stillness of the night</span>, an owl hooted.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stilt
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stilt_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stilt_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stilt"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stilt</span><span class="hyphenation">stilt</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">stɪlt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually plural]</span> <a href="sound://hwd/bre/b/ld41stilt.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stilt.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5814,10 +5814,10 @@ stilt
 <span class="example"><a href="sound://exa/bre/9/p008-001615090.mp3"><img src="img/spkr_g.png"></a>&nbsp;a house built on stilts</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stilt_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">one of two poles which you can stand on and walk high above the ground</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stilted
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stilted_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stilted_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stilted"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stilted</span><span class="hyphenation">stilt<span class="hs0"></span>ed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪltɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/stilted0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stilted.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6066,10 +6066,10 @@ stilted
 <span class="sense"> 
 <span class="def">a stilted style of writing or speaking is formal and unnatural</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000646019.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">stilted conversation</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stiltedly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stiltedly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiltedly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stiltedly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stilted"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stilted</span><span class="hyphenation">stilt<span class="hs0"></span>ed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪltɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/3/stilted0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stilted.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6318,10 +6318,10 @@ stiltedly
 <span class="sense"> 
 <span class="def">a stilted style of writing or speaking is formal and unnatural</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000646019.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">stilted conversation</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stiltedly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Stilton
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stilton_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stilton_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stilton"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Stilton</span><span class="hyphenation">Stil<span class="hs0"></span>ton</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪlt<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/ld41stilton.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/stilton.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7096,10 +7096,10 @@ Stilton
 <span class="wswd">zwieback, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stilton_s1"></a>
 <span class="sense"> 
 <span class="def">a type of English cheese that is white with grey-blue marks and has a strong taste</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stimulant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stimulant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stimulant</span><span class="hyphenation">stim<span class="hs0"></span>u<span class="hs0"></span>lant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪmjələnt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/stimulant0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/stimulant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7278,10 +7278,10 @@ stimulant
 <span class="example"><a href="sound://exa/bre/4/p008-000646055.mp3"><img src="img/spkr_g.png"></a>&nbsp;economic stimulants</span><span class="gramexa"><span class="propformprep">stimulant to</span>
 <span class="example"><a href="sound://exa/bre/e/p008-000646058.mp3"><img src="img/spkr_g.png"></a>&nbsp;Increases in new construction would be a stimulant to the economy.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stimulant</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001615098.mp3"><img src="img/spkr_g.png"></a>&nbsp;a drug with stimulant properties</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stimulate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stimulate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stimulate</span><span class="hyphenation frequent">stim<span class="hs0"></span>u<span class="hs0"></span>late</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪmjəleɪt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/8/stimulate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/stimulate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7972,10 +7972,10 @@ stimulate
 <span class="def">to make a plant or part of the body become active or stronger</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;suppress</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000646082.mp3"><img src="img/spkr_g.png"></a>&nbsp;Light stimulates plant growth.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stimulative</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-lətɪv</span><span class="amevarpron"><span class="neutral"> $ </span>-leɪtɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>stimulation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌstɪmjəˈleɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001983212.mp3"><img src="img/spkr_g.png"></a>&nbsp;Children need variety and stimulation.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stimulating
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulating_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulating_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stimulating"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stimulating</span><span class="hyphenation frequent">stim<span class="hs0"></span>u<span class="hs0"></span>lat<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪmjəleɪtɪŋ</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/brelasdestimulating.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/stimulating.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8112,10 +8112,10 @@ stimulating
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">making you feel more active</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000646108.mp3"><img src="img/spkr_g.png"></a>&nbsp;the <span class="colloinexa">stimulating effects</span> of coffee and tea</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stimulation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stimulate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stimulate</span><span class="hyphenation frequent">stim<span class="hs0"></span>u<span class="hs0"></span>late</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪmjəleɪt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/8/stimulate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/stimulate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8806,10 +8806,10 @@ stimulation
 <span class="def">to make a plant or part of the body become active or stronger</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;suppress</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000646082.mp3"><img src="img/spkr_g.png"></a>&nbsp;Light stimulates plant growth.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stimulative</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-lətɪv</span><span class="amevarpron"><span class="neutral"> $ </span>-leɪtɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>stimulation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌstɪmjəˈleɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001983212.mp3"><img src="img/spkr_g.png"></a>&nbsp;Children need variety and stimulation.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stimulative
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulative_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulative_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stimulate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stimulate</span><span class="hyphenation frequent">stim<span class="hs0"></span>u<span class="hs0"></span>late</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪmjəleɪt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/8/stimulate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/stimulate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9500,10 +9500,10 @@ stimulative
 <span class="def">to make a plant or part of the body become active or stronger</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;suppress</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000646082.mp3"><img src="img/spkr_g.png"></a>&nbsp;Light stimulates plant growth.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stimulative</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-lətɪv</span><span class="amevarpron"><span class="neutral"> $ </span>-leɪtɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>stimulation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌstɪmjəˈleɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001983212.mp3"><img src="img/spkr_g.png"></a>&nbsp;Children need variety and stimulation.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stimulus
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulus_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stimulus_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stimulus"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stimulus</span><span class="hyphenation frequent">stim<span class="hs0"></span>u<span class="hs0"></span>lus</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪmjələs</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>stimuli</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-laɪ</span><span class="neutral">/</span></span><span class="neutral">)</span></span> <a href="sound://hwd/bre/4/stimulus0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/stimulus.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10133,10 +10133,10 @@ stimulus
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span>
 <span class="def"> something that makes someone or something move or react</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000646131.mp3"><img src="img/spkr_g.png"></a>&nbsp;At this age, the infant begins to react more to visual stimuli.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 sting
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sting_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sting_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sting_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_sting_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_sting_1"></a>
 <span class="entry">
@@ -11161,10 +11161,10 @@ sting
 <span class="example"><a href="sound://exa/bre/2/p008-001615141.mp3"><img src="img/spkr_g.png"></a>&nbsp;She smiled to take the sting out of her words.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_sting_2_s7"></a>
 <span class="sense newline"><span class="sensenum">6</span><span class="signpost">crime</span><span class="gram"> [countable]</span>
 <span class="def"> a clever way of catching criminals in which the police secretly pretend to be criminals themselves</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stinger
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinger_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinger_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stinger"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stinger</span><span class="hyphenation">sting<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪŋə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/2/stinger0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/laadstinger.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11756,10 +11756,10 @@ stinger
 <span class="wswd">zygote, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stinger_s1"></a>
 <span class="sense"> 
 <span class="def">the sharp needle-shaped part of an insect's or animal's body, with which it stings you</span><span class="brequiv"> <span class="synopp">SYN</span> sting<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stingily
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stingily_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stingily_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stingy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stingy</span><span class="hyphenation">stin<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪndʒi</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/brelasdestingy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stingy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11842,10 +11842,10 @@ stingily
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a stingy amount of something, especially food, is too small</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000646289.mp3"><img src="img/spkr_g.png"></a>&nbsp;a stingy portion of vegetables</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stingily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>stinginess</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stinginess
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinginess_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinginess_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stingy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stingy</span><span class="hyphenation">stin<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪndʒi</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/brelasdestingy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stingy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11928,10 +11928,10 @@ stinginess
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a stingy amount of something, especially food, is too small</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000646289.mp3"><img src="img/spkr_g.png"></a>&nbsp;a stingy portion of vegetables</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stingily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>stinginess</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stinging
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinging_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinging_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stinging"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stinging</span><span class="hyphenation">sting<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪŋɪŋ</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/brelasdestinging.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laadstinging.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -11963,10 +11963,10 @@ stinging
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_stinging_s2"></a><span class="lexunit">stinging attack/report/letter etc</span>
 <span class="def"> an attack, report, letter etc that very strongly criticizes someone or something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001614662.mp3"><img src="img/spkr_g.png"></a>&nbsp;Dr Forwell made a stinging attack on government policy.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stinging nettle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinging nettle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinging nettle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stinging_nettle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stinging nettle</span><span class="hyphenation">ˈstinging ˌnettle</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/stinging_nettl0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/stinging_nettle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12530,10 +12530,10 @@ stinging nettle
 <span class="wswd">yucca, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stinging_nettle_s1"></a>
 <span class="sense"> 
 <span class="def">a wild plant with leaves that sting and leave red marks on your skin</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stingray
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stingray_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stingray_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stingray"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stingray</span><span class="hyphenation">sting<span class="hs0"></span>ray</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪŋreɪ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld41stingray.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stingray.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12545,10 +12545,10 @@ stingray
 <li>Three <span class="nodeword">stingrays</span> glide past like abandoned white pocket handkerchiefs.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stingray_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/stingray.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a large flat fish that has a long tail with sharp poisonous points on it</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stingy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stingy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stingy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stingy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stingy</span><span class="hyphenation">stin<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪndʒi</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/7/brelasdestingy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stingy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12631,10 +12631,10 @@ stingy
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a stingy amount of something, especially food, is too small</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000646289.mp3"><img src="img/spkr_g.png"></a>&nbsp;a stingy portion of vegetables</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stingily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>stinginess</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stink
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stink_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stink_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stink_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stink_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_stink_1"></a>
 <span class="entry">
@@ -12915,10 +12915,10 @@ stink
 <span class="sense"><span class="sensenum">3</span><a name="6504937708254a64972bf4d4ccdfcc9d_stink_2_s5"></a><span class="lexunit">work/run/go like stink</span><span class="geo"> British English</span><span class="registerlab"> old-fashioned</span>
 <span class="def"> to work etc as fast and as well as you can</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000646376.mp3"><img src="img/spkr_g.png"></a>&nbsp;We had to work like stink to meet the deadline.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stink bomb
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stink bomb_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stink bomb_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stink_bomb"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stink bomb</span><span class="hyphenation">ˈstink bomb</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/ld41stink_bomb.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadstink_bomb.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12982,10 +12982,10 @@ stink bomb
 <span class="wswd">whoopee cushion, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stink_bomb_s1"></a>
 <span class="sense"> 
 <span class="def">a small container that produces an extremely bad smell when it is broken</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stinker
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinker_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinker_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stinker"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stinker</span><span class="hyphenation">stink<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪŋkə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/3/ld41stinker.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/stinker.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13015,10 +13015,10 @@ stinker
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a film, book, performance etc that is very bad</span><span class="colloexa"><span class="collo">have a stinker<span class="geo"> British English</span></span><span class="gloss"><span class="neutral"> (=</span>play badly<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/1/p008-001615165.mp3"><img src="img/spkr_g.png"></a>&nbsp;In the last game he had a stinker.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stinking
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinking_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinking_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinking_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinking_2"> <i>adverb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_stinking_1"></a>
 <span class="entry">
@@ -13169,10 +13169,10 @@ stinking
 <span class="def"> extremely rich – used especially when you think this is unfair</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stinking_2_s3"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_stinking_2_s4"></a><span class="lexunit">stinking drunk</span>
 <span class="def"> extremely drunk</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stinky
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinky_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stinky_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stinky"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stinky</span><span class="hyphenation">stink<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪŋki</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>stinkier</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>stinkiest</span><span class="neutral">)</span></span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/7/stinky0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/laadstinky.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13191,10 +13191,10 @@ stinky
 <span class="sense"> 
 <span class="def">smelling unpleasant</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;smelly</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000646449.mp3"><img src="img/spkr_g.png"></a>&nbsp;stinky socks</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stint
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stint_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stint_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stint_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stint_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_stint_1"></a>
 <span class="entry">
@@ -13360,10 +13360,10 @@ stint
 <span class="def">to provide or use too little of something</span><span class="gramexa"><span class="propformprep">stint on</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001615190.mp3"><img src="img/spkr_g.png"></a>&nbsp;They didn't stint on food and drink at their wedding.</span></span><span class="gramexa"><span class="propform">stint yourself</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001615193.mp3"><img src="img/spkr_g.png"></a>&nbsp;In order to avoid stinting yourself, make sure you have enough money to cover all your expenses.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stipend
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipend_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipend_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stipend"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stipend</span><span class="hyphenation">sti<span class="hs0"></span>pend</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstaɪpend</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/2/ld41stipend.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/stipend.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13384,10 +13384,10 @@ stipend
 <li>They work full time during the summer, earning <span class="nodeword">stipends</span> of $ 170 a week.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stipend_s1"></a>
 <span class="sense"> 
 <span class="def">an amount of money paid regularly to someone, especially a priest, as a salary or as money to live on</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stipendiary magistrate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipendiary magistrate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipendiary magistrate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stipendiary_magistrate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stipendiary magistrate</span><span class="hyphenation">sti<span class="hs0"></span>pen<span class="hs0"></span>di<span class="hs0"></span>a<span class="hs0"></span>ry ma<span class="hs0"></span>gis<span class="hs0"></span>trate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">staɪˌpendiəri ˈmædʒəstreɪt, -strət</span><span class="amevarpron"><span class="neutral"> $ </span>-dieri-</span><span class="neutral">/</span></span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> stipendiary</span><span class="neutral">)</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld41stipendiary_ma.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41stipendiary_ma.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14019,10 +14019,10 @@ stipendiary magistrate
 <span class="wswd">wrongful termination, <span class="pos"></span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stipendiary_magistrate_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">magistrate</span></span> in Britain who is paid by the state</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stipple
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipple_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipple_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stipple"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stipple</span><span class="hyphenation">stip<span class="hs0"></span>ple</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪp<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/c/ld41stipple.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/stipple.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14143,10 +14143,10 @@ stipple
 <span class="wswd">watercolour, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stipple_s1"></a>
 <span class="sense"> 
 <span class="def">to draw or paint a picture or pattern using short <span class="nondv"><span class="refhwd">stroke</span><span class="suffix">s</span></span> or spots instead of lines</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stippled</span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>stippling</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stippled
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stippled_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stippled_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stipple"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stipple</span><span class="hyphenation">stip<span class="hs0"></span>ple</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪp<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/c/ld41stipple.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/stipple.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14267,10 +14267,10 @@ stippled
 <span class="wswd">watercolour, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stipple_s1"></a>
 <span class="sense"> 
 <span class="def">to draw or paint a picture or pattern using short <span class="nondv"><span class="refhwd">stroke</span><span class="suffix">s</span></span> or spots instead of lines</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stippled</span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>stippling</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stippling
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stippling_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stippling_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stipple"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stipple</span><span class="hyphenation">stip<span class="hs0"></span>ple</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪp<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/c/ld41stipple.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/stipple.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14391,10 +14391,10 @@ stippling
 <span class="wswd">watercolour, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stipple_s1"></a>
 <span class="sense"> 
 <span class="def">to draw or paint a picture or pattern using short <span class="nondv"><span class="refhwd">stroke</span><span class="suffix">s</span></span> or spots instead of lines</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stippled</span><span class="pos"> adjective</span></span><span class="runon"><span class="deriv"><span>—</span>stippling</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stipulate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipulate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipulate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stipulate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stipulate</span><span class="hyphenation frequent">stip<span class="hs0"></span>u<span class="hs0"></span>late</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪpjəleɪt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/8/stipulate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/stipulate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14461,10 +14461,10 @@ stipulate
 <span class="def">if an agreement, law, or rule stipulates something, it must be done</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;state</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-000646561.mp3"><img src="img/spkr_g.png"></a>&nbsp;Laws stipulate the maximum interest rate that banks can charge.</span><span class="gramexa"><span class="propform">stipulate that</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001615199.mp3"><img src="img/spkr_g.png"></a>&nbsp;The regulations stipulate that everything has to comply to the relevant safety standards.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stipulation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipulation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stipulation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stipulation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stipulation</span><span class="hyphenation">stip<span class="hs0"></span>u<span class="hs0"></span>la<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌstɪpjəˈleɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/b/ld41stipulation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stipulation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14522,10 +14522,10 @@ stipulation
 <span class="sense"> 
 <span class="def">something that must be done, and which is stated as part of an agreement, law, or rule</span><span class="gramexa"><span class="propform">stipulation that</span>
 <span class="example"><a href="sound://exa/bre/2/p008-000646577.mp3"><img src="img/spkr_g.png"></a>&nbsp;The agreement included a stipulation that half of the money had to be spent on housing for lower-income families.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stir
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_stir_1"></a>
 <span class="entry">
@@ -15252,10 +15252,10 @@ stir
 <span class="example"><a href="sound://exa/bre/e/p008-000646681.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">Give</span> that pan a <span class="colloinexa">stir</span>, will you?</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stir_2_s3"></a>
 <span class="sense"><span class="sensenum">3</span><span class="gram">[countable, uncountable]</span><span class="geo"> American English</span><span class="registerlab"> old-fashioned</span><span class="registerlab"> informal</span>
 <span class="def"> a prison</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stir-crazy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir-crazy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir-crazy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stir_crazy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stir-crazy</span><span class="hyphenation">ˌstir-ˈcrazy</span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/4/stir_crazy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadstir-crazy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15272,10 +15272,10 @@ stir-crazy
 <span class="sense"> 
 <span class="def">extremely nervous and upset, especially because you feel trapped in a place</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001615039.mp3"><img src="img/spkr_g.png"></a>&nbsp;I'm going to <span class="colloinexa">go stir-crazy</span> if I don't get out of this house.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stir-fry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir-fry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir-fry_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir-fry_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stir-fry_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_stir_fry_1"></a>
 <span class="entry">
@@ -16171,19 +16171,19 @@ stir-fry
 <li>Manion decided on a chicken <span class="nodeword">stir</span>-fry.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stir_fry_2_s1"></a>
 <span class="sense"> 
 <span class="def">a dish made by stir-frying small pieces of food</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Stirling
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stirling_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stirling_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stirling"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Stirling</span><span class="hyphenation">Stirling</span> <a href="sound://hwd/bre/4/p028-000186517.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/stirling_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stirling_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">county</span></span> in central Scotland</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stirrer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirrer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirrer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stirrer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stirrer</span><span class="hyphenation">stir<span class="hs0"></span>rer</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɜːrə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41stirrer.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41stirrer.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16198,10 +16198,10 @@ stirrer
 <span class="def"> someone who likes to cause trouble between people by spreading false or secret information – used to show disapproval</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stirrer_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">an object shaped like a stick, that is used to mix liquids</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stirring
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirring_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirring_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirring_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirring_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_stirring_1"></a>
 <span class="entry">
@@ -16253,10 +16253,10 @@ stirring
 <span class="sense"> 
 <span class="def">an early sign that something is starting to happen</span><span class="gramexa"><span class="propformprep">stirring of</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001615256.mp3"><img src="img/spkr_g.png"></a>&nbsp;the first stirrings of spring</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stirringly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirringly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirringly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stirring_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stirring</span><span class="hyphenation">stir<span class="hs0"></span>ring</span><span class="homnum">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɜːrɪŋ</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/a/brelasdestirring.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/stirring.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16279,10 +16279,10 @@ stirringly
 <span class="def">producing strong feelings or excitement in someone</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;rousing</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000646742.mp3"><img src="img/spkr_g.png"></a>&nbsp;a stirring speech</span>
 <span class="example"><a href="sound://exa/bre/3/p008-000646741.mp3"><img src="img/spkr_g.png"></a>&nbsp;stirring music</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stirringly</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stirrup
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirrup_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirrup_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stirrup"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stirrup</span><span class="hyphenation">stir<span class="hs0"></span>rup</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪrəp</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstɜː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/stirrup0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/stirrup.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16427,10 +16427,10 @@ stirrup
 <span class="example"><span class="neutral">· </span>He pulled Contralto to the side and <span class="colloinexa">stood</span> up in his <span class="colloinexa">stirrups</span> to gouge a handful of fungus from the bark.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stirrup_s1"></a>
 <span class="sense"> 
 <span class="def">one of the rings of metal in which someone riding a horse rests their feet</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stirrup pants
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirrup pants_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stirrup pants_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stirrup_pants"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stirrup pants</span><span class="hyphenation">ˈstirrup ˌpants</span><span class="pos"> noun</span><span class="gram"> [plural]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/c/ld41stirrup_pants.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadstirrup_pants.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16441,10 +16441,10 @@ stirrup pants
 <li>Oasis wool-mix <span class="nodeword">stirrup</span> pants, £39.99.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stirrup_pants_s1"></a>
 <span class="sense"> 
 <span class="def">stretchy women's trousers that have bands at the bottom of the legs which fit under your feet</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stitch
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stitch_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stitch_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stitch_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stitch_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_stitch_1"></a>
 <span class="entry">
@@ -17182,10 +17182,10 @@ stitch
 <span class="def"> to deceive someone, especially in order to gain money from them</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stitch_2_s9"></a>
 <span class="sense"><span class="sensenum">4</span><span class="geo">British English</span><span class="registerlab"> informal</span>
 <span class="def"> to make someone seem guilty of a crime by providing false information</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;frame</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stitching
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stitching_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stitching_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stitching"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stitching</span><span class="hyphenation">stitch<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɪtʃɪŋ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/7/stitching0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/laadstitching.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17540,154 +17540,154 @@ stitching
 <span class="wswd">yard sale, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stitching_s1"></a>
 <span class="sense"> 
 <span class="def">a line of stitches in a piece of material</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stitch-up
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stitch-up_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stitch-up_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stitch_up"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stitch-up</span><span class="hyphenation">ˈstitch-up</span><span class="variant"><span class="neutral">, </span><span class="orthvar">stitch up</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/1/ld41stitch-up.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41stitch-up.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stitch_up_s1"></a>
 <span class="sense"> 
 <span class="def">a situation in which someone is deliberately deceived</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Ives
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Ives_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Ives_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_ives"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Ives</span><span class="hyphenation">St Ives</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">s<i>ə</i>nt ˈaɪvz</span><span class="amevarpron"><span class="neutral"> $ </span>seɪnt-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/b/p028-000011598.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/lpd_st_ives.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_ives_s1"></a>
 <span class="sense"> 
 <span class="def">a small town on the coast of Cornwall in southwest England, popular with tourists and also a centre for water sports and painters</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St James's Palace
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St James's Palace_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St James's Palace_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_james_s_palace"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St James's Palace</span><span class="hyphenation">St ˌJames's ˈPalace</span> <a href="sound://hwd/bre/7/p028-000011599.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/st_james_s_palace.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_james_s_palace_s1"></a>
 <span class="sense"> 
 <span class="def">a royal palace in central London</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St James's Park
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St James's Park_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St James's Park_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_james_s_park"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St James's Park</span><span class="hyphenation">St ˌJames's ˈPark</span> <a href="sound://hwd/bre/7/p028-000011600.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld5_st_james_s_pa.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_james_s_park_s1"></a>
 <span class="sense"> 
 <span class="def">a small royal park near <span class="nondv"><span class="refhwd">buckingham palace</span></span> in London</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St John Ambulance
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St John Ambulance_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St John Ambulance_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_john_ambulance"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St John Ambulance</span><span class="hyphenation">St ˌJohn ˈAmbulance</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> St John's Ambulance</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/9/p028-000011601.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/st_john_ambulance.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_john_ambulance_s1"></a>
 <span class="sense"> 
 <span class="def">a British organization whose unpaid members are trained to give <span class="nondv"><span class="refhwd">first aid</span></span> to anyone who is hurt or becomes ill. They often attend sports and other public events.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Katharine's Dock
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Katharine's Dock_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Katharine's Dock_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_katharine_s_dock"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Katharine's Dock</span><span class="hyphenation">St Kath<span class="hs0"></span>a<span class="hs0"></span>rine's Dock</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">s<i>ə</i>nt ˌkæθ<i>ə</i>rənz ˈdɒk</span><span class="amevarpron"><span class="neutral"> $ </span>seɪnt-</span><span class="pron"> -ˈdɑːk</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/3/p028-000011602.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld5_st_katharine_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_katharine_s_dock_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">dock</span></span> on the River Thames near the Tower of London, where ships used to be loaded and unloaded. It is now a centre for sailing boats, including some very old boats that tourists can visit.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Kilda
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Kilda_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Kilda_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_kilda"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Kilda</span><span class="hyphenation">St Kil<span class="hs0"></span>da</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">s<i>ə</i>nt ˈkɪldə</span><span class="amevarpron"><span class="neutral"> $ </span>seɪnt-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/5/p028-000011603.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/lpd_st_kilda.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_kilda_s1"></a>
 <span class="sense"> 
 <span class="def">a rocky island in the Atlantic Ocean, west of Scotland. People used to live there, but the last people left in 1930. It is now a <span class="nondv"><span class="refhwd">nature reserve</span></span>, with many interesting birds.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Kitts-Nevis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Kitts-Nevis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Kitts-Nevis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_kitts_nevis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Kitts-Nevis</span><span class="hyphenation">St Kitts-Ne<span class="hs0"></span>vis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">s<i>ə</i>nt ˌkɪts ˈniːvɪs</span><span class="amevarpron"><span class="neutral"> $ </span>seɪnt-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/d/p028-000011604.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/lpd_st_kitts_nevi.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_kitts_nevis_s1"></a>
 <span class="sense"> 
 <span class="def">a country in the east Caribbean Sea, officially called St Christopher Nevis, consisting of three islands: St Kitts, Nevis, and Anguilla. Population: 51,134 (2014). Capital: Basseterre.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Lawrence River
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Lawrence River_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Lawrence River_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_lawrence_river_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Lawrence River, the</span><span class="hyphenation">St ˌLawrence ˈRiver, the</span> <a href="sound://hwd/bre/0/p028-000011605.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld5_st_lawrence_r.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_lawrence_river_the_s1"></a>
 <span class="sense"> 
 <span class="def">a North American river which flows from Lake Ontario to the Gulf of St Lawrence and forms part of the border between the US and Canada</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Lawrence Seaway
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Lawrence Seaway_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Lawrence Seaway_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_lawrence_seaway_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Lawrence Seaway, the</span><span class="hyphenation">St ˌLawrence ˈSeaway, the</span> <a href="sound://hwd/bre/b/p028-000011606.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld5_st_lawrence_s.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_lawrence_seaway_the_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">waterway</span></span> in North America through the St Lawrence River and all the Great Lakes, which can be used by large ships. It was built by the US and Canada by digging passages out of the ground to connect the river and the lakes, and was opened in 1959.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Leger
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Leger_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Leger_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_leger_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Leger, the</span><span class="hyphenation">St Le<span class="hs0"></span>ger, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">s<i>ə</i>nt ˈledʒə</span><span class="amevarpron"><span class="neutral"> $ </span>seɪnt ˈledʒər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/c/p028-000011607.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/lpd_st_leger.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_leger_the_s1"></a>
 <span class="sense"> 
 <span class="def">a well-known British horse race run in September at Doncaster. It is for three-year-old horses and was established in 1776.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St. Louis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St. Louis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St. Louis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_louis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St. Louis</span><span class="hyphenation">St. Lou<span class="hs0"></span>is</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">s<i>ə</i>nt ˈluːi, -ˈluːɪs</span><span class="amevarpron"><span class="neutral"> $ </span>seɪnt</span><span class="pron"> ˈluːɪs</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/ld5_st__louis.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/laadst_louis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_louis_s1"></a>
 <span class="sense"> 
 <span class="def">a city in the state of Missouri in the eastern central US, which is a port and an industrial centre. It is also known for its <span class="nondv"><span class="refhwd">jazz</span></span> and <span class="nondv"><span class="refhwd">blues</span></span> music, and for the <span class="nondv"><span class="refhwd">gateway arch</span></span>, a very large <span class="nondv"><span class="refhwd">arch</span></span> built in the 1960s.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Lucia
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Lucia_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Lucia_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_lucia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Lucia</span><span class="hyphenation">St Lu<span class="hs0"></span>cia</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">s<i>ə</i>nt ˈluːʃə</span><span class="amevarpron"><span class="neutral"> $ </span>seɪnt-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/p028-000011609.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/lpd_st_lucia.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_lucia_s1"></a>
 <span class="sense"> 
 <span class="def">a country in the east Caribbean Sea, one of the Windward Islands, south of Martinique. Population: 162,781 (2014). Capital: Castries.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>St Lucian</span><span class="pos"> noun</span><span class="pos"><span class="neutral">, </span>adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Lucian
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Lucian_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Lucian_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_lucia"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Lucia</span><span class="hyphenation">St Lu<span class="hs0"></span>cia</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">s<i>ə</i>nt ˈluːʃə</span><span class="amevarpron"><span class="neutral"> $ </span>seɪnt-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/p028-000011609.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/lpd_st_lucia.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_lucia_s1"></a>
 <span class="sense"> 
 <span class="def">a country in the east Caribbean Sea, one of the Windward Islands, south of Martinique. Population: 162,781 (2014). Capital: Castries.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>St Lucian</span><span class="pos"> noun</span><span class="pos"><span class="neutral">, </span>adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Martin-in-the-Fields
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Martin-in-the-Fields_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Martin-in-the-Fields_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_martin_in_the_fields"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Martin-in-the-Fields</span><span class="hyphenation">St ˌMartin-in-the-ˈFields</span> <a href="sound://hwd/bre/b/p028-000011610.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld5_st_martin_in_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_martin_in_the_fields_s1"></a>
 <span class="sense"> 
 <span class="def">a church in London known for its small <span class="nondv"><span class="refhwd">orchestra</span></span> and the concerts that take place there, and for the work done there to help people who do not have homes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 St Moritz
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Moritz_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_St Moritz_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_st_moritz"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">St Moritz</span><span class="hyphenation">St Mo<span class="hs0"></span>ritz</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌsæn məˈrɪts</span><span class="amevarpron"><span class="neutral"> $ </span>-məʊ-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/3/p028-000011612.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/lpd_st_moritz.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_st_moritz_s1"></a>
 <span class="sense"> 
 <span class="def">a town in southeast Switzerland which is a fashionable and expensive centre for winter sports</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stoat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stoat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stoat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stoat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stoat</span><span class="hyphenation">stoat</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">stəʊt</span><span class="amevarpron"><span class="neutral"> $ </span>stoʊt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/ld41stoat.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/stoat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18284,19 +18284,19 @@ stoat
 <span class="wswd">zygote, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stoat_s1"></a>
 <span class="sense"> 
 <span class="def">a small wild animal, similar to a <span class="nondv"><span class="refhwd">weasel</span></span>, that has a long thin body and brown fur</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Stobart, Eddie
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stobart, Eddie_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stobart, Eddie_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stobart_eddie"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Stobart, Eddie</span><span class="hyphenation">Sto<span class="hs0"></span>bart, Ed<span class="hs0"></span>die</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstəʊbɑːt, ˈedi</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstoʊbɑːrt-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/6/ld5_stobart_eddie.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld5_stobart_eddie.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stobart_eddie_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1954-2011) </span> the former British owner of a company that carries goods in big trucks for other companies. Eddie Stobart trucks are painted green and red, and each one is given a person's name, usually a female name such as "Maria". People called "Eddie Spotters" like to record on websites when and where they saw particular Eddie Stobart trucks. Stobart's full name was Edward Stobart.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stock
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock_2"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock_3"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_stock_1"></a>
 <span class="entry">
@@ -19157,10 +19157,10 @@ stock
 <span class="def"> an excuse etc that people often say or use, especially when they cannot think of anything more interesting or original – used to show disapproval</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stock_3_s3"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[only before noun]</span><a name="6504937708254a64972bf4d4ccdfcc9d_stock_3_s4"></a><span class="lexunit"> stock item/size</span>
 <span class="def"> something that is available in a shop and does not have to be ordered</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stockade
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockade_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockade_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stockade"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stockade</span><span class="hyphenation">stock<span class="hs0"></span>ade</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">stɒˈkeɪd</span><span class="amevarpron"><span class="neutral"> $ </span>stɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually singular]</span> <a href="sound://hwd/bre/8/stockade0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/stockade1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19197,10 +19197,10 @@ stockade
 <span class="wswd">war game, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stockade_s1"></a>
 <span class="sense"> 
 <span class="def">a fence built from long thick pieces of wood pushed into the ground, used to defend a place</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stockbreeder
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockbreeder_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockbreeder_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stockbreeder"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stockbreeder</span><span class="hyphenation">stock<span class="hs0"></span>breed<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɒkbriːdə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstɑːkˌbriːdər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/ld41stockbreeder.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/stockbreeder.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -19453,10 +19453,10 @@ stockbreeder
 <span class="wswd">yoke, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stockbreeder_s1"></a>
 <span class="sense"> 
 <span class="def">a farmer who breeds cattle</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stockbroker
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockbroker_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockbroker_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stockbroker"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stockbroker</span><span class="hyphenation">stock<span class="hs0"></span>brok<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɒkˌbrəʊkə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstɑːkˌbroʊkər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/brelasdestockbroker.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/stockbroker.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19978,10 +19978,10 @@ stockbroker
 <span class="example"><span class="neutral">· </span>He sentenced teenager Mark Acklom to four years youth custody after he posed as a <span class="colloinexa">City stockbroker</span> in a £466,000 mortgage fraud.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stockbroker_s1"></a>
 <span class="sense"> 
 <span class="def">a person or organization whose job is to buy and sell <span class="nondv"><span class="refhwd">share</span><span class="suffix">s</span></span>,<span class="nondv"> <span class="refhwd">bond</span><span class="suffix">s</span></span> etc for people</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stockbroking</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stockbroking
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockbroking_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockbroking_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stockbroker"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stockbroker</span><span class="hyphenation">stock<span class="hs0"></span>brok<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɒkˌbrəʊkə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstɑːkˌbroʊkər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/brelasdestockbroker.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/stockbroker.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20503,10 +20503,10 @@ stockbroking
 <span class="example"><span class="neutral">· </span>He sentenced teenager Mark Acklom to four years youth custody after he posed as a <span class="colloinexa">City stockbroker</span> in a £466,000 mortgage fraud.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stockbroker_s1"></a>
 <span class="sense"> 
 <span class="def">a person or organization whose job is to buy and sell <span class="nondv"><span class="refhwd">share</span><span class="suffix">s</span></span>,<span class="nondv"> <span class="refhwd">bond</span><span class="suffix">s</span></span> etc for people</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stockbroking</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stock car
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock car_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock car_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stock_car"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stock car</span><span class="hyphenation">ˈstock car</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/ld41stock_car.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laadstock_car.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20706,10 +20706,10 @@ stock car
 <span class="example"><a href="sound://exa/bre/6/p008-001614906.mp3"><img src="img/spkr_g.png"></a>&nbsp;stock car racing</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stock_car_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo">American English</span>
 <span class="def"> a railway carriage for cattle</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stock certificate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock certificate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock certificate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stock_certificate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stock certificate</span><span class="hyphenation">ˈstock cerˌtificate</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41stock_certific.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadstock_certificate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -20773,10 +20773,10 @@ stock certificate
 <span class="wswd">unlisted, <span class="pos">adjective</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stock_certificate_s1"></a>
 <span class="sense"> <span class="geo">American English</span>
 <span class="def"> an official document that shows that you own <span class="nondv"><span class="refhwd">share</span><span class="suffix">s</span></span> in a company</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stock company
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock company_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock company_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stock_company"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stock company</span><span class="hyphenation">ˈstock ˌcompany</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/c/stock_company0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadstock_company.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20847,10 +20847,10 @@ stock company
 <span class="def">a company whose money is divided into <span class="nondv"><span class="refhwd">share</span><span class="suffix">s</span></span> so that many people own a small part of it</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;joint-stock company</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stock_company_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> stock</span><span class="neutral">)</span></span>
 <span class="def"> a group of actors who work together doing several different plays</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stock cube
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock cube_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock cube_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stock_cube"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stock cube</span><span class="hyphenation">ˈstock cube</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld41stock_cube.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41stock_cube.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20864,10 +20864,10 @@ stock cube
 <li>Sprinkle the <span class="nodeword">stock</span> cube over and add the remaining ingredients.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stock_cube_s1"></a>
 <span class="sense"> 
 <span class="def">a small solid <span class="nondv"><span class="refhwd">cube</span></span> made from the dried juices of meat or vegetables that is mixed with boiling water to make <span class="nondv"><span class="refhwd">stock</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stock exchange
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock exchange_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock exchange_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stock_exchange"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stock exchange</span><span class="hyphenation">ˈstock exˌchange</span><span class="pos"> noun</span><span class="gram"> [countable usually singular]</span> <a href="sound://hwd/bre/7/brelasdestock_exchange.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/stock_exchange.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20946,19 +20946,19 @@ stock exchange
 <span class="def">the business of buying and selling <span class="nondv"><span class="refhwd">stock</span><span class="suffix">s</span></span> and <span class="nondv"><span class="refhwd">share</span><span class="suffix">s</span></span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stock_exchange_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a place where <span class="nondv"><span class="refhwd">stock</span><span class="suffix">s</span></span> and <span class="nondv"><span class="refhwd">share</span><span class="suffix">s</span></span> are bought and sold</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;stock market</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Stockhausen, Karlheinz
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stockhausen, Karlheinz_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stockhausen, Karlheinz_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stockhausen_karlheinz"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Stockhausen, Karlheinz</span><span class="hyphenation">Stock<span class="hs0"></span>hau<span class="hs0"></span>sen, Karl<span class="hs0"></span>heinz</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈʃtɒkhaʊz<i>ə</i>n, ˈkɑːlhaɪnts</span><span class="amevarpron"><span class="neutral"> $ </span>ˈʃtɑːk-, ˈkɑːrl-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/d/ld5_stockhausen_k.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld5_stockhausen_k.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stockhausen_karlheinz_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1928-2007) </span> a German <span class="nondv"><span class="refhwd">composer</span></span> who was famous for his <span class="nondv"><span class="refhwd">avant garde</span></span><span class="gloss"><span class="neutral"> (=</span>extremely modern, especially in a way that seems strange<span class="neutral">)</span></span> music. He used sounds of wood, glass, and metal that he had recorded, as well as ordinary instruments. He wrote more than 300 works in various styles including <span class="nondv"><span class="refhwd">opera</span><span class="suffix">s</span></span>, pieces for <span class="nondv"><span class="refhwd">orchestra</span></span>, and electronic music. He was an important member of the Darmstadt School of composers in the 1950s and 1960s. His writing on music <span class="nondv"><span class="refhwd">theory</span></span> has influenced many musicians.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stockholder
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockholder_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockholder_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stockholder"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stockholder</span><span class="hyphenation">stock<span class="hs0"></span>hold<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɒkˌhəʊldə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstɑːkˌhoʊldər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld41stockholder.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/stockholder.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21041,19 +21041,19 @@ stockholder
 <span class="example"><span class="neutral">· </span>That was the annual <span class="colloinexa">stockholders meeting</span>, at which the computer would not only be publicly introduced, but officially shipped.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stockholder_s1"></a>
 <span class="sense"> <span class="geo">especially American English</span>
 <span class="def"> someone who owns <span class="nondv"><span class="refhwd">stock</span><span class="suffix">s</span></span> in a business</span><span class="brequiv"> <span class="synopp">SYN</span> shareholder<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Stockholm
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stockholm_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Stockholm_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stockholm"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Stockholm</span><span class="hyphenation">Stock<span class="hs0"></span>holm</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɒkhəʊm</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstɑːk-</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/p028-000011613.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/p028-000011613.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stockholm_s1"></a>
 <span class="sense"> 
 <span class="def">the capital city of Sweden. It is a port and also an important centre of business, art, and education</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stockily
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockily_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockily_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stocky"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stocky</span><span class="hyphenation">stock<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɒki</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>stockier</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>stockiest</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/3/stocky0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/stocky.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21185,10 +21185,10 @@ stockily
 <span class="sense"> 
 <span class="def">a stocky person is short and heavy and looks strong</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001614957.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">stocky build</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://short#6504937708254a64972bf4d4ccdfcc9d_short_1_s42"><span class="refhwd">short</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stockily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>stockiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stock index
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock index_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stock index_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stock_index"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stock index</span><span class="hyphenation">ˈstock ˌindex</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41stock_index.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/laadstock_index.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21204,10 +21204,10 @@ stock index
 <li>Within a few years, feds also will be able to invest in a small-cap and an international <span class="nodeword">stock</span> index fund.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stock_index_s1"></a>
 <span class="sense"> 
 <span class="def">an official and public list of <span class="nondv"><span class="refhwd">stock</span></span> prices</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stockiness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockiness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockiness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stocky"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stocky</span><span class="hyphenation">stock<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈstɒki</span><span class="amevarpron"><span class="neutral"> $ </span>ˈstɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>stockier</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>stockiest</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/3/stocky0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/stocky.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21339,10 +21339,10 @@ stockiness
 <span class="sense"> 
 <span class="def">a stocky person is short and heavy and looks strong</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001614957.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">stocky build</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://short#6504937708254a64972bf4d4ccdfcc9d_short_1_s42"><span class="refhwd">short</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>stockily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>stockiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 stockinette
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockinette_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_stockinette_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_stockinette"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">stockinette</span><span class="hyphenation">stock<span class="hs0"></span>i<span class="hs0"></span>nette</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌstɒkɪˈnet</span><span class="amevarpron"><span class="neutral"> $ </span>ˌstɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/ld41stockinette.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41stockinette.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -21510,5 +21510,5 @@ stockinette
 <span class="wswd">worsted, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_stockinette_s1"></a>
 <span class="sense"> <span class="geo">especially British English</span>
 <span class="def"> a soft cotton material that stretches, used especially for <span class="nondv"><span class="refhwd">bandage</span><span class="suffix">s</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

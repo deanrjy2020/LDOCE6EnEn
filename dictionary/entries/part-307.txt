@@ -1,5 +1,5 @@
 mess
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mess_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mess_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mess_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mess_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_mess_1"></a>
 <span class="entry">
@@ -2381,10 +2381,10 @@ mess
 <span class="example"><a href="sound://exa/bre/3/p008-001648661.mp3"><img src="img/spkr_g.png"></a>&nbsp;You mess with me, and I'll rip your head off.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mess_2_s28"></a>
 <span class="sense newline"><span class="sensenum">3</span>
 <span class="def">to try changing something, especially in a way that damages or spoils it</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 message
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_message_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_message_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_message_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_message_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_message_1"></a>
 <span class="entry">
@@ -4125,19 +4125,19 @@ message
 <span class="sense"> 
 <span class="def">to send a <span class="nondv"><span class="refhwd">text message</span></span> or another electronic message, for example a message on a <span class="nondv"><span class="refhwd">social networking site</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/ldoce6exa_00589.mp3"><img src="img/spkr_g.png"></a>&nbsp;You can message several people at once.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 message board
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_message board_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_message board_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_message_board"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">message board</span><span class="hyphenation">ˈmessage board</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/ld42message_board.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld42message_board.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_message_board_s1"></a>
 <span class="sense"> 
 <span class="def">a place on a website where you can read or leave messages</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;electronic bulletin board</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messaging
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messaging_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messaging_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messaging"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">messaging</span><span class="hyphenation">mes<span class="hs0"></span>sag<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmesɪdʒɪŋ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/ld41messaging.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/laadmessaging.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4154,10 +4154,10 @@ messaging
 <span class="sense"> 
 <span class="def">the system or process of sending messages using electronic equipment</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001564556.mp3"><img src="img/spkr_g.png"></a>&nbsp;an electronic messaging system</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messed up
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messed up_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messed up_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messed_up"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">messed up</span><span class="hyphenation">ˌmessed ˈup</span><span class="pos"> adjective</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/d/messed_up0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadmessed_up.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4168,10 +4168,10 @@ messed up
 <li>Steve was pretty <span class="nodeword">messed</span> up in high school.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_messed_up_s1"></a>
 <span class="sense"> 
 <span class="def">someone who is messed up has emotional or mental problems because of something that has happened to them</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messenger
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messenger_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messenger_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messenger_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messenger_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_messenger_1"></a>
 <span class="entry">
@@ -4312,10 +4312,10 @@ messenger
 <div class="lemma">messenger</div><table><tbody><tr><td class="header">Simple Form</td></tr><tr><td class="col1">Present</td><td class="col2">I, you, we, they</td><td><span class="verb_form ">messenger</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="verb_form ">messengers</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="verb_form ">messengered</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have </span><span class="verb_form ">messengered</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has </span><span class="verb_form ">messengered</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had </span><span class="verb_form ">messengered</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will </span><span class="verb_form">messenger</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have </span><span class="verb_form ">messengered</span></td></tr></tbody></table><table><tbody><tr><td class="header">Continuous Form</td></tr><tr><td class="col1">Present</td><td class="col2">I</td><td><span class="aux">am </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">is </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1"></td><td class="col2">you, we, they</td><td><span class="aux">are </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, he, she, it</td><td><span class="aux">was </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1"></td><td class="col2">you, we, they</td><td><span class="aux">were </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have been </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has been </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had been </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will be </span><span class="verb_form ">messengering</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have been </span><span class="verb_form ">messengering</span></td></tr></tbody></table></div></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_messenger_2_s1"></a>
 <span class="sense"> 
 <span class="def">to send a letter, package etc somewhere using a messenger</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messenger boy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messenger boy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messenger boy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messenger_boy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">messenger boy</span><span class="hyphenation">ˈmessenger ˌboy</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/ld41messenger_boy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld41messenger_boy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4330,19 +4330,19 @@ messenger boy
 <li>What was so bloody active about being an overblown <span class="nodeword">messenger</span> boy?</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_messenger_boy_s1"></a>
 <span class="sense"> 
 <span class="def">someone who delivered messages to other people as a job in the past</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Messerschmitt
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Messerschmitt_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Messerschmitt_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messerschmitt"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Messerschmitt</span><span class="hyphenation">Mes<span class="hs0"></span>ser<span class="hs0"></span>schmitt</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmesəʃmɪt</span><span class="amevarpron"><span class="neutral"> $ </span>-sər-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/d/p028-000008192.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/p028-000008192.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_messerschmitt_s1"></a>
 <span class="sense"> 
 <span class="def">a type of military aircraft used by Germany in World War II and designed by Willy Messerschmitt <span class="date">(1898–1978) </span>, a German engineer</span><span class="crossref"><span class="neutral"> →</span><a href="entry://Fokker#6504937708254a64972bf4d4ccdfcc9d_fokker"> <span class="refhwd">Fokker</span></a><a href="entry://Junkers#6504937708254a64972bf4d4ccdfcc9d_junkers"><span class="neutral">, </span><span class="refhwd">Junkers</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mess hall
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mess hall_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mess hall_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mess_hall"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mess hall</span><span class="hyphenation">ˈmess hall</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/mess_hall0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/laadmess_hall.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4500,10 +4500,10 @@ mess hall
 <span class="wswd">trooper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mess_hall_s1"></a>
 <span class="sense"> 
 <span class="def">a large room where soldiers eat</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messiah
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messiah_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messiah_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messiah"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">messiah</span><span class="hyphenation">mes<span class="hs0"></span>si<span class="hs0"></span>ah</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈsaɪə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [singular]</span> <a href="sound://hwd/bre/a/messiah0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/messiah.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4545,10 +4545,10 @@ messiah
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">someone who people believe will solve all their problems</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000224116.mp3"><img src="img/spkr_g.png"></a>&nbsp;The club was in desperate need of a new footballing messiah.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messianic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messianic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messianic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messianic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">messianic</span><span class="hyphenation">mes<span class="hs0"></span>si<span class="hs0"></span>an<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmesiˈænɪk◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/6/messianic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/laadmessianic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4899,19 +4899,19 @@ messianic
 <span class="example"><a href="sound://exa/bre/8/p008-000224127.mp3"><img src="img/spkr_g.png"></a>&nbsp;Many young people have an admirable messianic zeal about them.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_messianic_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">relating to or involving the Messiah</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Messi, Lionel
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Messi, Lionel_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Messi, Lionel_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messi_lionel"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Messi, Lionel</span><span class="hyphenation">Mes<span class="hs0"></span>si, Li<span class="hs0"></span>o<span class="hs0"></span>nel</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmesi, ˈlaɪən<i>ə</i>l</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/7/ld5_messi_lionel.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld5_messi_lionel.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_messi_lionel_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1987-) </span> an Argentine football player who is considered by many people to be one of the best players in the world. He joined FC Barcelona in 2000 and has often played for the Argentina national side. With Barcelona he has won La Liga <span class="gloss"><span class="neutral"> (=</span>the first division of the Spanish football league<span class="neutral">)</span></span> four times (2005, 2006, 2009, and 2010), the Copa del Rey once (2009), and the UEFA Champions League twice (2006, 2009). His individual awards include the FIFA Ballon d'Or (2010) and FIFA World Player of the Year (2009).</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messily
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messily_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messily_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">messy</span><span class="hyphenation frequent">mess<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmesi</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>messier</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>messiest</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/0/messy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/messy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5165,10 +5165,10 @@ messily
 <span class="sense newline"><span class="sensenum">3</span>
 <span class="def">making someone or something dirty or untidy</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001564537.mp3"><img src="img/spkr_g.png"></a>&nbsp;messy jobs like plumbing, plastering, and tiling</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>messily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>messiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messiness
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messiness_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messiness_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">messy</span><span class="hyphenation frequent">mess<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmesi</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>messier</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>messiest</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/0/messy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/messy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5422,10 +5422,10 @@ messiness
 <span class="sense newline"><span class="sensenum">3</span>
 <span class="def">making someone or something dirty or untidy</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001564537.mp3"><img src="img/spkr_g.png"></a>&nbsp;messy jobs like plumbing, plastering, and tiling</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>messily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>messiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Messrs
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Messrs_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Messrs_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messrs"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Messrs</span><span class="hyphenation">Mes<span class="hs0"></span>srs</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="lexvar">Messrs.</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmesəz</span><span class="amevarpron"><span class="neutral"> $ </span>-ərz</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/8/messrs0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/messrs.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5500,10 +5500,10 @@ Messrs
 <span class="sense"> 
 <span class="def">the plural of <span class="nondv"><span class="refhwd">Mr</span></span>, used especially in the names of companies</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000224147.mp3"><img src="img/spkr_g.png"></a>&nbsp;Messrs Ford and Dobson</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 messy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_messy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_messy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">messy</span><span class="hyphenation frequent">mess<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmesi</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span><span class="pos"> adjective</span><span class="inflections"><span class="neutral"> (</span><span class="comp"><span class="infllab">comparative </span>messier</span><span class="superl"><span class="neutral">, </span><span class="infllab">superlative </span>messiest</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/0/messy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/messy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5757,10 +5757,10 @@ messy
 <span class="sense newline"><span class="sensenum">3</span>
 <span class="def">making someone or something dirty or untidy</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001564537.mp3"><img src="img/spkr_g.png"></a>&nbsp;messy jobs like plumbing, plastering, and tiling</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>messily</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>messiness</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mestizo
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mestizo_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mestizo_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mestizo"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mestizo</span><span class="hyphenation">mes<span class="hs0"></span>ti<span class="hs0"></span>zo</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">meˈstiːzəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>-zoʊ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>mestizos</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/ld41mestizo.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/mestizo.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5948,10 +5948,10 @@ mestizo
 <span class="wswd">Yiddish, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mestizo_s1"></a>
 <span class="sense"> 
 <span class="def">someone who has one Hispanic parent and one Native American parent</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Met
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Met_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Met_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_met_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Met, the</span><span class="hyphenation">Met, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">met</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/9/p028-000008195.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/met__the_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_met_the_s1"></a>
@@ -5959,10 +5959,10 @@ Met
 <span class="def">the <span class="nondv"><span class="refhwd">Metropolitan Museum of Arts</span></span> in New York</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_met_the_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the <span class="nondv"><span class="refhwd">Metropolitan Opera</span></span> in New York</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 met
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_met_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_met_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_met"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">met</span><span class="hyphenation">met</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">met</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/e/brelasdemet.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/met1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6172,10 +6172,10 @@ met
 <span class="example"><span class="neutral">· </span>He had never before <span class="colloinexa">met</span> a <span class="colloinexa">woman</span> so entirely free of the constraints which he had come to associate with being female.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_met_s1"></a>
 <span class="sense"> 
 <span class="def">the past tense and past participle of <span class="nondv"><span class="refhwd">meet</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meta-
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meta-_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meta-_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meta_"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meta-</span><span class="hyphenation">meta-</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">metə</span><span class="neutral">/</span></span><span class="pos"> prefix</span> <a href="sound://hwd/ame/2/meta__pre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6189,10 +6189,10 @@ meta-
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">relating to a change of state or position</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001759879.mp3"><img src="img/spkr_g.png"></a>&nbsp;metabolism <span class="gloss"><span class="neutral"> (=</span>the process of changing food into energy<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metabolic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metabolic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metabolic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metabolic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metabolic</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>bol<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈbɒlɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈbɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/e/ld41metabolic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41metabolic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6277,19 +6277,19 @@ metabolic
 <span class="example"><a href="sound://exa/bre/0/p008-001759895.mp3"><img src="img/spkr_g.png"></a>&nbsp;Fish normally have a high metabolic rate.</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001759896.mp3"><img src="img/spkr_g.png"></a>&nbsp;Exercise can increase your metabolic rate.</span></span>
 <span class="example"><a href="sound://exa/bre/2/p008-001759897.mp3"><img src="img/spkr_g.png"></a>&nbsp;the metabolic activity of the brain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metabolic syndrome
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metabolic syndrome_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metabolic syndrome_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metabolic_syndrome"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metabolic syndrome</span><span class="hyphenation">ˌmetabolic ˈsyndrome</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/metabolic_synd1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/metabolic_synd1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metabolic_syndrome_s1"></a>
 <span class="sense"> 
 <span class="def">a combination of medical conditions, including high blood pressure and high levels of <span class="nondv"><span class="refhwd">cholesterol</span></span> in the body, that increase someone's risk of getting heart disease or having a heart attack</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metabolism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metabolism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metabolism_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metabolism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metabolism</span><span class="hyphenation">me<span class="hs0"></span>tab<span class="hs0"></span>o<span class="hs0"></span>lis<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈtæbəlɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/5/metabolism0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/metabolism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6769,10 +6769,10 @@ metabolism
 <span class="example"><a href="sound://exa/bre/c/p008-001648665.mp3"><img src="img/spkr_g.png"></a>&nbsp;This drug speeds up your metabolism.</span><span class="colloexa"><span class="collo">protein/carbohydrate/alcohol etc metabolism</span>
 <span class="example"><a href="sound://exa/bre/3/p008-001564542.mp3"><img src="img/spkr_g.png"></a>&nbsp;The vast majority of alcohol metabolism occurs in the liver.</span></span><span class="gramexa"><span class="propformprep">metabolism of</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001564543.mp3"><img src="img/spkr_g.png"></a>&nbsp;the metabolism of fat by the liver</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metabolize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metabolize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metabolize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metabolize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metabolize</span><span class="hyphenation">me<span class="hs0"></span>ta<span class="hs0"></span>bol<span class="hs0"></span>ize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> metabolise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈtæbəlaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/9/ld41metabolize.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/metabolize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -7204,10 +7204,10 @@ metabolize
 <span class="wswd">yolk, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metabolize_s1"></a>
 <span class="sense"> 
 <span class="def">to change food in your body into energy and new cells, using chemical processes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metadata
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metadata_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metadata_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metadata"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metadata</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>da<span class="hs0"></span>ta</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetədeɪtə</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural, uncountable]</span> <a href="sound://hwd/bre/5/ld42metadata.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld42metadata.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -8298,10 +8298,10 @@ metadata
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metadata_s1"></a>
 <span class="sense"> 
 <span class="def">information that describes what is contained in large computer <span class="nondv"><span class="refhwd">database</span><span class="suffix">s</span></span>, for example who wrote the information, what it is for, and in what form it is stored</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metal</span><span class="hyphenation frequent">met<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetl</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/2/metal0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/metal.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8785,10 +8785,10 @@ metal
 <span class="example"><a href="sound://exa/bre/4/p008-001533402.mp3"><img src="img/spkr_g.png"></a>&nbsp;a small black metal box</span>
 <span class="example"><a href="sound://exa/bre/d/p008-001752976.mp3"><img src="img/spkr_g.png"></a>&nbsp;They traded in gold and other <span class="colloinexa">precious metals</span> <span class="gloss"><span class="neutral"> (=</span>valuable metals used especially for making jewellery<span class="neutral">)</span></span>.</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001752981.mp3"><img src="img/spkr_g.png"></a>&nbsp;The old trucks were sold as <span class="colloinexa">scrap metal</span> <span class="gloss"><span class="neutral"> (=</span>old metal that is melted and used again<span class="neutral">)</span></span>.</span></span><span class="tail"><span class="crossref"><span class="neutral"> →</span><a href="entry://heavy metal#6504937708254a64972bf4d4ccdfcc9d_heavy_metal"> <span class="refhwd">heavy metal</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metalanguage
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metalanguage_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metalanguage_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metalanguage"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metalanguage</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>lan<span class="hs0"></span>guage</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetəˌlæŋɡwɪdʒ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/7/metalanguage0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/metalanguage.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -8999,10 +8999,10 @@ metalanguage
 <span class="wswd">vowel, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metalanguage_s1"></a>
 <span class="sense"> 
 <span class="def">words that are used for talking about or describing language</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metal detector
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metal detector_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metal detector_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metal_detector"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metal detector</span><span class="hyphenation">ˈmetal deˌtector</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/brelasdemetal_detector.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/metal_detector.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9196,10 +9196,10 @@ metal detector
 <span class="def">a machine used to find pieces of metal that are buried under the ground</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metal_detector_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a special frame that you walk through at an airport, used to check for weapons made of metal</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metal fatigue
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metal fatigue_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metal fatigue_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metal_fatigue"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metal fatigue</span><span class="hyphenation">ˈmetal faˌtigue</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/metal_fatigue0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadmetal_fatigue.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9260,10 +9260,10 @@ metal fatigue
 <span class="wswd">wind tunnel, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metal_fatigue_s1"></a>
 <span class="sense"> 
 <span class="def">weakness in metal that makes it likely to break, caused for example by frequent shaking over a long period</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metallic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metallic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metallic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metallic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metallic</span><span class="hyphenation">me<span class="hs0"></span>tal<span class="hs0"></span>lic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈtælɪk</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/metallic0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/metallic.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9521,10 +9521,10 @@ metallic
 <span class="sense"><span class="sensenum">5</span>
 <span class="def">made of metal or containing metal</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000224348.mp3"><img src="img/spkr_g.png"></a>&nbsp;metallic particles</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metallurgical
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metallurgical_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metallurgical_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metallurgy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metallurgy</span><span class="hyphenation">met<span class="hs0"></span>al<span class="hs0"></span>lur<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈtælədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>ˈmetəlɜːrdʒi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/6/ld41metallurgy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/metallurgy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9582,10 +9582,10 @@ metallurgical
 <span class="wswd">toxicology, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metallurgy_s1"></a>
 <span class="sense"> 
 <span class="def">the scientific study of metals and their uses</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>metallurgist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>metallurgical</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈlɜːdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metallurgist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metallurgist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metallurgist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metallurgy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metallurgy</span><span class="hyphenation">met<span class="hs0"></span>al<span class="hs0"></span>lur<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈtælədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>ˈmetəlɜːrdʒi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/6/ld41metallurgy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/metallurgy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9643,10 +9643,10 @@ metallurgist
 <span class="wswd">toxicology, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metallurgy_s1"></a>
 <span class="sense"> 
 <span class="def">the scientific study of metals and their uses</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>metallurgist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>metallurgical</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈlɜːdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metallurgy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metallurgy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metallurgy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metallurgy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metallurgy</span><span class="hyphenation">met<span class="hs0"></span>al<span class="hs0"></span>lur<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈtælədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>ˈmetəlɜːrdʒi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/6/ld41metallurgy.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/metallurgy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9704,10 +9704,10 @@ metallurgy
 <span class="wswd">toxicology, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metallurgy_s1"></a>
 <span class="sense"> 
 <span class="def">the scientific study of metals and their uses</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>metallurgist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span><span class="runon"><span class="deriv"><span>—</span>metallurgical</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈlɜːdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metalwork
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metalwork_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metalwork_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metalwork"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metalwork</span><span class="hyphenation">met<span class="hs0"></span>al<span class="hs0"></span>work</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetlwɜːk</span><span class="amevarpron"><span class="neutral"> $ </span>-wɜːrk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/ld41metalwork.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/metalwork.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9955,10 +9955,10 @@ metalwork
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the activity or skill of making metal objects</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000224380.mp3"><img src="img/spkr_g.png"></a>&nbsp;Students can study woodwork or metalwork.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>metalworker</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metalworker
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metalworker_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metalworker_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metalwork"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metalwork</span><span class="hyphenation">met<span class="hs0"></span>al<span class="hs0"></span>work</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetlwɜːk</span><span class="amevarpron"><span class="neutral"> $ </span>-wɜːrk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/9/ld41metalwork.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/metalwork.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10206,19 +10206,19 @@ metalworker
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the activity or skill of making metal objects</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-000224380.mp3"><img src="img/spkr_g.png"></a>&nbsp;Students can study woodwork or metalwork.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>metalworker</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metamaterial
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metamaterial_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metamaterial_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metamaterial"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metamaterial</span><span class="hyphenation">met·a·ma·te·ri·al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetəməˌtɪəriəl</span><span class="amevarpron"><span class="neutral"> $ </span>-ˌtɪr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/1/ld5_metamaterial.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld5_metamaterial.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metamaterial_s1"></a>
 <span class="sense"> 
 <span class="def">an artificial material that has qualities that natural materials do not have</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metamorphic
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metamorphic_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metamorphic_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metamorphic"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metamorphic</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>mor<span class="hs0"></span>phic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈmɔːfɪk</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɔːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/d/lpd_metamorphic.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/metamorphic_adj.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -10428,10 +10428,10 @@ metamorphic
 <span class="sense"> 
 <span class="def">metamorphic rock is formed by the continuous effects of pressure, heat, or water</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/ldoce5_exa001033.mp3"><img src="img/spkr_g.png"></a>&nbsp;This metamorphic rock has been compressed for millions of years.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metamorphose
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metamorphose_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metamorphose_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metamorphose"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metamorphose</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>mor<span class="hs0"></span>phose</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈmɔːfəʊz</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɔːrfoʊz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/b/ld41metamorphose.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41metamorphose.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -10454,10 +10454,10 @@ metamorphose
 <span class="sense"> 
 <span class="def">to change completely and become something different, or to make something change in this way</span><span class="relatedwd"><span class="neutral"> → </span>transform</span><span class="gramexa"><span class="propformprep">metamorphose into</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001753139.mp3"><img src="img/spkr_g.png"></a>&nbsp;From an easy-going young girl, she had metamorphosed into a neurotic middle-aged woman.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metamorphosis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metamorphosis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metamorphosis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metamorphosis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metamorphosis</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>mor<span class="hs0"></span>pho<span class="hs0"></span>sis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈmɔːfəsɪs</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈmɔːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>metamorphoses</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-siːz</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/b/metamorphosis0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/metamorphosis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -10909,10 +10909,10 @@ metamorphosis
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a process in which a young insect, <span class="nondv"><span class="refhwd">frog</span></span> etc changes into another stage in its development</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001533419.mp3"><img src="img/spkr_g.png"></a>&nbsp;Beetles undergo a complete metamorphosis in their life cycle.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metaphor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphor_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metaphor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metaphor</span><span class="hyphenation frequent">met<span class="hs0"></span>a<span class="hs0"></span>phor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetəfə, -fɔː</span><span class="amevarpron"><span class="neutral"> $ </span>-fɔːr</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/7/ld44metaphor.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/metaphor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11298,10 +11298,10 @@ metaphor
 <span class="example"><span class="neutral">· </span>In a mixed metaphor, she said 'he stepped up to the plate and took the bull by the horns.'</span></span>
 <span class="collocate"><span class="colloc collo">a religious/military/biological etc metaphor</span>
 <span class="example"><span class="neutral">· </span>He uses a military metaphor to describe these women as 'storming' the castle of male power.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metaphorical
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphorical_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphorical_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metaphorical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metaphorical</span><span class="hyphenation frequent">met<span class="hs0"></span>a<span class="hs0"></span>phor<span class="hs0"></span>i<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈfɒrɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈfɔː-, -ˈfɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/ld41metaphorical.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/metaphorical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11557,10 +11557,10 @@ metaphorical
 <span class="def">used to show that you are using a metaphor</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001753002.mp3"><img src="img/spkr_g.png"></a>&nbsp;his need to escape from the metaphorical chains that held him</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>metaphorically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000224457.mp3"><img src="img/spkr_g.png"></a>&nbsp;She was, literally and metaphorically, in perfect shape.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metaphorically
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphorically_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphorically_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metaphorical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metaphorical</span><span class="hyphenation frequent">met<span class="hs0"></span>a<span class="hs0"></span>phor<span class="hs0"></span>i<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈfɒrɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈfɔː-, -ˈfɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/ld41metaphorical.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/metaphorical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11816,10 +11816,10 @@ metaphorically
 <span class="def">used to show that you are using a metaphor</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001753002.mp3"><img src="img/spkr_g.png"></a>&nbsp;his need to escape from the metaphorical chains that held him</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>metaphorically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-000224457.mp3"><img src="img/spkr_g.png"></a>&nbsp;She was, literally and metaphorically, in perfect shape.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metaphysical
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphysical_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphysical_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metaphysical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metaphysical</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>phys<span class="hs0"></span>i<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈfɪzɪk<i>ə</i>l◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/ld41metaphysical.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/metaphysical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11880,10 +11880,10 @@ metaphysical
 <span class="sense"> 
 <span class="def">concerned with the study of metaphysics</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001753003.mp3"><img src="img/spkr_g.png"></a>&nbsp;A lot of scientists don't like discussing metaphysical matters.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metaphysics
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphysics_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metaphysics_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metaphysics"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metaphysics</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>phys<span class="hs0"></span>ics</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈfɪzɪks</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/ld41metaphysics.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/metaphysics.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -11943,19 +11943,19 @@ metaphysics
 <span class="wswd">yin and yang, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metaphysics_s1"></a>
 <span class="sense"> 
 <span class="def">the part of <span class="nondv"><span class="refhwd">philosophy</span></span> that is concerned with trying to understand and describe the nature of truth, life, and <span class="nondv"><span class="refhwd">reality</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metatarsal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metatarsal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metatarsal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metatarsal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metatarsal</span><span class="hyphenation">met<span class="hs0"></span>a<span class="hs0"></span>tar<span class="hs0"></span>sal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetəˈtɑːs<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ɑːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/1/lpd_metatarsal.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/metatarsal_n.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metatarsal_s1"></a>
 <span class="sense"> 
 <span class="def">one of the five bones that stretch from the heel to the toes</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mete
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mete_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mete_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mete"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mete</span><span class="hyphenation">mete</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">miːt</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/c/meet_adj0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/meat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11993,10 +11993,10 @@ mete
 <span class="def">if you mete out a punishment, you give it to someone</span><span class="gramexa"><span class="propformprep">mete out to</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001753006.mp3"><img src="img/spkr_g.png"></a>&nbsp;He felt he had a right to mete out physical punishment to the children.</span></span>
 <span class="example"><a href="sound://exa/bre/0/p008-000224509.mp3"><img src="img/spkr_g.png"></a>&nbsp;Judges are meting out harsh sentences for car theft.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meteor
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteor_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteor_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meteor"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meteor</span><span class="hyphenation">me<span class="hs0"></span>te<span class="hs0"></span>or</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmiːtiə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/brelasdemeteor.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/meteor.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12146,10 +12146,10 @@ meteor
 <span class="def">a piece of rock or metal that travels through space, and makes a bright line in the night sky when it falls down towards the Earth</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-001753007.mp3"><img src="img/spkr_g.png"></a>&nbsp;Astronomers track large meteors using radar.</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001533426.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">meteor shower</span> <span class="gloss"><span class="neutral"> (=</span>a lot of meteors that fall down towards the Earth at the same time<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meteoric
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteoric_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteoric_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meteoric"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meteoric</span><span class="hyphenation">me<span class="hs0"></span>te<span class="hs0"></span>or<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmiːtiˈɒrɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɔːrɪk, -ˈɑːrɪk</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/meteoric0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/meteoric.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12366,10 +12366,10 @@ meteoric
 <span class="def"> from a <span class="nondv"><span class="refhwd">meteor</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000224542.mp3"><img src="img/spkr_g.png"></a>&nbsp;meteoric iron</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>meteorically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001533429.mp3"><img src="img/spkr_g.png"></a>&nbsp;His career faded as meteorically as it grew.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meteorically
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorically_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorically_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meteoric"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meteoric</span><span class="hyphenation">me<span class="hs0"></span>te<span class="hs0"></span>or<span class="hs0"></span>ic</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmiːtiˈɒrɪk◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɔːrɪk, -ˈɑːrɪk</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/e/meteoric0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/meteoric.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12586,10 +12586,10 @@ meteorically
 <span class="def"> from a <span class="nondv"><span class="refhwd">meteor</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-000224542.mp3"><img src="img/spkr_g.png"></a>&nbsp;meteoric iron</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>meteorically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-001533429.mp3"><img src="img/spkr_g.png"></a>&nbsp;His career faded as meteorically as it grew.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meteorite
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorite_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorite_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meteorite"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meteorite</span><span class="hyphenation">me<span class="hs0"></span>te<span class="hs0"></span>o<span class="hs0"></span>rite</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmiːtiəraɪt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/meteorite0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/meteorite.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -12741,10 +12741,10 @@ meteorite
 <span class="example"><span class="neutral">· </span>This is the source of the fragments that we <span class="colloinexa">know</span> as iron <span class="colloinexa">meteorites</span>.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_meteorite_s1"></a>
 <span class="sense"> 
 <span class="def">a piece of rock or metal from space that has landed on Earth</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meteorological
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorological_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorological_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meteorology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meteorology</span><span class="hyphenation">me<span class="hs0"></span>te<span class="hs0"></span>o<span class="hs0"></span>rol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmiːtiəˈrɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈrɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/meteorology0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/meteorology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12788,19 +12788,19 @@ meteorological
 <span class="def">the scientific study of weather conditions</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>meteorologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001753026.mp3"><img src="img/spkr_g.png"></a>&nbsp;The storms have baffled meteorologists in the United States.</span></span><span class="runon"><span class="deriv"><span>—</span>meteorological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmiːtiərəˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/ldoce5_exa001034.mp3"><img src="img/spkr_g.png"></a>&nbsp;satellites that provide meteorological data to the National Weather Service</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Meteorological Office
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Meteorological Office_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Meteorological Office_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meteorological_office_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Meteorological Office, the</span><span class="hyphenation">ˌMeteoroˈlogical ˌOffice, the</span> <a href="sound://hwd/bre/e/p028-000008197.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld5_meteorologica.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_meteorological_office_the_s1"></a>
 <span class="sense"> 
 <span class="def">the full name of the <span class="nondv"><span class="refhwd">met office</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meteorologist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorologist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorologist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meteorology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meteorology</span><span class="hyphenation">me<span class="hs0"></span>te<span class="hs0"></span>o<span class="hs0"></span>rol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmiːtiəˈrɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈrɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/meteorology0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/meteorology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12844,10 +12844,10 @@ meteorologist
 <span class="def">the scientific study of weather conditions</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>meteorologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001753026.mp3"><img src="img/spkr_g.png"></a>&nbsp;The storms have baffled meteorologists in the United States.</span></span><span class="runon"><span class="deriv"><span>—</span>meteorological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmiːtiərəˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/ldoce5_exa001034.mp3"><img src="img/spkr_g.png"></a>&nbsp;satellites that provide meteorological data to the National Weather Service</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meteorology
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorology_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meteorology_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meteorology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meteorology</span><span class="hyphenation">me<span class="hs0"></span>te<span class="hs0"></span>o<span class="hs0"></span>rol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmiːtiəˈrɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈrɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/meteorology0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/meteorology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12891,10 +12891,10 @@ meteorology
 <span class="def">the scientific study of weather conditions</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>meteorologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001753026.mp3"><img src="img/spkr_g.png"></a>&nbsp;The storms have baffled meteorologists in the United States.</span></span><span class="runon"><span class="deriv"><span>—</span>meteorological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmiːtiərəˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/ldoce5_exa001034.mp3"><img src="img/spkr_g.png"></a>&nbsp;satellites that provide meteorological data to the National Weather Service</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 -meter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-meter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-meter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d__meter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">-meter</span><span class="hyphenation">-meter</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">miːtə, mɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>-tər</span><span class="neutral">/</span></span><span class="pos"> suffix</span><span class="gram"> [in nouns]</span> <a href="sound://hwd/ame/e/_meter_suf.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13111,10 +13111,10 @@ meteorology
 <span class="sense"> 
 <span class="def">an instrument for measuring something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/ldoce5_exa001035.mp3"><img src="img/spkr_g.png"></a>&nbsp;a thermometer<span class="gloss"><span class="neutral"> (=</span>an instrument for measuring heat<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meter_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meter_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meter_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_meter_1"></a>
 <span class="entry">
@@ -13933,10 +13933,10 @@ meter
 <span class="sense"> 
 <span class="def">to measure how much of something is used, and how much you must pay for it, by using a meter</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001753037.mp3"><img src="img/spkr_g.png"></a>&nbsp;All our water is metered now.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meter maid
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meter maid_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meter maid_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meter_maid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meter maid</span><span class="hyphenation">ˈmeter maid</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span><span class="registerlab"> old-fashioned</span> <a href="sound://hwd/bre/7/meter_maid0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/meter_maid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -14386,10 +14386,10 @@ meter maid
 <span class="wswd">write-off, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_meter_maid_s1"></a>
 <span class="sense"> 
 <span class="def">a woman whose job is to make sure that cars are not parked illegally</span><span class="brequiv"> <span class="synopp">SYN</span> traffic warden<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methadone
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methadone_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methadone_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methadone"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methadone</span><span class="hyphenation">meth<span class="hs0"></span>a<span class="hs0"></span>done</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmeθədəʊn</span><span class="amevarpron"><span class="neutral"> $ </span>-doʊn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/4/methadone0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/methadone.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14519,19 +14519,19 @@ methadone
 <span class="wswd">withdrawal symptoms, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_methadone_s1"></a>
 <span class="sense"> 
 <span class="def">a drug that is often given to people who are trying to stop taking <span class="nondv"><span class="refhwd">heroin</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methamphetamine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methamphetamine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methamphetamine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methamphetamine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methamphetamine</span><span class="hyphenation">meth<span class="hs0"></span>am<span class="hs0"></span>phet<span class="hs0"></span>a<span class="hs0"></span>mine</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθæmˈfetəmiːn, -mɪn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/b/lpd_methamphetami.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/laadmethamphetamine.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_methamphetamine_s1"></a>
 <span class="sense"> 
 <span class="def">an illegal drug that gives a feeling of energy</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methane
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methane_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methane_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methane"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methane</span><span class="hyphenation">me<span class="hs0"></span>thane</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmiːθeɪn</span><span class="amevarpron"><span class="neutral"> $ </span>ˈme-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/methane0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/methane.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14756,10 +14756,10 @@ methane
 <span class="sense"> 
 <span class="def">a gas that you cannot see or smell, which can be burned to give heat</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001533442.mp3"><img src="img/spkr_g.png"></a>&nbsp;Methane is one of the principal gases contributing to the greenhouse effect.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methanol
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methanol_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methanol_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methanol"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methanol</span><span class="hyphenation">meth<span class="hs0"></span>a<span class="hs0"></span>nol</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmeθənɒl</span><span class="amevarpron"><span class="neutral"> $ </span>-nɒːl, -nɑːl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/b/ld41methanol.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/methanol.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15113,10 +15113,10 @@ methanol
 <span class="wswd">zapper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_methanol_s1"></a>
 <span class="sense"> 
 <span class="def">a type of poisonous alcohol that can be made from wood</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methinks
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methinks_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methinks_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methinks"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methinks</span><span class="hyphenation">me<span class="hs0"></span>thinks</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">mɪˈθɪŋks</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="pasttense"><span class="infllab">past tense </span>methought</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-ˈθɔːt</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθɒːt</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [transitive]</span><span class="registerlab"> old use</span> <a href="sound://hwd/bre/f/ld41methinks.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/methinks.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15132,10 +15132,10 @@ methinks
 <span class="sense"> 
 <span class="def">I think</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000224688.mp3"><img src="img/spkr_g.png"></a>&nbsp;Methinks he is not mistaken.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 method
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_method_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_method_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_method"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">method</span><span class="hyphenation frequent">meth<span class="hs0"></span>od</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmeθəd</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/6/method0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/method.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15782,10 +15782,10 @@ method
 <span class="example"><span class="neutral">· </span>You can choose between several different <span class="colloinexa">modes of operation</span>.</span>
 <span class="example"><span class="neutral">· </span>the most efficient mode of transportation</span>
 <span class="example"><span class="neutral">· </span>Withdrawing a child from class is still the preferred mode of providing extra help to that child.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methodical
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodical_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodical_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methodical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methodical</span><span class="hyphenation">me<span class="hs0"></span>thod<span class="hs0"></span>i<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈθɒdɪk<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθɑː-</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/methodical0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/methodical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15900,10 +15900,10 @@ methodical
 <span class="example"><a href="sound://exa/bre/0/p008-000224732.mp3"><img src="img/spkr_g.png"></a>&nbsp;She's a very methodical person.</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001533447.mp3"><img src="img/spkr_g.png"></a>&nbsp;He had a neat, methodical mind.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>methodically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000224739.mp3"><img src="img/spkr_g.png"></a>&nbsp;He went through the papers methodically, one by one.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methodically
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodically_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodically_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methodical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methodical</span><span class="hyphenation">me<span class="hs0"></span>thod<span class="hs0"></span>i<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈθɒdɪk<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθɑː-</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/f/methodical0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/methodical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16018,10 +16018,10 @@ methodically
 <span class="example"><a href="sound://exa/bre/0/p008-000224732.mp3"><img src="img/spkr_g.png"></a>&nbsp;She's a very methodical person.</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001533447.mp3"><img src="img/spkr_g.png"></a>&nbsp;He had a neat, methodical mind.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>methodically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000224739.mp3"><img src="img/spkr_g.png"></a>&nbsp;He went through the papers methodically, one by one.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Methodism
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Methodism_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Methodism_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Methodism_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Methodism_2"><span class="deriv">Methodism</span> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_methodism"></a>
 <span class="entry">
@@ -16406,10 +16406,10 @@ Methodism
 <span class="sense"> 
 <span class="def">someone who belongs to a Christian religious group that follows the ideas of John Wesley</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Methodist</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001753038.mp3"><img src="img/spkr_g.png"></a>&nbsp;a Methodist chapel</span></span><span class="runon"><span class="deriv"><span>—</span>Methodism</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Methodist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Methodist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Methodist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methodist"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Methodist</span><span class="hyphenation">Meth<span class="hs0"></span>o<span class="hs0"></span>dist</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmeθədɪst</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/methodist0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadmethodist.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16787,10 +16787,10 @@ Methodist
 <span class="sense"> 
 <span class="def">someone who belongs to a Christian religious group that follows the ideas of John Wesley</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>Methodist</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001753038.mp3"><img src="img/spkr_g.png"></a>&nbsp;a Methodist chapel</span></span><span class="runon"><span class="deriv"><span>—</span>Methodism</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methodological
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodological_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodological_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methodology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methodology</span><span class="hyphenation frequent">meth<span class="hs0"></span>o<span class="hs0"></span>dol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθəˈdɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈdɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>methodologies</span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/5/methodology0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/methodology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16864,10 +16864,10 @@ methodological
 <span class="example"><a href="sound://exa/bre/4/p008-001753043.mp3"><img src="img/spkr_g.png"></a>&nbsp;There are some differences in methodology between the two studies.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>methodological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθədəˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001533453.mp3"><img src="img/spkr_g.png"></a>&nbsp;There are a few methodological issues we need to discuss.</span></span><span class="runon"><span class="deriv"><span>—</span>methodologically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001533454.mp3"><img src="img/spkr_g.png"></a>&nbsp;The study was methodologically flawed.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methodologically
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodologically_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodologically_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methodology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methodology</span><span class="hyphenation frequent">meth<span class="hs0"></span>o<span class="hs0"></span>dol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθəˈdɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈdɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>methodologies</span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/5/methodology0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/methodology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16941,10 +16941,10 @@ methodologically
 <span class="example"><a href="sound://exa/bre/4/p008-001753043.mp3"><img src="img/spkr_g.png"></a>&nbsp;There are some differences in methodology between the two studies.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>methodological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθədəˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001533453.mp3"><img src="img/spkr_g.png"></a>&nbsp;There are a few methodological issues we need to discuss.</span></span><span class="runon"><span class="deriv"><span>—</span>methodologically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001533454.mp3"><img src="img/spkr_g.png"></a>&nbsp;The study was methodologically flawed.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methodology
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodology_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methodology_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methodology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methodology</span><span class="hyphenation frequent">meth<span class="hs0"></span>o<span class="hs0"></span>dol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθəˈdɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈdɑː-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>methodologies</span><span class="neutral">)</span></span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/5/methodology0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/methodology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17018,19 +17018,19 @@ methodology
 <span class="example"><a href="sound://exa/bre/4/p008-001753043.mp3"><img src="img/spkr_g.png"></a>&nbsp;There are some differences in methodology between the two studies.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>methodological</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθədəˈlɒdʒɪk<i>ə</i>l◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈlɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001533453.mp3"><img src="img/spkr_g.png"></a>&nbsp;There are a few methodological issues we need to discuss.</span></span><span class="runon"><span class="deriv"><span>—</span>methodologically</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-kli</span><span class="neutral">/</span></span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001533454.mp3"><img src="img/spkr_g.png"></a>&nbsp;The study was methodologically flawed.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methought
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methought_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methought_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methought"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methought</span><span class="hyphenation">me<span class="hs0"></span>thought</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">mɪˈθɔːt</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθɒːt</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/d/ld44methought.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/ld41methought.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_methought_s1"></a>
 <span class="sense"> 
 <span class="def">the past tense of <span class="nondv"><span class="refhwd">methinks</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meths
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meths_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meths_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meths"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meths</span><span class="hyphenation">meths</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">meθs</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/1/ld41meths.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld41meths.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17453,19 +17453,19 @@ meths
 <span class="wswd">writing paper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_meths_s1"></a>
 <span class="sense"> <span class="geo">British English</span><span class="registerlab"> informal</span>
 <span class="def"> <span class="nondv"><span class="refhwd">methylated spirits</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Methuselah
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Methuselah_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Methuselah_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methuselah"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Methuselah</span><span class="hyphenation">Me<span class="hs0"></span>thu<span class="hs0"></span>se<span class="hs0"></span>lah</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌməˈθjuːzələ</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈθuː-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/1/ld41methuselah.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/methuselah.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_methuselah_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_methuselah_s2"></a><span class="lexunit">as old as Methuselah</span>
 <span class="def"> very old</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methyl alcohol
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methyl alcohol_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methyl alcohol_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methyl_alcohol"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methyl alcohol</span><span class="hyphenation">meth<span class="hs0"></span>yl al<span class="hs0"></span>co<span class="hs0"></span>hol</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθəl ˈælkəhɒl, ˌmiːθaɪl-</span><span class="amevarpron"><span class="neutral"> $ </span>-hɒːl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/0/ld41methyl_alcohol.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/methyl_alcohol.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17807,10 +17807,10 @@ methyl alcohol
 <span class="wswd">zapper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_methyl_alcohol_s1"></a>
 <span class="sense"> 
 <span class="def">a poisonous alcohol that can be made from wood</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;methanol</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 methylated spirits
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methylated spirits_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_methylated spirits_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_methylated_spirits"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">methylated spirits</span><span class="hyphenation">meth<span class="hs0"></span>yl<span class="hs0"></span>at<span class="hs0"></span>ed spir<span class="hs0"></span>its</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmeθəleɪtəd ˈspɪrəts</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/c/ld41methylated_spi.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld41methylated_spi.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17823,10 +17823,10 @@ methylated spirits
 <li>Quick tips for summer stain removal Grass Grass stains on polyester cricketing flannels can be removed with Swarfega or <span class="nodeword">methylated</span> spirits.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_methylated_spirits_s1"></a>
 <span class="sense"> 
 <span class="def">a type of alcohol that is burned in lamps, heaters etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meticulous
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meticulous_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meticulous_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meticulous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meticulous</span><span class="hyphenation">me<span class="hs0"></span>tic<span class="hs0"></span>u<span class="hs0"></span>lous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈtɪkjələs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/meticulous0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadmeticulous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17962,10 +17962,10 @@ meticulous
 <span class="example"><a href="sound://exa/bre/f/p008-001533458.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was meticulous in his use of words.</span></span><span class="gramexa"><span class="propformprep">meticulous about</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001533459.mp3"><img src="img/spkr_g.png"></a>&nbsp;He has always been so meticulous about his appearance.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://careful#6504937708254a64972bf4d4ccdfcc9d_careful_s9"><span class="refhwd">careful</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>meticulously</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001533460.mp3"><img src="img/spkr_g.png"></a>&nbsp;The attack was meticulously planned and executed.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 meticulously
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meticulously_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_meticulously_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_meticulous"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">meticulous</span><span class="hyphenation">me<span class="hs0"></span>tic<span class="hs0"></span>u<span class="hs0"></span>lous</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">məˈtɪkjələs</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/meticulous0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadmeticulous.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18101,10 +18101,10 @@ meticulously
 <span class="example"><a href="sound://exa/bre/f/p008-001533458.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was meticulous in his use of words.</span></span><span class="gramexa"><span class="propformprep">meticulous about</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001533459.mp3"><img src="img/spkr_g.png"></a>&nbsp;He has always been so meticulous about his appearance.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://careful#6504937708254a64972bf4d4ccdfcc9d_careful_s9"><span class="refhwd">careful</span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>meticulously</span><span class="pos"> adverb</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001533460.mp3"><img src="img/spkr_g.png"></a>&nbsp;The attack was meticulously planned and executed.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metier
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metier_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metier_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metier"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metier</span><span class="hyphenation">met<span class="hs0"></span>i<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetieɪ,ˈmeɪ-</span><span class="amevarpron"><span class="neutral"> $ </span>meˈtjeɪ,ˈmetjeɪ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually singular]</span> <a href="sound://hwd/bre/9/metier0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laadmetier.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18124,28 +18124,28 @@ metier
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> someone's metier is the type of work or activity that they enjoy doing because they have a natural ability to do it well</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001753055.mp3"><img src="img/spkr_g.png"></a>&nbsp;Acting is not my metier.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Met Office
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Met Office_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Met Office_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_met_office_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Met Office, the</span><span class="hyphenation">ˈMet ˌOffice, the</span> <a href="sound://hwd/bre/6/p028-000008201.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/lpd_met_office.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_met_office_the_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="fullform"><span class="neutral">(</span>the Meteorological Office<span class="neutral">)</span></span> the national organization that collects information about the weather in the UK, and provides weather reports for newspapers, radio, and TV, and also for farmers, scientists, airports etc. There is a similar organization in the US called the National Weather Service.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 me-too
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_me-too_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_me-too_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_me_too"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">me-too</span><span class="hyphenation">ˌme-ˈtoo</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/7/ld42me-too.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld42me-too.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_me_too_s1"></a>
 <span class="sense"> 
 <span class="def">a me-too product is one that a company begins to sell after it has seen that other companies are successful with the same type of product – used to show disapproval</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 -metre
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-metre_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_-metre_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d__metre"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">-metre</span><span class="hyphenation">-metre</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">-meter</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">miːtə, mɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>-tər</span><span class="neutral">/</span></span><span class="pos"> suffix</span><span class="gram"> [in nouns]</span> <a href="sound://hwd/bre/2/lpd__metre.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/lpd__metre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -18352,10 +18352,10 @@ me-too
 <span class="def">part of a metre, or a number of metres</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000224923.mp3"><img src="img/spkr_g.png"></a>&nbsp;a millimetre</span>
 <span class="example"><a href="sound://exa/bre/8/p008-000224924.mp3"><img src="img/spkr_g.png"></a>&nbsp;a kilometer</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metre
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metre_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metre_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metre"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metre</span><span class="hyphenation frequent">me<span class="hs0"></span>tre</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">meter</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmiːtə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/e/metre0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/laadmetre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18702,10 +18702,10 @@ metre
 <span class="def"> the basic unit for measuring length in the <span class="nondv"><span class="refhwd">metric system</span></span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metre_s2"></a>
 <span class="sense newline"><span class="sensenum">2</span><span class="gram">[countable, uncountable]</span>
 <span class="def"> the arrangement of sounds in poetry into patterns of strong and weak beats</span><span class="relatedwd"><span class="neutral"> → </span>rhythm</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metric
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metric_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metric_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metric"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metric</span><span class="hyphenation">met<span class="hs0"></span>ric</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetrɪk</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/brelasdemetric.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/metric.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18985,10 +18985,10 @@ metric
 <span class="example"><a href="sound://exa/bre/b/p008-000224935.mp3"><img src="img/spkr_g.png"></a>&nbsp;The parts all come in metric sizes now.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metric_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">metrical</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metrical
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metrical_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metrical_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metrical"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metrical</span><span class="hyphenation">met<span class="hs0"></span>ri<span class="hs0"></span>cal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetrɪk<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/2/ld41metrical.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/metrical.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19230,10 +19230,10 @@ metrical
 <span class="wswd">yarn, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metrical_s1"></a>
 <span class="sense"> 
 <span class="def">written in the form of poetry, with a pattern of strong and weak beats</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metrication
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metrication_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metrication_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metrication"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metrication</span><span class="hyphenation">met<span class="hs0"></span>ri<span class="hs0"></span>ca<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetrɪˈkeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/ld41metrication.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41metrication.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -19439,10 +19439,10 @@ metrication
 <span class="sense"> 
 <span class="def">the change to using the <span class="nondv"><span class="refhwd">metric system</span></span> of weights and measures</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-001533466.mp3"><img src="img/spkr_g.png"></a>&nbsp;Most businesses are in favour of metrication.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metric system
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metric system_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metric system_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metric_system"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metric system</span><span class="hyphenation">ˈmetric ˌsystem</span><span class="pos"> noun</span> <a href="sound://hwd/bre/f/metric_system0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/laadmetric_system.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19459,10 +19459,10 @@ metric system
 <li>These two factors together mean that the fundamentals of the <span class="nodeword">metric</span> system present difficulties to them.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metric_system_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_metric_system_s2"></a><span class="lexunit">the metric system</span>
 <span class="def"> the system of weights and measures that is based on the kilogram and the metre</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metric ton
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metric ton_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metric ton_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metric_ton"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metric ton</span><span class="hyphenation">ˌmetric ˈton</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/ld41metric_ton.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/metric_ton.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19673,10 +19673,10 @@ metric ton
 <span class="wswd">zero, <span class="pos">number</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metric_ton_s1"></a>
 <span class="sense"> 
 <span class="def">a unit for measuring weight, equal to 1,000 kilograms</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metro
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metro_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metro_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metro"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metro</span><span class="hyphenation">met<span class="hs0"></span>ro</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetrəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>-troʊ</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>metros</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/metro0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/metro.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -19813,27 +19813,27 @@ metro
 <span class="example"><a href="sound://exa/bre/4/p008-000225001.mp3"><img src="img/spkr_g.png"></a>&nbsp;the Paris Metro</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001753065.mp3"><img src="img/spkr_g.png"></a>&nbsp;It'll be quicker to go on the metro.</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001753066.mp3"><img src="img/spkr_g.png"></a>&nbsp;a <span class="colloinexa">metro station</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Metrodome
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metrodome_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metrodome_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metrodome_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Metrodome, the</span><span class="hyphenation">Met<span class="hs0"></span>ro<span class="hs0"></span>dome, the</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetrədəʊm</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/ld5_metrodome_the.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld5_metrodome_the.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metrodome_the_s1"></a>
 <span class="sense"> 
 <span class="def">the <span class="nondv"><span class="refhwd">stadium</span></span> in Minneapolis, Minnesota, where the Twins baseball team and Vikings football team play. It has a <span class="nondv"><span class="refhwd">dome</span></span> which is supported by air that is blown into it.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Metro-Goldwyn-Mayer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metro-Goldwyn-Mayer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metro-Goldwyn-Mayer_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metro_goldwyn_mayer"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Metro-Goldwyn-Mayer</span><span class="hyphenation">Metro-Gold<span class="hs0"></span>wyn-May<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetrəʊ ˌɡəʊldwən ˈmeɪə</span><span class="amevarpron"><span class="neutral"> $ </span>-troʊ ˌgoʊldwən ˈmeɪər</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/1/p028-000008202.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/p028-000008202.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metro_goldwyn_mayer_s1"></a>
 <span class="sense"> <span class="crossref"><span class="neutral"> →</span><a href="entry://MGM#6504937708254a64972bf4d4ccdfcc9d_mgm"> <span class="refhwd">MGM</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metronome
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metronome_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metronome_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metronome"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metronome</span><span class="hyphenation">met<span class="hs0"></span>ro<span class="hs0"></span>nome</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetrənəʊm</span><span class="amevarpron"><span class="neutral"> $ </span>-noʊm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/ld41metronome.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/metronome.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20443,10 +20443,10 @@ metronome
 <span class="wswd">zydeco, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metronome_s1"></a>
 <span class="sense"> <span class="imgholder"><img src="img/metronome.jpg" onclick="d8018d6852bc49e3b3e655364cf1439c.toggleImg(this)"></span>
 <span class="def">a piece of equipment that makes a regular repeated sound like a clock, showing the speed at which music should be played</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metropolis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metropolis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metropolis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metropolis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metropolis</span><span class="hyphenation">me<span class="hs0"></span>trop<span class="hs0"></span>o<span class="hs0"></span>lis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">mɪˈtrɒp<i>ə</i>lɪs</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈtrɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/1/metropolis0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/metropolis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -20515,10 +20515,10 @@ metropolis
 <span class="sense"> 
 <span class="def">a very large city that is the most important city in a country or area</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001753069.mp3"><img src="img/spkr_g.png"></a>&nbsp;The city has become a huge, bustling metropolis.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://city#6504937708254a64972bf4d4ccdfcc9d_city_s6"><span class="refhwd">city</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metropolitan
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metropolitan_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metropolitan_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metropolitan"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metropolitan</span><span class="hyphenation">met<span class="hs0"></span>ro<span class="hs0"></span>pol<span class="hs0"></span>i<span class="hs0"></span>tan</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetrəˈpɒlət<i>ə</i>n◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈpɑː-</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/6/metropolitan0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/metropolitan1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20823,28 +20823,28 @@ metropolitan
 <span class="sense"><span class="sensenum">2</span><span class="registerlab">technical</span>
 <span class="def"> relating to France, rather than its <span class="nondv"><span class="refhwd">colonies</span></span></span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000225041.mp3"><img src="img/spkr_g.png"></a>&nbsp;metropolitan France</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Metropolitan Museum of Art
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metropolitan Museum of Art_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metropolitan Museum of Art_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metropolitan_museum_of_art_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Metropolitan Museum of Art, the</span><span class="hyphenation">ˌMetropolitan Muˌseum of ˈArt, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the Met</span><span class="registerlab"> informal</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/7/p028-000008203.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/p028-000008203.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metropolitan_museum_of_art_the_s1"></a>
 <span class="sense"> 
 <span class="def">an art <span class="nondv"><span class="refhwd">museum</span></span> in the US, in New York City, that is considered to be one of the most important in the world</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Metropolitan Opera
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metropolitan Opera_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metropolitan Opera_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metropolitan_opera_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Metropolitan Opera, the</span><span class="hyphenation">ˌMetropolitan ˈOpera, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the Met</span><span class="registerlab"> informal</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/f/p028-000008204.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld5_metropolitan_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metropolitan_opera_the_s1"></a>
 <span class="sense"> 
 <span class="def">a US <span class="nondv"><span class="refhwd">opera</span></span> company based at the Lincoln Center for the Performing Arts in New York City</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Metropolitan Police
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metropolitan Police_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Metropolitan Police_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metropolitan_police_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Metropolitan Police, the</span><span class="hyphenation">ˌMetropolitan Poˈlice, the</span> <a href="sound://hwd/bre/0/metropolitan_p0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41metropolitan_p.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -20961,19 +20961,19 @@ Metropolitan Police
 <span class="wswd">WPC, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metropolitan_police_the_s1"></a>
 <span class="sense"> 
 <span class="def">the police force that is responsible for the London area</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 metrosexual
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metrosexual_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_metrosexual_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_metrosexual"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">metrosexual</span><span class="hyphenation">met<span class="hs0"></span>ro<span class="hs0"></span>sex<span class="hs0"></span>u<span class="hs0"></span>al</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌmetrəʊˈsekʃuəl</span><span class="amevarpron"><span class="neutral"> $ </span>-troʊ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/6/metrosexual1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/metrosexual1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_metrosexual_s1"></a>
 <span class="sense"> 
 <span class="def">a man who lives in a city and who spends a lot of time and money on his clothes and appearance. Although a metrosexual may not be <span class="nondv"><span class="refhwd">gay</span><span class="gloss"><span class="neutral"> (=</span>homosexual<span class="neutral">)</span></span></span>, his behaviour is similar to the way gay men are typically thought to behave.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mettle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mettle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mettle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mettle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mettle</span><span class="hyphenation">met<span class="hs0"></span>tle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/e/ld41mettle.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/metal.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21040,19 +21040,19 @@ mettle
 <span class="def"> if you are on your mettle, you are ready to try as hard as possible because your abilities are being tested</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001753076.mp3"><img src="img/spkr_g.png"></a>&nbsp;We'll have to be on our mettle from the start.</span><span class="colloexa"><span class="collo">keep/put somebody on their mettle</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001753079.mp3"><img src="img/spkr_g.png"></a>&nbsp;This was just his way of keeping me on my mettle.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mettlesome
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mettlesome_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mettlesome_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mettlesome"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mettlesome</span><span class="hyphenation">met<span class="hs0"></span>tle<span class="hs0"></span>some</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetls<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> literary</span> <a href="sound://hwd/bre/6/ld41mettlesome.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/ld41mettlesome.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mettlesome_s1"></a>
 <span class="sense"> 
 <span class="def">full of energy and determination</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mew
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mew_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mew_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mew"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mew</span><span class="hyphenation">mew</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">mjuː</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive]</span> <a href="sound://hwd/bre/0/ld41mew.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/mew.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21652,10 +21652,10 @@ mew
 <span class="sense"> 
 <span class="def">if a cat mews, it makes a soft high crying sound</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001533471.mp3"><img src="img/spkr_g.png"></a>&nbsp;The cat mewed at me.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>mew</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mews
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mews_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mews_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mews"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mews</span><span class="hyphenation">mews</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">mjuːz</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [plural]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/2/ld41mews.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41mews.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -21890,10 +21890,10 @@ mews
 <span class="example"><span class="neutral">· </span>The cat was miaowing outside the door.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mews_s1"></a>
 <span class="sense"> 
 <span class="def">a small street or area surrounded by buildings in a city, where horses used to be kept, but where people now live</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Mexican
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexican_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexican_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexican_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexican_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_mexican_1"></a>
 <span class="entry">
@@ -22253,19 +22253,19 @@ Mexican
 <span class="example"><span class="neutral">· </span>I had reached the Swiss border.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mexican_2_s1"></a>
 <span class="sense"> 
 <span class="def">someone from Mexico</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Mexican War
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexican War_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexican War_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mexican_war_the"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Mexican War, the</span><span class="hyphenation">ˌMexican ˈWar, the</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> the ˌMexican-Aˌmerican ˈWar</span><span class="neutral">)</span></span> <a href="sound://hwd/bre/1/p028-000008208.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/p028-000008208.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mexican_war_the_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1846–48) </span> a war between the US and Mexico, which began when Texas, which had recently become independent from Mexico, became part of the US. Mexico and the US disagreed over the Texas-Mexico border. The US also wanted to buy California and New Mexico, but Mexico did not want to sell them. Led by Zachary Taylor, the US won the war, and bought a very large area of land, which included California, Nevada, Utah, and parts of several other states.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Mexican wave
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexican wave_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexican wave_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mexican_wave"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Mexican wave</span><span class="hyphenation">ˌMexican ˈwave</span><span class="pos"> noun</span><span class="gram"> [singular]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/6/mexican_wave0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/ld41mexican_wave.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -22683,10 +22683,10 @@ Mexican wave
 <span class="wswd">wristband, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mexican_wave_s1"></a>
 <span class="sense"> 
 <span class="def">the effect that is made when all the people watching a sport stand up, move their arms up and down, and sit down again one after the other in a continuous movement that looks like a wave moving on the sea</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Mexico
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexico_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexico_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mexico"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Mexico</span><span class="hyphenation">Mex<span class="hs0"></span>i<span class="hs0"></span>co</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmeksəkəʊ</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/3/lpd_mexico.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/p028-000008210.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Phrases</span>
@@ -22699,19 +22699,19 @@ Mexico
 <li>That can often include a sneak preview of productions <span class="nodeword">bound</span> for London's West End.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mexico_s1"></a>
 <span class="sense"> 
 <span class="def">a country to the south of the US and to the north of Guatemala. Population: 116,220,947 (2014). Capital: Mexico City. The official language is Spanish, and most people belong to the Roman Catholic religion. It has had a strong influence on US <span class="nondv"><span class="refhwd">culture</span></span>, especially on its food and language. Before the arrival of Europeans, there were several important Native American <span class="nondv"><span class="refhwd">civilization</span><span class="suffix">s</span></span> in Mexico, including the Aztecs and the Maya. The country was ruled by Spain from the 16th century, and became independent in 1821.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Mexico City
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexico City_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Mexico City_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mexico_city"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Mexico City</span><span class="hyphenation">Mexico City</span> <a href="sound://hwd/bre/f/lpd_mexico_city.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/p028-000186507.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mexico_city_s1"></a>
 <span class="sense"> 
 <span class="def">the capital city of <span class="nondv"><span class="refhwd">Mexico</span></span>, built on the <span class="nondv"><span class="refhwd">ruin</span><span class="suffix">s</span></span> of an ancient Aztec city</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mezzanine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mezzanine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mezzanine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mezzanine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mezzanine</span><span class="hyphenation">mez<span class="hs0"></span>za<span class="hs0"></span>nine</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmezəniːn, ˈmetsə-</span><span class="amevarpron"><span class="neutral"> $ </span>ˈmezə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/ld41mezzanine.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/mezzanine.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -22983,10 +22983,10 @@ mezzanine
 <span class="example"><a href="sound://exa/bre/5/p008-001753081.mp3"><img src="img/spkr_g.png"></a>&nbsp;the mezzanine floor</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mezzanine_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo">American English</span>
 <span class="def"> the lowest <span class="nondv"><span class="refhwd">balcony</span></span> in a theatre, or the first few rows of seats in that balcony</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 mezzo
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mezzo_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_mezzo_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_mezzo"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">mezzo</span><span class="hyphenation">mez<span class="hs0"></span>zo</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈmetsəʊ</span><span class="amevarpron"><span class="neutral"> $ </span>-oʊ</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/1/ld41mezzo.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/mezzo1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -22996,5 +22996,5 @@ mezzo
 <div class="etymology"><b>Origin:</b></div><span class="etymsense"><span class="d"></span><span class="etymcentury">1700-1800</span> <span class="etymlang">Italian</span> <span class="etymtran"> 'middle, half'</span>, from <span class="etymlang">Latin</span> <span class="etymorigin">medius</span>; <span> ➔ </span><span class="refhwd">MEDIUM</span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_mezzo_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_mezzo_s2"></a><span class="lexunit">mezzo forte/piano etc</span><span class="registerlab"> technical</span>
 <span class="def"> not too loudly, softly etc – used in instructions for performing music</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

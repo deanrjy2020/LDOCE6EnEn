@@ -1,5 +1,5 @@
 recognition
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recognition_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recognition_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recognition"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recognition</span><span class="hyphenation frequent">rec<span class="hs0"></span>og<span class="hs0"></span>ni<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekəɡˈnɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/4/recognition0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/recognition.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -759,10 +759,10 @@ recognition
 <span class="example"><span class="neutral">· </span>Frank Norris has never received proper recognition as a great novelist.</span></span>
 <span class="collocate"><span class="colloc collo">wider recognition</span>
 <span class="example"><span class="neutral">· </span>She deserves wider recognition.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recognizable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recognizable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recognizable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recognize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recognize</span><span class="hyphenation frequent">rec<span class="hs0"></span>og<span class="hs0"></span>nize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> recognise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrekəɡnaɪz, ˈrekən-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/d/recognize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/recognize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1565,10 +1565,10 @@ recognizable
 <span class="example"><span class="neutral">· </span>I could tell that it was him by his voice.</span>
 <span class="example"><span class="neutral">· </span>Can you tell that it's not real leather?</span>
 <span class="example"><span class="neutral">· </span>It's difficult to be able to <span class="colloinexa">tell them apart</span><span class="gloss"><span class="neutral"> (=</span>to recognize that they are different<span class="neutral">)</span></span>.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recognizably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recognizably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recognizably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recognize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recognize</span><span class="hyphenation frequent">rec<span class="hs0"></span>og<span class="hs0"></span>nize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> recognise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrekəɡnaɪz, ˈrekən-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/d/recognize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/recognize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2371,10 +2371,10 @@ recognizably
 <span class="example"><span class="neutral">· </span>I could tell that it was him by his voice.</span>
 <span class="example"><span class="neutral">· </span>Can you tell that it's not real leather?</span>
 <span class="example"><span class="neutral">· </span>It's difficult to be able to <span class="colloinexa">tell them apart</span><span class="gloss"><span class="neutral"> (=</span>to recognize that they are different<span class="neutral">)</span></span>.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recognize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recognize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recognize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recognize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recognize</span><span class="hyphenation frequent">rec<span class="hs0"></span>og<span class="hs0"></span>nize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> recognise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrekəɡnaɪz, ˈrekən-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S1</span> <span class="freq">W1</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/d/recognize0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/recognize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3177,10 +3177,10 @@ recognize
 <span class="example"><span class="neutral">· </span>I could tell that it was him by his voice.</span>
 <span class="example"><span class="neutral">· </span>Can you tell that it's not real leather?</span>
 <span class="example"><span class="neutral">· </span>It's difficult to be able to <span class="colloinexa">tell them apart</span><span class="gloss"><span class="neutral"> (=</span>to recognize that they are different<span class="neutral">)</span></span>.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recoil
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recoil_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recoil_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recoil"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recoil</span><span class="hyphenation">re<span class="hs0"></span>coil</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkɔɪl</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive]</span> <a href="sound://hwd/bre/0/recoil0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/l3recoil.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3525,10 +3525,10 @@ recoil
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">if a gun recoils, it moves backwards very quickly after it has been fired</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>recoil</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈriːkɔɪl</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [singular, uncountable]</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001614037.mp3"><img src="img/spkr_g.png"></a>&nbsp;The recoil of the gun sent him flying backwards.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recollect
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recollect_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recollect_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recollect"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recollect</span><span class="hyphenation">rec<span class="hs0"></span>ol<span class="hs0"></span>lect</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekəˈlekt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/recollect0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/recollect.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3677,10 +3677,10 @@ recollect
 <span class="example"><a href="sound://exa/bre/2/p008-000761095.mp3"><img src="img/spkr_g.png"></a>&nbsp;She recollected sadly that she and Ben used to laugh a lot.</span></span><span class="gramexa"><span class="propform">recollect how/when/what etc</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001771356.mp3"><img src="img/spkr_g.png"></a>&nbsp;Can you recollect how your brother reacted?</span></span><span class="gramexa"><span class="propform">recollect doing something</span>
 <span class="example"><a href="sound://exa/bre/f/p008-001771359.mp3"><img src="img/spkr_g.png"></a>&nbsp;I recollect seeing Ryder some years ago in Bonn.</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://remember#6504937708254a64972bf4d4ccdfcc9d_remember_s11"><span class="refhwd">remember</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recollection
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recollection_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recollection_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recollection"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recollection</span><span class="hyphenation frequent">rec<span class="hs0"></span>ol<span class="hs0"></span>lec<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekəˈlekʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/1/recollection0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/recollection.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -3803,10 +3803,10 @@ recollection
 <span class="example"><a href="sound://exa/bre/6/p008-000761113.mp3"><img src="img/spkr_g.png"></a>&nbsp;I have no recollection of how I found my way there in the dark.</span></span><span class="colloexa"><span class="collo">to (the best of) my recollection</span><span class="gloss"><span class="neutral"> (=</span>used when you are unsure if you remember correctly<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/3/p008-000761117.mp3"><img src="img/spkr_g.png"></a>&nbsp;To the best of my recollection, she drives a Mercedes.</span>
 <span class="example"><a href="sound://exa/bre/9/ldoce6exa_00716.mp3"><img src="img/spkr_g.png"></a>&nbsp;No one, to my recollection, gave a second thought to the risks involved.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recommence
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recommence_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recommence_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recommence"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recommence</span><span class="hyphenation">re<span class="hs0"></span>com<span class="hs0"></span>mence</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkəˈmens</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/5/ld41recommence.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41recommence.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3828,10 +3828,10 @@ recommence
 <li>With appalling, instinctive inevitability the cycle would <span class="nodeword">recommence</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recommence_s1"></a>
 <span class="sense"> 
 <span class="def">to begin something again after it has stopped</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recommend
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recommend_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recommend_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recommend"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recommend</span><span class="hyphenation frequent">rec<span class="hs0"></span>om<span class="hs0"></span>mend</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekəˈmend</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/d/recommend0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/recommend.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -4287,10 +4287,10 @@ recommend
 <span class="exponent"><span class="exp display">endorse</span>
 <span class="def"> to say in an advertisement that you like a product and think that people should use it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A lot of companies use sports stars to endorse their products.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recommendation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recommendation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recommendation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recommendation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recommendation</span><span class="hyphenation frequent">rec<span class="hs0"></span>om<span class="hs0"></span>men<span class="hs0"></span>da<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekəmenˈdeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/a/recommendation0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/recommendation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4713,19 +4713,19 @@ recommendation
 <span class="example"><span class="neutral">· </span>We made a large number of specific recommendations for improving women's mental health.</span></span>
 <span class="collocate"><span class="colloc collo">a clear recommendation</span>
 <span class="example"><span class="neutral">· </span>The report offered no clear recommendations or policy guidelines.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recommendation engine
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recommendation engine_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recommendation engine_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recommendation_engine"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recommendation engine</span><span class="hyphenation">ˌrecommenˈdation ˌengine</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/ldoce6recommendati.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ldoce6recommendati.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recommendation_engine_s1"></a>
 <span class="sense"> 
 <span class="def">a piece of software that makes suggestions about products or services that you may like, based on things you have chosen before or things chosen by people who like the same things as you</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;suggestion engine</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recompense
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recompense_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recompense_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recompense_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recompense_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_recompense_1"></a>
 <span class="entry">
@@ -4769,10 +4769,10 @@ recompense
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> something that you give to someone for trouble or losses that you have caused them, or as a reward for their help</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;compensation</span><span class="gramexa"><span class="propformprep">recompense for</span>
 <span class="example"><a href="sound://exa/bre/2/p008-000761231.mp3"><img src="img/spkr_g.png"></a>&nbsp;financial recompense for the victims of violence</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recon
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recon_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recon_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recon"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recon</span><span class="hyphenation">re<span class="hs0"></span>con</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈriːkɒn</span><span class="amevarpron"><span class="neutral"> $ </span>-kɑːn</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="geo"> American English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/2/ld41recon.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/ld41recon.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4783,10 +4783,10 @@ recon
 <li>Every <span class="nodeword">recon</span> ship sent to this coastal valley fifty miles north of Qui Nhon had been hit by ground fire.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recon_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="nondv"><span class="refhwd">reconnaissance</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconcile
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconcile_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconcile_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconcile"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconcile</span><span class="hyphenation frequent">rec<span class="hs0"></span>on<span class="hs0"></span>cile</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrekənsaɪl</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span> <a href="sound://hwd/bre/4/reconcile0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/reconcile.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4910,10 +4910,10 @@ reconcile
 <span class="def">to make someone able to accept a difficult or unpleasant situation</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001614081.mp3"><img src="img/spkr_g.png"></a>&nbsp;He tried to reconcile his father to the idea of the wedding.</span><span class="gramexa"><span class="propform">reconcile yourself to something</span>
 <span class="example"><a href="sound://exa/bre/2/p008-001771377.mp3"><img src="img/spkr_g.png"></a>&nbsp;Henry had more or less reconciled himself to Don's death.</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconciliation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconciliation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconciliation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconciliation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconciliation</span><span class="hyphenation frequent">rec<span class="hs0"></span>on<span class="hs0"></span>cil<span class="hs0"></span>i<span class="hs0"></span>a<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekənsɪliˈeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [singular, uncountable]</span> <a href="sound://hwd/bre/b/ld41reconciliation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/reconciliation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -5013,10 +5013,10 @@ reconciliation
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the process of finding a way that two beliefs, facts etc that are opposed to each other can both be true or successful</span><span class="gramexa"><span class="propformprep">reconciliation between</span>
 <span class="example"><a href="sound://exa/bre/0/p008-001771382.mp3"><img src="img/spkr_g.png"></a>&nbsp;a reconciliation between environment and development</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recondite
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recondite_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recondite_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recondite"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recondite</span><span class="hyphenation">rec<span class="hs0"></span>on<span class="hs0"></span>dite</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrekəndaɪt, rɪˈkɒn-</span><span class="amevarpron"><span class="neutral"> $ </span>ˈrekən-, rɪˈkɑːn-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/2/recondite0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/recondite.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5032,10 +5032,10 @@ recondite
 <li>Such teachings are very <span class="nodeword">recondite</span> and need considerable study to understand fully.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recondite_s1"></a>
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> recondite facts or subjects are not known about or understood by many people</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;obscure</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recondition
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recondition_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recondition_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recondition"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recondition</span><span class="hyphenation">re<span class="hs0"></span>con<span class="hs0"></span>di<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənˈdɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/d/recondition0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/recondition.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -5046,10 +5046,10 @@ recondition
 <span class="sense"> 
 <span class="def">to repair something, especially an old machine, so that it works like a new one</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000761316.mp3"><img src="img/spkr_g.png"></a>&nbsp;a reconditioned engine</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconnaissance
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconnaissance_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconnaissance_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconnaissance"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconnaissance</span><span class="hyphenation">re<span class="hs0"></span>con<span class="hs0"></span>nais<span class="hs0"></span>sance</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkɒnəs<i>ə</i>ns</span><span class="amevarpron"><span class="neutral"> $ </span>rɪˈkɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/d/reconnaissance0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/reconnaissance.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5401,10 +5401,10 @@ reconnaissance
 <span class="example"><a href="sound://exa/bre/4/p008-001771383.mp3"><img src="img/spkr_g.png"></a>&nbsp;reconnaissance aircraft</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001771384.mp3"><img src="img/spkr_g.png"></a>&nbsp;a reconnaissance mission</span>
 <span class="example"><a href="sound://exa/bre/6/p008-001614098.mp3"><img src="img/spkr_g.png"></a>&nbsp;wartime roles such as observation and reconnaissance</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconnoitre
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconnoitre_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconnoitre_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconnoitre"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconnoitre</span><span class="hyphenation">re<span class="hs0"></span>con<span class="hs0"></span>noi<span class="hs0"></span>tre</span><span class="geo"> British English</span><span class="amevariant"><span class="neutral">, </span><span class="orthvar">reconnoiter</span><span class="geo"> American English</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekəˈnɔɪtə</span><span class="amevarpron"><span class="neutral"> $ </span>ˌriːkəˈnɔɪtər</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/b/ld44reconnoitre.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/ld41reconnoitre.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5742,10 +5742,10 @@ reconnoitre
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to find out information about an area</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001614101.mp3"><img src="img/spkr_g.png"></a>&nbsp;All morning, the world's top cyclists have been reconnoitring the course.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconsider
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconsider_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconsider_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconsider"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconsider</span><span class="hyphenation frequent">re<span class="hs0"></span>con<span class="hs0"></span>sid<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənˈsɪdə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/d/reconsider0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/reconsider.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -5870,10 +5870,10 @@ reconsider
 <span class="def">to think again about something in order to decide if you should change your opinion or do something different</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000761350.mp3"><img src="img/spkr_g.png"></a>&nbsp;He should <span class="colloinexa">reconsider</span> his <span class="colloinexa">decision</span> to resign.</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001614107.mp3"><img src="img/spkr_g.png"></a>&nbsp;We want you to come. Please reconsider.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>reconsideration</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənsɪdəˈreɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconsideration
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconsideration_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconsideration_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconsider"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconsider</span><span class="hyphenation frequent">re<span class="hs0"></span>con<span class="hs0"></span>sid<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənˈsɪdə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/d/reconsider0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/reconsider.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -5998,10 +5998,10 @@ reconsideration
 <span class="def">to think again about something in order to decide if you should change your opinion or do something different</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-000761350.mp3"><img src="img/spkr_g.png"></a>&nbsp;He should <span class="colloinexa">reconsider</span> his <span class="colloinexa">decision</span> to resign.</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001614107.mp3"><img src="img/spkr_g.png"></a>&nbsp;We want you to come. Please reconsider.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>reconsideration</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənsɪdəˈreɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconstitute
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstitute_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstitute_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconstitute"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconstitute</span><span class="hyphenation">re<span class="hs0"></span>con<span class="hs0"></span>sti<span class="hs0"></span>tute</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">riːˈkɒnstɪtjuːt</span><span class="amevarpron"><span class="neutral"> $ </span>riːˈkɑːnstɪtuːt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/3/reconstitute0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/reconstitute.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -6032,10 +6032,10 @@ reconstitute
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to change dried food back to its original form by adding water to it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001614114.mp3"><img src="img/spkr_g.png"></a>&nbsp;reconstituted milk</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>reconstitution</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkɒnstɪˈtjuːʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-kɑːnstɪˈtuː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconstitution
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstitution_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstitution_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconstitute"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconstitute</span><span class="hyphenation">re<span class="hs0"></span>con<span class="hs0"></span>sti<span class="hs0"></span>tute</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">riːˈkɒnstɪtjuːt</span><span class="amevarpron"><span class="neutral"> $ </span>riːˈkɑːnstɪtuːt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/3/reconstitute0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/reconstitute.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -6066,10 +6066,10 @@ reconstitution
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to change dried food back to its original form by adding water to it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-001614114.mp3"><img src="img/spkr_g.png"></a>&nbsp;reconstituted milk</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>reconstitution</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkɒnstɪˈtjuːʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-kɑːnstɪˈtuː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconstruct
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstruct_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstruct_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconstruct"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconstruct</span><span class="hyphenation frequent">re<span class="hs0"></span>con<span class="hs0"></span>struct</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənˈstrʌkt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/0/reconstruct0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/reconstruct.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -6266,19 +6266,19 @@ reconstruct
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to build something again after it has been destroyed or damaged</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;rebuild</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/f/p008-001614115.mp3"><img src="img/spkr_g.png"></a>&nbsp;The task ahead is to reconstruct the building.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Reconstruction
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Reconstruction_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Reconstruction_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconstruction_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Reconstruction</span><span class="hyphenation">Reconstruction</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/0/p028-000010284.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/reconstruction_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_reconstruction_1_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1865–77) </span> the period of American history after the Civil War when the southern states, under government and military control, rejoined the US. Slavery was <span class="nondv"><span class="refhwd">abolish</span><span class="suffix">ed</span></span>, African Americans were given the right to vote, and a few universities were established for African-American people. Many white southerners strongly opposed these measures and some formed the Ku Klux Klan.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconstruction
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstruction_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstruction_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconstruction"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconstruction</span><span class="hyphenation frequent">re<span class="hs0"></span>con<span class="hs0"></span>struc<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənˈstrʌkʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/3/reconstruction0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/reconstruction.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6487,10 +6487,10 @@ reconstruction
 <span class="def"> a description or copy of an event or a place, which you produce by collecting information about it</span><span class="gramexa"><span class="propformprep">reconstruction of</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001614121.mp3"><img src="img/spkr_g.png"></a>&nbsp;Detectives want to <span class="colloinexa">stage</span> a <span class="colloinexa">reconstruction</span> of events.</span>
 <span class="example"><a href="sound://exa/bre/7/p008-001614125.mp3"><img src="img/spkr_g.png"></a>&nbsp;a reconstruction of a Roman villa</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconstructive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstructive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconstructive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconstructive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconstructive</span><span class="hyphenation">re<span class="hs0"></span>con<span class="hs0"></span>struct<span class="hs0"></span>ive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənˈstrʌktɪv◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/e/ld41reconstructive.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41reconstructive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6527,10 +6527,10 @@ reconstructive
 <span class="sense"> 
 <span class="def">a reconstructive operation is one done to make a part of someone's body the right shape, for example after a bad injury or a previous operation</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-001771473.mp3"><img src="img/spkr_g.png"></a>&nbsp;He's recovering well from <span class="colloinexa">reconstructive surgery</span> on his nose.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 reconvene
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconvene_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_reconvene_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_reconvene"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">reconvene</span><span class="hyphenation">re<span class="hs0"></span>con<span class="hs0"></span>vene</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkənˈviːn</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [intransitive, transitive]</span> <a href="sound://hwd/bre/e/ld41reconvene.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/ld41reconvene.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -6552,10 +6552,10 @@ reconvene
 <li>Tony offered to make breakfast, an event so rare that there was a chance parliament would <span class="nodeword">reconvene</span> at Þingvellir.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_reconvene_s1"></a>
 <span class="sense"> 
 <span class="def">if a meeting, a court etc reconvenes, or if you reconvene it, it meets again after a break</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 record
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_record_1"></a>
 <span class="entry">
@@ -9244,10 +9244,10 @@ record
 <span class="sense newline"><span class="sensenum">3</span><span class="gram">[transitive]</span>
 <span class="def"> if an instrument records the size, speed, temperature etc of something, it measures it and keeps that information</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-000761560.mp3"><img src="img/spkr_g.png"></a>&nbsp;Wind speeds of up to 100 mph have been recorded.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 record-breaker
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record-breaker_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record-breaker_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_record_breaking"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">record-breaking</span><span class="hyphenation">ˈrecord-ˌbreaking</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/4/brelasderecord-breaking.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/record-breaking.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9342,10 +9342,10 @@ record-breaker
 <span class="sense"> 
 <span class="def">a record-breaking number, level, performance, or person is the highest, lowest, biggest, best etc of its type that has ever happened or existed</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000761571.mp3"><img src="img/spkr_g.png"></a>&nbsp;his record-breaking flight across the Atlantic</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>record-breaker</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 record-breaking
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record-breaking_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record-breaking_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_record_breaking"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">record-breaking</span><span class="hyphenation">ˈrecord-ˌbreaking</span><span class="pos"> adjective</span><span class="gram"> [only before noun]</span> <a href="sound://hwd/bre/4/brelasderecord-breaking.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/record-breaking.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9440,10 +9440,10 @@ record-breaking
 <span class="sense"> 
 <span class="def">a record-breaking number, level, performance, or person is the highest, lowest, biggest, best etc of its type that has ever happened or existed</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000761571.mp3"><img src="img/spkr_g.png"></a>&nbsp;his record-breaking flight across the Atlantic</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>record-breaker</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recorded delivery
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recorded delivery_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recorded delivery_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recorded_delivery"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recorded delivery</span><span class="hyphenation">reˌcorded deˈlivery</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/7/ld41recorded_deliv.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/ld41recorded_deliv.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9457,10 +9457,10 @@ recorded delivery
 <li>Witness summonses can be served by post, preferably by <span class="nodeword">recorded</span> delivery.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recorded_delivery_s1"></a>
 <span class="sense"> 
 <span class="def">if you send a letter or package by recorded delivery, you send it using a service which records that it has been sent and delivered</span><span class="amequiv"> <span class="synopp">SYN</span> certified mail<span class="geo"> American English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recorder
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recorder_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recorder_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recorder"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recorder</span><span class="hyphenation frequent">re<span class="hs0"></span>cord<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkɔːdə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈkɔːrdər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/f/recorder0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/recorder.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10182,10 +10182,10 @@ recorder
 <span class="def">a simple wooden or plastic musical instrument like a tube with holes in it, which you play by blowing into it and covering different holes with your fingers to change the notes</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recorder_s4"></a>
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">a judge in a city court, in some areas of Britain and the US</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 record-holder
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record-holder_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record-holder_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_record_holder"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">record-holder</span><span class="hyphenation">ˈrecord-ˌholder</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/3/record_holder0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laadrecord-holder.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10621,10 +10621,10 @@ record-holder
 <span class="sense"> 
 <span class="def">the person who has achieved the fastest speed, the longest distance etc in a sport</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000761600.mp3"><img src="img/spkr_g.png"></a>&nbsp;the world long-jump record-holder</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recording
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recording_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recording_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recording"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recording</span><span class="hyphenation frequent">re<span class="hs0"></span>cord<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkɔːdɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-ɔːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/6/brelasderecording.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/recording.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10819,10 +10819,10 @@ recording
 <span class="example"><a href="sound://exa/bre/4/p008-001771412.mp3"><img src="img/spkr_g.png"></a>&nbsp;a video recording of the interview</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recording_s2"></a>
 <span class="sense newline"><span class="sensenum">2</span><span class="gram">[uncountable]</span>
 <span class="def"> the act of storing sound or images on tape or <span class="nondv"><span class="refhwd">disc</span><span class="suffix">s</span></span></span><span class="colloexa"><span class="collo">recording studio/equipment etc</span><span class="gloss"><span class="neutral"> (=</span>a studio etc used for recording music<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 record player
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record player_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_record player_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_record_player"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">record player</span><span class="hyphenation">ˈrecord ˌplayer</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/4/brelasderecord_player.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/record_player.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10840,10 +10840,10 @@ record player
 <li>What did one do, just throw out a perfectly good <span class="nodeword">record</span> player, which was probably not even recyclable?</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_record_player_s1"></a>
 <span class="sense"> 
 <span class="def">a piece of equipment for playing records</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recount
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recount_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recount_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recount_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recount_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_recount_1"></a>
 <span class="entry">
@@ -11086,10 +11086,10 @@ recount
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">count</span></span><span class="w"><span class="wfwd">recount</span></span><span class="w"><span class="wfwd">counter</span></span></span><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">countable</span> ≠ <span class="opp"><span class="wfwd">uncountable</span></span></span><span class="w"><span class="wfwd">countless</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">count</span></span><span class="w"><span class="wfwd">recount</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recount_2_s1"></a>
 <span class="sense"> 
 <span class="def">a second count of votes that happens in an election because the result was very close</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>recount</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">riːˈkaʊnt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recoup
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recoup_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recoup_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recoup"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recoup</span><span class="hyphenation">re<span class="hs0"></span>coup</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkuːp</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/0/recoup0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/recoup.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11927,10 +11927,10 @@ recoup
 <span class="def">to get back an amount of money you have lost or spent</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;recover</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001771417.mp3"><img src="img/spkr_g.png"></a>&nbsp;The movie will have to be a huge hit to recoup its cost.</span>
 <span class="example"><a href="sound://exa/bre/5/p008-001771418.mp3"><img src="img/spkr_g.png"></a>&nbsp;He was desperate to try and recoup his losses.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recourse
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recourse_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recourse_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recourse"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recourse</span><span class="hyphenation">re<span class="hs0"></span>course</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkɔːs</span><span class="amevarpron"><span class="neutral"> $ </span>ˈriːkɔːrs</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [singular, uncountable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/a/recourse0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/recourse.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11979,10 +11979,10 @@ recourse
 <span class="example"><a href="sound://exa/bre/2/p008-001614211.mp3"><img src="img/spkr_g.png"></a>&nbsp;We may conclude that he never <span class="colloinexa">had recourse to</span> this simple experiment.</span><span class="gramexa"><span class="propform">without recourse to something</span><span class="gloss"><span class="neutral"> (=</span>without using or doing something<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/c/p008-000761705.mp3"><img src="img/spkr_g.png"></a>&nbsp;a way of solving disputes without recourse to courts of law</span></span>
 <span class="example"><a href="sound://exa/bre/8/p008-001771426.mp3"><img src="img/spkr_g.png"></a>&nbsp;Surgery may be the only recourse.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recover
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recover_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recover_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recover"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recover</span><span class="hyphenation frequent">re<span class="hs0"></span>cov<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkʌvə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">W2</span> <span class="ac">AWL</span><span class="pos"> verb</span> <a href="sound://hwd/bre/5/brelasderecover.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/recover.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -12645,10 +12645,10 @@ recover
 <span class="exponent"><span class="exp display">convalesce</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒnvəˈles</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑːn-</span><span class="neutral">/</span></span><span class="registerlab"> formal</span>
 <span class="def"> to spend a long period of time recovering from a serious illness, especially by resting in a comfortable or warm place</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was at home convalescing after major surgery.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recoverable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recoverable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recoverable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recover"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recover</span><span class="hyphenation frequent">re<span class="hs0"></span>cov<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkʌvə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">W2</span> <span class="ac">AWL</span><span class="pos"> verb</span> <a href="sound://hwd/bre/5/brelasderecover.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/recover.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -13311,10 +13311,10 @@ recoverable
 <span class="exponent"><span class="exp display">convalesce</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌkɒnvəˈles</span><span class="amevarpron"><span class="neutral"> $ </span>ˌkɑːn-</span><span class="neutral">/</span></span><span class="registerlab"> formal</span>
 <span class="def"> to spend a long period of time recovering from a serious illness, especially by resting in a comfortable or warm place</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was at home convalescing after major surgery.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recovery
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recovery_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recovery_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recovery"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recovery</span><span class="hyphenation frequent">re<span class="hs0"></span>cov<span class="hs0"></span>er<span class="hs0"></span>y</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkʌv<i>ə</i>ri</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/5/ld41recovery.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/recovery.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -13681,10 +13681,10 @@ recovery
 <span class="example"><span class="neutral">· </span>On the foreign exchanges the pound managed a modest recovery from Thursday's slump.</span></span>
 <span class="collocate"><span class="colloc collo">a slow recovery</span>
 <span class="example"><span class="neutral">· </span>A slow recovery in the hotel market is likely to hold back the company's profits.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recovery program
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recovery program_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recovery program_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recovery_program"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recovery program</span><span class="hyphenation">reˈcovery ˌprogram</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/recovery_progr0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/recovery_program.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -13798,10 +13798,10 @@ recovery program
 <span class="wswd">withdrawal symptoms, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recovery_program_s1"></a>
 <span class="sense"> <span class="geo">American English</span>
 <span class="def"> a course of treatment for people who are <span class="nondv"><span class="refhwd">addicted</span></span> to drugs or alcohol</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recovery room
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recovery room_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recovery room_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recovery_room"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recovery room</span><span class="hyphenation">reˈcovery room</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/ld41recovery_room.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/laadrecovery_room.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14122,10 +14122,10 @@ recovery room
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recovery_room_s1"></a>
 <span class="sense"> 
 <span class="def">a room in a hospital where people first wake up after an operation</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recreate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recreate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recreate</span><span class="hyphenation frequent">re<span class="hs0"></span>cre<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌriːkriˈeɪt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span> <span class="ac">AWL</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/recreate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/recreate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -14165,10 +14165,10 @@ recreate
 <span class="sense"> 
 <span class="def">to make something from the past exist again in a new form or be experienced again</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;recapture</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000761844.mp3"><img src="img/spkr_g.png"></a>&nbsp;You can never recreate the feeling of winning for the first time.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recreation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recreation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recreation</span><span class="hyphenation frequent">rec<span class="hs0"></span>re<span class="hs0"></span>a<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekriˈeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/8/brelasderecreation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/recreation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14567,10 +14567,10 @@ recreation
 <span class="example"><a href="sound://exa/bre/1/p008-000761863.mp3"><img src="img/spkr_g.png"></a>&nbsp;the provision of <span class="colloinexa">recreation facilities</span> <span class="gloss"><span class="neutral"> (=</span>places or equipment for people to use to enjoy themselves<span class="neutral">)</span></span></span><span class="colloexa"><span class="collo">recreation ground/area/room</span>
 <span class="example"><a href="sound://exa/bre/3/p008-001614243.mp3"><img src="img/spkr_g.png"></a>&nbsp;a recreation area for children to play in</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://fun#6504937708254a64972bf4d4ccdfcc9d_fun_1_s13"><span class="refhwd">fun</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>recreational</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000761868.mp3"><img src="img/spkr_g.png"></a>&nbsp;recreational activities</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recreational
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreational_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreational_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recreation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recreation</span><span class="hyphenation frequent">rec<span class="hs0"></span>re<span class="hs0"></span>a<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrekriˈeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/8/brelasderecreation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/recreation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -14969,10 +14969,10 @@ recreational
 <span class="example"><a href="sound://exa/bre/1/p008-000761863.mp3"><img src="img/spkr_g.png"></a>&nbsp;the provision of <span class="colloinexa">recreation facilities</span> <span class="gloss"><span class="neutral"> (=</span>places or equipment for people to use to enjoy themselves<span class="neutral">)</span></span></span><span class="colloexa"><span class="collo">recreation ground/area/room</span>
 <span class="example"><a href="sound://exa/bre/3/p008-001614243.mp3"><img src="img/spkr_g.png"></a>&nbsp;a recreation area for children to play in</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://fun#6504937708254a64972bf4d4ccdfcc9d_fun_1_s13"><span class="refhwd">fun</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>recreational</span><span class="pos"> adjective</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000761868.mp3"><img src="img/spkr_g.png"></a>&nbsp;recreational activities</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recreational vehicle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreational vehicle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreational vehicle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recreational_vehicle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recreational vehicle</span><span class="hyphenation">ˌrecreational ˈvehicle</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span> <a href="sound://hwd/bre/a/recreational_v0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/recreational_vehicle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14986,10 +14986,10 @@ recreational vehicle
 <li>There are 11 tent / <span class="nodeword">recreational</span> vehicle sites but no showers, flush toilets or boat ramp.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recreational_vehicle_s1"></a>
 <span class="sense"> 
 <span class="def">an <span class="nondv"><span class="refhwd">RV</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recreation ground
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreation ground_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreation ground_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recreation_ground"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recreation ground</span><span class="hyphenation">recreˈation ˌground</span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/a/ld41recreation_gro.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/ld41recreation_gro.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15184,10 +15184,10 @@ recreation ground
 <span class="wswd">yachtswoman, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recreation_ground_s1"></a>
 <span class="sense"> 
 <span class="def">an area of public land used for sports and games</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;playing field</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recreation room
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreation room_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recreation room_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recreation_room"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recreation room</span><span class="hyphenation">recreˈation ˌroom</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/ld41recreation_roo.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/ld41recreation_roo.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15361,10 +15361,10 @@ recreation room
 <span class="def">a public room, for example in a hospital, used for social activities or games</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_recreation_room_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo">American English</span>
 <span class="def"> a room in a private house, where you can relax, play games etc</span><span class="brequiv"> <span class="synopp">SYN</span> games room<span class="geo"> British English</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recrimination
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recrimination_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recrimination_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recrimination"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recrimination</span><span class="hyphenation">re<span class="hs0"></span>crim<span class="hs0"></span>i<span class="hs0"></span>na<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˌkrɪməˈneɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable usually plural, uncountable]</span> <a href="sound://hwd/bre/3/recrimination0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/recrimination.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -15413,10 +15413,10 @@ recrimination
 <span class="sense"> 
 <span class="def">when you blame or criticize someone for something that has happened</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001540228.mp3"><img src="img/spkr_g.png"></a>&nbsp;Bitter accusations and recriminations followed the disaster.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rec room
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rec room_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rec room_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rec_room"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rec room</span><span class="hyphenation">rec room</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrek ruːm, -rʊm</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="geo"> American English</span><span class="registerlab"> informal</span> <a href="sound://hwd/bre/4/rec_room0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/rec_room.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15430,10 +15430,10 @@ rec room
 <li>The stupidest thing is-you know where the <span class="nodeword">rec</span> room is?</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rec_room_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">recreation room</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recruit
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recruit_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recruit_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recruit_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recruit_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_recruit_1"></a>
 <span class="entry">
@@ -16107,10 +16107,10 @@ recruit
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">someone who has recently joined an organization, team, group of people etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001540242.mp3"><img src="img/spkr_g.png"></a>&nbsp;New recruits are sent to the Atlanta office for training.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recruiter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recruiter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recruiter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recruit_1"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recruit</span><span class="hyphenation frequent">re<span class="hs0"></span>cruit</span><span class="homnum frequent">1</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkruːt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> verb</span> <a href="sound://hwd/bre/2/recruit_n0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/recruit1.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -16397,10 +16397,10 @@ recruiter
 <span class="sense"><span class="sensenum">3</span><span class="gram">[transitive]</span>
 <span class="def"> to persuade someone to do something for you</span><span class="gramexa"><span class="propform">recruit somebody to do something</span>
 <span class="example"><a href="sound://exa/bre/2/p008-000761980.mp3"><img src="img/spkr_g.png"></a>&nbsp;I recruited three of my friends to help me move.</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>recruiter</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 recruitment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recruitment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_recruitment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_recruitment"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">recruitment</span><span class="hyphenation frequent">re<span class="hs0"></span>cruit<span class="hs0"></span>ment</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈkruːtmənt</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/2/ldoce6recruitment.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/recruitment_n.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -16423,10 +16423,10 @@ recruitment
 <span class="example"><a href="sound://exa/bre/4/ldoce6exa_00718.mp3"><img src="img/spkr_g.png"></a>&nbsp;the recruitment of nurses</span></span>
 <span class="example"><a href="sound://exa/bre/9/ldoce6exa_00719.mp3"><img src="img/spkr_g.png"></a>&nbsp;A <span class="colloinexa">recruitment drive</span> to attract new members is underway.</span>
 <span class="example"><a href="sound://exa/bre/e/ldoce6exa_00720.mp3"><img src="img/spkr_g.png"></a>&nbsp;a recruitment agency</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rectal
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectal_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectal_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rectal"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rectal</span><span class="hyphenation">rec<span class="hs0"></span>tal</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrekt<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> medical</span> <a href="sound://hwd/bre/6/ld41rectal.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/rectal.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16953,10 +16953,10 @@ rectal
 <span class="example"><span class="neutral">· </span>This viewpoint is also corroborated by the brisk response of <span class="colloinexa">rectal mucosa</span> to local gluten infusion.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rectal_s1"></a>
 <span class="sense"> 
 <span class="def">relating to the <span class="nondv"><span class="refhwd">rectum</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rectangle
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectangle_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectangle_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rectangle"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rectangle</span><span class="hyphenation frequent">rec<span class="hs0"></span>tan<span class="hs0"></span>gle</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrektæŋɡ<i>ə</i>l</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/rectangle0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/rectangle.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17238,10 +17238,10 @@ rectangle
 <span class="example"><span class="neutral">· </span>Place the <span class="colloinexa">smaller rectangle</span> on top, in the centre.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rectangle_s1"></a>
 <span class="sense"> 
 <span class="def">a shape that has four straight sides, two of which are usually longer than the other two, and four 90° angles at the corners</span><span class="relatedwd"><span class="neutral"> → </span>square</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rectangular
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectangular_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectangular_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rectangular"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rectangular</span><span class="hyphenation frequent">rec<span class="hs0"></span>tan<span class="hs0"></span>gu<span class="hs0"></span>lar</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rekˈtæŋɡjələ</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/6/ld41rectangular.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/rectangular.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17419,10 +17419,10 @@ rectangular
 <span class="example"><span class="neutral">· </span>More intriguing still is the presence of nearby <span class="colloinexa">rectangular structures</span>, which appear to show two phases of construction.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rectangular_s1"></a>
 <span class="sense"> 
 <span class="def">having the shape of a rectangle</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rectification
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectification_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectification_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rectify"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rectify</span><span class="hyphenation frequent">rec<span class="hs0"></span>ti<span class="hs0"></span>fy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrektɪfaɪ</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>rectified</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>rectifying</span><span class="t3perssing"><span class="neutral">, </span><span class="infllab">third person singular </span>rectifies</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/4/rectify0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/rectify.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17479,10 +17479,10 @@ rectification
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> to correct something that is wrong</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;put right</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000762078.mp3"><img src="img/spkr_g.png"></a>&nbsp;I did my best to rectify the situation, but the damage was already done.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>rectification</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrektɪfɪˈkeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rectify
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectify_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectify_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rectify"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rectify</span><span class="hyphenation frequent">rec<span class="hs0"></span>ti<span class="hs0"></span>fy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrektɪfaɪ</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span><span class="inflections"><span class="neutral"> (</span><span class="ptandpp"><span class="infllab">past tense and past participle </span>rectified</span><span class="prespart"><span class="neutral">, </span><span class="infllab">present participle </span>rectifying</span><span class="t3perssing"><span class="neutral">, </span><span class="infllab">third person singular </span>rectifies</span><span class="neutral">)</span></span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/4/rectify0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/rectify.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17539,10 +17539,10 @@ rectify
 <span class="sense"> <span class="registerlab">formal</span>
 <span class="def"> to correct something that is wrong</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;put right</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000762078.mp3"><img src="img/spkr_g.png"></a>&nbsp;I did my best to rectify the situation, but the damage was already done.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>rectification</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrektɪfɪˈkeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rectilinear
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectilinear_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectilinear_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rectilinear"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rectilinear</span><span class="hyphenation">rec<span class="hs0"></span>ti<span class="hs0"></span>lin<span class="hs0"></span>e<span class="hs0"></span>ar</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌrektəˈlɪniə◂</span><span class="amevarpron"><span class="neutral"> $ </span>-ər◂</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/0/ld41rectilinear.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/rectilinear.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17774,10 +17774,10 @@ rectilinear
 <span class="wswd">y-axis, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rectilinear_s1"></a>
 <span class="sense"> 
 <span class="def">consisting of straight lines</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rectitude
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectitude_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rectitude_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rectitude"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rectitude</span><span class="hyphenation">rec<span class="hs0"></span>ti<span class="hs0"></span>tude</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrektɪtjuːd</span><span class="amevarpron"><span class="neutral"> $ </span>-tuːd</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/d/ld41rectitude.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/rectitude.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17807,10 +17807,10 @@ rectitude
 <span class="example"><span class="neutral">· </span>Well, Jimmy was a Southern Baptist and the nation was embarked upon an epoch of fierce <span class="colloinexa">moral rectitude</span>.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rectitude_s1"></a>
 <span class="sense"> 
 <span class="def">behaviour that is honest and morally correct</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 rector
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rector_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_rector_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_rector"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">rector</span><span class="hyphenation">rec<span class="hs0"></span>tor</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈrektə</span><span class="amevarpron"><span class="neutral"> $ </span>-ər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/rector0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/rector.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -18173,5 +18173,5 @@ rector
 <span class="def">a priest in some Christian churches who is responsible for a particular area, group etc</span><span class="relatedwd"><span class="neutral"> → </span>vicar</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_rector_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">the person in charge of certain colleges and schools</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>

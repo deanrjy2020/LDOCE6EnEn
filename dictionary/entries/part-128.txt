@@ -1,5 +1,5 @@
 depressive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depressive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depressive_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depressive_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depressive_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_depressive_1"></a>
 <span class="entry">
@@ -357,10 +357,10 @@ depressive
 <span class="popheader popwf">WORD FAMILY</span><span class="wf"><span class="group"><span class="pos">adjective</span><span class="w"><span class="wfwd">depressed</span></span><span class="w"><span class="wfwd">depressing</span></span><span class="w"><span class="wfwd">depressant</span></span><span class="w"><span class="wfwd">depressive</span></span></span><span class="group"><span class="pos">noun</span><span class="w"><span class="wfwd">depression</span></span><span class="w"><span class="wfwd">depressant</span></span><span class="w"><span class="wfwd">depressive</span></span></span><span class="group"><span class="pos">verb</span><span class="w"><span class="wfwd">depress</span></span></span><span class="group"><span class="pos">adverb</span><span class="w"><span class="wfwd">depressingly</span></span></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_depressive_2_s1"></a>
 <span class="sense"> 
 <span class="def">someone who suffers from <span class="nondv"><span class="refhwd">depression</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deprivation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deprivation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deprivation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deprivation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deprivation</span><span class="hyphenation frequent">dep<span class="hs0"></span>ri<span class="hs0"></span>va<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdeprəˈveɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable usually plural, uncountable]</span> <a href="sound://hwd/bre/2/ld41deprivation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/deprivation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -467,10 +467,10 @@ deprivation
 <span class="example"><a href="sound://exa/bre/e/p008-000817850.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">Sleep deprivation</span> can result in mental disorders.</span><span class="colloexa"><span class="collo">social/economic/emotional etc deprivation</span>
 <span class="example"><a href="sound://exa/bre/4/p008-001755546.mp3"><img src="img/spkr_g.png"></a>&nbsp;Low birth weight is related to economic deprivation.</span></span><span class="gramexa"><span class="propformprep">deprivation of</span>
 <span class="example"><a href="sound://exa/bre/b/p008-001755549.mp3"><img src="img/spkr_g.png"></a>&nbsp;the deprivations of prison life</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deprive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deprive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deprive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deprive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deprive</span><span class="hyphenation frequent">de<span class="hs0"></span>prive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈpraɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> verb</span> <a href="sound://hwd/bre/f/deprive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/deprive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -620,10 +620,10 @@ deprive
 <span class="sense"> 
 <span class="def">to prevent someone from having something, especially something that they need or should have</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-000817869.mp3"><img src="img/spkr_g.png"></a>&nbsp;A lot of these children have been deprived of a normal home life.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deprived
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deprived_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deprived_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deprived"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deprived</span><span class="hyphenation frequent">de<span class="hs0"></span>prived</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈpraɪvd</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/brelasdedeprived.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/deprived.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -768,19 +768,19 @@ deprived
 <span class="def">not having the things that are necessary for a comfortable or happy life</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/b/p008-000817880.mp3"><img src="img/spkr_g.png"></a>&nbsp;<span class="colloinexa">Deprived children</span> tend to do less well at school.</span><span class="colloexa"><span class="collo">deprived areas/neighbourhoods etc</span><span class="gloss"><span class="neutral"> (=</span>where a lot of deprived people live<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/9/p008-001755555.mp3"><img src="img/spkr_g.png"></a>&nbsp;our deprived inner cities</span></span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://poor#6504937708254a64972bf4d4ccdfcc9d_poor_s17"><span class="refhwd">poor</span></a></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Dept.
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Dept._1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Dept._1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_dept_"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Dept.</span><span class="hyphenation">Dept.</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> Dept</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_dept__s1"></a>
 <span class="sense"> 
 <span class="def">the written abbreviation of</span><span class="fullform"> department</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 depth
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depth_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depth_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_depth"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">depth</span><span class="hyphenation frequent">depth</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">depθ</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> noun</span> <a href="sound://hwd/bre/e/depth0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/depth.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1365,10 +1365,10 @@ depth
 <span class="def"> the middle of winter, especially when it is very cold</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_depth_s12"></a>
 <span class="sense newline"><span class="sensenum">8</span><a name="6504937708254a64972bf4d4ccdfcc9d_depth_s13"></a><span class="lexunit"> the depths</span><span class="registerlab"> literary</span>
 <span class="def"> the deepest parts of the sea</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 depth charge
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depth charge_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depth charge_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_depth_charge"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">depth charge</span><span class="hyphenation">ˈdepth charge</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/7/ld41depth_charge.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/depth_charge.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1430,10 +1430,10 @@ depth charge
 <span class="wswd">yeoman, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_depth_charge_s1"></a>
 <span class="sense"> 
 <span class="def">a bomb that explodes at a particular depth under water</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deputation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deputation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deputation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deputation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deputation</span><span class="hyphenation">dep<span class="hs0"></span>u<span class="hs0"></span>ta<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdepjəˈteɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/f/ld41deputation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/deputation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -1475,10 +1475,10 @@ deputation
 <span class="example"><span class="neutral">· </span>A British trade mission has arrived in Moscow.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_deputation_s1"></a>
 <span class="sense"> 
 <span class="def">a small group of people who are sent to talk to someone in authority, as representatives of a larger group</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 depute
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depute_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_depute_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_depute"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">depute</span><span class="hyphenation">de<span class="hs0"></span>pute</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈpjuːt</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/8/ld41depute.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/depute.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -1492,10 +1492,10 @@ depute
 <div class="lemma">depute</div><table><tbody><tr><td class="header">Simple Form</td></tr><tr><td class="col1">Present</td><td class="col2">I, you, we, they</td><td><span class="verb_form ">depute</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="verb_form ">deputes</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="verb_form ">deputed</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have </span><span class="verb_form ">deputed</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has </span><span class="verb_form ">deputed</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had </span><span class="verb_form ">deputed</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will </span><span class="verb_form">depute</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have </span><span class="verb_form ">deputed</span></td></tr></tbody></table><table><tbody><tr><td class="header">Continuous Form</td></tr><tr><td class="col1">Present</td><td class="col2">I</td><td><span class="aux">am </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">is </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1"></td><td class="col2">you, we, they</td><td><span class="aux">are </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, he, she, it</td><td><span class="aux">was </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1"></td><td class="col2">you, we, they</td><td><span class="aux">were </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have been </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has been </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had been </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will be </span><span class="verb_form ">deputing</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have been </span><span class="verb_form ">deputing</span></td></tr></tbody></table></div></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_depute_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_depute_s2"></a><span class="lexunit">depute somebody to do something</span><span class="registerlab"> formal</span>
 <span class="def"> to tell or allow someone to do something instead of you</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deputize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deputize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deputize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deputize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deputize</span><span class="hyphenation">dep<span class="hs0"></span>u<span class="hs0"></span>tize</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> deputise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdepjətaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/8/ld41deputize.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/deputize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -1558,10 +1558,10 @@ deputize
 <span class="example"><a href="sound://exa/bre/f/p008-000817940.mp3"><img src="img/spkr_g.png"></a>&nbsp;Jed could deputise for Stewart, if necessary.</span></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_deputize_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[transitive]</span><span class="geo"> American English</span>
 <span class="def"> to give someone below you in rank the authority to do your work for a short time, usually because you are unable to do it</span><span class="relatedwd"><span class="neutral"> → </span>delegate</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deputy
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deputy_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deputy_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deputy"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deputy</span><span class="hyphenation frequent">dep<span class="hs0"></span>u<span class="hs0"></span>ty</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdepjəti</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>deputies</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/8/deputy0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/deputy.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2385,10 +2385,10 @@ deputy
 <span class="def">someone whose job is to help a <span class="nondv"><span class="refhwd">sheriff</span></span> in the US</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_deputy_s3"></a>
 <span class="sense"><span class="sensenum">3</span>
 <span class="def">a member of parliament in some countries, for example France</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derail
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derail_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derail_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derail"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derail</span><span class="hyphenation">de<span class="hs0"></span>rail</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːˈreɪl, dɪ-</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/4/ld41derail.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/derail.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2522,10 +2522,10 @@ derail
 <span class="sense"><span class="sensenum">2</span><span class="gram">[transitive]</span>
 <span class="def"> to spoil or interrupt a plan, agreement etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000817982.mp3"><img src="img/spkr_g.png"></a>&nbsp;a mistake that might derail the negotiations</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>derailment</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derailment
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derailment_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derailment_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derail"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derail</span><span class="hyphenation">de<span class="hs0"></span>rail</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːˈreɪl, dɪ-</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/4/ld41derail.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/2/derail.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2659,10 +2659,10 @@ derailment
 <span class="sense"><span class="sensenum">2</span><span class="gram">[transitive]</span>
 <span class="def"> to spoil or interrupt a plan, agreement etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/0/p008-000817982.mp3"><img src="img/spkr_g.png"></a>&nbsp;a mistake that might derail the negotiations</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>derailment</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deranged
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deranged_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deranged_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deranged"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deranged</span><span class="hyphenation">de<span class="hs0"></span>ranged</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈreɪndʒd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/brelasdederanged.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/deranged.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -2890,10 +2890,10 @@ deranged
 <span class="sense"> 
 <span class="def">someone who is deranged behaves in a crazy or dangerous way, usually because they are mentally ill</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001755576.mp3"><img src="img/spkr_g.png"></a>&nbsp;a deranged gunman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>derangement</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derangement
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derangement_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derangement_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deranged"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deranged</span><span class="hyphenation">de<span class="hs0"></span>ranged</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈreɪndʒd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/brelasdederanged.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/deranged.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3121,10 +3121,10 @@ derangement
 <span class="sense"> 
 <span class="def">someone who is deranged behaves in a crazy or dangerous way, usually because they are mentally ill</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-001755576.mp3"><img src="img/spkr_g.png"></a>&nbsp;a deranged gunman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>derangement</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Derby
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Derby_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Derby_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Derby_1"> </a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Derby_2"> </a></div><a name="6504937708254a64972bf4d4ccdfcc9d_derby_1"></a>
 <span class="entry">
@@ -3143,10 +3143,10 @@ Derby
 <span class="entryhead"><span class="hwd">Derby, the</span><span class="hyphenation">Derby, the</span> <a href="sound://hwd/bre/a/p028-000004065.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/lpd_derby.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derby_the_s1"></a>
 <span class="sense"> 
 <span class="def">a very important yearly horse race held at Epsom in England in May or June, on a day which is known as Derby Day</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derby
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derby_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derby_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derby"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derby</span><span class="hyphenation">der<span class="hs0"></span>by</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdɑːbi</span><span class="amevarpron"><span class="neutral"> $ </span>ˈdɜːrbi</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>derbies</span><span class="neutral">)</span></span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/e/derby0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/derby.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -3712,19 +3712,19 @@ derby
 <span class="sense"><span class="sensenum">4</span>
 <span class="def">a particular type of race or competition</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001136528.mp3"><img src="img/spkr_g.png"></a>&nbsp;a donkey derby</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Derbyshire
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Derbyshire_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Derbyshire_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derbyshire"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Derbyshire</span><span class="hyphenation">Der<span class="hs0"></span>by<span class="hs0"></span>shire</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdɑːbiʃə</span><span class="amevarpron"><span class="neutral"> $ </span>ˈdɜːrbiʃɪr</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/p028-000004067.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/p028-000004067.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derbyshire_s1"></a>
 <span class="sense"> 
 <span class="def">a <span class="nondv"><span class="refhwd">county</span></span> in northern central England. The <span class="nondv"><span class="refhwd">peak district</span></span> National Park is mainly in Derbyshire, and is a popular place for tourists.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deregulate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deregulate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deregulate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deregulate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deregulate</span><span class="hyphenation">de<span class="hs0"></span>reg<span class="hs0"></span>u<span class="hs0"></span>late</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːˈreɡjəleɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/c/ld41deregulate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/deregulate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -3993,10 +3993,10 @@ deregulate
 <span class="def">to remove government rules and controls from some types of business activity</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/ldoce6exa_00274.mp3"><img src="img/spkr_g.png"></a>&nbsp;The decision to deregulate the banks was criticised.</span>
 <span class="example"><a href="sound://exa/bre/1/p008-000818011.mp3"><img src="img/spkr_g.png"></a>&nbsp;industries that have been deregulated</span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Deregulate</span> is often used in the passive.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>deregulation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˌreɡjəˈleɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deregulation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deregulation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deregulation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deregulate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deregulate</span><span class="hyphenation">de<span class="hs0"></span>reg<span class="hs0"></span>u<span class="hs0"></span>late</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːˈreɡjəleɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/c/ld41deregulate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/deregulate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -4265,10 +4265,10 @@ deregulation
 <span class="def">to remove government rules and controls from some types of business activity</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/ldoce6exa_00274.mp3"><img src="img/spkr_g.png"></a>&nbsp;The decision to deregulate the banks was criticised.</span>
 <span class="example"><a href="sound://exa/bre/1/p008-000818011.mp3"><img src="img/spkr_g.png"></a>&nbsp;industries that have been deregulated</span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Deregulate</span> is often used in the passive.</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>deregulation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˌreɡjəˈleɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derelict
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derelict_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derelict_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derelict_1"> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derelict_2"> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_derelict_1"></a>
 <span class="entry">
@@ -4468,10 +4468,10 @@ derelict
 <span class="example"><span class="neutral">· </span>The houses could be built on derelict land.</span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derelict_2_s1"></a>
 <span class="sense"> 
 <span class="def">someone who has no money or home, lives on the streets, and is very dirty – used to show disapproval</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 dereliction
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dereliction_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dereliction_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_dereliction"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">dereliction</span><span class="hyphenation">der<span class="hs0"></span>e<span class="hs0"></span>lic<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌderəˈlɪkʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/5/ld41dereliction.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/dereliction.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4518,10 +4518,10 @@ dereliction
 <span class="sense"><span class="sensenum">2</span><span class="gram">[uncountable]</span>
 <span class="def"> the state of being derelict</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/6/p008-001755775.mp3"><img src="img/spkr_g.png"></a>&nbsp;areas of <span class="colloinexa">industrial dereliction</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deride
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deride_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deride_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deride"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deride</span><span class="hyphenation">de<span class="hs0"></span>ride</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈraɪd</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/8/deride0205__.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/deride.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4590,10 +4590,10 @@ deride
 <span class="def">to make remarks or jokes that show you think someone or something is silly or useless</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;mock</span><span class="relatedwd"><span class="neutral"> → </span>derisive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000818047.mp3"><img src="img/spkr_g.png"></a>&nbsp;You shouldn't deride their efforts.</span><span class="colloexa"><span class="collo">deride somebody as something</span>
 <span class="example"><a href="sound://exa/bre/9/p008-000818050.mp3"><img src="img/spkr_g.png"></a>&nbsp;The party was derided as totally lacking in ideas.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 de rigueur
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_de rigueur_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_de rigueur_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_de_rigueur"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">de rigueur</span><span class="hyphenation">de ri<span class="hs0"></span>gueur</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">də riːˈɡɜː</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈɡɜːr</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [not before noun]</span> <a href="sound://hwd/bre/4/de_rigueur0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/de_rigueur.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -4609,10 +4609,10 @@ de rigueur
 <span class="sense"> 
 <span class="def">considered to be necessary if you want to be accepted, fashionable etc – used humorously</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-000818061.mp3"><img src="img/spkr_g.png"></a>&nbsp;the gleaming white teeth that are de rigueur for movie stars</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derision
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derision_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derision_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derision"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derision</span><span class="hyphenation">de<span class="hs0"></span>ri<span class="hs0"></span>sion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈrɪʒ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/f/ld41derision.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/derision.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4648,10 +4648,10 @@ derision
 <span class="sense"> 
 <span class="def">when you show that you think someone or something is stupid or silly</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-000818072.mp3"><img src="img/spkr_g.png"></a>&nbsp;His speech was <span class="colloinexa">greeted with derision</span> by opposition leaders.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derisive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derisive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derisive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derisive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derisive</span><span class="hyphenation">de<span class="hs0"></span>ri<span class="hs0"></span>sive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈraɪsɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/ld41derisive.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/derisive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4674,10 +4674,10 @@ derisive
 <span class="sense"> 
 <span class="def">showing that you think someone or something is stupid or silly</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000818082.mp3"><img src="img/spkr_g.png"></a>&nbsp;derisive laughter</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>derisively</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derisively
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derisively_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derisively_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derisive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derisive</span><span class="hyphenation">de<span class="hs0"></span>ri<span class="hs0"></span>sive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈraɪsɪv</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/ld41derisive.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/derisive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4700,10 +4700,10 @@ derisively
 <span class="sense"> 
 <span class="def">showing that you think someone or something is stupid or silly</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/9/p008-000818082.mp3"><img src="img/spkr_g.png"></a>&nbsp;derisive laughter</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>derisively</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derisory
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derisory_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derisory_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derisory"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derisory</span><span class="hyphenation">de<span class="hs0"></span>ri<span class="hs0"></span>so<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈraɪsəri</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/5/derisory0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/derisory.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4755,10 +4755,10 @@ derisory
 <span class="example"><a href="sound://exa/bre/c/p008-000818095.mp3"><img src="img/spkr_g.png"></a>&nbsp;Unions described the pay offer as derisory.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derisory_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def"><span class="nondv"><span class="refhwd">derisive</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derivable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derivable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derivable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derivable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derivable</span><span class="hyphenation">de<span class="hs0"></span>riv<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈraɪvəb<i>ə</i>l</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="gram"> [+from]</span> <a href="sound://hwd/bre/a/derivable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld41derivable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4770,10 +4770,10 @@ derivable
 <li>The topic framework consists of elements <span class="nodeword">derivable</span> from the physical context and from the discourse domain of any discourse fragment.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derivable_s1"></a>
 <span class="sense"> 
 <span class="def">something that is derivable can be calculated from something else</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derivation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derivation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derivation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derivation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derivation</span><span class="hyphenation">der<span class="hs0"></span>i<span class="hs0"></span>va<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌderəˈveɪʃ<i>ə</i>n</span><span class="neutral">/</span></span> <span class="ac">AWL</span><span class="pos"> noun</span> <a href="sound://hwd/bre/f/derivation0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/derivation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -4795,10 +4795,10 @@ derivation
 <li>To determine the <span class="nodeword">derivation</span> of a sentence it is necessary to use a parsing algorithm.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derivation_s1"></a>
 <span class="sense"> <span class="gram">[countable, uncountable +of]</span><span class="registerlab"> technical</span>
 <span class="def"> the origin of something, especially a word</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derivative
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derivative_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derivative_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derivative_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derivative_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_derivative_1"></a>
 <span class="entry">
@@ -4901,10 +4901,10 @@ derivative
 <span class="sense"> 
 <span class="def">not new or invented, but copied or taken from something else – used to show disapproval</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000818149.mp3"><img src="img/spkr_g.png"></a>&nbsp;a derivative text</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derive</span><span class="hyphenation frequent">de<span class="hs0"></span>rive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈraɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span> <span class="freq">W3</span> <span class="ac">AWL</span><span class="pos"> verb</span> <a href="sound://hwd/bre/8/derive0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/derive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -5259,10 +5259,10 @@ derive
 <span class="sense newline"><span class="sensenum">3</span><span class="gram">[transitive]</span><span class="registerlab"> technical</span>
 <span class="def"> to get a chemical substance from another substance</span><span class="gramexa"><span class="propform">be derived from something</span>
 <span class="example"><a href="sound://exa/bre/a/p008-001755793.mp3"><img src="img/spkr_g.png"></a>&nbsp;The enzyme is derived from human blood.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 dermabrade
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermabrade_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermabrade_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_dermabrade"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">dermabrade</span><span class="hyphenation">derm<span class="hs0"></span>a<span class="hs0"></span>brade</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdɜːməbreɪd</span><span class="amevarpron"><span class="neutral"> $ </span>ˈdɜːr-</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="registerlab"> medical</span> <a href="sound://hwd/bre/1/dermabrade1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/dermabrade1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -5272,19 +5272,19 @@ dermabrade
 <div class="lemma">dermabrade</div><table><tbody><tr><td class="header">Simple Form</td></tr><tr><td class="col1">Present</td><td class="col2">I, you, we, they</td><td><span class="verb_form ">dermabrade</span>, <span class="verb_form ">dermabrading</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="verb_form ">dermabrades</span>, <span class="verb_form ">dermabrading</span></td></tr><tr><td class="col1">Past</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="verb_form ">dermabraded</span>, <span class="verb_form ">dermabrading</span></td></tr><tr><td class="col1">Present perfect</td><td class="col2">I, you, we, they</td><td><span class="aux">have </span><span class="verb_form ">dermabraded</span>, <span class="verb_form ">dermabrading</span></td></tr><tr><td class="col1"></td><td class="col2">he, she, it</td><td><span class="aux">has </span><span class="verb_form ">dermabraded</span>, <span class="verb_form ">dermabrading</span></td></tr><tr><td class="col1">Past perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">had </span><span class="verb_form ">dermabraded</span>, <span class="verb_form ">dermabrading</span></td></tr><tr><td class="col1">Future</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will </span><span class="verb_form">dermabrade</span></td></tr><tr><td class="col1">Future perfect</td><td class="col2">I, you, he, she, it, we, they</td><td><span class="aux">will have </span><span class="verb_form ">dermabraded</span>, <span class="verb_form ">dermabrading</span></td></tr></tbody></table></div></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_dermabrade_s1"></a>
 <span class="sense"> 
 <span class="def">to remove something from a surface, using the edge of a <span class="nondv"><span class="refhwd">scalpel</span></span> or knife etc</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;scrape</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 dermabrasion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermabrasion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermabrasion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_dermabrasion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">dermabrasion</span><span class="hyphenation">der<span class="hs0"></span>ma<span class="hs0"></span>bra<span class="hs0"></span>sion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdɜːməˈbreɪʒ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>ˌdɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span><span class="registerlab"> medical</span> <a href="sound://hwd/bre/d/dermabrasion1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/dermabrasion1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_dermabrasion_s1"></a>
 <span class="sense"> 
 <span class="def">a type of <span class="nondv"><span class="refhwd">surgery</span></span> that removes the top layers of someone's skin in order to make the skin below look smoother and to make new skin healthier. This is often done to repair <span class="nondv"><span class="refhwd">scar</span><span class="suffix">s</span></span> caused by an accident or by previous surgery.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 dermatitis
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermatitis_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermatitis_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_dermatitis"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">dermatitis</span><span class="hyphenation">der<span class="hs0"></span>ma<span class="hs0"></span>ti<span class="hs0"></span>tis</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdɜːməˈtaɪtɪs</span><span class="amevarpron"><span class="neutral"> $ </span>ˌdɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/3/dermatitis0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/dermatitis.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6065,10 +6065,10 @@ dermatitis
 <span class="wswd">yellow fever, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_dermatitis_s1"></a>
 <span class="sense"> 
 <span class="def">a disease of the skin that causes redness, swelling, and pain</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 dermatologist
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermatologist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermatologist_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_dermatology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">dermatology</span><span class="hyphenation">der<span class="hs0"></span>ma<span class="hs0"></span>tol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdɜːməˈtɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>ˌdɜːrməˈtɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/d/ld41dermatology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/dermatology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6397,10 +6397,10 @@ dermatologist
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_dermatology_s1"></a>
 <span class="sense"> 
 <span class="def">the part of medical science that deals with skin diseases and their treatment</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>dermatologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 dermatology
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermatology_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dermatology_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_dermatology"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">dermatology</span><span class="hyphenation">der<span class="hs0"></span>ma<span class="hs0"></span>tol<span class="hs0"></span>o<span class="hs0"></span>gy</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdɜːməˈtɒlədʒi</span><span class="amevarpron"><span class="neutral"> $ </span>ˌdɜːrməˈtɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/d/ld41dermatology.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/dermatology.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6729,10 +6729,10 @@ dermatology
 <span class="wswd">X-ray, <span class="pos">verb</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_dermatology_s1"></a>
 <span class="sense"> 
 <span class="def">the part of medical science that deals with skin diseases and their treatment</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>dermatologist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derogate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derogate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derogate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derogate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derogate</span><span class="hyphenation">de<span class="hs0"></span>rog<span class="hs0"></span>ate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈderəɡeɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span> <a href="sound://hwd/bre/8/ld41derogate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/derogate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6758,10 +6758,10 @@ derogate
 <span class="example"><a href="sound://exa/bre/d/ldoce5_exa020062.mp3"><img src="img/spkr_g.png"></a>&nbsp;Louis XIV clearly thought it derogated from his dignity as a ruler.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derogate_s4"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">to ignore a responsibility or duty</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derogatory
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derogatory_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derogatory_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derogatory"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derogatory</span><span class="hyphenation">de<span class="hs0"></span>rog<span class="hs0"></span>a<span class="hs0"></span>to<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈrɒɡət<i>ə</i>ri</span><span class="amevarpron"><span class="neutral"> $ </span>dɪˈrɑːɡətɔːri</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/8/derogatory0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/derogatory.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -6822,10 +6822,10 @@ derogatory
 <span class="sense"> 
 <span class="def">derogatory remarks, attitudes etc are insulting and disapproving</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001755595.mp3"><img src="img/spkr_g.png"></a>&nbsp;Their conversation contained a number of <span class="colloinexa">derogatory</span> racial <span class="colloinexa">remarks</span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derrick
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derrick_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derrick_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derrick"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derrick</span><span class="hyphenation">der<span class="hs0"></span>rick</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈderɪk</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/9/ld41derrick.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/derrick.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -6965,10 +6965,10 @@ derrick
 <span class="def">a tall machine used for lifting heavy weights, especially on ships</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derrick_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a tall tower built over an oil well, used to raise and lower the <span class="nondv"><span class="refhwd">drill</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derriere
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derrière_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derrière_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derriere"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derrière</span><span class="hyphenation">der<span class="hs0"></span>rière</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈderieə</span><span class="amevarpron"><span class="neutral"> $ </span>ˌderiˈer</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/b/ld41derriere.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41derriere.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7465,10 +7465,10 @@ derriere
 <span class="wswd">yawn, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derriere_s1"></a>
 <span class="sense"> 
 <span class="def">your <span class="nondv"><span class="refhwd">buttock</span><span class="suffix">s</span></span> – used humorously</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 derring-do
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derring-do_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_derring-do_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derring_do"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">derring-do</span><span class="hyphenation">der<span class="hs0"></span>ring-do</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌderɪŋ ˈduː</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/c/ld41derring-do.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/derring-do.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7478,10 +7478,10 @@ derring-do
 <div class="etymology"><b>Origin:</b></div><span class="etymsense"><span class="d"></span><span class="etymcentury">1500-1600</span> <span class="etymorigin">dorring don</span> <span class="etymtran"> 'daring to do'</span> <span class="etymcentury">(14-15 centuries)</span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derring_do_s1"></a>
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_derring_do_s2"></a><span class="lexunit">deeds/acts etc of derring-do</span>
 <span class="def"> very brave actions like the ones that happen in adventure stories – used humorously</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Derry
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Derry_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Derry_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_derry"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Derry</span><span class="hyphenation">Der<span class="hs0"></span>ry</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈderi</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/5/p028-000004068.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/derry_.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derry_s1"></a>
@@ -7489,10 +7489,10 @@ Derry
 <span class="def">another name for the city of Londonderry in Northern Ireland. This name is used especially by the Roman Catholic population.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_derry_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a former <span class="nondv"><span class="refhwd">county</span></span> in the west of Northern Ireland</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 dervish
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dervish_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_dervish_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_dervish"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">dervish</span><span class="hyphenation">der<span class="hs0"></span>vish</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdɜːvɪʃ</span><span class="amevarpron"><span class="neutral"> $ </span>ˈdɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/6/ld41dervish.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/dervish.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -7564,10 +7564,10 @@ dervish
 <span class="example"><span class="neutral">· </span>These creatures weren't children - they were <span class="colloinexa">whirling dervishes</span>!</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_dervish_s1"></a>
 <span class="sense"> 
 <span class="def">a member of a Muslim religious group, some of whom dance fast and spin around as part of a religious ceremony</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desalinate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desalinate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desalinate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desalination"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desalination</span><span class="hyphenation">de<span class="hs0"></span>sal<span class="hs0"></span>i<span class="hs0"></span>na<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˌsæləˈneɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/d/ld41desalination.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41desalination.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7631,10 +7631,10 @@ desalinate
 <span class="example"><span class="neutral">· </span>Solar <span class="colloinexa">desalination plants</span>, though requiring a great emphasis on cash rather than labour, seem the best long-term bet here.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desalination_s1"></a>
 <span class="sense"> 
 <span class="def">the process of removing salt from sea water so that people can use it</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desalinate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˈsæləneɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desalination
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desalination_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desalination_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desalination"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desalination</span><span class="hyphenation">de<span class="hs0"></span>sal<span class="hs0"></span>i<span class="hs0"></span>na<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˌsæləˈneɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/d/ld41desalination.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41desalination.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -7698,10 +7698,10 @@ desalination
 <span class="example"><span class="neutral">· </span>Solar <span class="colloinexa">desalination plants</span>, though requiring a great emphasis on cash rather than labour, seem the best long-term bet here.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desalination_s1"></a>
 <span class="sense"> 
 <span class="def">the process of removing salt from sea water so that people can use it</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desalinate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˈsæləneɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 descale
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descale_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descale_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_descale"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">descale</span><span class="hyphenation">de<span class="hs0"></span>scale</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːˈskeɪl</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span><span class="geo"> British English</span> <a href="sound://hwd/bre/d/ld41descale.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/d/ld41descale.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -7822,10 +7822,10 @@ descale
 <span class="wswd">wringer, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_descale_s1"></a>
 <span class="sense"> 
 <span class="def">to remove the white substance that forms on the inside of pipes,<span class="nondv"> <span class="refhwd">kettle</span><span class="suffix">s</span></span> etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 descant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_descant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">descant</span><span class="hyphenation">des<span class="hs0"></span>cant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdeskænt</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/c/ld41descant.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/descant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8430,19 +8430,19 @@ descant
 <span class="wswd">zydeco, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_descant_s1"></a>
 <span class="sense"> 
 <span class="def">a tune that is played or sung above the main tune in a piece of music</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Descartes, Rene
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Descartes, René_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Descartes, René_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_descartes_rene"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Descartes, René</span><span class="hyphenation">Des<span class="hs0"></span>cartes, Re<span class="hs0"></span>né</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdeɪkɑːt</span><span class="amevarpron"><span class="neutral"> $ </span>deɪˈkɑːrt,</span><span class="pron"> reˈneɪ</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/5/p028-000004069.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/lpd_descartes.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_descartes_rene_s1"></a>
 <span class="sense"> 
 <span class="def"><span class="date">(1596–1650) </span> a French <span class="nondv"><span class="refhwd">mathematician</span></span> and <span class="nondv"><span class="refhwd">philosopher</span></span> famous for establishing the principle of 'cogito ergo sum' (=I think, therefore I am), that is, I know that I exist because I know that I think</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 descend
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descend_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descend_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_descend"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">descend</span><span class="hyphenation frequent">de<span class="hs0"></span>scend</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈsend</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> verb</span> <a href="sound://hwd/bre/a/descend0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/descend.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -8801,10 +8801,10 @@ descend
 <span class="def">to behave or speak in an unpleasant way, which is not the way you usually behave</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;stoop to</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/3/p008-001755802.mp3"><img src="img/spkr_g.png"></a>&nbsp;Surely he wouldn't descend to such a mean trick?</span><span class="colloexa"><span class="collo">descend to somebody's level</span><span class="gloss"><span class="neutral"> (=</span>behave or speak as badly as someone else<span class="neutral">)</span></span>
 <span class="example"><a href="sound://exa/bre/f/p008-001755803.mp3"><img src="img/spkr_g.png"></a>&nbsp;Other people may gossip, but don't descend to their level.</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 descendant
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descendant_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descendant_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_descendant"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">descendant</span><span class="hyphenation frequent">de<span class="hs0"></span>scen<span class="hs0"></span>dant</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈsendənt</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/d/descendant0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/descendant.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9049,10 +9049,10 @@ descendant
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">something that has developed from something else</span><span class="gramexa"><span class="propformprep">descendant of</span>
 <span class="example"><a href="sound://exa/bre/1/p008-001755623.mp3"><img src="img/spkr_g.png"></a>&nbsp;Quechua is a descendant of the Inca language.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 descent
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descent_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descent_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_descent"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">descent</span><span class="hyphenation frequent">de<span class="hs0"></span>scent</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈsent</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> noun</span> <a href="sound://hwd/bre/e/descent0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/descent.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -9282,10 +9282,10 @@ descent
 <span class="sense"><span class="sensenum">5</span><span class="gram">[singular]</span><span class="geo"> British English</span>
 <span class="def"> a sudden unwanted visit or attack</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001136712.mp3"><img src="img/spkr_g.png"></a>&nbsp;the descent on the town by a motorcycle gang</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 describe
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_describe_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_describe_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_describe"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">describe</span><span class="hyphenation frequent">de<span class="hs0"></span>scribe</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈskraɪb</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W1</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/8/describe0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/describe.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -9759,10 +9759,10 @@ describe
 <span class="example"><span class="neutral">· </span>Can you paint a picture of life in Japan for us?</span>
 <span class="example"><span class="neutral">· </span>My uncle's letters generally painted a rosy picture of how things were.</span>
 <span class="example"><span class="neutral">· </span>The report painted a bleak picture of the management's failures.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 description
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_description_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_description_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_description"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">description</span><span class="hyphenation frequent">de<span class="hs0"></span>scrip<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈskrɪpʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S2</span> <span class="freq">W2</span><span class="pos"> noun</span><span class="gram"> [countable, uncountable]</span> <a href="sound://hwd/bre/3/description0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/description.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10285,10 +10285,10 @@ description
 <span class="example"><span class="neutral">· </span>He started by giving us a general description of the manufacturing process.</span></span>
 <span class="collocate"><span class="colloc collo">a graphic description</span><span class="collgloss"><span class="neutral"> (=</span>very clear and containing a lot of details, usually about something unpleasant<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>The book has some graphic descriptions of life in the prison camp.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 descriptive
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descriptive_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descriptive_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_descriptive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">descriptive</span><span class="hyphenation frequent">de<span class="hs0"></span>scrip<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈskrɪptɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/d23new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/descriptive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10597,10 +10597,10 @@ descriptive
 <span class="example"><a href="sound://exa/bre/7/p008-001137474.mp3"><img src="img/spkr_g.png"></a>&nbsp;the descriptive passages in the novel</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_descriptive_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab"> technical</span>
 <span class="def"> describing how the words of a language are actually used, rather than saying how they ought to be used</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;prescriptive</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>descriptively</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 descriptively
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descriptively_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_descriptively_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_descriptive"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">descriptive</span><span class="hyphenation frequent">de<span class="hs0"></span>scrip<span class="hs0"></span>tive</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈskrɪptɪv</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/b/d23new3.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/descriptive.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -10909,19 +10909,19 @@ descriptively
 <span class="example"><a href="sound://exa/bre/7/p008-001137474.mp3"><img src="img/spkr_g.png"></a>&nbsp;the descriptive passages in the novel</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_descriptive_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="registerlab"> technical</span>
 <span class="def"> describing how the words of a language are actually used, rather than saying how they ought to be used</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;prescriptive</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>descriptively</span><span class="pos"> adverb</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Desdemona
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Desdemona_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Desdemona_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desdemona"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Desdemona</span><span class="hyphenation">Des<span class="hs0"></span>de<span class="hs0"></span>mo<span class="hs0"></span>na</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdezdəˈməʊnə</span><span class="neutral">/</span></span> <a href="sound://hwd/bre/a/p028-000004070.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/p028-000004070.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desdemona_s1"></a>
 <span class="sense"> 
 <span class="def">the main female character in the play <span class="nondv"><span class="refhwd">othello</span></span> by William <span class="nondv"><span class="refhwd">shakespeare</span></span>. She is Othello's wife, and Othello kills her because his enemy, Iago, makes him believe that she is having a sexual relationship with another man, although she is not.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desecrate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desecrate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desecrate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desecrate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desecrate</span><span class="hyphenation">des<span class="hs0"></span>e<span class="hs0"></span>crate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdesɪkreɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/5/desecrate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/desecrate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11028,10 +11028,10 @@ desecrate
 <span class="example"><span class="neutral">· </span>Most of the Egyptian tombs were desecrated and robbed.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desecrate_s1"></a>
 <span class="sense"> 
 <span class="def">to spoil or damage something holy or respected</span><span class="thesref"><br><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://damage#6504937708254a64972bf4d4ccdfcc9d_damage_2_s3"><span class="refhwd">damage</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desecration</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdesɪˈkreɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desecration
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desecration_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desecration_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desecrate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desecrate</span><span class="hyphenation">des<span class="hs0"></span>e<span class="hs0"></span>crate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdesɪkreɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/5/desecrate0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/7/desecrate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -11138,10 +11138,10 @@ desecration
 <span class="example"><span class="neutral">· </span>Most of the Egyptian tombs were desecrated and robbed.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desecrate_s1"></a>
 <span class="sense"> 
 <span class="def">to spoil or damage something holy or respected</span><span class="thesref"><br><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://damage#6504937708254a64972bf4d4ccdfcc9d_damage_2_s3"><span class="refhwd">damage</span><span class="refhomnum"></span></a></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desecration</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdesɪˈkreɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desegregate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desegregate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desegregate_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desegregate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desegregate</span><span class="hyphenation">de<span class="hs0"></span>seg<span class="hs0"></span>re<span class="hs0"></span>gate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˈseɡrɪɡeɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/ld41desegregate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/desegregate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -11219,10 +11219,10 @@ desegregate
 <span class="wswd">women's lib, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desegregate_s1"></a>
 <span class="sense"> 
 <span class="def">to end a system in which people of different races are kept separate</span><span class="relatedwd"><span class="neutral"> → </span>integrate</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;segregate</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desegregation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːseɡrəˈɡeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>diːˌseɡ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desegregation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desegregation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desegregation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desegregate"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desegregate</span><span class="hyphenation">de<span class="hs0"></span>seg<span class="hs0"></span>re<span class="hs0"></span>gate</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˈseɡrɪɡeɪt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/f/ld41desegregate.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/desegregate.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -11300,10 +11300,10 @@ desegregation
 <span class="wswd">women's lib, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desegregate_s1"></a>
 <span class="sense"> 
 <span class="def">to end a system in which people of different races are kept separate</span><span class="relatedwd"><span class="neutral"> → </span>integrate</span><span class="opp"> <span class="synopp">OPP</span> &nbsp;segregate</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desegregation</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːseɡrəˈɡeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>diːˌseɡ-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deselect
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deselect_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deselect_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deselect"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deselect</span><span class="hyphenation">de<span class="hs0"></span>sel<span class="hs0"></span>ect</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːsəˈlekt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/b/ld41deselect.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41deselect.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -12401,10 +12401,10 @@ deselect
 <span class="def">to remove something from a list of choices on a computer</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_deselect_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo">British English</span>
 <span class="def"> if members of a political party deselect an existing Member of Parliament, they refuse to choose him or her as a <span class="nondv"><span class="refhwd">candidate</span></span> at the next election</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>deselection</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-ˈlekʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deselection
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deselection_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deselection_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deselect"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deselect</span><span class="hyphenation">de<span class="hs0"></span>sel<span class="hs0"></span>ect</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdiːsəˈlekt</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/b/ld41deselect.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld41deselect.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -13502,10 +13502,10 @@ deselection
 <span class="def">to remove something from a list of choices on a computer</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_deselect_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="geo">British English</span>
 <span class="def"> if members of a political party deselect an existing Member of Parliament, they refuse to choose him or her as a <span class="nondv"><span class="refhwd">candidate</span></span> at the next election</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>deselection</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-ˈlekʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desensitization
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desensitization_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desensitization_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desensitize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desensitize</span><span class="hyphenation">de<span class="hs0"></span>sen<span class="hs0"></span>si<span class="hs0"></span>tize</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> desensitise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˈsensətaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/8/ld41desensitize.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/desensitize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -13525,10 +13525,10 @@ desensitization
 <span class="sense"> 
 <span class="def">to make someone react less strongly to something by making them become used to it</span><span class="gramexa"><span class="propform">desensitize somebody to something</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001137527.mp3"><img src="img/spkr_g.png"></a>&nbsp;Does TV desensitize people to violence?</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desensitization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˌsensətaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-tə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desensitize
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desensitize_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desensitize_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desensitize"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desensitize</span><span class="hyphenation">de<span class="hs0"></span>sen<span class="hs0"></span>si<span class="hs0"></span>tize</span><span class="variant"><span class="neutral"> (</span><span class="linkword">also</span><span class="orthvar"> desensitise</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˈsensətaɪz</span><span class="neutral">/</span></span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/8/ld41desensitize.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/desensitize.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Verb Table</span>
@@ -13548,10 +13548,10 @@ desensitize
 <span class="sense"> 
 <span class="def">to make someone react less strongly to something by making them become used to it</span><span class="gramexa"><span class="propform">desensitize somebody to something</span>
 <span class="example"><a href="sound://exa/bre/c/p008-001137527.mp3"><img src="img/spkr_g.png"></a>&nbsp;Does TV desensitize people to violence?</span></span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desensitization</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">diːˌsensətaɪˈzeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-tə-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desert
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desert_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desert_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desert_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desert_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_desert_1"></a>
 <span class="entry">
@@ -14575,10 +14575,10 @@ desert
 <span class="sense"><span class="sensenum">4</span><span class="gram">[transitive]</span>
 <span class="def"> if a feeling, quality, or skill deserts you, you no longer have it, especially at a time when you need it</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/a/p008-000818445.mp3"><img src="img/spkr_g.png"></a>&nbsp;Mike's confidence seemed to have deserted him.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deserted
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserted_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserted_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deserted"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deserted</span><span class="hyphenation frequent">de<span class="hs0"></span>sert<span class="hs0"></span>ed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzɜːtɪd</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●○○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/9/brelasdedeserted.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/laaddeserted.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14722,10 +14722,10 @@ deserted
 <span class="example"><a href="sound://exa/bre/b/p008-001716640.mp3"><img src="img/spkr_g.png"></a>&nbsp;The old mine now <span class="colloinexa">stands</span> completely <span class="colloinexa">deserted</span>.</span><span class="thesref"><span class="thesaurus">►</span> see <span class="thesaurus">thesaurus</span> at <a href="entry://empty#6504937708254a64972bf4d4ccdfcc9d_empty_1_s17"><span class="refhwd">empty</span><span class="refhomnum"></span></a></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_deserted_s2"></a>
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_deserted_s3"></a><span class="lexunit">deserted wife/husband/child etc</span>
 <span class="def"> a wife etc who has been left by her husband etc</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deserter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deserter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deserter</span><span class="hyphenation">de<span class="hs0"></span>sert<span class="hs0"></span>er</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzɜːtə</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈzɜːrtər</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/deserter0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/deserter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14884,10 +14884,10 @@ deserter
 <span class="wswd">trooper, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_deserter_s1"></a>
 <span class="sense"> 
 <span class="def">a soldier who leaves the army, navy etc without permission</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desertification
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desertification_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desertification_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desertification"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desertification</span><span class="hyphenation">de<span class="hs0"></span>sert<span class="hs0"></span>i<span class="hs0"></span>fi<span class="hs0"></span>ca<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˌzɜːtɪfɪˈkeɪʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-ˌzɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/5/ld41desertificatio.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41desertificatio.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -14904,10 +14904,10 @@ desertification
 <li>Thus we do not intend to provide evidence here of frightening rates of soil loss and <span class="nodeword">desertification</span> throughout the world.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desertification_s1"></a>
 <span class="sense"> 
 <span class="def">the process by which useful land, especially farmland, changes into desert</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desertion
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desertion_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desertion_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desertion"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desertion</span><span class="hyphenation">de<span class="hs0"></span>ser<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzɜːʃ<i>ə</i>n</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːr-</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/6/ld41desertion.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/desertion.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15072,10 +15072,10 @@ desertion
 <span class="def"> the act of leaving the army, navy etc without permission</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desertion_s2"></a>
 <span class="sense"><span class="sensenum">2</span><span class="gram">[uncountable]</span><span class="registerlab"> law</span>
 <span class="def"> the act of leaving your wife or husband because you do not want to live with them any longer</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desert island
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desert island_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desert island_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desert_island"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desert island</span><span class="hyphenation">ˌdesert ˈisland</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/0/brelasdedesert_island.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/a/desert_island.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15540,28 +15540,28 @@ desert island
 <span class="wswd">zoning, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desert_island_s1"></a>
 <span class="sense"> 
 <span class="def">a small tropical island that is far away from other places and has no people living on it</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Desert Island Discs
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Desert Island Discs_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Desert Island Discs_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desert_island_discs"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Desert Island Discs</span><span class="hyphenation">ˌDesert ˌIsland ˈDiscs</span><span class="pos"> noun</span> <a href="sound://hwd/bre/8/p028-000004071.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/ld5_desert_island.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desert_island_discs_s1"></a>
 <span class="sense"> 
 <span class="def">a British radio programme in which famous people talk with the <span class="nondv"><span class="refhwd">presenter</span></span> about their lives and choose the eight records they would like to have with them if they were left alone on a <span class="nondv"><span class="refhwd">desert island</span><span class="gloss"><span class="neutral"> (=</span>a small tropical island with no one living on it<span class="neutral">)</span></span></span>.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Desert Orchid
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Desert Orchid_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Desert Orchid_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desert_orchid"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Desert Orchid</span><span class="hyphenation">ˌDesert ˈOrchid</span> <a href="sound://hwd/bre/b/ld5_desert_orchid.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/ld5_desert_orchid.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desert_orchid_s1"></a>
 <span class="sense"> 
 <span class="def">a British <span class="nondv"><span class="refhwd">racehorse</span></span> which won many important races in the 1980s</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 Desert Rat
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Desert Rat_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_Desert Rat_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desert_rat"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">Desert Rat</span><span class="hyphenation">ˌDesert ˈRat</span><span class="pos"> noun</span> <a href="sound://hwd/bre/1/ld5_desert_rat.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/1/ld5_desert_rat.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desert_rat_s1"></a>
@@ -15569,10 +15569,10 @@ Desert Rat
 <span class="def">a British soldier who fought in North Africa in World War II</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desert_rat_s2"></a>
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">a British soldier who fought in the <span class="nondv"><span class="refhwd">gulf war</span></span> in 1991</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deserts
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserts_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserts_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deserts"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deserts</span><span class="hyphenation">de<span class="hs0"></span>serts</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzɜːts</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈzɜːrts</span><span class="neutral">/</span></span><span class="pos"> noun</span> <a href="sound://hwd/bre/5/ld41deserts.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41deserts.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -15638,10 +15638,10 @@ deserts
 <span class="sense"> <a name="6504937708254a64972bf4d4ccdfcc9d_deserts_s2"></a><span class="lexunit">get/receive your (just) deserts</span>
 <span class="def"> to be punished in a way that you deserve</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/4/p008-001716025.mp3"><img src="img/spkr_g.png"></a>&nbsp;Offenders should receive their just deserts.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deserve
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserve_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserve_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deserve"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deserve</span><span class="hyphenation frequent">de<span class="hs0"></span>serve</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzɜːv</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːrv</span><span class="neutral">/</span></span><span class="level tooltip"> ●●●</span> <span class="freq">S3</span> <span class="freq">W3</span><span class="pos"> verb</span><span class="gram"> [transitive]</span> <a href="sound://hwd/bre/2/deserve0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/4/deserve.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -16164,10 +16164,10 @@ deserve
 <span class="example"><span class="neutral">· </span>I like films where the bad guys get what they deserve.</span></span>
 <span class="collocate"><span class="colloc collo">deserve all/everything you get</span><span class="collgloss"><span class="neutral"> (=</span>deserve any bad things that happen to you<span class="neutral">)</span></span>
 <span class="example"><span class="neutral">· </span>She's behaved really stupidly and she deserves all she gets.</span></span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deserved
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserved_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserved_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deserved"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deserved</span><span class="hyphenation">de<span class="hs0"></span>served</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzɜːvd</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈzɜːrvd</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/0/deserved0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/laaddeserved.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16211,10 +16211,10 @@ deserved
 <span class="def">earned because of good or bad behaviour, skill, work etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/c/p008-001716026.mp3"><img src="img/spkr_g.png"></a>&nbsp;He has a <span class="colloinexa">well-deserved</span> reputation as a reliable worker.</span><span class="colloexa"><span class="collo">a deserved win/victory/success etc</span>
 <span class="example"><a href="sound://exa/bre/9/p008-001716032.mp3"><img src="img/spkr_g.png"></a>&nbsp;Larsson's goal gave Celtic a deserved victory.</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deservedly
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deservedly_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deservedly_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deservedly"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deservedly</span><span class="hyphenation">de<span class="hs0"></span>serv<span class="hs0"></span>ed<span class="hs0"></span>ly</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzɜːvɪdli</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːr-</span><span class="neutral">/</span></span><span class="pos"> adverb</span> <a href="sound://hwd/bre/3/ld41deservedly.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/deservedly.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16254,10 +16254,10 @@ deservedly
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_deservedly_s3"></a><span class="lexunit">(and) deservedly so</span>
 <span class="def"> used to say that you agree that something is right and deserved</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/e/p008-000818501.mp3"><img src="img/spkr_g.png"></a>&nbsp;She is widely respected in the music world, and deservedly so.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 deserving
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserving_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_deserving_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_deserving"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">deserving</span><span class="hyphenation">de<span class="hs0"></span>serv<span class="hs0"></span>ing</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzɜːvɪŋ</span><span class="amevarpron"><span class="neutral"> $ </span>-ɜːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/d/brelasdedeserving.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/9/deserving.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -16337,10 +16337,10 @@ deserving
 <span class="sense"><span class="sensenum">2</span><a name="6504937708254a64972bf4d4ccdfcc9d_deserving_s3"></a><span class="lexunit">be deserving of something</span><span class="registerlab"> formal</span>
 <span class="def"> to deserve something</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/d/p008-001138150.mp3"><img src="img/spkr_g.png"></a>&nbsp;Some criminals are more deserving of their punishment than others.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desiccated
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desiccated_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desiccated_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desiccated"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desiccated</span><span class="hyphenation">des<span class="hs0"></span>ic<span class="hs0"></span>cat<span class="hs0"></span>ed</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈdesɪkeɪtɪd</span><span class="neutral">/</span></span><span class="pos"> adjective</span><span class="registerlab"> technical</span> <a href="sound://hwd/bre/4/desiccated0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/3/ld41desiccated.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17123,10 +17123,10 @@ desiccated
 <span class="sense"><span class="sensenum">2</span>
 <span class="def">completely dry</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/5/p008-001716434.mp3"><img src="img/spkr_g.png"></a>&nbsp;desiccated soil</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desiccation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desiccation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desiccation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desiccation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desiccation</span><span class="hyphenation">des<span class="hs0"></span>ic<span class="hs0"></span>ca<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdesɪˈkeɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/5/ld41desiccation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/5/ld41desiccation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -17144,10 +17144,10 @@ desiccation
 <li>Unprotected in the desert, they would lose so much water by evaporation that they would quickly die of <span class="nodeword">desiccation</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desiccation_s1"></a>
 <span class="sense"> <span class="registerlab"> technical</span>
 <span class="def"> the process of becoming completely dry</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desideratum
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desideratum_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desideratum_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desideratum"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desideratum</span><span class="hyphenation">de<span class="hs0"></span>sid<span class="hs0"></span>e<span class="hs0"></span>ra<span class="hs0"></span>tum</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˌzɪdəˈrɑːtəm, -ˈreɪ-, -ˌsɪd-</span><span class="amevarpron"><span class="neutral"> $ </span>dɪˌsɪdəˈreɪtəm, -ˈrɑː-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="inflections"><span class="neutral"> (</span><span class="pluralform"><span class="italic">plural </span>desiderata</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">-tə</span><span class="neutral">/</span></span><span class="neutral">)</span></span><span class="gram"> [countable]</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/6/desideratum0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/0/desideratum.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
@@ -17165,10 +17165,10 @@ desideratum
 <li>What is one institution's discard is another's <span class="nodeword">desideratum</span>.</li></ul></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_desideratum_s1"></a>
 <span class="sense"> 
 <span class="def">something that is wanted or needed</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 design
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_design_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_design_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_design_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_design_2"> <i>verb</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_design_1"></a>
 <span class="entry">
@@ -17885,10 +17885,10 @@ design
 <span class="example"><a href="sound://exa/bre/9/p008-000818595.mp3"><img src="img/spkr_g.png"></a>&nbsp;These exercises are designed to strengthen muscles.</span></span><span class="gramexa"><span class="propform">be designed for somebody/something</span>
 <span class="example"><a href="sound://exa/bre/8/p008-001716057.mp3"><img src="img/spkr_g.png"></a>&nbsp;The course is designed for beginners.</span></span><span class="gramexa"><span class="propform">be designed as something</span>
 <span class="example"><a href="sound://exa/bre/4/p008-000818601.mp3"><img src="img/spkr_g.png"></a>&nbsp;The book is designed as a reference manual.</span></span><span class="grammar"><span class="synopp">GRAMMAR</span> <span class="expr">Design</span> is usually passive in this meaning.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 designate
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designate_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designate_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designate_1"> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designate_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_designate_1"></a>
 <span class="entry">
@@ -17994,10 +17994,10 @@ designate
 <span class="sense"> <span class="registerlab"> formal</span>
 <span class="def"> used after the name of an official job to show that someone has been chosen for that job but has not yet officially started work</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/8/p008-000819598.mp3"><img src="img/spkr_g.png"></a>&nbsp;the director designate</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 designated driver
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designated driver_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designated driver_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_designated_driver"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">designated driver</span><span class="hyphenation">ˌdesignated ˈdriver</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/5/designated_dri0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/laaddesignated_driver.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -18211,10 +18211,10 @@ designated driver
 <span class="wswd">zoo, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_designated_driver_s1"></a>
 <span class="sense"> 
 <span class="def">someone who agrees not to drink alcohol when a group of friends go out together to a party, bar etc so that he or she can drive the others safely home</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 designated hitter
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designated hitter_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designated hitter_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_designated_hitter"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">designated hitter</span><span class="hyphenation">ˌdesignated ˈhitter</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/c/designated_hit0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/f/designated_hitter.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18294,10 +18294,10 @@ designated hitter
 <span class="wswd">triple, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_designated_hitter_s1"></a>
 <span class="sense"> 
 <span class="def">a baseball player who replaces the <span class="nondv"><span class="refhwd">pitcher</span></span> when it is the pitcher's turn to hit the ball</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 designation
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designation_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designation_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_designation"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">designation</span><span class="hyphenation">des<span class="hs0"></span>ig<span class="hs0"></span>na<span class="hs0"></span>tion</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌdezɪɡˈneɪʃ<i>ə</i>n</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="registerlab"> formal</span> <a href="sound://hwd/bre/0/ld41designation.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/6/designation.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18330,10 +18330,10 @@ designation
 <span class="sense"><span class="sensenum">2</span><span class="gram">[countable]</span>
 <span class="def"> a name or title</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/7/p008-001138267.mp3"><img src="img/spkr_g.png"></a>&nbsp;Her official designation is Systems Manager.</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 designer
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designer_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designer_1"></a>
 <div>
 <div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designer_1"> <i>noun</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designer_2"> <i>adjective</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_designer_1"></a>
 <span class="entry">
@@ -18788,19 +18788,19 @@ designer
 <li>They think that all designer <span class="nodeword">label</span> clothes are just expensive rip-offs.</li></ul></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_designer_2_s1"></a>
 <span class="sense"> 
 <span class="def">made by a well-known and fashionable designer</span><span class="colloexa"><span class="collo">designer clothes/jeans/suits etc</span></span><span class="colloexa"><span class="collo">designer label</span><span class="gloss"><span class="neutral"> (=</span>an expensive brand from a well-known designer<span class="neutral">)</span></span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 designer baby
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designer baby_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designer baby_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_designer_baby"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">designer baby</span><span class="hyphenation">deˈsigner ˌbaby</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/2/designer_baby1004.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/designer_baby1004a.mp3"><img src="img/spkr_b.png"></a><span class="buttons"></span></span><a name="6504937708254a64972bf4d4ccdfcc9d_designer_baby_s1"></a>
 <span class="sense"> 
 <span class="def">a baby whose <span class="nondv"><span class="refhwd">gene</span><span class="suffix">s</span></span> have been selected by <span class="nondv"><span class="refhwd">genetic engineering</span></span>, because its parents want to be able to choose things like the colour of its eyes or hair, or to be sure what sex the baby will be – used to show disapproval</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 designer drug
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designer drug_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_designer drug_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_designer_drug"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">designer drug</span><span class="hyphenation">ˈdesigner ˌdrug</span><span class="pos"> noun</span><span class="gram"> [countable]</span> <a href="sound://hwd/bre/a/designer_drug0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/c/designer_drug.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -18921,10 +18921,10 @@ designer drug
 <span class="wswd">withdrawal symptoms, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_designer_drug_s1"></a>
 <span class="sense"> 
 <span class="def">an illegal drug that has an exciting or relaxing effect, and is taken for pleasure</span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desirability
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desirability_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desirability_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desirable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desirable</span><span class="hyphenation frequent">de<span class="hs0"></span>sir<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzaɪərəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈzaɪr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/desirable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/desirable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19157,10 +19157,10 @@ desirability
 <span class="sense"><span class="sensenum">2</span><span class="registerlab"> literary</span>
 <span class="def"> sexually attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001716087.mp3"><img src="img/spkr_g.png"></a>&nbsp;a desirable young woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desirably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>desirability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˌzaɪrəˈbɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>-ˌzaɪr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desirable
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desirable_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desirable_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desirable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desirable</span><span class="hyphenation frequent">de<span class="hs0"></span>sir<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzaɪərəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈzaɪr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/desirable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/desirable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19393,10 +19393,10 @@ desirable
 <span class="sense"><span class="sensenum">2</span><span class="registerlab"> literary</span>
 <span class="def"> sexually attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001716087.mp3"><img src="img/spkr_g.png"></a>&nbsp;a desirable young woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desirably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>desirability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˌzaɪrəˈbɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>-ˌzaɪr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 desirably
-<link rel="stylesheet" type="text/css" href="LongmanDictionaryOfContemporaryEnglish6thEnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desirably_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_desirably_1"></a>
 <div><a name="6504937708254a64972bf4d4ccdfcc9d_desirable"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">desirable</span><span class="hyphenation frequent">de<span class="hs0"></span>sir<span class="hs0"></span>a<span class="hs0"></span>ble</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˈzaɪərəb<i>ə</i>l</span><span class="amevarpron"><span class="neutral"> $ </span>-ˈzaɪr-</span><span class="neutral">/</span></span><span class="level tooltip"> ●●○</span><span class="pos"> adjective</span> <a href="sound://hwd/bre/1/desirable0205.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/e/desirable.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
@@ -19629,5 +19629,5 @@ desirably
 <span class="sense"><span class="sensenum">2</span><span class="registerlab"> literary</span>
 <span class="def"> sexually attractive</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/1/p008-001716087.mp3"><img src="img/spkr_g.png"></a>&nbsp;a desirable young woman</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>desirably</span><span class="pos"> adverb</span></span><span class="runon"><span class="deriv"><span>—</span>desirability</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">dɪˌzaɪrəˈbɪləti</span><span class="amevarpron"><span class="neutral"> $ </span>-ˌzaɪr-</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div>
-<script type="text/javascript" src="LongmanDictionaryOfContemporaryEnglish6thEnEn.js"></script>
+<script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
