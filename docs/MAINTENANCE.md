@@ -117,3 +117,12 @@ Before handing off a change, report the selected baseline, changed record IDs, c
 See `VALIDATION.md` for current checks. Completed checks and unverified areas are recorded separately there.
 
 Shard naming and body-line rules: [FORMATTING.md](FORMATTING.md).
+
+## Focused test backlog
+
+- [ ] Add or extend content regression tests as real dictionary bugs are fixed. Check the intended sense and relevant neighboring content; do not create placeholder tests for every entry.
+- [ ] For a text-only bugfix, add targeted assertions that relevant audio/image paths, anchors, and classes remain unchanged. A general attribute-freezing framework is not required yet.
+- [ ] When fixing navigation, cover cross-record references, including an unchanged record referring to a changed anchor in another record. Current structural checks resolve local anchors only.
+- [ ] Before accepting layout, navigation, or audio changes, check representative entries in the actual reader and report the result. Automated MDX read-back does not replace this check.
+
+I/O failure injection and fixed-seed roundtrip properties are now in `tests/test_dictionary_resilience.py`. They use disposable small dictionaries, never mutate the maintained corpus, and are included in the normal unittest discovery used by --test and --build. Faults cover partial writes, interrupted reads, publish failures and competing output creation; properties cover 80 generated dictionaries across multiple shard thresholds. Keep the independent hand-written fixtures and full-corpus checks as well. These tests do not establish semantic correctness or crash/power-loss durability.

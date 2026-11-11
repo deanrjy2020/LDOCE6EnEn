@@ -98,3 +98,13 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - See filename-migration-validation.json for archive comparison results and the generated MDX SHA-256.
 - Historical baseline paths and hashes are unchanged. The pristine-import full_validation runner was not rerun against intentionally edited shards; this change does not alter split/merge logic. The full build and independent whole-corpus comparisons above validate the migration.
 - Not performed: reader checks for CSS, JavaScript interactions, cover, images and audio. No commit or push.
+
+## I/O resilience and seeded properties (2026-11-10)
+
+- Added tests/test_dictionary_resilience.py: four I/O test methods and one fixed-seed property test using 80 generated dictionaries and multiple shard thresholds.
+- Injected partial-write ENOSPC, mid-stream read EIO, publish failure, and competing output creation. Checks verify preserved inputs, no incomplete published output, temporary-file cleanup, and successful retry after removing faults.
+- Properties independently assemble UTF-8 input bytes, including duplicate keys, BOM, combining characters, whitespace, literal delimiters, mixed EOL and final-newline variants. Rebuilt bytes and per-record hashes must match those inputs.
+- The first full run exposed an existing test that assumed exactly three rename attempts. Windows added a real retry after the two injected failures. The test now requires at least three attempts and retains its successful-publication and cleanup assertions.
+- Final `python run.py --test` passed: 103 unittest tests, MDX/MDD smoke tests, and reference tests.
+- `git diff --check` passed. Only tests and documentation changed; the maintained dictionary and tool implementation were not modified.
+- No full-corpus rebuild or reader UI check was performed for this test-only change. These tests do not simulate process termination or power loss. No commit or push was performed.
