@@ -81,17 +81,99 @@ dictionary/resources/ holds LDOCE6EnEn.css, .js and .jpg (cover). The CSS/JS fil
 
 ## TODO
 
-Prioritize content bugs. Defer formatting-only issues; record newly found formatting issues here without changing the corpus.
+Work from top to bottom: confirmed content errors first, lookup/navigation next, formatting later. Items requiring additional evidence remain deferred even if they concern content. This list records work, not permission to change keys, manifests, or the MDD.
 
-- [ ] Rule 69: remove the leading `/` immediately after `<span class="lexvar">`.
+Source: [forum bug list and discussion](https://forum.freemdict.com/t/topic/24705). Source checks below were performed on 2026-11-11. Forum counts are historical unless explicitly marked as confirmed locally. Reader behavior and publisher wording have not been independently verified in this pass. The `get off` definition is already fixed; see [CONTENT_ISSUES.md](docs/CONTENT_ISSUES.md).
+
+For each accepted fix, use `lookup` for every affected key, check repeated content across records, add a focused fail-before/pass-after regression test, and complete the workflow in [MAINTENANCE.md](docs/MAINTENANCE.md). Preserve surrounding examples, attributes, anchors, whitespace, entities, and unrelated content. Update version.txt for accepted content/resource changes and use a fresh build output with --update-md5 only for the reviewed change. Inspect reader behavior for layout, navigation, or audio changes.
+
+- [ ] 1. Complete the truncated word in the LLA advice example.
+  - Confirmed: `Here's a good ti if` should read `Here's a good tip: if`. The rest of the carpet/red-wine example remains unchanged.
+  - Current scope: six occurrences in six records: r000657 advice and r000662 advise in part-007.txt; r010091 counselling in part-107.txt; r020065 guidance in part-219.txt; r038114 recommendation in part-406.txt; r047425 tip in part-512.txt. Shard paths are relative to dictionary/entries/.
+  - Test the complete example under the intended LLA exponent and preserve the neighboring `tip on` material. Do not replace arbitrary occurrences of `ti`.
+
+- [ ] 2. Restore the missing symbol in the backslash definition.
+  - Confirmed: r002946 backslash, part-029.txt, contains `a line () used in writing to separate words, numbers, or letters`. The parentheses should contain a literal backslash: `(\)`.
+  - Inspect the related thesaurus material as well: the same record includes a backslash definition without the illustrated symbol. Recount repeated instances before deciding whether that is part of the same fix.
+  - Test the literal symbol in the intended definition, including preservation through TXT/MDX packing. Check reader rendering; avoid escaping it into a different displayed sequence.
+
+- [ ] 3. Correct `you're news comes` in the repeated LLA example.
+  - Additional local finding, confirmed: use possessive `your` in `your news comes`; leave the remaining sentence unchanged.
+  - Current scope: eight occurrences in seven records: r029675 moment in part-314.txt; r032447 opportune and r032448 opportunely in part-343.txt; r047324 time (two occurrences), r047345 timely, and r047384 timing in part-511.txt; r051412 well-timed in part-551.txt.
+  - Check both copies in time and assert the example belongs to the intended timing expression. Do not globally replace `you're`.
+
+- [ ] 4. Correct the Etonian derivative and investigate its lookup key.
+  - Confirmed: r015321 Eton in part-166.txt and r022361 ian in part-243.txt display the derivative as `ian`, although its pronunciation is for Etonian.
+  - `lookup` finds `ian` but no `Etonian` key. Correcting display text alone will not establish lookup by the intended spelling.
+  - Inventory body text, incoming references, and derivative navigation. Treat the body correction and key/alias design as separate acceptance criteria. Preserve both records and their IDs; do not rename a key or edit the manifest under the ordinary body-fix workflow.
+  - Test both displayed derivatives, then verify lookup and navigation in the reader after a separately agreed key/alias solution.
+
+- [ ] 5. Correct the Pennsylvania Dutch derivative spelling and investigate its erroneous key.
+  - Confirmed: `Pennysylvania Dutch` occurs once in the body of r034060 Pennsylvania Dutch and three times in the body of r034068 Pennysylvania Dutch, both in part-361.txt.
+  - The extra `y` also occurs in the second record's key. Inspect every body occurrence in context, including derivative labels and navigation, before selecting replacements.
+  - Correct body spelling without silently changing keys, record count, or manifest metadata. Plan any key/alias repair separately, including incoming-link behavior and duplicate-key handling.
+  - Test both records and preserve their distinct content. Verify the reader reaches the intended material using the correct spelling.
+
+- [ ] 6. Investigate missing spelling-variant lookup paths.
+  - Confirmed manifest results: no keys for judgement, judgemental, judgementally, judgmentally, or theater. Keys exist for judgment (r024840, part-266.txt), judgmental (r024841, part-266.txt), and theatre (r046914, part-505.txt).
+  - A missing key is not proof that every reader fails to find the word. Inspect variant/run-on content and test each spelling in the actual reader first.
+  - Identify the correct target record or sense for each missing lookup. Inventory further variants only after these reported cases are understood; do not import an external variant list blindly.
+  - Any new aliases or keys need a separate design consistent with the fixed-manifest contract. Test target accuracy, duplicate preservation, and existing lookup behavior.
+
+- [ ] 7. Investigate reported broken or placeholder cross-references.
+  - Forum candidates: paper route under route; second cousin under cousin; placeholder thesaurus references in honest, put, say, serious, strong, and tell.
+  - UNVERIFIED: current source occurrences, intended targets, and reader failures have not been checked in this pass.
+  - Resolve each destination using existing content and reliable source evidence. Test cross-record links, including incoming links from unchanged records. Do not invent a destination for an unresolved placeholder.
+
+- [ ] 8. Remove the extra separator in the disaster collocation.
+  - Confirmed: r012605 disaster, part-135.txt, has `something is a complete/total/disaster`; the intended grouping is `something is a complete/total disaster`.
+  - Preserve the slash separating the two alternative adjectives. Test the complete collocation and its neighboring example, rather than applying a global slash cleanup.
+
+- [ ] 9. Investigate afternoon collocation-label capitalization.
+  - Forum candidate: the label should distinguish the headword from the uppercase grammatical category, `afternoon + NOUN`.
+  - UNVERIFIED: current markup and the total number of similar cases have not been checked. Compare the screenshot, source classes, and reader output before choosing a text or CSS fix.
+  - Keep any initial fix local. Do not normalize capitalization throughout the corpus.
+
+- [ ] 10. Investigate triumph homograph numbering/order.
+  - Forum candidate: the displayed homograph numbers/order appear reversed.
+  - UNVERIFIED: intended mapping of each number to its part of speech, anchor, and navigation target needs confirmation.
+  - Inspect the reader before editing. Test that labels and destinations agree; do not reorder manifest records to repair display order.
+
+- [ ] 11. Investigate repeated derivative presentation.
+  - Forum examples: thousandth and Canadian; its historical list contains 76 candidates plus Christ/thought. This is not a confirmed current-corpus count.
+  - Distinguish a copied parent entry, a derivative with multiple parts of speech, and an independent headword entry. Repeated material may be intentional and must not be deleted solely because it looks similar.
+  - Start with the two examples, inspect navigation and reader output, then inventory the remaining forum candidates. Preserve meaningful senses and fixed record identities.
+
+- [ ] 12. Investigate unwanted blank lines and thesaurus line breaks.
+  - Forum candidates: action for unwanted blank lines; Billboard, ad, and hurricane for thesaurus material that does not start on the intended line. Historical references: posts 11 and 262; the blank-line report cites 155 cases.
+  - UNVERIFIED: current counts and rendering causes are not established. Reproduce representative cases before collecting a corpus-wide candidate list.
+  - Source body LFs are formatting only and disappear during merge. Adding or removing them is not a reader-layout fix. Inspect HTML/CSS and preserve meaningful spaces.
+
+- [ ] 13. Investigate the age formatting report and entry-navigation labels.
+  - Forum references: age screenshot and posts 83/93; the historical report suggests more than 300 similar cases. The exact defect and current scope still need screenshot/source comparison.
+  - Separately inspect the navigation-button display discussed in post 5. Avoid combining a global CSS change with an unrelated content fix.
+  - UNVERIFIED: neither issue has been reproduced in the reader. Inconsistent part-of-speech display for has/stuck versus gone/saw is reported as matching the source; do not automatically add labels.
+
+- [ ] 14. Rule 69: investigate the leading slash immediately after `<span class="lexvar">`.
   - Historical local changelog: 3,358 replacements, not included in the 2024.02.02 release. Recount against the current corpus before applying.
   - Example: `<span class="lexvar">/center on</span>` becomes `<span class="lexvar">center on</span>`.
-  - Deferred display/punctuation cleanup. Check surrounding separators and reader rendering before bulk repair; do not remove slashes elsewhere.
+  - Deferred punctuation cleanup. Check surrounding separators and reader rendering before bulk repair; do not remove slashes elsewhere.
 
-- [ ] Investigate and clean up trailing space in class="verb_form " in verb tables
-  - Context: In entries with verb inflection tables (e.g., r000078 abase, r000079 abate), `<span class="verb_form ">` contains an extra trailing space in most tense rows (e.g., `<span class="verb_form ">abased</span>`), whereas Future Simple has `<span class="verb_form">abase</span>` without trailing space.
-  - Scope: Across verb table templates in the corpus.
-  - Note: Needs corpus-wide analysis, baseline scope check, and CSS impact check before bulk repair.
+- [ ] 15. Investigate trailing space in `class="verb_form "`.
+  - Examples: r000078 abase and r000079 abate. Most tense rows have the trailing space, while Future Simple uses `class="verb_form"`.
+  - Defer this formatting-only cleanup. First count affected templates and determine whether the space causes any actual CSS/reader problem.
+  - Any bulk repair needs a focused exact-change review and CSS impact checks. Do not normalize other attributes or body whitespace.
+
+- [ ] 16. Resolve disputed content reports before proposing edits.
+  - crumble: current text contains the one-quarter quantity in the goat's-cheese example. The forum reports a different quantity in audio; audio was not checked locally. Consult reliable text/audio evidence before deciding which is wrong. Do not change a valid quantity merely because audio is harder to edit.
+  - fulfil: the forum questions `prophesy` in a noun position. Verify the exact current phrase and publisher evidence before accepting a correction.
+  - Hegira calendar: the reported pronunciation/display issue requires comparison with the cited sources and screenshot. Do not guess a replacement transcription.
+  - These items remain evidence-gathering tasks, not approved replacements.
+
+- [ ] 17. Keep audio/MDD issues in a separate deferred backlog.
+  - Forum examples include accurate, act, alacrity, administration, keep, and win, plus a historical list of missing-audio occurrences. Counts and recordings have not been rechecked against the selected MDD.
+  - Distinguish a missing file, an incorrect sound reference, a recording error, and a text/audio disagreement. A body reference fix and an MDD replacement have different scopes.
+  - Preserve the current MDD and its recorded hashes. Investigate provenance and verify playback before proposing resource changes; do not rewrite correct definitions or examples to match a faulty recording.
 
 ## Version date
 
