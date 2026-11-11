@@ -149,3 +149,9 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - 123 tests, smoke and reference suites passed, and full MDX read-back verified all 52,746 records before updating the snapshot.
 - Root md5.txt now includes readme.txt. The five previously accepted hashes are unchanged. The deployed README matches dictionary/resources/readme.txt byte for byte.
 - Independent Git Bash md5sum -c verification passed for all six output files. Version remains 2026.11.10. No commit or push.
+
+## Version-matched build log (2026-11-11)
+
+- Build logs now use build/log_vYYYY.MM.DD.txt with the release date from version.txt, matching the default output folder. The extra dot after v is removed. Repeated attempts for one version overwrite its log; headers retain actual run timestamps. This supersedes the earlier daily-log naming notes.
+- Updated the existing logging test without adding tests. It failed against the old implementation and passed after the fix. All 123 unittest tests passed. Coverage retains child stdout/stderr, Unicode, exit codes and overwrite behavior.
+- No dictionary content, version, checksum snapshot or packing logic changed. Full-corpus validation, MDX rebuilding and reader checks were not run for this log-filename-only change.

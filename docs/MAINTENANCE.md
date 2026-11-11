@@ -50,7 +50,7 @@ Do not stop at a TXT edit or ask the user to perform automated checks that the A
 
 The checks answer different questions: Git diff reviews scope; a regression test checks the reported bug; build read-back checks that packaging preserves the source. A matching diff or successful read-back does not replace the regression test, and none of these alone proves there are no new bugs.
 The build runs tests, merges the live shards internally, packs MDX and verifies all records by read-back. It does not require an old TXT or a manually maintained allow list.
-The tracked config/mdx-header.xml supplies header settings. The fixed release date in version.txt controls the build directory version and overrides MDX CreationDate; logs use the actual run date. Update version.txt alongside accepted dictionary content/resource changes for release, not merely for rebuilds or tooling/documentation/test changes. Normal builds need neither original MDX nor an old TXT. Missing header config is an error unless --no-reference is explicit.
+The tracked config/mdx-header.xml supplies header settings. The fixed release date in version.txt controls the build directory version and overrides MDX CreationDate; log filenames use the same version date; log headers retain the actual run timestamp. Update version.txt alongside accepted dictionary content/resource changes for release, not merely for rebuilds or tooling/documentation/test changes. Normal builds need neither original MDX nor an old TXT. Missing header config is an error unless --no-reference is explicit.
 
 ```bash
 python run.py lookup dictionary get

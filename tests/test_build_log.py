@@ -1,10 +1,8 @@
-from datetime import date
 import io
 from pathlib import Path
 import sys
 import tempfile
 import unittest
-from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/"tools"))
@@ -12,16 +10,16 @@ from build_log import run_logged
 
 
 class BuildLogTests(unittest.TestCase):
-    def test_complete_streams_exit_code_and_same_day_overwrite(self):
-        with tempfile.TemporaryDirectory() as temp, patch('build_log.date') as clock:
-            clock.today.return_value = date(2026, 1, 2)
+    def test_complete_streams_exit_code_and_same_version_overwrite(self):
+        with tempfile.TemporaryDirectory() as temp:
             root=Path(temp); console=io.BytesIO()
+            (root / 'version.txt').write_text('2001.02.03\n', encoding='utf-8')
             command=[sys.executable, '-c',
                      'import subprocess,sys; print("first run",flush=True); '
                      'subprocess.run([sys.executable,"-c","print(chr(0x4e2d))"]); '
                      'print("stderr failure",file=sys.stderr); sys.exit(7)']
             self.assertEqual(run_logged(command, root, console), 7)
-            log=root/'build/log_v.2026.01.02.txt'
+            log=root/'build/log_v2001.02.03.txt'
             data=log.read_bytes()
             self.assertIn(b'first run', console.getvalue())
             self.assertIn('中'.encode('utf-8'), console.getvalue())

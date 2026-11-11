@@ -1,15 +1,18 @@
-"""Tee a complete build command, including child processes, to a daily log."""
-from datetime import date, datetime
+"""Tee a complete build command, including child processes, to a versioned log."""
+from datetime import datetime
 import os
 from pathlib import Path
 import subprocess
 import sys
 
+from build_version import read_version
+
 LOGGED_BUILD = 'LDOCE_LOGGED_BUILD'
 
 
 def run_logged(command, root, console=None):
-    path = Path(root) / 'build' / date.today().strftime('log_v.%Y.%m.%d.txt')
+    version = read_version(Path(root) / 'version.txt')
+    path = Path(root) / 'build' / version.strftime('log_v%Y.%m.%d.txt')
     path.parent.mkdir(parents=True, exist_ok=True)
     console = sys.stdout.buffer if console is None else console
     env = {**os.environ, LOGGED_BUILD: '1', 'PYTHONUTF8': '1', 'PYTHONUNBUFFERED': '1'}
