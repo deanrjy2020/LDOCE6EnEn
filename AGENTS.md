@@ -19,3 +19,7 @@ Before starting a task, read `~/bin/dean-utils/backups/CLAUDE.md` and follow its
 
 - Keep the root Python entry point `run.py`. Implementation belongs in `tools/`, tests in `tests/`, and documentation in `docs/`.
 - Use Git Bash paths in user-facing commands. Use `docs/VALIDATION.md` for the scope of completed checks. Results from another TXT baseline do not validate the selected MDX.
+
+- `version.txt` is the tracked release/content date (YYYY.MM.DD). Update it when accepting dictionary content or resource changes for release, alongside the fix. Do not bump it merely for rebuilding, documentation/tests or unrelated tooling changes. Build directory versions and MDX CreationDate use this file; log filenames use the actual run date. Never update version.txt automatically during a build.
+
+- Normal --build verifies all output hashes against tracked root md5.txt. For an intentional, reviewed content/resource/version change, use --build --update-md5 with a fresh output path to accept new hashes only after tests and read-back pass. Review the md5.txt diff alongside the fix. Never update the snapshot just to silence an unexplained mismatch.

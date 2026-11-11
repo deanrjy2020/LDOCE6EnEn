@@ -1,4 +1,8 @@
 from pathlib import Path
+from datetime import date
+import contextlib
+import hashlib
+import io
 import importlib.util
 import sys
 import tempfile
@@ -18,6 +22,33 @@ RECORD=b'apple'+CRLF+b'<div>x</div>'+CRLF+b'</>'
 BINARY=b'css'+CRLF+bytes([0,255,7])
 
 class BuildWorkflowTests(unittest.TestCase):
+    def test_test_suites_remove_only_empty_scratch_directory(self):
+        for contents, result in ((False, 0), (True, 0), (True, 7)):
+            with self.subTest(contents=contents, result=result), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                python = root / '.venv/Scripts/python.exe'
+                python.parent.mkdir(parents=True)
+                python.touch()
+                scratch = root / 'build/tests'
+                scratch.mkdir(parents=True)
+                if contents:
+                    (scratch / 'diagnostic.txt').write_bytes(b'keep me')
+                with patch.object(entry, 'ROOT', root), \
+                     patch.object(entry.subprocess, 'call', return_value=result):
+                    self.assertEqual(entry.run_tests(), result)
+                self.assertEqual(scratch.exists(), contents)
+                if contents:
+                    self.assertEqual((scratch / 'diagnostic.txt').read_bytes(), b'keep me')
+
+    def test_invalid_version_stops_even_with_explicit_output(self):
+        with patch.object(sys, 'argv', ['run.py', '--build', '--output', 'build/new/Book.mdx']), \
+             patch.object(entry, 'read_version', side_effect=ValueError('Invalid version.txt')), \
+             patch.object(entry, 'run_tests') as tests:
+            with self.assertRaises(SystemExit) as error:
+                entry.main()
+            self.assertEqual(error.exception.code, 2)
+            tests.assert_not_called()
+
     def test_missing_reference_stops_before_tests_or_pack(self):
         with patch.object(sys,'argv',['run.py','--build']), patch.object(entry,'get_default_reference',return_value=None), patch.object(entry,'run_tests') as tests:
             with self.assertRaises(SystemExit) as error:
@@ -63,9 +94,51 @@ class BuildWorkflowTests(unittest.TestCase):
             self.assertFalse(target.exists())
 
     def test_default_output_uses_the_name_entries_hardcode(self):
-        path=entry.DEFAULT_BUILD_OUTPUT
-        self.assertEqual(path,ROOT/'build/LDOCE6EnEn/LDOCE6EnEn.mdx')
+        with patch.object(entry, 'read_version', return_value=date(2026, 11, 10)):
+            path=entry.get_default_build_output()
+        self.assertEqual(path,ROOT/'build/LDOCE6EnEn_v2026.11.10/LDOCE6EnEn.mdx')
         self.assertEqual(path.with_suffix('.txt').name,'LDOCE6EnEn.txt')
+
+    def test_default_build_version_is_read_each_time_and_zero_padded(self):
+        with patch.object(entry, 'read_version', side_effect=[date(2026, 1, 2), date(2026, 1, 3)]):
+            self.assertEqual(entry.get_default_build_output().parent.name, 'LDOCE6EnEn_v2026.01.02')
+            self.assertEqual(entry.get_default_build_output().parent.name, 'LDOCE6EnEn_v2026.01.03')
+
+    def test_success_prints_md5_for_every_final_file(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp); source=root/'source.txt'; project=root/'dictionary'
+            source.write_bytes(RECORD)
+            split_dictionary(source,project)
+            resources=root/'resources'
+            (resources/'nested').mkdir(parents=True)
+            (resources/'nested'/'a.css').write_bytes(BINARY)
+            target=root/'out'/'Book.mdx'
+            target.parent.mkdir()
+            (target.parent/'Book.mdd').write_bytes(b'existing resource archive')
+            output=io.StringIO()
+            def pack(txt, archive, reference):
+                archive.write_bytes(b'mdx')
+            with contextlib.redirect_stdout(output):
+                build_dictionary(project,target,None,pack_runner=pack,resources=resources)
+            files=sorted(p for p in target.parent.rglob('*') if p.is_file())
+            expected=[]
+            for path in files:
+                display=path.resolve().as_posix()
+                if path.drive.endswith(':'):
+                    display='/'+path.drive[0].lower()+display[2:]
+                expected.append(hashlib.md5(path.read_bytes()).hexdigest()+' *'+display)
+            self.assertEqual(output.getvalue().splitlines()[-len(expected):], expected)
+
+    def test_failed_pack_does_not_print_checksums(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp); source=root/'source.txt'; project=root/'dictionary'
+            source.write_bytes(RECORD)
+            split_dictionary(source,project)
+            with patch('build_dictionary.print_md5s') as report:
+                with self.assertRaisesRegex(RuntimeError, 'pack failed'):
+                    build_dictionary(project,root/'new.mdx',None,
+                                     pack_runner=lambda *args: (_ for _ in ()).throw(RuntimeError('pack failed')))
+                report.assert_not_called()
 
     def test_resources_are_copied_next_to_the_mdx_with_the_names_entries_use(self):
         shard=(ROOT/'dictionary/entries/part-001.txt').read_text(encoding='utf-8')

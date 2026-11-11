@@ -50,13 +50,13 @@ Do not stop at a TXT edit or ask the user to perform automated checks that the A
 
 The checks answer different questions: Git diff reviews scope; a regression test checks the reported bug; build read-back checks that packaging preserves the source. A matching diff or successful read-back does not replace the regression test, and none of these alone proves there are no new bugs.
 The build runs tests, merges the live shards internally, packs MDX and verifies all records by read-back. It does not require an old TXT or a manually maintained allow list.
-The tracked config/mdx-header.xml supplies header settings. Normal builds need neither original MDX nor an old TXT. Missing header config is an error unless --no-reference is explicit.
+The tracked config/mdx-header.xml supplies header settings. The fixed release date in version.txt controls the build directory version and overrides MDX CreationDate; logs use the actual run date. Update version.txt alongside accepted dictionary content/resource changes for release, not merely for rebuilds or tooling/documentation/test changes. Normal builds need neither original MDX nor an old TXT. Missing header config is an error unless --no-reference is explicit.
 
 ```bash
 python run.py lookup dictionary get
 python run.py --build
 # Preserve earlier outputs with a new name:
-python run.py --build --output build/fix-002.mdx
+python run.py --build --output build/fix-002/LDOCE6EnEn.mdx
 ```
 
 Optional scope checks remain available for investigations, not as a build prerequisite. One-time import and analysis are internal utilities:
@@ -126,3 +126,5 @@ Shard naming and body-line rules: [FORMATTING.md](FORMATTING.md).
 - [ ] Before accepting layout, navigation, or audio changes, check representative entries in the actual reader and report the result. Automated MDX read-back does not replace this check.
 
 I/O failure injection and fixed-seed roundtrip properties are now in `tests/test_dictionary_resilience.py`. They use disposable small dictionaries, never mutate the maintained corpus, and are included in the normal unittest discovery used by --test and --build. Faults cover partial writes, interrupted reads, publish failures and competing output creation; properties cover 80 generated dictionaries across multiple shard thresholds. Keep the independent hand-written fixtures and full-corpus checks as well. These tests do not establish semantic correctness or crash/power-loss durability.
+
+Accepted output hashes are tracked in root md5.txt. Ordinary --build fails on a changed hash or file inventory. For an intentional reviewed fix, use --build --update-md5 after updating version.txt as appropriate, and review the snapshot diff with the source. Both modes still require tests and MDX read-back to pass. Keep the same MDX basename and use a fresh output directory; failed builds leave artifacts for inspection and never silently update the snapshot.

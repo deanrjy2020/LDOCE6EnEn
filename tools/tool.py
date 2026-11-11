@@ -12,6 +12,7 @@ import sys
 import tempfile
 
 from fsutil import move_with_retry
+from build_version import read_version
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -116,13 +117,17 @@ def main():
     if args.reference is not None and cfg['encoding'].lower().replace('-', '') != 'utf8':
         raise ValueError('Reference mode requires UTF-8 build config')
     target.parent.mkdir(parents=True, exist_ok=True)
+    version = read_version() if target.suffix == '.mdx' else None
     # Only publish after successful round-trip; temp output stays on same filesystem.
     with tempfile.TemporaryDirectory(prefix='.ldoce-build-', dir=target.parent) as tmp:
         staged = Path(tmp) / target.name
         run('--title', ROOT / 'config/title.html', '--description', ROOT / 'config/description.html',
             '--encoding', cfg['encoding'], '--key-size', cfg['key_size_kib'],
             '--record-size', cfg['record_size_kib'], '-a', source, staged)
-        reference_report = apply_reference(staged, args.reference) if args.reference is not None else None
+        reference_report = apply_reference(staged, args.reference, version) if args.reference is not None else None
+        if target.suffix == '.mdx' and args.reference is None:
+            from reference_mdx import apply_creation_date
+            apply_creation_date(staged, version)
         report = compare(source, staged)
         if reference_report is not None:
             report['reference_metadata'] = reference_report

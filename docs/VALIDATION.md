@@ -108,3 +108,44 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Final `python run.py --test` passed: 103 unittest tests, MDX/MDD smoke tests, and reference tests.
 - `git diff --check` passed. Only tests and documentation changed; the maintained dictionary and tool implementation were not modified.
 - No full-corpus rebuild or reader UI check was performed for this test-only change. These tests do not simulate process termination or power loss. No commit or push was performed.
+
+## Dated build directories and MD5 output (2026-11-10)
+
+- Default --build output uses build/LDOCE6EnEn_vYYYY.MM.DD/LDOCE6EnEn.mdx, based on the local date at command start. Explicit --output is unchanged.
+- After successful packing, read-back and resource copy, every output file is hashed as a binary stream and printed in md5sum format with Git Bash-compatible paths.
+- 108 tests, smoke and reference suites passed. Focused checks cover zero-padded dates, date reevaluation, all final files including existing MDD/nested resources, and no checksum report after pack failure.
+- Full --build succeeded for 52,746 records in build/LDOCE6EnEn_v2026.11.10/. All five printed MD5 lines exactly matched independent Git Bash md5sum -b output. A second default build rejected the existing output before tests or packing.
+- The required tests.full_validation runner passed on all 52,746 records and 565 shards, including byte-exact roundtrip and scope/HTML fault injection (318.007 seconds). It used an isolated pre-rename Git snapshot under build/version-baseline-source/, plus a copy of the original exported TXT with its final CRLF restored and SHA-256 verified against config/baseline.json. The original files and live dictionary were not modified. Report: build/version-full-check/validation_report.json.
+- No reader UI checks were performed; this change affects output paths and console checksums only. No commit or push.
+
+## Last-build log (2026-11-10)
+
+- --build tees all command and child-process stdout/stderr to build/log_v.YYYY.MM.DD.txt. Each attempt overwrites the same-day log and records the exit code.
+- 109 tests, smoke and reference suites passed. The logging test covers Unicode child output, stderr, nonzero exit propagation and same-day overwrite.
+- A real invalid --build returned code 2 and logged its argument error. The next full build succeeded for 52,746 records at build/LDOCE6EnEn_v2026.11.10_logcheck/LDOCE6EnEn.mdx and replaced that failure log. The complete captured console byte stream, including all five MD5 lines, matched the content within the saved log.
+- The proposed root md5.txt comparison/update feature was removed at the user request. No md5.txt or update flag was retained. Existing MD5 printing remains unchanged.
+- No dictionary source or packing logic changed in the logging addition. No reader UI check, commit or push.
+
+## Fixed release date from version.txt (2026-11-10)
+
+- Root version.txt is now the tracked source for the output directory version and MDX CreationDate. It starts at 2026.11.10; logs retain their actual run date. MDX packing without a reference also uses the fixed version. Builds never bump the version automatically.
+- 115 tests, smoke and reference suites passed. New checks cover malformed/missing/impossible dates, early failure even with explicit --output, version reload, exact header/checksum preservation and identical bytes from different generated dates after pinning one version.
+- A full build of all 52,746 records succeeded at build/LDOCE6EnEn_v2026.11.10_fixedversion/LDOCE6EnEn.mdx. CreationDate is 2026-11-10. MD5 is 6410bdcab6045eacce3f5f7a126591f7, identical to the retained earlier build of the same version.
+- The historical full-validation fixture was no longer available. The full-corpus runner instead passed on an isolated fixture generated from the retained current-version TXT: 52,746 records and 562 temporary shards. This validates that TXT roundtrip and scope/HTML fault injection, not the removed original MDX. The maintained dictionary (565 shards and its original manifest) was not resplit or changed. Report: build/fixed-version-full-check-current/validation_report.json.
+- No MD5 baseline comparison was reintroduced. Stable dates alone do not prove binary reproducibility across toolchain changes. No reader UI checks, commit or push.
+
+## Accepted MD5 snapshot (2026-11-10)
+
+- Root md5.txt now records the five previously verified current-version output hashes, using paths relative to the output directory. The retained artifacts were hashed again and matched the earlier accepted values before initialization.
+- Normal --build compares hashes and the full file inventory after packing/read-back/resource copying. Missing/changed/extra files or an invalid snapshot fail without changing md5.txt. --build --update-md5 explicitly accepts new hashes only after the earlier build stages succeed; replacement of the snapshot is atomic.
+- 123 tests, smoke and reference suites passed. Seven checksum tests cover initialization/update, successful compare, changed/missing/extra files, invalid snapshots, failed publication and preservation on failed packing. A separate real CLI fixture confirmed nonzero exit on mismatch, successful explicit update, and a subsequent matching build.
+- The full dictionary packed and passed read-back, but the overall --build then failed during resource copy: dictionary/resources/mdd.txt disappeared during the running build. The user was editing a replacement readme.txt and explicitly requested that it not be accepted yet. md5.txt remained unchanged. The five files already generated were independently compared successfully against the snapshot; this does not claim successful deployment of the pending readme.txt.
+- Full-corpus validation passed on a disposable fixture from the retained current-version TXT: 52,746 records and 562 temporary shards, with byte-exact roundtrip and scope/HTML fault injection. Report: build/md5-full-check/validation_report.json. The maintained dictionary was not resplit or changed.
+- The user deferred readme.txt acceptance at this stage; it was subsequently accepted as recorded below. No reader UI check, commit or push.
+
+## readme.txt accepted into MD5 snapshot (2026-11-10)
+
+- At the user request, --build --update-md5 completed successfully using fresh output build/LDOCE6EnEn_v2026.11.10_readme/LDOCE6EnEn.mdx.
+- 123 tests, smoke and reference suites passed, and full MDX read-back verified all 52,746 records before updating the snapshot.
+- Root md5.txt now includes readme.txt. The five previously accepted hashes are unchanged. The deployed README matches dictionary/resources/readme.txt byte for byte.
+- Independent Git Bash md5sum -c verification passed for all six output files. Version remains 2026.11.10. No commit or push.

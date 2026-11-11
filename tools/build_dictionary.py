@@ -1,13 +1,34 @@
 """Build only from current editable shards. The merged TXT is kept next to the MDX."""
 from pathlib import Path
+import hashlib
 import shutil
 import subprocess
 import sys
 
 from dictionary_tools import merge_dictionary
 from reference_mdx import validate_reference
+from build_checksums import verify_md5
 
 ROOT = Path(__file__).resolve().parents[1]
+
+def print_md5s(directory):
+    """Print binary md5sum lines for all output files, including nested resources."""
+    checksums = {}
+    for path in sorted(Path(directory).rglob('*')):
+        if not path.is_file():
+            continue
+        with path.open('rb') as stream:
+            digest = hashlib.file_digest(stream, 'md5').hexdigest()
+        absolute = path.resolve()
+        if absolute.is_relative_to(ROOT):
+            display = absolute.relative_to(ROOT).as_posix()
+        elif absolute.drive.endswith(':'):
+            display = '/' + absolute.drive[0].lower() + absolute.as_posix()[2:]
+        else:
+            display = absolute.as_posix()
+        print(f'{digest} *{display}', flush=True)
+        checksums[path.relative_to(directory).as_posix()] = digest
+    return checksums
 
 def plan_resources(resources, target):
     """Return (source, destination) pairs: every file keeps its relative path next to the MDX."""
@@ -27,7 +48,8 @@ def plan_resources(resources, target):
         plan.append((source, destination))
     return plan
 
-def build_dictionary(project, target, reference, pack_runner=None, resources=None):
+def build_dictionary(project, target, reference, pack_runner=None, resources=None,
+                     md5_file=None, update_md5=False):
     project, target = Path(project), Path(target)
     if target.exists():
         raise ValueError(f'Refusing to overwrite: {target}')
@@ -55,6 +77,9 @@ def build_dictionary(project, target, reference, pack_runner=None, resources=Non
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, destination)
         print(f'Copied resource: {destination}', flush=True)
+    checksums = print_md5s(target.parent)
+    if md5_file is not None:
+        verify_md5(checksums, md5_file, update=update_md5)
 
 if __name__ == '__main__':
     import argparse
@@ -63,8 +88,11 @@ if __name__ == '__main__':
     parser.add_argument('--output', required=True, type=Path)
     parser.add_argument('--reference', type=Path)
     parser.add_argument('--resources', type=Path, help='directory whose files are copied next to the MDX')
+    parser.add_argument('--md5-file', type=Path, default=ROOT / 'md5.txt')
+    parser.add_argument('--update-md5', action='store_true')
     args = parser.parse_args()
     try:
-        build_dictionary(args.project, args.output, args.reference, resources=args.resources)
+        build_dictionary(args.project, args.output, args.reference, resources=args.resources,
+                         md5_file=args.md5_file, update_md5=args.update_md5)
     except (ValueError, OSError, subprocess.CalledProcessError) as exc:
         sys.exit(f'ERROR: {exc}')

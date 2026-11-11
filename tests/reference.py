@@ -1,6 +1,5 @@
 """Integration test: raw header preservation, real index encryption, rejected modes."""
 from pathlib import Path
-from datetime import date
 import json
 import os
 import shutil
@@ -13,6 +12,7 @@ import zlib
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root / 'tools'))
 from reference_mdx import read_header
+from build_version import read_version
 
 (root / 'build/tests').mkdir(parents=True, exist_ok=True)
 work = Path(tempfile.mkdtemp(prefix='reference-test-', dir=root / 'build/tests'))
@@ -45,7 +45,7 @@ command('--pack', '--file', source, '--reference', plain, '--output', output)
 with plain.open('rb') as a, output.open('rb') as b:
     original, expected = read_header(a)
     actual, received = read_header(b)
-    today = date.today()
+    today = read_version()
     current = f'{today.year}-{today.month}-{today.day}'
     old = expected['CreationDate']
     expected['CreationDate'] = current
@@ -65,7 +65,7 @@ command('--pack', '--file', source, '--reference', encrypted_reference, '--outpu
 with encrypted_reference.open('rb') as a, encrypted_output.open('rb') as b:
     original, expected = read_header(a)
     actual, received = read_header(b)
-    today = date.today()
+    today = read_version()
     current = f'{today.year}-{today.month}-{today.day}'
     old = expected['CreationDate']
     expected['CreationDate'] = current
@@ -78,7 +78,7 @@ for i, updates in enumerate([{'Encrypted':'1'}, {'Encoding':'UTF-16'}, {'Compact
     target = work / f'rejected-{i}.mdx'
     command('--pack', '--file', source, '--reference', bad, '--output', target, success=False)
     assert not target.exists()
-print(json.dumps({'passed': True, 'checks': ['No/2 encryption read-back', 'current date; all other header fields/text preserved', 'duplicate Unicode entries', 'unsupported reference rejected before publishing']}))
+print(json.dumps({'passed': True, 'checks': ['No/2 encryption read-back', 'version date; all other header fields/text preserved', 'duplicate Unicode entries', 'unsupported reference rejected before publishing']}))
 
 # A tracked text header must work without the original MDX.
 xml_reference = work / 'header.xml'

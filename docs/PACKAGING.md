@@ -94,16 +94,18 @@ python run.py --pack \
   --output "build/repacked-reference.mdx"
 ```
 
-`--reference` 沿用原版头信息, 但 CreationDate 改为打包当天的电脑本地日期(例如 2026-11-8), 并重新计算头长度及校验和. 其他 XML 字段及其拼写, 顺序保持原样, 包括标题, 描述, Compact/Compat, DataSourceFormat, StripKey 等; 覆盖 config 中的标题, 描述. 原版 Encrypted=2 时, 会实际加密新生成的关键词索引, 不是只改标签. 原文件只读.
+`--reference` 沿用原版头信息, 但 CreationDate 改为version.txt 中的固定版本日期(例如 2026-11-10), 并重新计算头长度及校验和. 其他 XML 字段及其拼写, 顺序保持原样, 包括标题, 描述, Compact/Compat, DataSourceFormat, StripKey 等; 覆盖 config 中的标题, 描述. 原版 Encrypted=2 时, 会实际加密新生成的关键词索引, 不是只改标签. 原文件只读.
 
 目前限定 MDX 2.0, UTF-8, HTML, 无 StyleSheet, Compact/Compat=No, StripKey=Yes, KeyCaseSensitive=No, 支持 Encrypted=No/0/2; 其他参考类型明确拒绝, 不伪造不支持的格式.
 
-打包后仍执行完整正文回读, 并报告原版与新版 MD5, `binary_identical`. 除创建日期外的头信息一致不等于完整文件一致; 压缩流, 排序等仍由固定版 mdict-utils 生成. 未指定 --reference 时保留原来的打包行为.
+打包后仍执行完整正文回读, 并报告原版与新版 MD5, `binary_identical`. 除创建日期外的头信息一致不等于完整文件一致; 压缩流, 排序等仍由固定版 mdict-utils 生成. 未指定 --reference 时也使用 version.txt 设置 CreationDate, 其他字段保持打包器生成的值.
 
 参考模式回归测试: .venv/Scripts/python.exe tests/reference.py(须使用固定环境).
 
 ## Short deployment names
 
-Default build output: `build/LDOCE6EnEn/LDOCE6EnEn.mdx`, with the merged `LDOCE6EnEn.txt` and `LDOCE6EnEn.css`, `.js`, `.jpg` next to it.
-Copy the external MDD to `build/LDOCE6EnEn/LDOCE6EnEn.mdd`. Keep its internal audio/image paths unchanged; no MDD repack is needed for this filename change. `config/mdd.json` records the expected size and SHA-256. MDD files and extracted resources are not tracked by Git.
+Default build output: `build/LDOCE6EnEn_vYYYY.MM.DD/LDOCE6EnEn.mdx`, using the fixed date in root version.txt, with the merged `LDOCE6EnEn.txt` and `LDOCE6EnEn.css`, `.js`, `.jpg` next to it. For example, the directory for version 2026.11.10 is `build/LDOCE6EnEn_v2026.11.10/`. Another build of the same version refuses to overwrite existing MDX/TXT files. Explicit --output paths are unchanged.
+After successful packing, read-back and resource copying, --build prints binary MD5 lines (`hash *path`) for all files in the output directory, recursively and sorted by path. Files are hashed as streams, including large TXT or MDD files. No checksum summary is printed after a failed pack or resource copy.
+The complete --build command is also logged to `build/log_v.YYYY.MM.DD.txt` as UTF-8 output, including child-process stdout/stderr and the final exit code. Each new attempt overwrites the same-day log; terminal output and the command's exit status are preserved. This also records argument errors and failed tests/builds. Other commands such as --test do not create this build log. Logs use the actual run date independently of version.txt. After printing MD5 values, --build verifies the complete output file inventory and hashes against root md5.txt. A mismatch fails without replacing the accepted snapshot. Use --build --update-md5 only to explicitly accept a reviewed change after tests and read-back pass; use a fresh --output if artifacts already exist. Snapshot paths are relative to the output directory, not its versioned parent.
+Copy the external MDD next to the MDX as `LDOCE6EnEn.mdd`. It is not copied automatically; if already present before the build, its MD5 is included. Keep its internal audio/image paths unchanged; no MDD repack is needed for this filename change. `config/mdd.json` records the expected size and SHA-256. MDD files and extracted resources are not tracked by Git.
 The original archive under `build/2024/` and historical baseline metadata retain their original names.

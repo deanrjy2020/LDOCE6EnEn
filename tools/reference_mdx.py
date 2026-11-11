@@ -4,7 +4,6 @@ This changes a freshly packed archive, never the reference or source TXT.
 It does not reproduce another packer's compression stream or key sorting.
 """
 from pathlib import Path
-from datetime import date
 import re
 import shutil
 import struct
@@ -12,6 +11,7 @@ import xml.etree.ElementTree as ET
 import zlib
 
 from fsutil import move_with_retry
+from build_version import read_version
 
 
 def read_header(stream):
@@ -69,10 +69,10 @@ def validate_reference(path):
     return raw, header
 
 
-def current_date_header(original_header):
+def version_date_header(original_header, version=None):
     """Change only CreationDate, keeping other XML text and attribute spelling intact."""
-    today = date.today()
-    value = f'{today.year}-{today.month}-{today.day}'
+    version = read_version() if version is None else version
+    value = f'{version.year}-{version.month}-{version.day}'
     text = original_header[4:-4].decode('utf-16-le')
     pattern = r"(\sCreationDate\s*=\s*)([\"'])(.*?)\2"
     text, count = re.subn(pattern, lambda m: m[1] + m[2] + value + m[2], text, count=1)
@@ -82,10 +82,23 @@ def current_date_header(original_header):
     return struct.pack('>I', len(raw)) + raw + struct.pack('<I', zlib.adler32(raw) & 0xffffffff), value
 
 
-def apply_reference(archive, reference):
+def apply_creation_date(archive, version):
+    """Set the version date even when packing without a reference header."""
+    archive = Path(archive)
+    rewritten = archive.with_name(archive.name + '.date-stage')
+    with archive.open('rb') as source, rewritten.open('xb') as target:
+        raw, _ = read_header(source)
+        header, creation_date = version_date_header(raw, version)
+        target.write(header)
+        shutil.copyfileobj(source, target, 1024 * 1024)
+    move_with_retry(rewritten, archive, replace=True)
+    return creation_date
+
+
+def apply_reference(archive, reference, version=None):
     from mdict_utils.base.writemdict import _mdx_encrypt
     original_header, attrs = validate_reference(reference)
-    expected_header, creation_date = current_date_header(original_header)
+    expected_header, creation_date = version_date_header(original_header, version)
     archive = Path(archive)
     rewritten = archive.with_name(archive.name + '.reference-stage')
     with archive.open('rb') as source, rewritten.open('xb') as target:

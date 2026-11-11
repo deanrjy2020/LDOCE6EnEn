@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 import subprocess
 import sys
+from tools.build_version import read_version
 
 ROOT = Path(__file__).resolve().parent
 
@@ -22,8 +23,9 @@ def get_default_reference():
     return candidate if candidate.is_file() else None
 
 
-# Entries hardcode this name for css/js, so the MDX uses it too.
-DEFAULT_BUILD_OUTPUT = ROOT / 'build/LDOCE6EnEn/LDOCE6EnEn.mdx'
+def get_default_build_output():
+    version = read_version().strftime('v%Y.%m.%d')
+    return ROOT / 'build' / f'LDOCE6EnEn_{version}' / 'LDOCE6EnEn.mdx'
 
 
 def run_tests():
@@ -47,6 +49,11 @@ def run_tests():
     ret = subprocess.call(ref_cmd, cwd=str(ROOT), env=env)
     if ret != 0:
         return ret
+    try:
+        (ROOT / 'build/tests').rmdir()
+    except OSError:
+        # Keep diagnostics or files belonging to another test run.
+        pass
     print('\n=== All test suites passed ===', flush=True)
     return 0
 
@@ -75,7 +82,10 @@ def main():
     parser.add_argument('--output', type=input_path, help=argparse.SUPPRESS)
     parser.add_argument('--reference', nargs='?', const='__BASELINE__', type=input_path, help=argparse.SUPPRESS)
     parser.add_argument('--no-reference', action='store_true', help=argparse.SUPPRESS)
+    parser.add_argument('--update-md5', action='store_true', help='Accept new MD5 checksums after a successful --build')
     args = parser.parse_args()
+    if args.update_md5 and not args.build:
+        parser.error('--update-md5 requires --build')
     if args.reference is not None and args.no_reference:
         parser.error('--reference and --no-reference cannot be combined')
     is_build = args.build or args.pack
@@ -91,6 +101,10 @@ def main():
         return run_tests()
 
     if args.build:
+        try:
+            read_version()
+        except ValueError as error:
+            parser.error(str(error))
         if args.file is not None or args.input is not None:
             parser.error('--build always reads dictionary/; it does not accept a TXT input')
         reference = None
@@ -103,7 +117,7 @@ def main():
                 parser.error('Header config missing: config/mdx-header.xml. Restore it or explicitly use --no-reference.')
         if not (ROOT / 'dictionary/resources').is_dir():
             parser.error('Resource directory missing: dictionary/resources')
-        target = (args.output or DEFAULT_BUILD_OUTPUT).resolve()
+        target = (args.output or get_default_build_output()).resolve()
         if target.exists():
             parser.error(f'Refusing to overwrite: {target}. Specify a new --output.')
         if target.with_suffix('.txt').exists():
@@ -118,6 +132,8 @@ def main():
                    '--resources', str(ROOT / 'dictionary/resources')]
         if reference is not None:
             command.extend(['--reference', str(reference)])
+        if args.update_md5:
+            command.append('--update-md5')
         return subprocess.call(command, env=env)
 
     source_input = args.file or args.input
@@ -170,4 +186,9 @@ def main():
     return subprocess.call(command, env=env)
 
 if __name__ == '__main__':
+    if '--build' in sys.argv[1:]:
+        sys.path.insert(0, str(ROOT / 'tools'))
+        from build_log import LOGGED_BUILD, run_logged
+        if os.environ.get(LOGGED_BUILD) != '1':
+            sys.exit(run_logged([sys.executable, '-u', str(Path(__file__).resolve()), *sys.argv[1:]], ROOT))
     sys.exit(main())
