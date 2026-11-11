@@ -79,6 +79,8 @@ dictionary/resources/ holds LDOCE6EnEn.css, .js and .jpg (cover). The CSS/JS fil
 
 ## TODO
 
+Prioritize content bugs. Defer formatting-only issues; record newly found formatting issues here without changing the corpus.
+
 - [ ] Investigate and clean up trailing space in class="verb_form " in verb tables
   - Context: In entries with verb inflection tables (e.g., r000078 abase, r000079 abate), `<span class="verb_form ">` contains an extra trailing space in most tense rows (e.g., `<span class="verb_form ">abased</span>`), whereas Future Simple has `<span class="verb_form">abase</span>` without trailing space.
   - Scope: Across verb table templates in the corpus.
