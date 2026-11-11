@@ -83,6 +83,11 @@ dictionary/resources/ holds LDOCE6EnEn.css, .js and .jpg (cover). The CSS/JS fil
 
 Prioritize content bugs. Defer formatting-only issues; record newly found formatting issues here without changing the corpus.
 
+- [ ] Rule 69: remove the leading `/` immediately after `<span class="lexvar">`.
+  - Historical local changelog: 3,358 replacements, not included in the 2024.02.02 release. Recount against the current corpus before applying.
+  - Example: `<span class="lexvar">/center on</span>` becomes `<span class="lexvar">center on</span>`.
+  - Deferred display/punctuation cleanup. Check surrounding separators and reader rendering before bulk repair; do not remove slashes elsewhere.
+
 - [ ] Investigate and clean up trailing space in class="verb_form " in verb tables
   - Context: In entries with verb inflection tables (e.g., r000078 abase, r000079 abate), `<span class="verb_form ">` contains an extra trailing space in most tense rows (e.g., `<span class="verb_form ">abased</span>`), whereas Future Simple has `<span class="verb_form">abase</span>` without trailing space.
   - Scope: Across verb table templates in the corpus.
