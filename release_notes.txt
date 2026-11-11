@@ -3,18 +3,31 @@ Google Drive: https://drive.google.com/drive/folders/1y3w0dK209d9Peg0_owUc5_6yvF
 Release notes
 
 vYYYY.MM.DD (next release)
+
 1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.
 这些词条 LLA 扩展区里 "SOMEONE'S ADVICE ABOUT WHAT YOU SHOULD DO" section 的 "tip" 的例句把 "tip:" 截成了 "ti", 现已将 "Here's a good ti if" 改为 "Here's a good tip: if".
 
+2, 修复 backslash 释义中缺少反斜杠符号 "\" 的 bug. 涉及 6 个词条: ampersand, angle brackets, asterisk, backslash, punctuation mark, slash.
+补回 backslash 主释义括号内的符号, 以及这些词条 Thesaurus 中的 7 处符号, 共 8 处.
+"a line () used in writing" -> "a line (\) used in writing"
+"a line that is used to separate words, numbers, or letters" -> "a line \ that is used to separate words, numbers, or letters"
+
+// 上面2个已经人工验证在Eudic里面.
+
 v2026.11.10
+
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.
+
 2, 文件名由长名 LongmanDictionaryOfContemporaryEnglish6thEnEn.* 改为短名 LDOCE6EnEn.*. 词典在 reader 里显示的名字, 由 "Longman Dictionary of Contemporary English 6th edition" 改为 "LDOCE6 En-En".
+
 3, 修复 LLA (Longman Language Activator) 的 bug. 涉及 5 个词条: disembark, disembarkation, dismount, get, leave. 这些词条 LLA 扩展区里 "get off" 的释义只剩下 "to", 现已改为 "to leave a bus, train, etc at the end of a journey".
 
 v2024.02.02
+
 在 Amazon 的版本基础上修复了一些 bug, 详见:
 https://forum.freemdict.com/t/topic/24705 [Dean] [英英] 打造 完美版 朗文 LDOCE6 v2024.02.02
 这是完全手动 bugfix 的最后一个版本, 后续的版本由AI + Git 协助维护.
 
 v2016.09.12
+
 Amazon 大神发布的 20160912 英英版 (154 MB), 作为后续版本的基础.

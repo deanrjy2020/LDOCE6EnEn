@@ -164,3 +164,11 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_todo1/LDOCE6EnEn.mdx, including read-back of all 52,746 records. Only TXT and MDX hashes changed in md5.txt; resource hashes are unchanged.
 - Per user request, version.txt remains 2026.11.10. The Chinese release note is under the next-version placeholder at release_notes.txt line 6; the published release notes are unchanged.
 - Reader UI checks were not performed for this text-only correction. No commit or push.
+
+## TODO 2: restore eight backslash symbols (2026-11-11)
+
+- Selected baseline remains config/baseline.json's 2024.02.02 MDX (MD5 01f052e6ce6c8a94b47f79550bb2411a).
+- Fixed the main definition in r002946 backslash and seven Thesaurus copies across r001420 ampersand, r001556 angle brackets, r002434 asterisk, r002946 backslash, r037133 punctuation mark (two copies), and r042674 slash. Exact byte comparisons with HEAD confirmed only these eight insertions across six shards; keys, IDs, manifest, boundaries, markup and other characters remain unchanged.
+- Two focused tests failed on pre-fix Git content and passed on fixed content. They check the literal symbol in the anchored main definition, both expandable and inline Thesaurus variants, and the neighboring slash definitions. All 126 unittest tests, smoke and reference suites passed.
+- --build --update-md5 succeeded in fresh output build/LDOCE6EnEn_v2026.11.10_todo2/, including read-back of all 52,746 records. Only TXT and MDX hashes changed; all resource hashes stayed the same. Version remains 2026.11.10 as requested, with Chinese notes under next release.
+- Reader UI verification could not be completed: the Windows computer-use window discovery timed out twice, including a fresh-session retry. Automated read-back confirms the symbols are preserved in MDX but does not verify reader rendering. No commit or push was performed by the agent.

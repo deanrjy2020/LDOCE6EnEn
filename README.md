@@ -92,9 +92,9 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - Current scope: six occurrences in six records: r000657 advice and r000662 advise in part-007.txt; r010091 counselling in part-107.txt; r020065 guidance in part-219.txt; r038114 recommendation in part-406.txt; r047425 tip in part-512.txt. Shard paths are relative to dictionary/entries/.
   - Test the complete example under the intended LLA exponent and preserve the neighboring `tip on` material. Do not replace arbitrary occurrences of `ti`.
 
-- [ ] 2. Restore the missing symbol in the backslash definition.
+- [x] 2. Restore the missing symbol in the backslash definition.
   - Confirmed: r002946 backslash, part-029.txt, contains `a line () used in writing to separate words, numbers, or letters`. The parentheses should contain a literal backslash: `(\)`.
-  - Inspect the related thesaurus material as well: the same record includes a backslash definition without the illustrated symbol. Recount repeated instances before deciding whether that is part of the same fix.
+  - Fixed eight occurrences in six records: the main backslash definition plus seven Thesaurus copies in r001420 ampersand (part-014.txt), r001556 angle brackets (part-015.txt), r002434 asterisk (part-024.txt), r002946 backslash (part-029.txt), r037133 punctuation mark (two copies, part-394.txt), and r042674 slash (part-456.txt). This is a local source finding; no specific forum report was verified.
   - Test the literal symbol in the intended definition, including preservation through TXT/MDX packing. Check reader rendering; avoid escaping it into a different displayed sequence.
 
 - [ ] 3. Correct `you're news comes` in the repeated LLA example.

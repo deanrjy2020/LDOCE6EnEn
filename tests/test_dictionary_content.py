@@ -75,5 +75,36 @@ class LlaTipExampleTests(unittest.TestCase):
                 self.assertIn(expected, records[0])
 
 
+class BackslashSymbolTests(unittest.TestCase):
+    def test_main_definition_has_literal_backslash(self):
+        records = bodies('backslash')
+        self.assertEqual(len(records), 1)
+        expected = (
+            '<a name="6504937708254a64972bf4d4ccdfcc9d_backslash_s1"></a>\n'
+            '<span class="sense"> \n'
+            '<span class="def">a line (\\) used in writing to separate words, numbers, or letters</span>'
+        )
+        self.assertIn(expected, records[0])
+
+    def test_thesaurus_symbols_in_all_copies(self):
+        for key in ('ampersand', 'angle brackets', 'asterisk', 'backslash', 'punctuation mark', 'slash'):
+            with self.subTest(key=key):
+                records = bodies(key)
+                self.assertEqual(len(records), 1)
+                for word, symbol in (('backslash', '\\'), ('slash', '/')):
+                    expected = (
+                        f'<span class="exp display">{word}</span></span>\n'
+                        '<div class="content">\n'
+                        f'<span class="def"> a line {symbol} that is used to separate words, numbers, or letters</span></div></span>'
+                    )
+                    self.assertEqual(records[0].count(expected), 1, word)
+                    if key == 'punctuation mark':
+                        inline = (
+                            f'<span class="exponent"><span class="exp display">{word}</span>\n'
+                            f'<span class="def"> a line {symbol} that is used to separate words, numbers, or letters</span></span>'
+                        )
+                        self.assertEqual(records[0].count(inline), 1, word)
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -7516,7 +7516,7 @@ backslash
 <span class="def"> a line / that is used to separate words, numbers, or letters</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">backslash</span></span>
 <div class="content">
-<span class="def"> a line that is used to separate words, numbers, or letters</span></div></span>
+<span class="def"> a line \ that is used to separate words, numbers, or letters</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">asterisk</span></span>
 <div class="content">
 <span class="def"> the sign * that is used especially to mark something interesting or important</span></div></span>
@@ -8606,7 +8606,7 @@ backslash
 <span class="wswd">zip file, <span class="pos">noun</span></span>
 <span class="wswd">zombie, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_backslash_s1"></a>
 <span class="sense"> 
-<span class="def">a line () used in writing to separate words, numbers, or letters</span></span></span></div>
+<span class="def">a line (\) used in writing to separate words, numbers, or letters</span></span></span></div>
 <script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 backslide

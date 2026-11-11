@@ -17966,7 +17966,7 @@ punctuation mark
 <span class="def"> a line / that is used to separate words, numbers, or letters</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">backslash</span></span>
 <div class="content">
-<span class="def"> a line that is used to separate words, numbers, or letters</span></div></span>
+<span class="def"> a line \ that is used to separate words, numbers, or letters</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">asterisk</span></span>
 <div class="content">
 <span class="def"> the sign * that is used especially to mark something interesting or important</span></div></span>
@@ -18100,7 +18100,7 @@ punctuation mark
 <span class="exponent"><span class="exp display">slash</span>
 <span class="def"> a line / that is used to separate words, numbers, or letters</span></span>
 <span class="exponent"><span class="exp display">backslash</span>
-<span class="def"> a line that is used to separate words, numbers, or letters</span></span>
+<span class="def"> a line \ that is used to separate words, numbers, or letters</span></span>
 <span class="exponent"><span class="exp display">asterisk</span>
 <span class="def"> the sign * that is used especially to mark something interesting or important</span></span>
 <span class="exponent"><span class="exp display">at sign</span>
