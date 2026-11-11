@@ -155,3 +155,12 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Build logs now use build/log_vYYYY.MM.DD.txt with the release date from version.txt, matching the default output folder. The extra dot after v is removed. Repeated attempts for one version overwrite its log; headers retain actual run timestamps. This supersedes the earlier daily-log naming notes.
 - Updated the existing logging test without adding tests. It failed against the old implementation and passed after the fix. All 123 unittest tests passed. Coverage retains child stdout/stderr, Unicode, exit codes and overwrite behavior.
 - No dictionary content, version, checksum snapshot or packing logic changed. Full-corpus validation, MDX rebuilding and reader checks were not run for this log-filename-only change.
+
+## TODO 1: complete the LLA tip example (2026-11-11)
+
+- Selected baseline remains the 2024.02.02 MDX recorded in config/baseline.json (MD5 01f052e6ce6c8a94b47f79550bb2411a).
+- Changed only the truncated example in r000657 advice, r000662 advise, r010091 counselling, r020065 guidance, r038114 recommendation and r047425 tip. Exact byte comparisons against Git confirmed only the six intended replacements across five shards. Manifest, keys, IDs and shard boundaries are unchanged.
+- The focused content test failed for all six records before the fix and passed afterward, checking the complete example under tip and the neighboring tip on material. All 124 unittest tests, smoke and reference suites passed.
+- --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_todo1/LDOCE6EnEn.mdx, including read-back of all 52,746 records. Only TXT and MDX hashes changed in md5.txt; resource hashes are unchanged.
+- Per user request, version.txt remains 2026.11.10. The Chinese release note is under the next-version placeholder at release_notes.txt line 6; the published release notes are unchanged.
+- Reader UI checks were not performed for this text-only correction. No commit or push.

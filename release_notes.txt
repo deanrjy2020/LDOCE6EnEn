@@ -2,8 +2,9 @@ Google Drive: https://drive.google.com/drive/folders/1y3w0dK209d9Peg0_owUc5_6yvF
 
 Release notes
 
-vYYYY.MM.DD
-
+vYYYY.MM.DD (next release)
+1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.
+这些词条 LLA 扩展区里 "SOMEONE'S ADVICE ABOUT WHAT YOU SHOULD DO" section 的 "tip" 的例句把 "tip:" 截成了 "ti", 现已将 "Here's a good ti if" 改为 "Here's a good tip: if".
 
 v2026.11.10
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.

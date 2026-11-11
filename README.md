@@ -87,7 +87,7 @@ Source: [forum bug list and discussion](https://forum.freemdict.com/t/topic/2470
 
 For each accepted fix, use `lookup` for every affected key, check repeated content across records, add a focused fail-before/pass-after regression test, and complete the workflow in [MAINTENANCE.md](docs/MAINTENANCE.md). Preserve surrounding examples, attributes, anchors, whitespace, entities, and unrelated content. Update version.txt for accepted content/resource changes and use a fresh build output with --update-md5 only for the reviewed change. Inspect reader behavior for layout, navigation, or audio changes.
 
-- [ ] 1. Complete the truncated word in the LLA advice example.
+- [x] 1. Complete the truncated word in the LLA advice example.
   - Confirmed: `Here's a good ti if` should read `Here's a good tip: if`. The rest of the carpet/red-wine example remains unchanged.
   - Current scope: six occurrences in six records: r000657 advice and r000662 advise in part-007.txt; r010091 counselling in part-107.txt; r020065 guidance in part-219.txt; r038114 recommendation in part-406.txt; r047425 tip in part-512.txt. Shard paths are relative to dictionary/entries/.
   - Test the complete example under the intended LLA exponent and preserve the neighboring `tip on` material. Do not replace arbitrary occurrences of `ti`.

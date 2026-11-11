@@ -56,5 +56,24 @@ class LlaGetOffHeadingTests(unittest.TestCase):
                     self.assertFalse(truncated in body, f'{key}: truncated get off definition remains')
 
 
+class LlaTipExampleTests(unittest.TestCase):
+    def test_tip_example_and_neighbor_in_each_record(self):
+        expected = (
+            '<span class="exp display">tip</span></span>\n'
+            '<div class="content">\n'
+            '<span class="def"> a simple but useful piece of advice about how to do something more easily or effectively</span><span class="neutral">: </span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>'
+            "Here's a good tip: if you spill red wine on your carpet, pour salt on it to remove it.</span>"
+            '<span class="thespropform">tip on</span><span class="neutral">: </span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>'
+            'a leaflet containing some tips on how to take better photos</span></div></span>'
+        )
+        for key in ('advice', 'advise', 'counselling', 'guidance', 'recommendation', 'tip'):
+            with self.subTest(key=key):
+                records = bodies(key)
+                self.assertEqual(len(records), 1)
+                self.assertIn(expected, records[0])
+
+
 if __name__ == '__main__':
     unittest.main()
