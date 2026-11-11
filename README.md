@@ -97,7 +97,7 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - Fixed eight occurrences in six records: the main backslash definition plus seven Thesaurus copies in r001420 ampersand (part-014.txt), r001556 angle brackets (part-015.txt), r002434 asterisk (part-024.txt), r002946 backslash (part-029.txt), r037133 punctuation mark (two copies, part-394.txt), and r042674 slash (part-456.txt). This is a local source finding; no specific forum report was verified.
   - Test the literal symbol in the intended definition, including preservation through TXT/MDX packing. Check reader rendering; avoid escaping it into a different displayed sequence.
 
-- [ ] 3. Correct `you're news comes` in the repeated LLA example.
+- [x] 3. Correct `you're news comes` in the repeated LLA example.
   - Additional local finding, confirmed: use possessive `your` in `your news comes`; leave the remaining sentence unchanged.
   - Current scope: eight occurrences in seven records: r029675 moment in part-314.txt; r032447 opportune and r032448 opportunely in part-343.txt; r047324 time (two occurrences), r047345 timely, and r047384 timing in part-511.txt; r051412 well-timed in part-551.txt.
   - Check both copies in time and assert the example belongs to the intended timing expression. Do not globally replace `you're`.

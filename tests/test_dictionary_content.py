@@ -106,5 +106,23 @@ class BackslashSymbolTests(unittest.TestCase):
                         self.assertEqual(records[0].count(inline), 1, word)
 
 
+class LlaYourNewsTests(unittest.TestCase):
+    def test_possessive_in_timing_example_and_neighbor(self):
+        expected = (
+            '<span class="exp display">come at the right time/come at a good time</span></span>\n'
+            '<div class="content">\n'
+            '<span class="def"> if something comes at the right time or comes at a good time , it happens when you need or want it to happen</span><span class="neutral">: </span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>'
+            'I lost my job last month, so this offer has come at just the right time.</span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>'
+            'Well, your news comes at a good time, Helen.</span></div></span>'
+        )
+        for key in ('moment', 'opportune', 'opportunely', 'time', 'timely', 'timing', 'well-timed'):
+            with self.subTest(key=key):
+                records = bodies(key)
+                self.assertEqual(len(records), 2 if key == 'time' else 1)
+                self.assertEqual(sum(body.count(expected) for body in records), 2 if key == 'time' else 1)
+
+
 if __name__ == '__main__':
     unittest.main()

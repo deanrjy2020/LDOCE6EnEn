@@ -172,3 +172,11 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Two focused tests failed on pre-fix Git content and passed on fixed content. They check the literal symbol in the anchored main definition, both expandable and inline Thesaurus variants, and the neighboring slash definitions. All 126 unittest tests, smoke and reference suites passed.
 - --build --update-md5 succeeded in fresh output build/LDOCE6EnEn_v2026.11.10_todo2/, including read-back of all 52,746 records. Only TXT and MDX hashes changed; all resource hashes stayed the same. Version remains 2026.11.10 as requested, with Chinese notes under next release.
 - Reader UI verification could not be completed: the Windows computer-use window discovery timed out twice, including a fresh-session retry. Automated read-back confirms the symbols are preserved in MDX but does not verify reader rendering. No commit or push was performed by the agent.
+
+## TODO 3: correct the LLA your news example (2026-11-11)
+
+- Selected baseline remains the 2024.02.02 MDX in config/baseline.json (MD5 01f052e6ce6c8a94b47f79550bb2411a).
+- Corrected eight examples in r029675 moment, r032447 opportune, r032448 opportunely, r047324 time (two copies), r047345 timely, r047384 timing, and r051412 well-timed. Lookup also returned r047323 Time; that record and its shard remain unchanged.
+- The focused test failed on pre-fix content and passed after correction. It checks the complete example under the intended timing expression, its definition and neighboring example, including both copies in time. Exact byte comparisons confirmed only the eight intended replacements across four shards. Full-corpus search found zero erroneous copies and eight corrected copies.
+- All 127 unittest tests, smoke and reference suites passed. --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_todo3/LDOCE6EnEn.mdx, with all 52,746 records verified by read-back. Only TXT and MDX hashes changed; resource hashes are unchanged.
+- Version remains 2026.11.10 as requested. Chinese release notes were added under next release. Keys, IDs, manifest and shard boundaries are unchanged. No reader UI check was performed for this text-only correction. No commit or push was performed by the agent.
