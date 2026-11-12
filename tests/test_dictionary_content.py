@@ -124,5 +124,21 @@ class LlaYourNewsTests(unittest.TestCase):
                 self.assertEqual(sum(body.count(expected) for body in records), 2 if key == 'time' else 1)
 
 
+class PennsylvaniaDutchTests(unittest.TestCase):
+    def test_correct_entry_and_no_misspelled_duplicate(self):
+        records = bodies('Pennsylvania Dutch')
+        self.assertEqual(len(records), 1)
+        body = records[0]
+        self.assertIn('<span class="deriv"><span>\u2014</span>Pennsylvania Dutch</span><span class="pos"> adjective</span>', body)
+        self.assertIn('They are Protestants, and include the Amish and the Mennonites', body)
+        for target in ('sound://hwd/bre/c/p028-000009625.mp3',
+                       'sound://hwd/ame/c/p028-000009625.mp3',
+                       '6504937708254a64972bf4d4ccdfcc9d_pennsylvania_dutch_the_s1'):
+            self.assertIn(target, body)
+        self.assertNotIn('Pennysylvania', body)
+        self.assertEqual(lookup_records(PROJECT, 'Pennysylvania Dutch'), [])
+        self.assertNotIn('\nPennysylvania Dutch\n', (PROJECT / 'entries/part-361.txt').read_text(encoding='utf-8'))
+
+
 if __name__ == '__main__':
     unittest.main()

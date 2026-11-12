@@ -165,6 +165,25 @@ def split_dictionary(input_path: Path, output_dir: Path, target_bytes: int = DEF
             shutil.rmtree(stage)
 
 
+def _validate_record_metadata(metadata: dict, source_count: int) -> None:
+    if not isinstance(metadata, dict) or not re.fullmatch(r"r[0-9]{6}", str(metadata.get("id", ""))):
+        raise DictionaryError("Invalid record ID")
+    number = int(metadata["id"][1:])
+    if not 1 <= number <= source_count:
+        raise DictionaryError("Record ID outside imported range")
+    if not isinstance(metadata["key"], str) or not _key_is_valid(metadata["key"]):
+        raise DictionaryError(f"Invalid key metadata: {metadata['id']}")
+    if not re.fullmatch(r"[0-9a-f]{64}", metadata["sha256"]):
+        raise DictionaryError(f"Invalid record SHA-256: {metadata['id']}")
+    endings = metadata["eol"]
+    if not isinstance(endings, list) or len(endings) != 3:
+        raise DictionaryError("Invalid EOL metadata")
+    if any(item not in ("\n", "\r\n") for item in endings[:2]) or endings[2] not in ("", "\n", "\r\n"):
+        raise DictionaryError("Invalid EOL metadata")
+    if endings[2] == "" and number != source_count:
+        raise DictionaryError("Only the last footer may have no newline")
+
+
 def _load_manifest(project_dir: Path) -> dict:
     project_dir = Path(project_dir)
     path = project_dir / "manifest.json"
@@ -184,6 +203,16 @@ def _load_manifest(project_dir: Path) -> dict:
         chunks = manifest["chunks"]
         if not isinstance(chunks, list) or not chunks:
             raise DictionaryError("Manifest has no chunks")
+        removed = manifest.get("removed_records", [])
+        if not isinstance(removed, list):
+            raise DictionaryError("Invalid removed records")
+        removed_ids = []
+        for metadata in removed:
+            _validate_record_metadata(metadata, source["records"])
+            removed_ids.append(metadata["id"])
+        if removed_ids != sorted(set(removed_ids)):
+            raise DictionaryError("Removed record IDs must be unique and ordered")
+        removed_ids = set(removed_ids)
         count = 0
         for index, chunk in enumerate(chunks, 1):
             expected = f"entries/part-{index:03d}.txt"
@@ -193,19 +222,13 @@ def _load_manifest(project_dir: Path) -> dict:
                 raise DictionaryError(f"Empty chunk metadata: {expected}")
             for metadata in chunk["records"]:
                 count += 1
+                while f"r{count:06d}" in removed_ids:
+                    count += 1
                 if metadata["id"] != f"r{count:06d}":
                     raise DictionaryError("Record IDs or their order changed")
-                if not isinstance(metadata["key"], str) or not _key_is_valid(metadata["key"]):
-                    raise DictionaryError(f"Invalid key metadata: {metadata['id']}")
-                if not re.fullmatch(r"[0-9a-f]{64}", metadata["sha256"]):
-                    raise DictionaryError(f"Invalid record SHA-256: {metadata['id']}")
-                endings = metadata["eol"]
-                if not isinstance(endings, list) or len(endings) != 3:
-                    raise DictionaryError("Invalid EOL metadata")
-                if any(item not in ("\n", "\r\n") for item in endings[:2]) or endings[2] not in ("", "\n", "\r\n"):
-                    raise DictionaryError("Invalid EOL metadata")
-                if endings[2] == "" and count != source["records"]:
-                    raise DictionaryError("Only the last footer may have no newline")
+                _validate_record_metadata(metadata, source["records"])
+        while f"r{count + 1:06d}" in removed_ids:
+            count += 1
         if count != source["records"]:
             raise DictionaryError("Manifest record count mismatch")
         entries = project_dir / "entries"
@@ -293,17 +316,33 @@ def merge_dictionary(project_dir: Path, output_path: Path, pristine: bool = Fals
 def check_dictionary(project_dir: Path, baseline_path: Path | None = None, allowed_ids: set[str] | None = None) -> dict:
     project_dir = Path(project_dir)
     manifest = _load_manifest(project_dir)
+    removed = manifest.get("removed_records", [])
     allowed = set(allowed_ids or ())
     known_ids = {item["id"] for chunk in manifest["chunks"] for item in chunk["records"]}
+    known_ids.update(item["id"] for item in removed)
     if allowed - known_ids:
         raise DictionaryError(f"Unknown allowed IDs: {sorted(allowed - known_ids)}")
     baseline = _raw_records(Path(baseline_path)) if baseline_path is not None else None
     changed = []
-    violations = []
+    violations = [f"{item['id']} ({item['key']}): removal outside allowed scope"
+                  for item in removed if item['id'] not in allowed]
+    pending_removed = iter(removed)
+    next_removed = next(pending_removed, None)
+
+    def consume_removed(before_id=None):
+        nonlocal next_removed
+        while next_removed is not None and (before_id is None or next_removed['id'] < before_id):
+            if baseline is not None:
+                previous = next(baseline, None)
+                if previous is None or previous[0] != next_removed:
+                    raise DictionaryError("Removed record differs from imported baseline")
+            next_removed = next(pending_removed, None)
+
     count = 0
     output_hash = hashlib.sha256()
     try:
         for metadata, body, raw in _source_records(project_dir, manifest):
+            consume_removed(metadata["id"])
             count += 1
             output_hash.update(raw)
             previous_body = None
@@ -326,6 +365,7 @@ def check_dictionary(project_dir: Path, baseline_path: Path | None = None, allow
                     from dictionary_structure import new_html_diagnostics
                     for diagnostic in new_html_diagnostics(previous_body, body):
                         violations.append(f"{metadata['id']}: new HTML diagnostic: {diagnostic}")
+        consume_removed()
         if baseline is not None and next(baseline, None) is not None:
             raise DictionaryError("Baseline has more records")
     finally:
@@ -333,9 +373,10 @@ def check_dictionary(project_dir: Path, baseline_path: Path | None = None, allow
             baseline.close()
     if violations:
         raise DictionaryError("\n".join(violations))
-    if baseline is None and not changed and output_hash.hexdigest() != manifest["source"]["sha256"]:
+    if baseline is None and not changed and not removed and output_hash.hexdigest() != manifest["source"]["sha256"]:
         raise DictionaryError("Manifest source checksum is inconsistent with its records")
-    return {"records": count, "changed_records": changed, "unchanged_records": count - len(changed),
+    return {"records": count, "changed_records": changed, "removed_records": [{"id": item["id"], "key": item["key"]} for item in removed],
+            "unchanged_records": count - len(changed),
             "sha256": output_hash.hexdigest(), "structure_comparison": baseline_path is not None,
             "baseline": str(baseline_path) if baseline_path is not None else "imported record hashes"}
 

@@ -108,11 +108,11 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - Inventory body text, incoming references, and derivative navigation. Treat the body correction and key/alias design as separate acceptance criteria. Preserve both records and their IDs; do not rename a key or edit the manifest under the ordinary body-fix workflow.
   - Test both displayed derivatives, then verify lookup and navigation in the reader after a separately agreed key/alias solution.
 
-- [ ] 5. Correct the Pennsylvania Dutch derivative spelling and investigate its erroneous key.
-  - Confirmed: `Pennysylvania Dutch` occurs once in the body of r034060 Pennsylvania Dutch and three times in the body of r034068 Pennysylvania Dutch, both in part-361.txt.
-  - The extra `y` also occurs in the second record's key. Inspect every body occurrence in context, including derivative labels and navigation, before selecting replacements.
-  - Correct body spelling without silently changing keys, record count, or manifest metadata. Plan any key/alias repair separately, including incoming-link behavior and duplicate-key handling.
-  - Test both records and preserve their distinct content. Verify the reader reaches the intended material using the correct spelling.
+- [x] 5. Correct Pennsylvania Dutch and remove its misspelled duplicate.
+  - Corrected the adjective in r034060 Pennsylvania Dutch, part-361.txt.
+  - At the user's explicit request, deleted r034068 Pennysylvania Dutch from the source and active manifest records. The two bodies were identical after spelling correction. No incoming references to the erroneous key were found.
+  - The manifest retains the removed record's original metadata under removed_records. Other IDs, order, shard assignments and imported source metadata are unchanged. Active count is now 52,745.
+  - Tests cover correct lookup, the adjective, preserved definition/audio/anchor, and absence of the erroneous key. Reader verification remains separate.
 
 - [ ] 6. Investigate missing spelling-variant lookup paths.
   - Confirmed manifest results: no keys for judgement, judgemental, judgementally, judgmentally, or theater. Keys exist for judgment (r024840, part-266.txt), judgmental (r024841, part-266.txt), and theatre (r046914, part-505.txt).

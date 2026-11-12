@@ -95,6 +95,57 @@ class DictionaryToolsTests(unittest.TestCase):
             merge_dictionary(self.project, self.output, pristine=pristine)
         self.assertFalse(self.output.exists(), 'A failed merge must not publish an output.')
 
+    def test_explicit_removal_preserves_ids_and_baseline_scope(self):
+        original = b'a\nA\n</>\nb\nB\n</>\nc\nC\n</>'
+        for deleted in range(3):
+            with self.subTest(deleted=deleted), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                source = root / 'source.txt'
+                project = root / 'project'
+                source.write_bytes(original)
+                split_dictionary(source, project)
+                path = project / 'manifest.json'
+                manifest = json.loads(path.read_text())
+                removed = manifest['chunks'][0]['records'].pop(deleted)
+                manifest['removed_records'] = [removed]
+                path.write_text(json.dumps(manifest), encoding='utf-8')
+                shard = project / manifest['chunks'][0]['file']
+                blocks = shard.read_bytes().split(b'</>\n')[:-1]
+                blocks.pop(deleted)
+                shard.write_bytes(b''.join(block + b'</>\n' for block in blocks))
+                output = root / 'merged.txt'
+                merge_dictionary(project, output)
+                raw_blocks = [b'a\nA\n</>\n', b'b\nB\n</>\n', b'c\nC\n</>']
+                raw_blocks.pop(deleted)
+                self.assertEqual(output.read_bytes(), b''.join(raw_blocks))
+                self.assertEqual(lookup_records(project, removed['key']), [])
+                with self.assertRaisesRegex(DictionaryError, 'differs from imported baseline'):
+                    merge_dictionary(project, root / 'pristine.txt', pristine=True)
+                for baseline in (None, source):
+                    with self.assertRaisesRegex(DictionaryError, 'removal outside allowed scope'):
+                        check_dictionary(project, baseline)
+                    report = check_dictionary(project, baseline, {removed['id']})
+                    self.assertEqual(report['records'], 2)
+                    self.assertEqual(report['changed_records'], [])
+                    self.assertEqual(report['removed_records'], [{'id': removed['id'], 'key': removed['key']}])
+                manifest['removed_records'][0]['sha256'] = '0' * 64
+                path.write_text(json.dumps(manifest), encoding='utf-8')
+                with self.assertRaisesRegex(DictionaryError, 'Removed record differs'):
+                    check_dictionary(project, source, {removed['id']})
+
+    def test_removed_records_do_not_allow_missing_duplicate_or_reordered_ids(self):
+        manifest = self.create_project()
+        removed = manifest['chunks'][0]['records'].pop(1)
+        for tombstones in ([], [removed, removed], [manifest['chunks'][0]['records'][0]]):
+            with self.subTest(tombstones=tombstones):
+                manifest['removed_records'] = tombstones
+                self.write_manifest(manifest)
+                self.assert_merge_rejected()
+        manifest['removed_records'] = [removed]
+        manifest['chunks'][0]['records'].reverse()
+        self.write_manifest(manifest)
+        self.assert_merge_rejected()
+
     def test_roundtrip_preserves_exact_independent_fixture(self):
         self.create_project()
         merge_dictionary(self.project, self.output, pristine=True)

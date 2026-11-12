@@ -128,3 +128,11 @@ Shard naming and body-line rules: [FORMATTING.md](FORMATTING.md).
 I/O failure injection and fixed-seed roundtrip properties are now in `tests/test_dictionary_resilience.py`. They use disposable small dictionaries, never mutate the maintained corpus, and are included in the normal unittest discovery used by --test and --build. Faults cover partial writes, interrupted reads, publish failures and competing output creation; properties cover 80 generated dictionaries across multiple shard thresholds. Keep the independent hand-written fixtures and full-corpus checks as well. These tests do not establish semantic correctness or crash/power-loss durability.
 
 Accepted output hashes are tracked in root md5.txt. Ordinary --build fails on a changed hash or file inventory. For an intentional reviewed fix, use --build --update-md5 after updating version.txt as appropriate, and review the snapshot diff with the source. Both modes still require tests and MDX read-back to pass. Keep the same MDX basename and use a fresh output directory; failed builds leave artifacts for inspection and never silently update the snapshot.
+
+## Explicit record deletion exception (2026-11-11)
+
+The user authorized removal of r034068 Pennysylvania Dutch after confirming its body duplicates r034060 Pennsylvania Dutch after spelling correction. This is a specific exception to the body-only contract, not permission for automatic deduplication or further record deletion.
+
+Removed records are absent from shard TXT and active chunk records. The optional manifest removed_records list keeps their original metadata in ID order so IDs are never reused or renumbered. The imported source count/hash/bytes remain historical; active records plus removed records must account for every original ID exactly once. Empty shards are still rejected. The maintained corpus now has 52,745 active records in the original 565 shards.
+
+Normal build and lookup exclude removed records. Pristine merge still rejects any deletion. Optional check requires removed IDs in --allow, reports them separately, and verifies their original metadata when comparing against a pre-deletion baseline. This is not a per-fix expectation file or a new prerequisite for normal builds. A post-deletion TXT is not an imported-baseline substitute for that scope check.
