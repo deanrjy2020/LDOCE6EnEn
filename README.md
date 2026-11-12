@@ -138,10 +138,13 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - UNVERIFIED: current counts and rendering causes are not established. Reproduce representative cases before collecting a corpus-wide candidate list.
   - Source body LFs are formatting only and disappear during merge. Adding or removing them is not a reader-layout fix. Inspect HTML/CSS and preserve meaningful spaces.
 
-- [ ] 13. Investigate the age formatting report and entry-navigation labels.
-  - Forum references: age screenshot and posts 83/93; the historical report suggests more than 300 similar cases. The exact defect and current scope still need screenshot/source comparison.
-  - Separately inspect the navigation-button display discussed in post 5. Avoid combining a global CSS change with an unrelated content fix.
-  - UNVERIFIED: neither issue has been reproduced in the reader. Inconsistent part-of-speech display for has/stuck versus gone/saw is reported as matching the source; do not automatically add labels.
+- [x] 13a. 修正 age collocation 例句的重复词.
+  - 2026-11-12 修正 `living to to the age of 80` 为 `living to the age of 80`. 涉及 5 条记录共 10 处: r000794 age (2), r018888 get (1), r026719 live (3), r033596 particular (2), r037927 reach (2). 保留同一 collocation 下的相邻例句和其他内容.
+  - [论坛 83 楼](https://forum.freemdict.com/t/topic/24705/83)所述是重复词错误, 不是 age 排版问题. 历史 300 多处是重复词候选数量, 未验证为当前错误总数, 不能全局删除相邻重复词.
+
+- [ ] 13b. entry-navigation 空标签暂缓处理.
+  - [论坛 5 楼](https://forum.freemdict.com/t/topic/24705/5)的 A 导航第二项确实没有文字, 对应 amp/amps 缩写区块. 问题来自 source 中的空链接标签, 不是 CSS 隐藏词头. 本次不修改导航标签, 不给正文臆造词性.
+  - UNVERIFIED: Eudic 显示由用户检查. has/stuck 与 gone/saw 的词性显示差异另行保留, 不自动补标签.
 
 - [ ] 14. Rule 69: investigate the leading slash immediately after `<span class="lexvar">`.
   - Historical local changelog: 3,358 replacements, not included in the 2024.02.02 release. Recount against the current corpus before applying.

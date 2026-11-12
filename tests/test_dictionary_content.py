@@ -212,5 +212,25 @@ class DerivativeSingleCopyTests(unittest.TestCase):
                     self.assertEqual(body.count('the thousandth anniversary of the founding of the city'), 1)
 
 
+class AgeCollocationExampleTests(unittest.TestCase):
+    def test_correct_example_in_every_age_collocation_copy(self):
+        heading = '<span class="colloc collo">get to/reach/live to a particular age</span>'
+        neighbor = 'One in three children here die before they reach the age of 5.'
+        example = 'The number of people living to the age of 80 has doubled in the last fifty years.'
+        for key, count in (('age', 2), ('get', 1), ('live', 3), ('particular', 2), ('reach', 2)):
+            with self.subTest(key=key):
+                records = bodies(key)
+                self.assertEqual(len(records), 1)
+                body = records[0]
+                self.assertNotIn('living to to the age of 80', body)
+                sections = body.split(heading)[1:]
+                self.assertEqual(len(sections), count)
+                for section in sections:
+                    collocation = section.split('<span class="collocate">', 1)[0]
+                    self.assertEqual(collocation.count(example), 1)
+                    self.assertIn(neighbor, collocation)
+                    self.assertLess(collocation.index(neighbor), collocation.index(example))
+
+
 if __name__ == '__main__':
     unittest.main()
