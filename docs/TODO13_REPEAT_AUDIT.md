@@ -13,9 +13,9 @@ The forum lists 357 historical regex strings, not 357 confirmed errors. This rev
 
 ## Recommended scope
 
-- 460 occurrences in 355 records: delete a duplicated word or phrase in the selected contexts, covering 59 normalized repetition types.
+- 459 occurrences in 354 records: delete a duplicated word or phrase in the selected contexts, covering 58 normalized repetition types.
 - 15 occurrences in 14 records: substitute the intended word, covering six context groups. Deleting one copy would leave a defective sentence.
-- Together: 475 occurrences in 368 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
+- Together: 474 occurrences in 367 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
 - Separately found: 17 occurrences of two additional clear repetition types not listed in post 93.
 - Original baseline remains the 2024.02.02 MDX recorded in config/baseline.json. No dictionary body, manifest, key, ID, shard, version or checksum was changed by this audit. No build or reader check was run for this documentation-only review.
 - The existing staged TODO 13 work was preserved. This audit does not establish that all other corpus text is correct. Do not globally replace any repeated word, including the types listed below.
@@ -38,7 +38,6 @@ The table gives the complete recommended inventory by repetition type. Links ide
 | `at at` | 2 | [employee (r014711)](../dictionary/entries/part-159.txt#L9809), [newscast (r031057)](../dictionary/entries/part-328.txt#L18099) |
 | `be be` | 5 | [phase (r034503)](../dictionary/entries/part-365.txt#L3594), [solid (r043352)](../dictionary/entries/part-463.txt#L17737), [solidly (r043359)](../dictionary/entries/part-463.txt#L19339), [solidness (r043360)](../dictionary/entries/part-463.txt#L20263) |
 | `been been` | 5 | [bloc (r004559)](../dictionary/entries/part-045.txt#L10230), [city (r008008)](../dictionary/entries/part-080.txt#L11297), [limit (r026503)](../dictionary/entries/part-283.txt#L14811), [Soviet (r043618)](../dictionary/entries/part-466.txt#L21663), [stalemate (r044295)](../dictionary/entries/part-474.txt#L4433) |
-| `before reaching before reaching` | 1 | [chap (r007313)](../dictionary/entries/part-074.txt#L3626) |
 | `but but` | 6 | [although (r001258)](../dictionary/entries/part-013.txt#L956), [but (r006064)](../dictionary/entries/part-060.txt#L6830), [however (r022050)](../dictionary/entries/part-240.txt#L8187), [nevertheless (r030997)](../dictionary/entries/part-328.txt#L9301), [whereas (r051566)](../dictionary/entries/part-552.txt#L13745) |
 | `can can` | 16 | [devoted (r012233)](../dictionary/entries/part-130.txt#L13604), [devotedly (r012234)](../dictionary/entries/part-130.txt#L13854), [faithful (r016021)](../dictionary/entries/part-175.txt#L2305), [faithfulness (r016023)](../dictionary/entries/part-175.txt#L2735), [loyal (r027204)](../dictionary/entries/part-291.txt#L19491), [loyally (r027207)](../dictionary/entries/part-291.txt#L20006), [patriotic (r033757)](../dictionary/entries/part-358.txt#L3508), [patriotism (r033758)](../dictionary/entries/part-358.txt#L3605), [staunch (r044507)](../dictionary/entries/part-476.txt#L19369), [staunchly (r044508)](../dictionary/entries/part-476.txt#L19875), [staunchness (r044509)](../dictionary/entries/part-476.txt#L20022), [steadfast (r044521)](../dictionary/entries/part-477.txt#L4252), [steadfastly (r044522)](../dictionary/entries/part-477.txt#L4366), [steadfastness (r044523)](../dictionary/entries/part-477.txt#L4480) |
 | `details details` | 10 | [advance (r000621)](../dictionary/entries/part-007.txt#L6269), [book (r004975)](../dictionary/entries/part-049.txt#L3812), [booking (r004987)](../dictionary/entries/part-049.txt#L5508), [plan (r035047)](../dictionary/entries/part-370.txt#L15404), [planning (r035069)](../dictionary/entries/part-371.txt#L460), [warn (r050955)](../dictionary/entries/part-546.txt#L2655), [warning (r050958)](../dictionary/entries/part-546.txt#L3595) |
@@ -108,7 +107,7 @@ These corrections follow the complete sentence and its grammar or idiom. They st
 
 ## Hold for source evidence
 
-These are not included in the 475 recommendations. Some are likely errors, but deletion alone is unsafe or the intended wording is not established.
+These are not included in the 474 recommendations. Some are likely errors, but deletion alone is unsafe or the intended wording is not established.
 
 | Candidate | Reason to defer | Source |
 | --- | --- | --- |
@@ -181,7 +180,6 @@ The following inventory lists the selected deletion contexts and their occurrenc
 | `been been` | had been been broken. | 1 | [stalemate (r044295)](../dictionary/entries/part-474.txt#L4433) |
 | `been been` | Since then, 1, 434 other people have been been killed in the | 2 | [city (r008008)](../dictionary/entries/part-080.txt#L11297) |
 | `been been` | The president himself ordered studies of the feasibility of tougher policies than had been been pursued under Truman against the | 2 | [bloc (r004559)](../dictionary/entries/part-045.txt#L10230) |
-| `before reaching before reaching` | , I decided to make a phone call before reaching before reaching for my cheque book. | 1 | [chap (r007313)](../dictionary/entries/part-074.txt#L3626) |
 | `but but` | Most of us value human life, but but some people think of animals as being equally important. | 6 | [although (r001258)](../dictionary/entries/part-013.txt#L956) |
 | `can can` | supporting a particular person, party, set of beliefs, etc - used especially about someone you can can trust and depend on to support you | 16 | [devoted (r012233)](../dictionary/entries/part-130.txt#L13604) |
 | `details details` | For course details details and | 10 | [advance (r000621)](../dictionary/entries/part-007.txt#L6269) |

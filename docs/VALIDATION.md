@@ -226,3 +226,11 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - README now separates completed 13a from deferred 13b. Forum posts 83 and 5 were retrieved; source lookup for A confirmed the empty navigation label and amp/amps abbreviation. No navigation or CSS change was made.
 - All 132 unittest tests, smoke and reference suites passed. --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_todo13_verified/LDOCE6EnEn.mdx; read-back verified all 52,745 active records. Only MDX/TXT hashes changed; resource hashes and version 2026.11.10 are unchanged.
 - Final diff and git diff --check passed. Reader verification remains pending user review; no reader automation, commit or push was performed. Existing untracked patch and conversation files were left unchanged.
+
+## TODO 13: chap repeated phrase (2026-11-12)
+
+- Selected original baseline remains the 2024.02.02 MDX in config/baseline.json (MD5 01f052e6ce6c8a94b47f79550bb2411a). Lookup identified only r007313 chap in part-074.txt.
+- Removed the second `before reaching` from the cheque-book example. Full-corpus scanning with formatting LFs removed found exactly one erroneous phrase before the edit and zero afterward. Reviewed the complete sentence and neighboring corpus examples; exact byte comparison against HEAD confirmed no other shard changes.
+- This localized text correction uses context, corpus and exact-diff checks under the risk-based policy; no new permanent test is needed. Removed its summary and appendix rows from TODO13_REPEAT_AUDIT.md and reduced remaining counts. Manifest, keys, IDs, shard boundaries and version.txt remain unchanged.
+- All 132 unittest tests, smoke and reference suites passed. --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_chap/LDOCE6EnEn.mdx; read-back verified all 52,745 active records. Only MDX/TXT hashes changed; resources and version 2026.11.10 are unchanged.
+- Final diff and whitespace checks passed. Reader verification remains pending user review; no reader automation was attempted.
