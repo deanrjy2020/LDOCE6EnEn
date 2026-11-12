@@ -44,7 +44,7 @@ The AI must complete these steps by default for an actual dictionary bugfix:
 2. Choose verification by risk. For an unambiguous, localized spelling or punctuation correction, inspect the intended phrase and neighboring content, check all corpus occurrences, and verify the exact diff; no new permanent test is required. For sense assignment, repeated-content synchronization, navigation, HTML structure, or tool logic changes, add or reuse a focused regression test. When a regression test is required, keep it in tests/test_*.py and run the same test against pre-fix content and fixed content, and confirm fail-before/pass-after. Reuse existing coverage when it already detects this exact bug. Keep the test for future builds.
 3. Run `python run.py --build`. If the default output already exists, select a fresh --output without deleting previous artifacts.
 4. Review the final Git diff for both missing intended edits and unrelated changes. Keep keys, IDs, manifest metadata and shard boundaries unchanged.
-5. For rendering, navigation or audio changes, check the affected behavior in the reader when available. Report any reader check not performed and all actual test results.
+5. The user performs Eudic/dictionary-reader checks. Do not attempt reader UI automation unless explicitly requested. Complete automated checks and --build, provide the output path, and report reader verification as pending user review.
 
 Do not stop at a TXT edit or ask the user to perform automated checks that the AI can run. Do not introduce a new expectation JSON or validation framework for every commit. Bulk migrations may justify a focused, one-time exact-transformation check. Documentation-only edits do not need new regression tests.
 
@@ -96,7 +96,7 @@ Keep checks focused on real maintenance risks:
 1. Verify byte-exact round-trip on the full corpus when importing or changing split/build code. Synthetic tests should cover duplicate keys, record boundaries, line endings, a final footer without a newline, meaningful whitespace, malformed input, and refusal to overwrite outputs.
 2. Review the Git diff before accepting a bugfix. Only intended records may change. Apply the risk-based test policy above and run --build. Previous-TXT scope checks are optional diagnostics, not daily prerequisites.
 3. For higher-risk changes, add or extend a small regression test unless an existing test already detects the bug. Simple, unambiguous text corrections may use the exact checks in the daily workflow instead. Locate the intended headword, sense, or content class and assert the expected behavior and relevant neighboring content. The test should fail before the fix and pass afterward. Do not merely reproduce the replacement regex or assert that it ran N times.
-4. For changes to layout, anchors, scripts, or sound references, inspect affected records in the actual dictionary reader. Ordinary wording fixes do not require screenshots of the whole dictionary.
+4. For changes to layout, anchors, scripts, or sound references, leave actual dictionary-reader verification to the user. Do not automate Eudic unless explicitly requested. Ordinary wording fixes do not require screenshots of the whole dictionary.
 
 Tag counts alone are not sufficient regression protection. Equal opening and closing counts do not prove correct nesting or that an example belongs to the intended sense. A failed automated check must return a nonzero exit code.
 
@@ -123,7 +123,7 @@ Shard naming and body-line rules: [FORMATTING.md](FORMATTING.md).
 - [ ] Add or extend content regression tests for higher-risk dictionary fixes. Check the intended sense and relevant neighboring content; do not create placeholder tests for every entry.
 - [ ] For a text-only bugfix, verify that relevant audio/image paths, anchors, and classes remain unchanged; an exact byte diff is sufficient for a simple correction. A general attribute-freezing framework is not required yet.
 - [ ] When fixing navigation, cover cross-record references, including an unchanged record referring to a changed anchor in another record. Current structural checks resolve local anchors only.
-- [ ] Before accepting layout, navigation, or audio changes, check representative entries in the actual reader and report the result. Automated MDX read-back does not replace this check.
+- [ ] Before accepting layout, navigation, or audio changes, the user checks representative entries in the actual reader. Keep that verification pending until the user reports the result. Automated MDX read-back does not replace this check.
 
 I/O failure injection and fixed-seed roundtrip properties are now in `tests/test_dictionary_resilience.py`. They use disposable small dictionaries, never mutate the maintained corpus, and are included in the normal unittest discovery used by --test and --build. Faults cover partial writes, interrupted reads, publish failures and competing output creation; properties cover 80 generated dictionaries across multiple shard thresholds. Keep the independent hand-written fixtures and full-corpus checks as well. These tests do not establish semantic correctness or crash/power-loss durability.
 

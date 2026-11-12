@@ -6281,83 +6281,9 @@ revisionism
 <script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 revisionist
-<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_revisionist_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css">
 <div>
-<div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_revisionist_1"><span class="deriv">revisionist</span> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_revisionist_2"><span class="deriv">revisionist</span> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_revisionism"></a>
-<span class="entry">
-<span class="entryhead"><span class="hwd">revisionism</span><span class="hyphenation">re<span class="hs0"></span>vi<span class="hs0"></span>sion<span class="hs0"></span>is<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈvɪʒ<i>ə</i>nɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/8/ld41revisionism.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld41revisionism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
-<div class="at-link">
-<span class="entry">
-<span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
-<ul class="exas">
-<li>For empiricists, <span class="nodeword">revisionism</span> is no heresy; and heresy no bad thing, anyway.</li>
-<li>He is sweeping along on a tide of <span class="nodeword">revisionism</span>.</li>
-<li>Mr Kinnock is a relatively recent convert to <span class="nodeword">revisionism</span>.</li>
-<li>Their vision of the party pointed towards a loosely-organized entity open to the <span class="nodeword">revisionism</span> from which western Marxist parties were suffering.</li>
-<li>This is not to imply that this form of historical <span class="nodeword">revisionism</span> is ideologically neutral or objective.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
-<div class="at-link">
-<span class="entry">
-<span class="popheader popthes">WORD SETS</span>
-<span class="category"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="ws-head">Policies</span></span>
-<div class="content">
-<span class="wswd">agitprop, <span class="pos">noun</span></span>
-<span class="wswd">apartheid, <span class="pos">noun</span></span>
-<span class="wswd">class struggle, <span class="pos">noun</span></span>
-<span class="wswd">collectivism, <span class="pos">noun</span></span>
-<span class="wswd">colonialist, <span class="pos">noun</span></span>
-<span class="wswd">communism, <span class="pos">noun</span></span>
-<span class="wswd">consciousness raising, <span class="pos">noun</span></span>
-<span class="wswd">consumerism, <span class="pos">noun</span></span>
-<span class="wswd">democrat, <span class="pos">noun</span></span>
-<span class="wswd">democratic, <span class="pos">adjective</span></span>
-<span class="wswd">democratize, <span class="pos">verb</span></span>
-<span class="wswd">denationalize, <span class="pos">verb</span></span>
-<span class="wswd">desegregate, <span class="pos">verb</span></span>
-<span class="wswd">doctrine, <span class="pos">noun</span></span>
-<span class="wswd">dogma, <span class="pos">noun</span></span>
-<span class="wswd">dove, <span class="pos">noun</span></span>
-<span class="wswd">dovish, <span class="pos">adjective</span></span>
-<span class="wswd">drive, <span class="pos">noun</span></span>
-<span class="wswd">fiat, <span class="pos">noun</span></span>
-<span class="wswd">hawk, <span class="pos">noun</span></span>
-<span class="wswd">internationalism, <span class="pos">noun</span></span>
-<span class="wswd">-ism, <span class="pos">suffix</span></span>
-<span class="wswd">ism, <span class="pos">noun</span></span>
-<span class="wswd">land reform, <span class="pos">noun</span></span>
-<span class="wswd">Machiavellian, <span class="pos">adjective</span></span>
-<span class="wswd">manifesto, <span class="pos">noun</span></span>
-<span class="wswd">Marxism, <span class="pos">noun</span></span>
-<span class="wswd">meritocracy, <span class="pos">noun</span></span>
-<span class="wswd">nihilism, <span class="pos">noun</span></span>
-<span class="wswd">non-aggression, <span class="pos">noun</span></span>
-<span class="wswd">non-intervention, <span class="pos">noun</span></span>
-<span class="wswd">non-partisan, <span class="pos">adjective</span></span>
-<span class="wswd">non-violence, <span class="pos">noun</span></span>
-<span class="wswd">open-door policy, <span class="pos">noun</span></span>
-<span class="wswd">pacifism, <span class="pos">noun</span></span>
-<span class="wswd">pacifist, <span class="pos">noun</span></span>
-<span class="wswd">party line, <span class="pos">noun</span></span>
-<span class="wswd">passive resistance, <span class="pos">noun</span></span>
-<span class="wswd">perestroika, <span class="pos">noun</span></span>
-<span class="wswd">political action committee, <span class="pos">noun</span></span>
-<span class="wswd">private member's bill, <span class="pos">noun</span></span>
-<span class="wswd">programme, <span class="pos">noun</span></span>
-<span class="wswd">radical, <span class="pos">adjective</span></span>
-<span class="wswd">reaction, <span class="pos">noun</span></span>
-<span class="wswd">reformist, <span class="pos">adjective</span></span>
-<span class="wswd">revisionism, <span class="pos">noun</span></span>
-<span class="wswd">social democracy, <span class="pos">noun</span></span>
-<span class="wswd">social engineering, <span class="pos">noun</span></span>
-<span class="wswd">socialism, <span class="pos">noun</span></span>
-<span class="wswd">socialist, <span class="pos">adjective</span></span>
-<span class="wswd">socialist, <span class="pos">noun</span></span>
-<span class="wswd">subsidiarity, <span class="pos">noun</span></span>
-<span class="wswd">women's lib, <span class="pos">noun</span></span></div></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_revisionism_s1"></a>
-<span class="sense"> 
-<span class="def">ideas which are changing away from the main beliefs of a political system, especially a Marxist system</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>revisionist</span><span class="pos"> adjective</span><span class="neutral">: </span>
-<span class="example"><a href="sound://exa/bre/1/p008-000749674.mp3"><img src="img/spkr_g.png"></a>&nbsp;revisionist writings</span></span><span class="runon"><span class="deriv"><span>—</span>revisionist</span><span class="pos"> noun</span><span class="gram"> [countable]</span></span></span></span></div><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_revisionist_2"></a>
-<div>
-<div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_revisionist_1"><span class="deriv">revisionist</span> <i>adjective</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_revisionist_2"><span class="deriv">revisionist</span> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_revisionism"></a>
+<a name="6504937708254a64972bf4d4ccdfcc9d_revisionism"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">revisionism</span><span class="hyphenation">re<span class="hs0"></span>vi<span class="hs0"></span>sion<span class="hs0"></span>is<span class="hs0"></span>m</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">rɪˈvɪʒ<i>ə</i>nɪz<i>ə</i>m</span><span class="neutral">/</span></span><span class="pos"> noun</span><span class="gram"> [uncountable]</span> <a href="sound://hwd/bre/8/ld41revisionism.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/8/ld41revisionism.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
 <div class="at-link">

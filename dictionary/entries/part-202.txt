@@ -896,81 +896,9 @@ garbed
 <script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 garble
-<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_garble_1"></a>
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css">
 <div>
-<div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_garble_1"><span class="deriv">garble</span> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_garble_2"><span class="deriv">garble</span> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_garbled"></a>
-<span class="entry">
-<span class="entryhead"><span class="hwd">garbled</span><span class="hyphenation">gar<span class="hs0"></span>bled</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɡɑːb<i>ə</i>ld</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɡɑːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/brelasdegarbled.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadgarbled.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
-<div class="at-link">
-<span class="entry">
-<span class="popheader popetym">WORD ORIGIN</span><span class="hyphenation">garbled</span>
-<div class="etymology"><b>Origin:</b></div><span class="etymsense"><span class="d"></span><span class="etymcentury">1400-1500</span> <span class="etymorigin">garble</span> <span class="etymtran"> 'to remove impure parts by putting through a container with small holes'</span> <span class="etymcentury">(15-19 centuries)</span>, from <span class="etymlang">Old Italian</span> <span class="etymorigin">garbellare</span>, from <span class="etymlang">Arabic</span> <span class="etymorigin">gharbala</span>, from <span class="etymorigin">ghirbal</span> <span class="etymtran"> 'sieve'</span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Examples</span>
-<div class="at-link">
-<span class="entry">
-<span class="popheader popexa">EXAMPLES FROM OTHER DICTIONARIES</span>
-<ul class="exas">
-<li>The newspapers had some <span class="nodeword">garbled</span> version of the story.</li>
-<li>The voice on the tape was too <span class="nodeword">garbled</span> to understand.</li></ul></span>
-<span class="entry">
-<span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
-<ul class="exas">
-<li>During the Renaissance, for example, it surfaced repeatedly albeit in somewhat <span class="nodeword">garbled</span> form.</li>
-<li>It was the peculiar accent that puzzled me before; it made Alice's words sound <span class="nodeword">garbled</span>, nonsensical.</li>
-<li>Rachel was not an easy person to go to with such a strange and <span class="nodeword">garbled</span> fear.</li>
-<li>The account appears in <span class="nodeword">garbled</span> form in the New Testament.</li>
-<li>There were a few more <span class="nodeword">garbled</span> words, part of an argument, then a loud noise and a scream.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Thesaurus</span>
-<div class="at-link">
-<span class="entry">
-<span class="popheader popthes">Longman Language Activator</span><span class="section last">
-<span class="secheading">not clear</span>
-<span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">unclear/not clear</span></span>
-<div class="content"> 
-<span class="example"><span class="neutral">· </span> It is unclear how the man died.</span>
-<span class="example"><span class="neutral">· </span>The instructions aren't very clear.</span>
-<span class="example"><span class="neutral">· </span>The terms of our tenancy agreement are somewhat unclear.</span>
-<span class="example"><span class="neutral">· </span>The reasons for his resignation are still not clear.</span><span class="thespropform">unclear/not clear about</span> 
-<span class="example"><span class="neutral">· </span>His ideas are good, but he's very unclear about how he's going to achieve them.</span><span class="thespropform">unclear/not clear whether/what/why etc</span> 
-<span class="example"><span class="neutral">· </span>It's not clear why Parks didn't go straight to the police.</span>
-<span class="example"><span class="neutral">· </span>It is unclear whether the she will agree to the new arrangements.</span></div></span>
-<span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">ambiguous</span></span>
-<div class="content">
-<span class="def"> having more than one possible meaning and therefore confusing and unclear</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>The document's ambiguous wording makes it very difficult to follow.</span><span class="thespropform">deliberately ambiguous</span><span class="gloss"><span class="neutral"> (=</span>intended to be difficult to understand<span class="neutral">)</span></span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>The last part of her letter was deliberately ambiguous.</span></div></span>
-<span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">imprecise</span></span>
-<div class="content">
-<span class="def"> words or statements that are imprecise are unclear because they do not describe or explain something in an exact way when this is necessary</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Many of the terms used in this book are imprecise.</span>
-<span class="example"><span class="neutral">· </span>She gave me directions to the hotel, but they were, shall we say, somewhat imprecise.</span></div></span>
-<span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">vague</span></span>
-<div class="content">
-<span class="def"> unclear, especially because not enough details are given</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>There have been vague rumours of a coup.</span><span class="thespropform">vague idea</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>I only had a vague idea of where the place was.</span><span class="thespropform">vague about</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>He was rather vague about the reasons why he never finished school.</span></div></span>
-<span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">confusing</span></span>
-<div class="content">
-<span class="def"> a confusing situation, story, explanation, etc is difficult to understand because there does not seem to be any clear pattern or order to it</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>The kidnappers issued a series of confusing demands.</span>
-<span class="example"><span class="neutral">· </span>I found the book really confusing. I kept forgetting who the characters were.</span>
-<span class="example"><span class="neutral">· </span>Cricket can be a pretty confusing game for non-players.</span></div></span>
-<span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">muddled/garbled</span></span>
-<div class="content">
-<span class="def"> if something that someone tells you is muddled or garbled , it is very unclear and confusing because they themselves have not really understood it very well</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>I heard a garbled version of the story from one of my students.</span>
-<span class="example"><span class="neutral">· </span>Conroy made some muddled statement about how company policy has to be observed in these situations.</span>
-<span class="example"><span class="neutral">· </span>The old woman's directions were so garbled that I just rolled up the window and drove on.</span></div></span>
-<span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">unintelligible</span></span>
-<div class="content">
-<span class="def"> unintelligible speech or writing is impossible to understand, for example because the words are not clear or it is written very badly</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Her note was practically unintelligible.</span>
-<span class="example"><span class="neutral">· </span>I liked the music but the lyrics were completely unintelligible.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_garbled_s1"></a>
-<span class="sense"> 
-<span class="def">a garbled statement or report is very unclear and confusing</span><span class="syn"> <span class="synopp">SYN</span> &nbsp;confused</span><span class="neutral">: </span>
-<span class="example"><a href="sound://exa/bre/8/p008-001321192.mp3"><img src="img/spkr_g.png"></a>&nbsp;The papers had some garbled version of the story.</span>
-<span class="example"><a href="sound://exa/bre/e/p008-001321193.mp3"><img src="img/spkr_g.png"></a>&nbsp;a garbled phone message</span></span><span class="tail"><span class="runon"><span class="deriv"><span>—</span>garble</span><span class="pos"> verb</span><span class="gram"> [transitive]</span></span><span class="runon"><span class="deriv"><span>—</span>garble</span><span class="pos"> noun</span><span class="gram"> [uncountable]</span></span></span></span></div><a name="6504937708254a64972bf4d4ccdfcc9d_LDOCE6_garble_2"></a>
-<div>
-<div class="chwd"><a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_garble_1"><span class="deriv">garble</span> <i>verb</i></a> | <a href="entry://#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_garble_2"><span class="deriv">garble</span> <i>noun</i></a></div><a name="6504937708254a64972bf4d4ccdfcc9d_garbled"></a>
+<a name="6504937708254a64972bf4d4ccdfcc9d_garbled"></a>
 <span class="entry">
 <span class="entryhead"><span class="hwd">garbled</span><span class="hyphenation">gar<span class="hs0"></span>bled</span><span class="proncodes"><span class="neutral"> /</span><span class="pron">ˈɡɑːb<i>ə</i>ld</span><span class="amevarpron"><span class="neutral"> $ </span>ˈɡɑːr-</span><span class="neutral">/</span></span><span class="pos"> adjective</span> <a href="sound://hwd/bre/4/brelasdegarbled.mp3"><img src="img/spkr_r.png"></a> <a href="sound://hwd/ame/b/laadgarbled.mp3"><img src="img/spkr_b.png"></a><span class="buttons"><span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word Origin</span>
 <div class="at-link">

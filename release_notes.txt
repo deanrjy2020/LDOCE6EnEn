@@ -12,8 +12,6 @@ vYYYY.MM.DD (next release)
 "a line () used in writing" -> "a line (\) used in writing"
 "a line that is used to separate words, numbers, or letters" -> "a line \ that is used to separate words, numbers, or letters"
 
-// 上面2个已经人工验证在Eudic里面.
-
 3, 修复 LLA (Longman Language Activator) 例句中的 "you're news" 拼写错误. 涉及 7 个词条: moment, opportune, opportunely, time, timely, timing, well-timed. 共 8 处, 其中 time 有 2 处.
 这些词条 LLA 扩展区里 "THE RIGHT TIME OR A GOOD TIME TO DO SOMETHING" section 的例句:
 "you're news comes at a good time" -> "your news comes at a good time"
@@ -23,6 +21,13 @@ vYYYY.MM.DD (next release)
 
 5, 修复 disaster 的 collocation 中多余的斜杠. 全库确认仅 1 处.
 "something is a complete/total/disaster" -> "something is a complete/total disaster"
+
+6, 修正 41 个派生词条中的重复正文. 每条保留一份完整 parent 内容及全部派生词性, 释义和例句, 去掉重复副本及顶部跳转入口.
+涉及词条: billionth, Buddhist, counter-revolutionary, cubist, devolutionist, dyscalculic, dyslexic, existentialist, expansionist, expressionist,
+functionalist, garble, globe-trotting, hundredth, imperialist, internationalist, isolationist, jobshare, materialist, meddling,
+millionth, minimalist, mung, philandering, plea bargain, pluralist, pointillist, postmodernist, profiteer,
+proletarian, protectionist, revisionist, satanist, sext, spring-clean, surrealist, syndicalist, thousandth, trillionth,
+tsarist, wiretap.
 
 v2026.11.10
 

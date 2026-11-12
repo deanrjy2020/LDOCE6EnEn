@@ -1,5 +1,6 @@
 """Content regressions for the editable dictionary source, one class per fixed bug."""
 from pathlib import Path
+import re
 import sys
 import unittest
 
@@ -138,6 +139,77 @@ class PennsylvaniaDutchTests(unittest.TestCase):
         self.assertNotIn('Pennysylvania', body)
         self.assertEqual(lookup_records(PROJECT, 'Pennysylvania Dutch'), [])
         self.assertNotIn('\nPennysylvania Dutch\n', (PROJECT / 'entries/part-361.txt').read_text(encoding='utf-8'))
+
+
+class DerivativeSingleCopyTests(unittest.TestCase):
+    CASES = (
+        ('billionth', 'billion'),
+        ('Buddhist', 'Buddhism'),
+        ('counter-revolutionary', 'counter-revolution'),
+        ('cubist', 'cubism'),
+        ('devolutionist', 'devolution'),
+        ('dyscalculic', 'dyscalculia'),
+        ('dyslexic', 'dyslexia'),
+        ('existentialist', 'existentialism'),
+        ('expansionist', 'expansionism'),
+        ('expressionist', 'expressionism'),
+        ('functionalist', 'functionalism'),
+        ('garble', 'garbled'),
+        ('globe-trotting', 'globetrotter'),
+        ('hundredth', 'hundred'),
+        ('imperialist', 'imperialism'),
+        ('internationalist', 'internationalism'),
+        ('isolationist', 'isolationism'),
+        ('jobshare', 'job-sharing'),
+        ('materialist', 'materialism'),
+        ('meddling', 'meddle'),
+        ('millionth', 'million'),
+        ('minimalist', 'minimalism'),
+        ('mung', 'munging'),
+        ('philandering', 'philanderer'),
+        ('plea bargain', 'plea bargaining'),
+        ('pluralist', 'pluralism'),
+        ('pointillist', 'pointillism'),
+        ('postmodernist', 'postmodernism'),
+        ('profiteer', 'profiteering'),
+        ('proletarian', 'proletariat'),
+        ('protectionist', 'protectionism'),
+        ('revisionist', 'revisionism'),
+        ('satanist', 'satanism'),
+        ('sext', 'sexting'),
+        ('spring-clean', 'spring-cleaning'),
+        ('surrealist', 'surrealism'),
+        ('syndicalist', 'syndicalism'),
+        ('thousandth', 'thousand'),
+        ('trillionth', 'trillion'),
+        ('tsarist', 'tsarism'),
+        ('wiretap', 'wiretapping'),
+    )
+
+    def test_one_complete_parent_copy_without_derivative_navigation(self):
+        for key, parent_key in self.CASES:
+            with self.subTest(key=key):
+                records = bodies(key)
+                self.assertEqual(len(records), 1)
+                body = records[0].replace('\n', '')
+                parents = bodies(parent_key)
+                self.assertEqual(len(parents), 1)
+                parent = parents[0].replace('\n', '')
+                parent = re.sub(r'<a name="[^"]*_LDOCE6_[^"]+"></a>', '', parent)
+                self.assertEqual(body.count(f'<span class="hwd">{parent_key}</span>'), 1)
+                self.assertNotIn('class="chwd"', body)
+                self.assertNotIn('_LDOCE6_', body)
+                # Keep every sense, run-on, example and resource in the parent copy.
+                self.assertEqual(body, parent)
+                anchors = re.findall(r'<a name="([^"]+)"', body)
+                self.assertEqual(len(anchors), len(set(anchors)))
+                for target in re.findall(r'href="entry://#([^"]+)"', body):
+                    self.assertIn(target, anchors)
+                if key == 'thousandth':
+                    for pos in ('adjective', 'noun'):
+                        self.assertIn('<span class="deriv"><span>\u2014</span>thousandth</span>'
+                                      f'<span class="pos"> {pos}</span>', body)
+                    self.assertEqual(body.count('the thousandth anniversary of the founding of the city'), 1)
 
 
 if __name__ == '__main__':

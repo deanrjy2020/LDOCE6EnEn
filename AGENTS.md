@@ -15,7 +15,7 @@ Before starting a task, read `~/bin/dean-utils/backups/CLAUDE.md` and follow its
 - Structural checks do not prove that a definition or sense assignment is correct. Documentation-only and formatting-only documentation changes need no tests.
 - Run `python -m unittest discover -s tests -v` after tool changes. Changes to split/build logic also require the full-corpus runner documented in `docs/MAINTENANCE.md`.
 - Builds must use new output paths. Do not overwrite the original MDX recorded in `config/baseline.json`.
-- Inspect relevant entries in the actual dictionary reader for changes to layout, navigation, or audio. State explicitly when this was not performed.
+- The user performs Eudic/dictionary-reader checks. Do not automatically attempt reader UI automation unless explicitly requested. Complete automated checks and --build, provide the output path, and report reader verification as pending user review.
 - Do not commit, push, or publish unless explicitly requested by the user.
 
 - Keep the root Python entry point `run.py`. Implementation belongs in `tools/`, tests in `tests/`, and documentation in `docs/`.

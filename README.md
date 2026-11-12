@@ -73,7 +73,7 @@ Header settings come from the tracked text file config/mdx-header.xml. The origi
 Default output folder is `build/LDOCE6EnEn_vYYYY.MM.DD/`, using the version date in version.txt, for example `build/LDOCE6EnEn_v2026.11.10/`. It holds LDOCE6EnEn.mdx, the merged .txt with the same name, and the resources below. Existing files (MDX or TXT) are protected, including another build of the same version; choose a new --output, for example `python run.py --build --output build/fix-002/LDOCE6EnEn.mdx` (TXT: build/fix-002/LDOCE6EnEn.txt). Explicit --output paths are used as given.
 After a successful build and resource copy, the command prints the MD5 of every file in the output directory, including nested resources, in `hash *path` format. Paths under the repository are relative to its root; external Windows paths use Git Bash drive syntax. MDD files are not copied automatically, but an MDD already in the output directory is included in the checksum listing.
 Every --build also saves its complete stdout/stderr, including tests, packing and errors, to `build/log_vYYYY.MM.DD.txt` while displaying it in the terminal. For example: `build/log_v2026.11.10.txt`. A new attempt for the same version overwrites that version's log, even if the attempt fails. After printing MD5 values, --build compares every output file with the tracked root md5.txt. Changed, missing or extra files fail the command without changing md5.txt.
-Merge is internal, not a CLI command. Tests and read-back cannot guarantee semantic correctness or reader rendering. Inspect the affected entries in the reader before accepting the fix.
+Merge is internal, not a CLI command. Tests and read-back cannot guarantee semantic correctness or reader rendering. The user checks affected entries in Eudic before accepting the fix; do not automatically attempt reader UI automation.
 
 ## Resources
 
@@ -85,7 +85,7 @@ Work from top to bottom: confirmed content errors first, lookup/navigation next,
 
 Source: [forum bug list and discussion](https://forum.freemdict.com/t/topic/24705). Source checks below were performed on 2026-11-11. Forum counts are historical unless explicitly marked as confirmed locally. Reader behavior and publisher wording have not been independently verified in this pass. The `get off` definition is already fixed; see [CONTENT_ISSUES.md](docs/CONTENT_ISSUES.md).
 
-For each accepted fix, use `lookup` for every affected key, check repeated content across records, apply the risk-based test policy above, and complete the workflow in [MAINTENANCE.md](docs/MAINTENANCE.md). Preserve surrounding examples, attributes, anchors, whitespace, entities, and unrelated content. Update version.txt only when the user explicitly requests a version bump. Use a fresh build output with --update-md5 only for the reviewed change. Inspect reader behavior for layout, navigation, or audio changes.
+For each accepted fix, use `lookup` for every affected key, check repeated content across records, apply the risk-based test policy above, and complete the workflow in [MAINTENANCE.md](docs/MAINTENANCE.md). Preserve surrounding examples, attributes, anchors, whitespace, entities, and unrelated content. Update version.txt only when the user explicitly requests a version bump. Use a fresh build output with --update-md5 only for the reviewed change. Leave reader checks for layout, navigation, or audio changes to the user; do not automate Eudic unless explicitly requested.
 
 - [x] 1. Complete the truncated word in the LLA advice example.
   - Confirmed: `Here's a good ti if` should read `Here's a good tip: if`. The rest of the carpet/red-wine example remains unchanged.
@@ -129,15 +129,9 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - UNVERIFIED: current markup and the total number of similar cases have not been checked. Compare the screenshot, source classes, and reader output before choosing a text or CSS fix.
   - Keep any initial fix local. Do not normalize capitalization throughout the corpus.
 
-- [ ] 10. Investigate triumph homograph numbering/order.
-  - Forum candidate: the displayed homograph numbers/order appear reversed.
-  - UNVERIFIED: intended mapping of each number to its part of speech, anchor, and navigation target needs confirmation.
-  - Inspect the reader before editing. Test that labels and destinations agree; do not reorder manifest records to repair display order.
-
-- [ ] 11. Investigate repeated derivative presentation.
-  - Forum examples: thousandth and Canadian; its historical list contains 76 candidates plus Christ/thought. This is not a confirmed current-corpus count.
-  - Distinguish a copied parent entry, a derivative with multiple parts of speech, and an independent headword entry. Repeated material may be intentional and must not be deleted solely because it looks similar.
-  - Start with the two examples, inspect navigation and reader output, then inventory the remaining forum candidates. Preserve meaningful senses and fixed record identities.
+- [x] 11. 派生词条重复内容已分类处理.
+  - 已修正 41 条完全重复的记录: 每条保留一份完整 parent 正文, 删除重复副本及外层派生词跳转入口. 保留全部词性, 释义, 例句和资源路径, 不修改 manifest. 详见 release_notes.txt 和 docs/VALIDATION.md.
+  - 其余 37 个候选经重新核对, 没有上述精确重复区块, 已归入 [Won't fix 第 4 项](#4-派生词及相关词条的组合展示), 保留现状. 本项完成的是分类与自动化修改; 修正后的 Eudic 显示仍待用户检查.
 
 - [ ] 12. Investigate unwanted blank lines and thesaurus line breaks.
   - Forum candidates: action for unwanted blank lines; Billboard, ad, and hurricane for thesaurus material that does not start on the intended line. Historical references: posts 11 and 262; the blank-line report cites 155 cases.
@@ -196,6 +190,69 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
 - 候选 anchor 分别为 `honest_s13`, `put_s30`, `say_1_s93`, `serious_s12`, `strong_s30`, `tell_s57`, 均带前缀 `6504937708254a64972bf4d4ccdfcc9d_`. honest 的 box 包含相关的 `not hiding the truth or the facts` 部分.
 
 官方在线页面未能获取. UNVERIFIED: reader UI 行为和原出版方的链接目标尚未验证. 若以后重新处理, 必须验证所选目标并保留周围有效链接, 尤其是 tell 已有的 explain/reveal 链接.
+
+### 3. triumph 的 homograph 显示顺序
+
+来源: 原 TODO 10, 2026-11-11 source 和 MDX 扫描. 决定不调整显示顺序, 保留现状.
+
+- 位置: r048333 triumph, `part-522.txt`. 当前先显示 `triumph 2 verb`, 再显示 `triumph 1 noun`.
+- 编号与原始 anchor 一致: verb 对应 `triumph_2`, noun 对应 `triumph_1`. 两个 navigation 标签均指向对应词性, 未发现缺失目标或重复 anchor. 这是区块排列问题, 不应直接交换编号.
+- 当前 MDX 的 MD5 为 `47948828f15228e443a0dd2edd1a16f4`, 与已接受的 snapshot 一致. 扫描全部 52,745 条记录和 59,528 个主标题, 在 3,813 组同一 headword 的多编号标题中, 只有 triumph 出现编号逆序. source 扫描结果相同.
+- 扫描范围是同一记录内同一 headword 的主标题编号顺序, 不能据此排除其他 layout 或 navigation 问题. r048332 Triumph 是独立的 trademark 记录, 不受影响.
+
+UNVERIFIED: 未做实际 reader 检查, 官方页面和论坛截图未能获取. 本项不修改正文, anchors 或 manifest.
+
+### 4. 派生词及相关词条的组合展示
+
+来源: 原 TODO 11. 2026-11-12 重新通过 lookup 和 source 核对, 论坛原有 76 个候选中有 35 个不属于完全重复, 加上另列的 Christ 和 thought, 共 37 个. 以下清单是这批已核对候选的完整范围, 不是全库此类展示方式的总数.
+
+决定保留现状, 不删除这些记录中的 parent 或相关词条区块. 它们与已修正的 41 条不同: 排除外层 navigation 和末尾 script 后, 同一记录内没有两个逐字相同的正文区块. 精简这些区块属于展示策略调整, 当前没有足够依据把它们作为同一种内容错误批量删除.
+
+- Canadian 包含 Canada 介绍及 Canadian 的独立 adjective/noun 释义, 后两块都有独立发音.
+- Congolese 包含两个不同国家的内容; -ically 包含 -ic 和 -ical; Christ/thought 各有不同用途的区块. 不能把全部 37 项统称为重复 parent 正文.
+- 下表只概括主标题和词性, 不表示已验证每条释义, audio 或 navigation 都没有问题. 若以后发现具体正确性错误, 单独分析修复, 不套用统一删除规则.
+
+| 词条 | 当前区块组成 |
+| --- | --- |
+| `agonizing` | `agonize` ( verb), `agonizing` ( adjective) |
+| `booze` | `boozing` ( noun), `booze` ( noun), `booze` ( verb) |
+| `Canadian` | `Canada`, `Canadian` ( adjective), `Canadian` ( noun) |
+| `Cantonese` | `Canton`, `Cantonese` ( noun) |
+| `chap` | `chap` ( noun), `chapped` ( adjective) |
+| `Christ` | `Christ`, `Christ` ( interjection) |
+| `Congolese` | `Congo, Republic of`, `Congo, the Democratic Republic of` |
+| `Congregational` | `Congregational` ( adjective), `Congregationalism` ( noun) |
+| `Dominican` | `Dominica`, `Dominican` ( noun) |
+| `fiddling` | `fiddler` ( noun), `fiddling` ( adjective) |
+| `first class` | `first class` ( noun), `first-class` ( adjective) |
+| `Georgian` | `Georgia`, `Georgian` ( adjective) |
+| `-ically` | `-ic` ( suffix), `-ical` ( suffix) |
+| `jeering` | `jeer` ( verb), `jeering` ( adjective) |
+| `laminate` | `laminate` ( noun), `laminated` ( adjective) |
+| `Liberal Democrat` | `Liberal Democrat` ( noun), `Liberal Democrats` ( noun) |
+| `Londoner` | `London`, `Londoner` ( noun) |
+| `longing` | `longing` ( noun), `longingly` ( adverb) |
+| `Methodism` | `Methodism` ( noun), `Methodist` ( noun) |
+| `monster` | `monstering` ( noun), `monster` ( noun), `monster` ( adjective) |
+| `offshore` | `offshore` ( adjective), `offshoring` ( noun) |
+| `posture` | `posture` ( noun), `posturing` ( noun) |
+| `second class` | `second class` ( noun), `second-class` ( adjective) |
+| `sequence` | `sequence` ( noun), `sequencing` ( noun) |
+| `sixteenth` | `sixteen` ( number), `sixteenth` ( noun) |
+| `snorkel` | `snorkel` ( noun), `snorkelling` ( noun) |
+| `streaming` | `stream` ( verb), `streaming` ( noun) |
+| `Swiss` | `Switzerland`, `Swiss` ( adjective), `Swiss` ( noun) |
+| `thatch` | `thatch` ( noun), `thatched` ( adjective) |
+| `thought` | `thought`, `thought` ( noun) |
+| `trouser` | `trouser` ( verb), `trousers` ( noun) |
+| `twelfth` | `twelfth` ( noun), `twelve` ( number) |
+| `umpteenth` | `umpteen` ( det), `umpteenth` ( adjective) |
+| `Unionism` | `Unionism` ( noun), `Unionist` ( noun) |
+| `Venetian` | `Venetian` ( noun), `Venice` |
+| `wearable` | `wear` ( verb), `wearable` ( noun) |
+| `wrinkly` | `wrinkle` ( noun), `wrinkly` ( noun) |
+
+UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和发音. Reader 检查由用户完成. 本次仅整理文档, 不修改这 37 条正文或 manifest.
 
 ## Version date
 
