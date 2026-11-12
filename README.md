@@ -121,9 +121,12 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - Any new aliases or keys need a separate design consistent with the fixed-manifest contract. Test target accuracy, duplicate preservation, and existing lookup behavior.
 
 - [ ] 7. Investigate reported broken or placeholder cross-references.
-  - Forum candidates: paper route under route; second cousin under cousin; placeholder thesaurus references in honest, put, say, serious, strong, and tell.
-  - UNVERIFIED: current source occurrences, intended targets, and reader failures have not been checked in this pass.
-  - Resolve each destination using existing content and reliable source evidence. Test cross-record links, including incoming links from unchanged records. Do not invent a destination for an unresolved placeholder.
+  - Source audit completed on 2026-11-11; no dictionary changes made. The embedded faq-index (part-176.txt:5452) explicitly lists route/paper route and cousin/second cousin as the two unlinked references. A specific forum report was not verified.
+  - Confirmed: r039720 route (part-425.txt:7733) displays paper route in spans without a link. No paper route key exists, but r033387 paper round (part-353.txt) explicitly includes paper route as its American English variant. Linking the existing label to paper round is supported by local content.
+  - Confirmed: r010197 cousin (part-108.txt:14390) displays second cousin without a link. No second cousin key or standalone definition was found in the corpus; an example in turn is not a definition. Do not link it to first cousin or invent a target.
+  - Confirmed: exactly six instances of the placeholder cross-reference "see Thesaurus box on 000000": honest (part-237.txt:14440), put (part-396.txt:5331), say (part-432.txt:6273), serious (part-442.txt:17525), strong (part-484.txt:1458), tell (part-502.txt:7897). None contains a destination link; the bundled JS does not create one.
+  - Each of those six records contains relevant Thesaurus material and a tail-box anchor: honest_s13, put_s30, say_1_s93, serious_s12, strong_s30, tell_s57 (all prefixed with 6504937708254a64972bf4d4ccdfcc9d_). These are viable local navigation targets, not proof of the original placeholder's intended destination. The honest box includes the relevant "not hiding the truth or the facts" subsection.
+  - Reader UI behavior and original-publisher destinations remain unverified. Official online pages could not be retrieved. A repair must test the chosen target and preserve surrounding valid references, especially tell's existing explain/reveal links.
 
 - [ ] 8. Remove the extra separator in the disaster collocation.
   - Confirmed: r012605 disaster, part-135.txt, has `something is a complete/total/disaster`; the intended grouping is `something is a complete/total disaster`.
