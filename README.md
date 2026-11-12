@@ -61,7 +61,7 @@ python tests/smoke.py .
 ## Bugfix workflow
 
 1. Edit the relevant TXT bodies in dictionary/entries/part-xxx.txt.
-2. Add a regression test in tests/test_*.py. Confirm it fails before the fix and passes afterward.
+2. Verify according to risk: simple, unambiguous text corrections need corpus occurrence checks, context review, and an exact diff. Higher-risk changes need a focused regression test in tests/test_*.py, reused when available, with fail-before/pass-after verification.
 3. Run:
 
 ```bash
@@ -85,7 +85,7 @@ Work from top to bottom: confirmed content errors first, lookup/navigation next,
 
 Source: [forum bug list and discussion](https://forum.freemdict.com/t/topic/24705). Source checks below were performed on 2026-11-11. Forum counts are historical unless explicitly marked as confirmed locally. Reader behavior and publisher wording have not been independently verified in this pass. The `get off` definition is already fixed; see [CONTENT_ISSUES.md](docs/CONTENT_ISSUES.md).
 
-For each accepted fix, use `lookup` for every affected key, check repeated content across records, add a focused fail-before/pass-after regression test, and complete the workflow in [MAINTENANCE.md](docs/MAINTENANCE.md). Preserve surrounding examples, attributes, anchors, whitespace, entities, and unrelated content. Update version.txt for accepted content/resource changes and use a fresh build output with --update-md5 only for the reviewed change. Inspect reader behavior for layout, navigation, or audio changes.
+For each accepted fix, use `lookup` for every affected key, check repeated content across records, apply the risk-based test policy above, and complete the workflow in [MAINTENANCE.md](docs/MAINTENANCE.md). Preserve surrounding examples, attributes, anchors, whitespace, entities, and unrelated content. Update version.txt only when the user explicitly requests a version bump. Use a fresh build output with --update-md5 only for the reviewed change. Inspect reader behavior for layout, navigation, or audio changes.
 
 - [x] 1. Complete the truncated word in the LLA advice example.
   - Confirmed: `Here's a good ti if` should read `Here's a good tip: if`. The rest of the carpet/red-wine example remains unchanged.
@@ -120,17 +120,9 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - Identify the correct target record or sense for each missing lookup. Inventory further variants only after these reported cases are understood; do not import an external variant list blindly.
   - Any new aliases or keys need a separate design consistent with the fixed-manifest contract. Test target accuracy, duplicate preservation, and existing lookup behavior.
 
-- [ ] 7. Investigate reported broken or placeholder cross-references.
-  - Source audit completed on 2026-11-11; no dictionary changes made. The embedded faq-index (part-176.txt:5452) explicitly lists route/paper route and cousin/second cousin as the two unlinked references. A specific forum report was not verified.
-  - Confirmed: r039720 route (part-425.txt:7733) displays paper route in spans without a link. No paper route key exists, but r033387 paper round (part-353.txt) explicitly includes paper route as its American English variant. Linking the existing label to paper round is supported by local content.
-  - Confirmed: r010197 cousin (part-108.txt:14390) displays second cousin without a link. No second cousin key or standalone definition was found in the corpus; an example in turn is not a definition. Do not link it to first cousin or invent a target.
-  - Confirmed: exactly six instances of the placeholder cross-reference "see Thesaurus box on 000000": honest (part-237.txt:14440), put (part-396.txt:5331), say (part-432.txt:6273), serious (part-442.txt:17525), strong (part-484.txt:1458), tell (part-502.txt:7897). None contains a destination link; the bundled JS does not create one.
-  - Each of those six records contains relevant Thesaurus material and a tail-box anchor: honest_s13, put_s30, say_1_s93, serious_s12, strong_s30, tell_s57 (all prefixed with 6504937708254a64972bf4d4ccdfcc9d_). These are viable local navigation targets, not proof of the original placeholder's intended destination. The honest box includes the relevant "not hiding the truth or the facts" subsection.
-  - Reader UI behavior and original-publisher destinations remain unverified. Official online pages could not be retrieved. A repair must test the chosen target and preserve surrounding valid references, especially tell's existing explain/reveal links.
-
-- [ ] 8. Remove the extra separator in the disaster collocation.
-  - Confirmed: r012605 disaster, part-135.txt, has `something is a complete/total/disaster`; the intended grouping is `something is a complete/total disaster`.
-  - Preserve the slash separating the two alternative adjectives. Test the complete collocation and its neighboring example, rather than applying a global slash cleanup.
+- [x] 8. Remove the extra separator in the disaster collocation.
+  - Fixed: r012605 disaster, part-135.txt, now reads `something is a complete/total disaster`. A full-corpus scan found one occurrence of the erroneous phrase.
+  - Preserved the slash between the alternative adjectives and the neighboring parade example. This simple punctuation correction uses context review and exact-change checks under the risk-based test policy, without a new permanent test.
 
 - [ ] 9. Investigate afternoon collocation-label capitalization.
   - Forum candidate: the label should distinguish the headword from the uppercase grammatical category, `afternoon + NOUN`.
@@ -178,11 +170,38 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - Distinguish a missing file, an incorrect sound reference, a recording error, and a text/audio disagreement. A body reference fix and an MDD replacement have different scopes.
   - Preserve the current MDD and its recorded hashes. Investigate provenance and verify playback before proposing resource changes; do not rewrite correct definitions or examples to match a faulty recording.
 
+## Won't fix
+
+记录已决定不修复的问题, 每个问题单独编号, 后续按同一格式追加. shard 路径均相对于 `dictionary/entries/`.
+
+### 1. 两处 cross-reference 缺失链接
+
+来源: 原 TODO 7, 2026-11-11 source audit. 内置 faq-index (`part-176.txt:5452`) 已记录这两处问题. 当前决定保留原状.
+
+- `route` 中的 `paper route` 没有链接.
+  - 位置: r039720 route, `part-425.txt:7733`.
+  - 词典没有 `paper route` key. r033387 paper round (`part-353.txt`) 明确将其列为 American English variant, 可作为候选目标.
+- `cousin` 中的 `second cousin` 没有链接.
+  - 位置: r010197 cousin, `part-108.txt:14390`.
+  - 未找到 `second cousin` key 或独立释义. `turn` 中只有例句, 不能替代释义. 不将其链接到 `first cousin`, 也不臆造目标.
+
+对应的具体 forum report 未核实. UNVERIFIED: reader UI 行为尚未验证. 若以后重新处理, 必须验证所选目标并保留周围有效链接.
+
+### 2. 六处 Thesaurus placeholder cross-reference
+
+来源: 原 TODO 7, 2026-11-11 source audit. 六处 `see Thesaurus box on 000000` 当前均保留原状.
+
+- 位置: honest (`part-237.txt:14440`), put (`part-396.txt:5331`), say (`part-432.txt:6273`), serious (`part-442.txt:17525`), strong (`part-484.txt:1458`), tell (`part-502.txt:7897`).
+- 这六处都没有目标链接, 随附 JS 也不会生成链接. 各记录虽有相关 Thesaurus 内容和 tail-box anchor, 但不能据此确认原 placeholder 的预期目标.
+- 候选 anchor 分别为 `honest_s13`, `put_s30`, `say_1_s93`, `serious_s12`, `strong_s30`, `tell_s57`, 均带前缀 `6504937708254a64972bf4d4ccdfcc9d_`. honest 的 box 包含相关的 `not hiding the truth or the facts` 部分.
+
+官方在线页面未能获取. UNVERIFIED: reader UI 行为和原出版方的链接目标尚未验证. 若以后重新处理, 必须验证所选目标并保留周围有效链接, 尤其是 tell 已有的 explain/reveal 链接.
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.
 
-When accepting dictionary content or resource changes for release, update version.txt to that content-change date and review it with the fix. Do not update it merely for a rebuild, a documentation/test change or an unrelated tooling change. Builds never update it automatically. Multiple fixes on one date share that version; use a fresh --output to preserve earlier builds. Stable CreationDate removes a time-dependent hash difference but does not alone prove byte-identical packing across toolchain changes.
+Update version.txt only when the user explicitly requests a version bump, using the requested date. Content/resource fixes and release preparation do not authorize a bump by themselves. Builds never update it automatically. Multiple fixes may share the same version; use a fresh --output to preserve earlier builds. Stable CreationDate removes a time-dependent hash difference but does not alone prove byte-identical packing across toolchain changes.
 
 ## Accepted MD5 checksums
 
@@ -190,7 +209,7 @@ When accepting dictionary content or resource changes for release, update versio
 
 Ordinary `python run.py --build` compares against md5.txt after tests, packing, read-back and resource copying. A missing/invalid snapshot or any mismatch returns a nonzero exit code. Generated artifacts remain available for inspection; the previous snapshot is preserved.
 
-For reviewed content/resource changes, update version.txt as appropriate, then explicitly accept the new hashes:
+For reviewed content/resource changes, keep version.txt unchanged unless the user explicitly requests a version bump, then explicitly accept the new hashes:
 
 ```bash
 python run.py --build --update-md5

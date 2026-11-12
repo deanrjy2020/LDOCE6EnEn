@@ -189,3 +189,12 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - The focused content test failed before the fix and passed afterward. All 130 unittest tests passed, followed by successful build tests, smoke and reference suites. --build --update-md5 succeeded in build/LDOCE6EnEn_v2026.11.10_todo5/; MDX read-back verified all 52,745 records. Only TXT and MDX hashes changed; resource hashes and version.txt are unchanged.
 - The initially selected retained TXT disappeared before validation could read it. The full-corpus runner instead passed using an isolated fixture generated from the current source: 52,745 records, 562 temporary shards, byte-exact roundtrip and scope/HTML fault injection (172.388 seconds). Report: build/todo5-full-check-current/validation_report.json. This validates the current TXT, not a new validation of the original MDX. The maintained dictionary was not resplit.
 - Chinese next-release notes and TODO 5 were updated. Reader UI verification was not performed; the previous Windows automation attempts failed to discover reader windows. Automated lookup and read-back do not establish reader rendering/navigation correctness.
+
+## TODO 8: disaster collocation separator (2026-11-11)
+
+- Selected original baseline remains the 2024.02.02 MDX in config/baseline.json (MD5 01f052e6ce6c8a94b47f79550bb2411a).
+- Lookup returned only r012605 disaster in part-135.txt. A full-corpus scan, ignoring source formatting LFs, found one erroneous complete/total/disaster and eight correctly spaced complete/total disaster occurrences.
+- Replaced only the extra slash with a space in sense 2: something is a complete/total disaster. Context review confirmed the neighboring parade example. Exact byte comparison confirmed all other shard bytes unchanged; manifest, keys, IDs and shard boundaries are unchanged.
+- Applied the newly accepted risk-based test policy: this unambiguous punctuation correction needs no new permanent regression test. Existing unit, smoke and reference suites passed in the build.
+- --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_todo8/LDOCE6EnEn.mdx after restoring version.txt to 2026.11.10 at the user request. Read-back verified all 52,745 active records. The initial 2026.11.11 build is superseded; version bumps now require an explicit user request; only MDX and TXT hashes changed in md5.txt, with resource hashes unchanged.
+- Reviewed the final diff and ran git diff --check. Reader UI verification was not performed for this text-only correction. No commit or push.

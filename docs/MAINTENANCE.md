@@ -41,16 +41,16 @@ The initial `split -> merge --pristine` must reproduce the input byte for byte. 
 The AI must complete these steps by default for an actual dictionary bugfix:
 
 1. Locate all affected records, including duplicate keys, and edit only the relevant TXT bodies.
-2. Add or extend a focused regression test in tests/test_*.py. Run the same test against pre-fix content and fixed content, and confirm fail-before/pass-after. Reuse existing coverage when it already detects this exact bug. Keep the test for future builds.
+2. Choose verification by risk. For an unambiguous, localized spelling or punctuation correction, inspect the intended phrase and neighboring content, check all corpus occurrences, and verify the exact diff; no new permanent test is required. For sense assignment, repeated-content synchronization, navigation, HTML structure, or tool logic changes, add or reuse a focused regression test. When a regression test is required, keep it in tests/test_*.py and run the same test against pre-fix content and fixed content, and confirm fail-before/pass-after. Reuse existing coverage when it already detects this exact bug. Keep the test for future builds.
 3. Run `python run.py --build`. If the default output already exists, select a fresh --output without deleting previous artifacts.
 4. Review the final Git diff for both missing intended edits and unrelated changes. Keep keys, IDs, manifest metadata and shard boundaries unchanged.
 5. For rendering, navigation or audio changes, check the affected behavior in the reader when available. Report any reader check not performed and all actual test results.
 
 Do not stop at a TXT edit or ask the user to perform automated checks that the AI can run. Do not introduce a new expectation JSON or validation framework for every commit. Bulk migrations may justify a focused, one-time exact-transformation check. Documentation-only edits do not need new regression tests.
 
-The checks answer different questions: Git diff reviews scope; a regression test checks the reported bug; build read-back checks that packaging preserves the source. A matching diff or successful read-back does not replace the regression test, and none of these alone proves there are no new bugs.
+The checks answer different questions: Git diff reviews scope; a regression test checks the reported bug; build read-back checks that packaging preserves the source. For higher-risk changes, a matching diff or successful read-back does not replace the regression test, and none of these alone proves there are no new bugs.
 The build runs tests, merges the live shards internally, packs MDX and verifies all records by read-back. It does not require an old TXT or a manually maintained allow list.
-The tracked config/mdx-header.xml supplies header settings. The fixed release date in version.txt controls the build directory version and overrides MDX CreationDate; log filenames use the same version date; log headers retain the actual run timestamp. Update version.txt alongside accepted dictionary content/resource changes for release, not merely for rebuilds or tooling/documentation/test changes. Normal builds need neither original MDX nor an old TXT. Missing header config is an error unless --no-reference is explicit.
+The tracked config/mdx-header.xml supplies header settings. The fixed release date in version.txt controls the build directory version and overrides MDX CreationDate; log filenames use the same version date; log headers retain the actual run timestamp. Update version.txt only when the user explicitly requests a version bump. Content/resource fixes, release preparation and other maintenance do not authorize a bump by themselves. Normal builds need neither original MDX nor an old TXT. Missing header config is an error unless --no-reference is explicit.
 
 ```bash
 python run.py lookup dictionary get
@@ -94,8 +94,8 @@ The double space after `A`, the literal `&amp;` entity, the space between `</spa
 Keep checks focused on real maintenance risks:
 
 1. Verify byte-exact round-trip on the full corpus when importing or changing split/build code. Synthetic tests should cover duplicate keys, record boundaries, line endings, a final footer without a newline, meaningful whitespace, malformed input, and refusal to overwrite outputs.
-2. Review the Git diff before accepting a bugfix. Only intended records may change. Add a focused regression test and run --build. Previous-TXT scope checks are optional diagnostics, not daily prerequisites.
-3. Add or extend a small regression test for the actual bug, unless an existing test already detects it. Locate the intended headword, sense, or content class and assert the expected behavior and relevant neighboring content. The test should fail before the fix and pass afterward. Do not merely reproduce the replacement regex or assert that it ran N times.
+2. Review the Git diff before accepting a bugfix. Only intended records may change. Apply the risk-based test policy above and run --build. Previous-TXT scope checks are optional diagnostics, not daily prerequisites.
+3. For higher-risk changes, add or extend a small regression test unless an existing test already detects the bug. Simple, unambiguous text corrections may use the exact checks in the daily workflow instead. Locate the intended headword, sense, or content class and assert the expected behavior and relevant neighboring content. The test should fail before the fix and pass afterward. Do not merely reproduce the replacement regex or assert that it ran N times.
 4. For changes to layout, anchors, scripts, or sound references, inspect affected records in the actual dictionary reader. Ordinary wording fixes do not require screenshots of the whole dictionary.
 
 Tag counts alone are not sufficient regression protection. Equal opening and closing counts do not prove correct nesting or that an example belongs to the intended sense. A failed automated check must return a nonzero exit code.
@@ -106,7 +106,7 @@ Tag counts alone are not sufficient regression protection. Equal opening and clo
 
 Implemented capabilities include split, merge, lookup, modification-scope checks, and structural diagnostic comparison when an explicit baseline is provided. Structural checks cover selected nesting problems, duplicate anchors, and missing local `entry://#...` anchors. They are conservative checks, not a complete HTML conformance validator or an audit of all external links and resources. Consult actual unit-test and full-validation output for verification results. This document does not assert that a command has passed before it has been run.
 
-A comprehensive content regression suite is separate future work. Add cases as real bugs are fixed. Neither scope checks nor structural diagnostics prove that a new definition is correct or that no semantic or rendering bug exists.
+A comprehensive content regression suite is separate future work. Add cases for higher-risk fixes or gaps in existing coverage. Neither scope checks nor structural diagnostics prove that a new definition is correct or that no semantic or rendering bug exists.
 
 The split/merge tools produce TXT. Use `run.py --pack` for MDX compilation, as described in [PACKAGING.md](PACKAGING.md). Automated round-trip checks do not replace dictionary-reader checks. Do not redesign the dictionary schema, deduplicate repeated learning content, add entries, or normalize all legacy HTML as part of an unrelated bugfix.
 
@@ -120,14 +120,14 @@ Shard naming and body-line rules: [FORMATTING.md](FORMATTING.md).
 
 ## Focused test backlog
 
-- [ ] Add or extend content regression tests as real dictionary bugs are fixed. Check the intended sense and relevant neighboring content; do not create placeholder tests for every entry.
-- [ ] For a text-only bugfix, add targeted assertions that relevant audio/image paths, anchors, and classes remain unchanged. A general attribute-freezing framework is not required yet.
+- [ ] Add or extend content regression tests for higher-risk dictionary fixes. Check the intended sense and relevant neighboring content; do not create placeholder tests for every entry.
+- [ ] For a text-only bugfix, verify that relevant audio/image paths, anchors, and classes remain unchanged; an exact byte diff is sufficient for a simple correction. A general attribute-freezing framework is not required yet.
 - [ ] When fixing navigation, cover cross-record references, including an unchanged record referring to a changed anchor in another record. Current structural checks resolve local anchors only.
 - [ ] Before accepting layout, navigation, or audio changes, check representative entries in the actual reader and report the result. Automated MDX read-back does not replace this check.
 
 I/O failure injection and fixed-seed roundtrip properties are now in `tests/test_dictionary_resilience.py`. They use disposable small dictionaries, never mutate the maintained corpus, and are included in the normal unittest discovery used by --test and --build. Faults cover partial writes, interrupted reads, publish failures and competing output creation; properties cover 80 generated dictionaries across multiple shard thresholds. Keep the independent hand-written fixtures and full-corpus checks as well. These tests do not establish semantic correctness or crash/power-loss durability.
 
-Accepted output hashes are tracked in root md5.txt. Ordinary --build fails on a changed hash or file inventory. For an intentional reviewed fix, use --build --update-md5 after updating version.txt as appropriate, and review the snapshot diff with the source. Both modes still require tests and MDX read-back to pass. Keep the same MDX basename and use a fresh output directory; failed builds leave artifacts for inspection and never silently update the snapshot.
+Accepted output hashes are tracked in root md5.txt. Ordinary --build fails on a changed hash or file inventory. For an intentional reviewed fix, use --build --update-md5 without changing version.txt unless the user explicitly requests a version bump, and review the snapshot diff with the source. Both modes still require tests and MDX read-back to pass. Keep the same MDX basename and use a fresh output directory; failed builds leave artifacts for inspection and never silently update the snapshot.
 
 ## Explicit record deletion exception (2026-11-11)
 

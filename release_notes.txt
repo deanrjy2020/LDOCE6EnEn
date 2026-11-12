@@ -21,6 +21,9 @@ vYYYY.MM.DD (next release)
 4, 修复 Pennsylvania Dutch 词条中形容词的拼写错误, 将 "Pennysylvania Dutch" 改为 "Pennsylvania Dutch".
 删除错误 key "Pennysylvania Dutch" 的整个重复词条, 保留正确 key "Pennsylvania Dutch". 修正拼写后两份正文完全相同.
 
+5, 修复 disaster 的 collocation 中多余的斜杠. 全库确认仅 1 处.
+"something is a complete/total/disaster" -> "something is a complete/total disaster"
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.
