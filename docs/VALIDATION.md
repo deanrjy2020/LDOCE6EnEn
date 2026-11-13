@@ -250,3 +250,11 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - This localized text correction uses context, corpus and exact-diff checks under the risk-based policy; no new permanent test was added. Removed its summary and appendix rows from TODO13_REPEAT_AUDIT.md and updated remaining counts.
 - All 132 unittest tests, smoke and reference suites passed. --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_unparalleled/LDOCE6EnEn.mdx; read-back verified all 52,745 active records. Only MDX/TXT hashes changed; resources and version 2026.11.10 are unchanged. Final diff and whitespace checks passed.
 - Eudic verification remains pending user review; no reader automation, commit or push was performed.
+
+## TODO 13: high repeated adjective (2026-11-12)
+
+- Selected baseline remains the 2024.02.02 MDX in config/baseline.json (MD5 01f052e6ce6c8a94b47f79550bb2411a). Lookup identified only r021308 high in part-233.txt. Full-corpus search confirmed one matching high-performance example.
+- Removed only the duplicated apparent and its following space. Exact byte comparison and diff review confirm one body-line correction; all surrounding content, markup, resource references, manifest and version 2026.11.10 are unchanged. The separate on/on issue in high remains pending.
+- Used context, corpus and exact-diff checks under the risk-based policy; no new test was added. Removed the completed context from both audit tables. Remaining unique-record totals are unchanged because high still has another pending issue.
+- All 132 unittest tests, smoke and reference suites passed. Build and MDX read-back verified all 52,745 records at build/LDOCE6EnEn_v2026.11.10_high/LDOCE6EnEn.mdx. The build had already started with --update-md5 before the user asked to defer checksum acceptance; its snapshot update was reverted to the previously tracked bytes. This output is not accepted into md5.txt.
+- Final diff and whitespace checks passed. Eudic verification remains user-owned; no reader automation was attempted.

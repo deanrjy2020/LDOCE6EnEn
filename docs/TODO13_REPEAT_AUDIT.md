@@ -13,9 +13,9 @@ The forum lists 357 historical regex strings, not 357 confirmed errors. This rev
 
 ## Recommended scope
 
-- 457 occurrences in 352 records: delete a duplicated word or phrase in the selected contexts, covering 56 normalized repetition types.
+- 456 occurrences in 352 records: delete a duplicated word or phrase in the selected contexts, covering 55 normalized repetition types.
 - 15 occurrences in 14 records: substitute the intended word, covering six context groups. Deleting one copy would leave a defective sentence.
-- Together: 472 occurrences in 365 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
+- Together: 471 occurrences in 365 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
 - Separately found: 17 occurrences of two additional clear repetition types not listed in post 93.
 - Original baseline remains the 2024.02.02 MDX recorded in config/baseline.json. No dictionary body, manifest, key, ID, shard, version or checksum was changed by this audit. No build or reader check was run for this documentation-only review.
 - The existing staged TODO 13 work was preserved. This audit does not establish that all other corpus text is correct. Do not globally replace any repeated word, including the types listed below.
@@ -30,7 +30,6 @@ The table gives the complete recommended inventory by repetition type. Links ide
 | `about about` | 15 | [choose (r007775)](../dictionary/entries/part-078.txt#L12532), [choosy (r007776)](../dictionary/entries/part-078.txt#L12928), [experience (r015675)](../dictionary/entries/part-170.txt#L13507), [fussily (r018288)](../dictionary/entries/part-200.txt#L2136), [fussiness (r018289)](../dictionary/entries/part-200.txt#L2282), [fussy (r018291)](../dictionary/entries/part-200.txt#L2437), [lack (r025546)](../dictionary/entries/part-273.txt#L3122), [particular (r033596)](../dictionary/entries/part-355.txt#L18496), [picky (r034712)](../dictionary/entries/part-367.txt#L1204), [selective (r041154)](../dictionary/entries/part-439.txt#L13271), [selectively (r041155)](../dictionary/entries/part-439.txt#L13440), [selectivity (r041156)](../dictionary/entries/part-439.txt#L13609), [shop (r041968)](../dictionary/entries/part-448.txt#L11406) |
 | `after after` | 5 | [free (r017811)](../dictionary/entries/part-195.txt#L3953), [walk (r050813)](../dictionary/entries/part-544.txt#L12022) |
 | `and and` | 9 | [bounce (r005154)](../dictionary/entries/part-050.txt#L20921), [debate (r011406)](../dictionary/entries/part-121.txt#L11327), [lariat (r025766)](../dictionary/entries/part-274.txt#L17265), [Mingus, Charles (r029231)](../dictionary/entries/part-310.txt#L20411), [rage (r037659)](../dictionary/entries/part-400.txt#L8891), [target (r046342)](../dictionary/entries/part-499.txt#L834), [whip (r051600)](../dictionary/entries/part-552.txt#L18152) |
-| `apparent apparent` | 1 | [high (r021308)](../dictionary/entries/part-233.txt#L8186) |
 | `are are` | 3 | [along (r001216)](../dictionary/entries/part-012.txt#L14029), [big (r004083)](../dictionary/entries/part-040.txt#L16455), [move (r030141)](../dictionary/entries/part-319.txt#L11531) |
 | `as as` | 1 | [opportunity (r032452)](../dictionary/entries/part-343.txt#L8777) |
 | `at at` | 2 | [employee (r014711)](../dictionary/entries/part-159.txt#L9809), [newscast (r031057)](../dictionary/entries/part-328.txt#L18099) |
@@ -165,7 +164,6 @@ The following inventory lists the selected deletion contexts and their occurrenc
 | `and and` | The vice president grabbed Cyrus's long microphone cord and and began | 1 | [whip (r051600)](../dictionary/entries/part-552.txt#L18152) |
 | `and and` | The vice president grabbed Cyrus's long microphone cord and and began whipping it around like a | 1 | [lariat (r025766)](../dictionary/entries/part-274.txt#L17265) |
 | `and and` | happens over a period of time and and involves strong feelings | 4 | [debate (r011406)](../dictionary/entries/part-121.txt#L10984) |
-| `apparent apparent` | Despite the apparent apparent emphasis on | 1 | [high (r021308)](../dictionary/entries/part-233.txt#L8186) |
 | `are are` | We are are | 1 | [big (r004083)](../dictionary/entries/part-040.txt#L16455) |
 | `are are` | We are are so big, and | 2 | [along (r001216)](../dictionary/entries/part-012.txt#L14029) |
 | `as as` | for learning and knowledge sharing as as well as information technologies. | 1 | [opportunity (r032452)](../dictionary/entries/part-343.txt#L8777) |
