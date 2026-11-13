@@ -68,6 +68,21 @@ tsarist, wiretap.
 "stem from from (doing) something" -> "stem from (doing) something" (8 处).
 "This afternoon there was a preview from from a few old favorites." -> "This afternoon there was a preview from a few old favorites." (1 处).
 
+14, 修复 98 处重复文本, 涉及 73 个词条.
+"commit to to do something" -> "commit to do something" (10 处).
+"get down to to doing something" -> "get down to doing something" (12 处).
+"settle down to to doing something" -> "settle down to doing something" (12 处).
+"look forward to to doing something" -> "look forward to doing something" (12 处).
+"ought to to do something" -> "ought to do something" (5 处).
+"under the weight of of something" -> "under the weight of something" (4 处).
+"a set of of tools or equipment that you use to repair something" -> "a set of tools or equipment that you use to repair something" (4 处).
+"get into the habit of of doing something" -> "get into the habit of doing something" (6 处).
+"meet the cost of of doing something" -> "meet the cost of doing something" (9 处).
+"stream of of" -> "stream of" (8 处).
+"a set of clothes that that you wear when you play football, tennis etc" -> "a set of clothes that you wear when you play football, tennis etc" (4 处).
+"to stop doing something that that has been an unhealthy or harmful habit" -> "to stop doing something that has been an unhealthy or harmful habit" (9 处).
+"a person or animal that that eats meat" -> "a person or animal that eats meat" (3 处).
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.
