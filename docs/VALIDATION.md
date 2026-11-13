@@ -234,3 +234,11 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - This localized text correction uses context, corpus and exact-diff checks under the risk-based policy; no new permanent test is needed. Removed its summary and appendix rows from TODO13_REPEAT_AUDIT.md and reduced remaining counts. Manifest, keys, IDs, shard boundaries and version.txt remain unchanged.
 - All 132 unittest tests, smoke and reference suites passed. --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_chap/LDOCE6EnEn.mdx; read-back verified all 52,745 active records. Only MDX/TXT hashes changed; resources and version 2026.11.10 are unchanged.
 - Final diff and whitespace checks passed. Reader verification remains pending user review; no reader automation was attempted.
+
+## TODO 13: coupon repeated phrase (2026-11-12)
+
+- Selected original baseline remains the 2024.02.02 MDX in config/baseline.json (MD5 01f052e6ce6c8a94b47f79550bb2411a). Lookup identified only r010161 coupon in part-107.txt.
+- Full-corpus search with formatting LFs removed confirmed one occurrence of about editorial about editorial subjects. Replaced it with about editorial subjects in the enquiries example. Exact comparison against HEAD confirms one body-line change only; all other dictionary bytes, resource references, manifest and version.txt are unchanged.
+- This localized text correction uses context review, corpus search and exact-diff checks under the risk-based policy; no new permanent test was added. Removed the completed context from both TODO13_REPEAT_AUDIT.md tables and updated remaining counts.
+- All 132 unittest tests, smoke and reference suites passed. --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_coupon/LDOCE6EnEn.mdx; read-back verified all 52,745 active records. Only MDX/TXT hashes changed; resources and version 2026.11.10 are unchanged. Final diff and whitespace checks passed.
+- Eudic verification remains pending user review; no reader automation, commit or push was performed.

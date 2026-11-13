@@ -34,6 +34,9 @@ tsarist, wiretap.
 8, 修复 chap 例句中重复的 "before reaching", 共 1 个词条 1 处.
 "before reaching before reaching for my cheque book" -> "before reaching for my cheque book"
 
+9, 修复 coupon 例句中重复的 "about editorial", 共 1 个词条 1 处.
+"about editorial about editorial subjects" -> "about editorial subjects"
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.

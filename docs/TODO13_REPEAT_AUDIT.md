@@ -13,9 +13,9 @@ The forum lists 357 historical regex strings, not 357 confirmed errors. This rev
 
 ## Recommended scope
 
-- 459 occurrences in 354 records: delete a duplicated word or phrase in the selected contexts, covering 58 normalized repetition types.
+- 458 occurrences in 353 records: delete a duplicated word or phrase in the selected contexts, covering 57 normalized repetition types.
 - 15 occurrences in 14 records: substitute the intended word, covering six context groups. Deleting one copy would leave a defective sentence.
-- Together: 474 occurrences in 367 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
+- Together: 473 occurrences in 366 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
 - Separately found: 17 occurrences of two additional clear repetition types not listed in post 93.
 - Original baseline remains the 2024.02.02 MDX recorded in config/baseline.json. No dictionary body, manifest, key, ID, shard, version or checksum was changed by this audit. No build or reader check was run for this documentation-only review.
 - The existing staged TODO 13 work was preserved. This audit does not establish that all other corpus text is correct. Do not globally replace any repeated word, including the types listed below.
@@ -28,7 +28,6 @@ The table gives the complete recommended inventory by repetition type. Links ide
 | --- | ---: | --- |
 | `a a` | 16 | [curl (r010831)](../dictionary/entries/part-116.txt#L3312), [depend (r011930)](../dictionary/entries/part-127.txt#L10136), [kiss (r025299)](../dictionary/entries/part-271.txt#L2544), [linger (r026567)](../dictionary/entries/part-284.txt#L10729), [lingering (r026569)](../dictionary/entries/part-284.txt#L11187), [lingeringly (r026570)](../dictionary/entries/part-284.txt#L11327), [long (r026939)](../dictionary/entries/part-288.txt#L14483), [maker (r027666)](../dictionary/entries/part-296.txt#L8745), [pond (r035554)](../dictionary/entries/part-376.txt#L5405), [proposition (r036772)](../dictionary/entries/part-390.txt#L12141), [propositional (r036774)](../dictionary/entries/part-390.txt#L13010), [reputation (r038759)](../dictionary/entries/part-413.txt#L15620), [slight (r042755)](../dictionary/entries/part-457.txt#L14121) |
 | `about about` | 15 | [choose (r007775)](../dictionary/entries/part-078.txt#L12532), [choosy (r007776)](../dictionary/entries/part-078.txt#L12928), [experience (r015675)](../dictionary/entries/part-170.txt#L13507), [fussily (r018288)](../dictionary/entries/part-200.txt#L2136), [fussiness (r018289)](../dictionary/entries/part-200.txt#L2282), [fussy (r018291)](../dictionary/entries/part-200.txt#L2437), [lack (r025546)](../dictionary/entries/part-273.txt#L3122), [particular (r033596)](../dictionary/entries/part-355.txt#L18496), [picky (r034712)](../dictionary/entries/part-367.txt#L1204), [selective (r041154)](../dictionary/entries/part-439.txt#L13271), [selectively (r041155)](../dictionary/entries/part-439.txt#L13440), [selectivity (r041156)](../dictionary/entries/part-439.txt#L13609), [shop (r041968)](../dictionary/entries/part-448.txt#L11406) |
-| `about editorial about editorial` | 1 | [coupon (r010161)](../dictionary/entries/part-107.txt#L18137) |
 | `after after` | 5 | [free (r017811)](../dictionary/entries/part-195.txt#L3953), [walk (r050813)](../dictionary/entries/part-544.txt#L12022) |
 | `an an` | 1 | [unparalleled (r049519)](../dictionary/entries/part-532.txt#L1359) |
 | `and and` | 9 | [bounce (r005154)](../dictionary/entries/part-050.txt#L20921), [debate (r011406)](../dictionary/entries/part-121.txt#L11327), [lariat (r025766)](../dictionary/entries/part-274.txt#L17265), [Mingus, Charles (r029231)](../dictionary/entries/part-310.txt#L20411), [rage (r037659)](../dictionary/entries/part-400.txt#L8891), [target (r046342)](../dictionary/entries/part-499.txt#L834), [whip (r051600)](../dictionary/entries/part-552.txt#L18152) |
@@ -160,7 +159,6 @@ The following inventory lists the selected deletion contexts and their occurrenc
 | `a a` | Thers's a a | 1 | [slight (r042755)](../dictionary/entries/part-457.txt#L14121) |
 | `about about` | My colleagues kept making comments about about my lack of experience. | 4 | [experience (r015675)](../dictionary/entries/part-170.txt#L12962) |
 | `about about` | be particular about about | 11 | [choose (r007775)](../dictionary/entries/part-078.txt#L12532) |
-| `about editorial about editorial` | For enquiries about editorial about editorial subjects please see page 4- do not | 1 | [coupon (r010161)](../dictionary/entries/part-107.txt#L18137) |
 | `after after` | free from court after after it was revealed that a detective in the case was sleeping with his first wife. | 5 | [free (r017811)](../dictionary/entries/part-195.txt#L2547) |
 | `an an` | There is an an | 1 | [unparalleled (r049519)](../dictionary/entries/part-532.txt#L1359) |
 | `and and` | better for Steve White, who took aim and and hit the target with some style. | 1 | [bounce (r005154)](../dictionary/entries/part-050.txt#L20921) |
