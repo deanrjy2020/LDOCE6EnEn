@@ -46,6 +46,28 @@ tsarist, wiretap.
 12, 修复 opportunity 例句中重复的 "as", 共 1 个词条 1 处.
 "knowledge sharing as as well as information technologies" -> "knowledge sharing as well as information technologies"
 
+13, 修复 160 处正文
+"if someone raises raises a tax, price, temperature etc, they increase it" -> "if someone raises a tax, price, temperature etc, they increase it" (14 处).
+"saying exactly what what you think, without being afraid of what other people will think" -> "saying exactly what you think, without being afraid of what other people will think" (16 处).
+"you can can trust and depend on to support you" -> "you can trust and depend on to support you" (16 处).
+"For course details details and" -> "For course details and" (10 处).
+"My mother never showed us us any affection." -> "My mother never showed us any affection." (8 处).
+"He bowed his head and tried not not to look at her." -> "He bowed his head and tried not to look at her." (18 处).
+"be particular about about" -> "be particular about" (11 处).
+"My colleagues kept making comments about about my lack of experience." -> "My colleagues kept making comments about my lack of experience." (4 处).
+"Most of us value human life, but but some people" -> "Most of us value human life, but some people" (6 处).
+"there is a risk that you may offend, annoy, or or upset someone" -> "there is a risk that you may offend, annoy, or upset someone" (10 处).
+"something comes from a particular place or or develops from a particular situation" -> "something comes from a particular place or develops from a particular situation" (5 处).
+"A child can only see see the world from his or her own perspective." -> "A child can only see the world from his or her own perspective." (7 处).
+"use this when you when you want to know exact details" -> "use this when you want to know exact details" (4 处).
+"I knew the sound of the horn would would carry for miles." -> "I knew the sound of the horn would carry for miles." (4 处).
+"even if it it is a blank black curtain." -> "even if it is a blank black curtain." (8 处).
+"will be be phased in over 10 years." -> "will be phased in over 10 years." (2 处).
+"to be be as good as money in the bank." -> "to be as good as money in the bank." (3 处).
+"He walked free from court after after it" -> "He walked free from court after it" (5 处).
+"stem from from (doing) something" -> "stem from (doing) something" (8 处).
+"This afternoon there was a preview from from a few old favorites." -> "This afternoon there was a preview from a few old favorites." (1 处).
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.

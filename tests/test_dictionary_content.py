@@ -232,5 +232,84 @@ class AgeCollocationExampleTests(unittest.TestCase):
                     self.assertLess(collocation.index(neighbor), collocation.index(example))
 
 
+class RepeatedRaiseForthrightTests(unittest.TestCase):
+    def test_raise_definition_and_examples(self):
+        expected = (
+            '<span class="exp display">raise</span></span>\n'
+            '<div class="content">\n'
+            '<span class="def"> if someone raises a tax, price, temperature etc, they increase it</span><span class="neutral">: </span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>The president should take the necessary steps of raising taxes and cutting public spending.</span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>All the major airlines have raised their fares.</span>'
+        )
+        keys = ('boost', 'double', 'increase', 'increased', 'increasing', 'jack',
+                'maximization', 'maximize', 'push', 'put', 'quadruple', 'raise', 'triple')
+        for key in keys:
+            with self.subTest(key=key):
+                records = bodies(key)
+                self.assertEqual(sum(body.count(expected) for body in records), 2 if key == 'increase' else 1)
+
+    def test_forthright_definition_and_examples(self):
+        expected = (
+            '<span class="exp display">forthright</span></span>\n'
+            '<div class="content"><span class="registerlab"> formal</span>\n'
+            '<span class="def"> saying exactly what you think, without being afraid of what other people will think</span><span class="neutral">: </span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>The opposition have not come up with a clear forthright statement of their policies.</span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>At times, Helena was a little too forthright.</span></div></span>'
+        )
+        keys = ('blunt', 'bluntness', 'candid', 'candidly', 'direct', 'forthright',
+                'frank', 'frankness', 'honest', 'open', 'outspoken', 'outspokenly',
+                'outspokenness', 'straight', 'upfront')
+        for key in keys:
+            with self.subTest(key=key):
+                records = bodies(key)
+                self.assertEqual(sum(body.count(expected) for body in records), 1)
+                if key == 'honest':
+                    inline = expected.replace('</span></span>\n<div class="content">', '</span>', 1)
+                    inline = inline.replace('</div></span>', '</span>')
+                    self.assertEqual(sum(body.count(inline) for body in records), 1)
+
+
+class RepeatedLoyalBookingAffectionHeadTests(unittest.TestCase):
+    def check_copies(self, cases, expected):
+        for key, count in cases:
+            with self.subTest(key=key):
+                self.assertEqual(sum(body.count(expected) for body in bodies(key)), count)
+
+    def test_loyal_definition_and_neighbor(self):
+        expected = (
+            '<span class="def"> supporting a particular person, party, set of beliefs, etc \u2013 used especially about someone you can trust and depend on to support you</span><span class="neutral">: </span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>a loyal friend</span>'
+        )
+        self.check_copies((('devoted', 1), ('devotedly', 1), ('faithful', 2), ('faithfulness', 2),
+                           ('loyal', 1), ('loyally', 1), ('patriotic', 1), ('patriotism', 1),
+                           ('staunch', 1), ('staunchly', 1), ('staunchness', 1),
+                           ('steadfast', 1), ('steadfastly', 1), ('steadfastness', 1)), expected)
+
+    def test_advance_booking_example_and_neighbor(self):
+        expected = (
+            '<li>For course details and <span class="nodeword">advance</span> booking forms contact:.</li>\n'
+            '<li>However, Redmond and Manschreck acknowledged that they had not billed for or received any money for the <span class="nodeword">advance</span> planning.</li>'
+        )
+        self.check_copies((('advance', 1), ('book', 2), ('booking', 1), ('plan', 2),
+                           ('planning', 1), ('warn', 1), ('warning', 2)), expected)
+
+    def test_affection_examples_and_definition(self):
+        expected = (
+            '<span class="def"> a gentle feeling of love which makes you want to be kind to someone and show them that you love them \u2013 used especially about friends and members of your family</span><span class="neutral">: </span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>My mother never showed us any affection.</span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>Alison and I had been at school together, and I felt great affection for her.</span>'
+        )
+        self.check_copies((('affection', 1), ('crush', 1), ('devotion', 1), ('infatuation', 1),
+                           ('love', 2), ('passion', 1), ('romance', 1)), expected)
+
+    def test_bowed_head_example_and_gloss(self):
+        expected = (
+            '<span class="collgloss"><span class="neutral"> (=</span>look down<span class="neutral">)</span></span>\n'
+            '<span class="example"><span class="neutral">\u00b7 </span>He bowed his head and tried not to look at her.</span>'
+        )
+        self.check_copies((('bend', 2), ('bow', 4), ('head', 2), ('low', 4), ('lower', 3),
+                           ('lowered', 1), ('lowness', 1), ('your', 1)), expected)
+
+
 if __name__ == '__main__':
     unittest.main()

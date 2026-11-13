@@ -3180,7 +3180,7 @@ book
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">advance planning/warning/booking etc</span></span>
 <div class="content">
 <ul class="exas">
-<li>For course details details and <span class="nodeword">advance</span> booking forms contact:.</li>
+<li>For course details and <span class="nodeword">advance</span> booking forms contact:.</li>
 <li>However, Redmond and Manschreck acknowledged that they had not billed for or received any money for the <span class="nodeword">advance</span> planning.</li>
 <li>If we could list those we'd have <span class="nodeword">advance</span> warning of shortage problems on the assembly lines two months before they occur.</li>
 <li>It will also repay <span class="nodeword">advance</span> bookings.</li>
@@ -3809,7 +3809,7 @@ book
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">advance planning/warning/booking etc</span></span>
 <div class="content">
 <ul class="exas">
-<li>For course details details and <span class="nodeword">advance</span> booking forms contact:.</li>
+<li>For course details and <span class="nodeword">advance</span> booking forms contact:.</li>
 <li>However, Redmond and Manschreck acknowledged that they had not billed for or received any money for the <span class="nodeword">advance</span> planning.</li>
 <li>If we could list those we'd have <span class="nodeword">advance</span> warning of shortage problems on the assembly lines two months before they occur.</li>
 <li>It will also repay <span class="nodeword">advance</span> bookings.</li>
@@ -5505,7 +5505,7 @@ booking
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">advance planning/warning/booking etc</span></span>
 <div class="content">
 <ul class="exas">
-<li>For course details details and <span class="nodeword">advance</span> booking forms contact:.</li>
+<li>For course details and <span class="nodeword">advance</span> booking forms contact:.</li>
 <li>However, Redmond and Manschreck acknowledged that they had not billed for or received any money for the <span class="nodeword">advance</span> planning.</li>
 <li>If we could list those we'd have <span class="nodeword">advance</span> warning of shortage problems on the assembly lines two months before they occur.</li>
 <li>It will also repay <span class="nodeword">advance</span> bookings.</li>
@@ -15452,7 +15452,7 @@ boost
 <span class="example"><span class="neutral">· </span>a program to increase output by 14%</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">raise</span></span>
 <div class="content">
-<span class="def"> if someone raises raises a tax, price, temperature etc, they increase it</span><span class="neutral">: </span>
+<span class="def"> if someone raises a tax, price, temperature etc, they increase it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The president should take the necessary steps of raising taxes and cutting public spending.</span>
 <span class="example"><span class="neutral">· </span>All the major airlines have raised their fares.</span><span class="thespropform">raise something to $300/40C/200 etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The retirement age has been raised to 65 for both men and women.</span></div></span>
