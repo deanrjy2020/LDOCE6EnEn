@@ -258,3 +258,11 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Used context, corpus and exact-diff checks under the risk-based policy; no new test was added. Removed the completed context from both audit tables. Remaining unique-record totals are unchanged because high still has another pending issue.
 - All 132 unittest tests, smoke and reference suites passed. Build and MDX read-back verified all 52,745 records at build/LDOCE6EnEn_v2026.11.10_high/LDOCE6EnEn.mdx. The build had already started with --update-md5 before the user asked to defer checksum acceptance; its snapshot update was reverted to the previously tracked bytes. This output is not accepted into md5.txt.
 - Final diff and whitespace checks passed. Eudic verification remains user-owned; no reader automation was attempted.
+
+## TODO 13: opportunity repeated conjunction (2026-11-12)
+
+- Selected original baseline remains the 2024.02.02 MDX in config/baseline.json (MD5 01f052e6ce6c8a94b47f79550bb2411a). Lookup identified only r032452 opportunity in part-343.txt. Full-corpus search with formatting LFs removed found one matching example.
+- Changed knowledge sharing as as well as information technologies to knowledge sharing as well as information technologies. Exact byte comparison against HEAD confirms only one duplicated as and its following space were removed from one body line; all other dictionary bytes, manifest and version 2026.11.10 are unchanged.
+- Used context, corpus and exact-diff checks under the risk-based policy; no new permanent test was added. Removed the completed context from both audit tables and updated remaining counts.
+- All 132 unittest tests, smoke and reference suites passed. Normal --build produced build/LDOCE6EnEn_v2026.11.10_opportunity/LDOCE6EnEn.mdx and read-back verified all 52,745 records. The command then returned nonzero at the MD5 comparison because MDX/TXT changed. This is not an overall successful --build: checksum acceptance is intentionally deferred at the user's request. md5.txt remains byte-identical to HEAD; resources are unchanged.
+- Final diff and whitespace checks passed. Eudic verification remains pending user review; no reader automation, commit or push was performed.

@@ -43,6 +43,9 @@ tsarist, wiretap.
 11, 修复 high 例句中重复的 "apparent", 共 1 个词条 1 处.
 "Despite the apparent apparent emphasis on high performance" -> "Despite the apparent emphasis on high performance"
 
+12, 修复 opportunity 例句中重复的 "as", 共 1 个词条 1 处.
+"knowledge sharing as as well as information technologies" -> "knowledge sharing as well as information technologies"
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.
