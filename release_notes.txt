@@ -37,6 +37,9 @@ tsarist, wiretap.
 9, 修复 coupon 例句中重复的 "about editorial", 共 1 个词条 1 处.
 "about editorial about editorial subjects" -> "about editorial subjects"
 
+10, 修复 unparalleled 例句中重复的 "an", 共 1 个词条 1 处.
+"There is an an unparalleled vegetarian menu." -> "There is an unparalleled vegetarian menu."
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.

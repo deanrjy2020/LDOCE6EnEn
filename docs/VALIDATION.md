@@ -242,3 +242,11 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - This localized text correction uses context review, corpus search and exact-diff checks under the risk-based policy; no new permanent test was added. Removed the completed context from both TODO13_REPEAT_AUDIT.md tables and updated remaining counts.
 - All 132 unittest tests, smoke and reference suites passed. --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_coupon/LDOCE6EnEn.mdx; read-back verified all 52,745 active records. Only MDX/TXT hashes changed; resources and version 2026.11.10 are unchanged. Final diff and whitespace checks passed.
 - Eudic verification remains pending user review; no reader automation, commit or push was performed.
+
+## TODO 13: unparalleled repeated article (2026-11-12)
+
+- Selected original baseline remains the 2024.02.02 MDX in config/baseline.json (MD5 01f052e6ce6c8a94b47f79550bb2411a). Lookup identified only r049519 unparalleled in part-532.txt.
+- Full-corpus search with formatting LFs removed confirmed one erroneous vegetarian-menu example. Changed There is an an unparalleled vegetarian menu. to There is an unparalleled vegetarian menu. Exact comparison against HEAD confirms only the three duplicated bytes an plus its following space were removed from one body line; all other dictionary bytes and version.txt are unchanged.
+- This localized text correction uses context, corpus and exact-diff checks under the risk-based policy; no new permanent test was added. Removed its summary and appendix rows from TODO13_REPEAT_AUDIT.md and updated remaining counts.
+- All 132 unittest tests, smoke and reference suites passed. --build --update-md5 succeeded at build/LDOCE6EnEn_v2026.11.10_unparalleled/LDOCE6EnEn.mdx; read-back verified all 52,745 active records. Only MDX/TXT hashes changed; resources and version 2026.11.10 are unchanged. Final diff and whitespace checks passed.
+- Eudic verification remains pending user review; no reader automation, commit or push was performed.
