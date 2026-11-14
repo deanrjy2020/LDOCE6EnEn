@@ -13,22 +13,9 @@ The forum lists 357 historical regex strings, not 357 confirmed errors. This rev
 
 ## Recommended scope
 
-- 4 occurrences in 4 records: delete a duplicated word or phrase in the selected contexts, covering 3 normalized repetition types.
 - 15 occurrences in 14 records: substitute the intended word, covering six context groups. Deleting one copy would leave a defective sentence.
-- Together: 19 occurrences in 18 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
-- Separately found: 17 occurrences of two additional clear repetition types not listed in post 93.
 - Original baseline remains the 2024.02.02 MDX recorded in config/baseline.json. No dictionary body, manifest, key, ID, shard, version or checksum was changed by this audit. No build or reader check was run for this documentation-only review.
 - The existing staged TODO 13 work was preserved. This audit does not establish that all other corpus text is correct. Do not globally replace any repeated word, including the types listed below.
-
-## Delete only the reviewed duplicates
-
-The table gives the complete recommended inventory by repetition type. Links identify each affected record and a representative source line. Some records have several affected copies; the count includes all copies.
-
-| Repetition | Occurrences | Affected records |
-| --- | ---: | --- |
-| `a a` | 1 | [slight (r042755)](../dictionary/entries/part-457.txt#L14121) |
-| `general, a general, a` | 2 | [concrete (r009198)](../dictionary/entries/part-095.txt#L14966), [concretely (r009200)](../dictionary/entries/part-095.txt#L15758) |
-| `of of` | 1 | [holiday (r021595)](../dictionary/entries/part-236.txt#L9035) |
 
 ## Substitute, do not merely delete
 
@@ -43,19 +30,13 @@ These corrections follow the complete sentence and its grammar or idiom. They st
 | `is on on increase -> is on the increase` | 1 | [multi-storey (r030314)](../dictionary/entries/part-321.txt#L4979) |
 | `At the same same -> At the same time` | 3 | [propaganda (r036723)](../dictionary/entries/part-389.txt#L21056), [propagandist (r036724)](../dictionary/entries/part-390.txt#L278), [propagandize (r036725)](../dictionary/entries/part-390.txt#L599) |
 
-## Further clear findings outside the historical list
-
-| Current text -> proposed text | Occurrences | Affected records |
-| --- | ---: | --- |
-| `a small area of land of land -> a small area of land` | 14 | [agricultural (r000870)](../dictionary/entries/part-009.txt#L15958), [agriculturalist (r000871)](../dictionary/entries/part-009.txt#L16148), [agriculture (r000872)](../dictionary/entries/part-009.txt#L16338), [allotment (r001168)](../dictionary/entries/part-012.txt#L5040), [farm (r016162)](../dictionary/entries/part-176.txt#L10115), [homestead (r021707)](../dictionary/entries/part-237.txt#L6579), [market garden (r028026)](../dictionary/entries/part-299.txt#L19948), [market gardener (r028027)](../dictionary/entries/part-299.txt#L20105), [orchard (r032517)](../dictionary/entries/part-344.txt#L4953), [plantation (r035074)](../dictionary/entries/part-371.txt#L2783), [ranch (r037756)](../dictionary/entries/part-401.txt#L10603), [smallholding (r042886)](../dictionary/entries/part-459.txt#L3663), [spread (r044081)](../dictionary/entries/part-472.txt#L820) |
-| `used used by planes -> used by planes` | 3 | [aviation (r002769)](../dictionary/entries/part-027.txt#L11381), [fuel (r018127)](../dictionary/entries/part-198.txt#L3903) |
-
 ## Hold for source evidence
 
-These are not included in the 474 recommendations. Some are likely errors, but deletion alone is unsafe or the intended wording is not established.
+These candidates require source evidence. Some are likely errors, but deletion alone is unsafe or the intended wording is not established.
 
 | Candidate | Reason to defer | Source |
 | --- | --- | --- |
+| `They have me the number` | The verb is defective, but the intended tense is not established. The adjacent duplicated `of` was corrected separately. | [holiday (r021595)](../dictionary/entries/part-236.txt#L9035) |
 | `ninety ninety` | The date and surrounding sentence are malformed; do not turn a possible spoken restart into an invented date. | [lock (r026831)](../dictionary/entries/part-287.txt#L14876) |
 | `or she was in the or she was in the` | The whole sentence is corrupted, including `She got it her`; a local deletion does not recover it. | [bathtub (r003476)](../dictionary/entries/part-034.txt#L19139) |
 | `this is this is` | May be a spoken restart in `It was like this is this is the look of puzzlement`. | [like (r026462)](../dictionary/entries/part-283.txt#L5288) |
@@ -84,13 +65,3 @@ A literal, case-insensitive source search found no current occurrence of these 1
 `a strip a strip`, `almighty almighty`, `brass brass`, `far far`, `fifty fifty`, `flat flat`, `girl girl`, `good good`, `good offices good offices`, `hot hot`, `ideas ideas`, `into into`, `mysterious mysterious`, `quiet quiet`, `right right`, `sb sb`, `somebody somebody`, `the red carpet the red carpet`, `your your`.
 
 Other unmatched regex groups were shifted matches of valid repeated expressions, symbolic/number sequences, or substring artifacts such as `up up` inside `group up` or `up upon`. They are not blanket deletion targets.
-
-## Per-context review appendix
-
-The following inventory lists the selected deletion contexts and their occurrence counts. Full source lines and record locations from the audit are also retained locally in build/forum93-reviewed-fixes.json. No automatic replacement rules were added.
-
-| Type | Source context | Count | Example location |
-| --- | --- | ---: | --- |
-| `a a` | Thers's a a | 1 | [slight (r042755)](../dictionary/entries/part-457.txt#L14121) |
-| `general, a general, a` | Mastic asphalt can be laid over any deck but, in general, a general, a | 2 | [concrete (r009198)](../dictionary/entries/part-095.txt#L14966) |
-| `of of` | They have me the number of of Lomond Books to ring, when he | 1 | [holiday (r021595)](../dictionary/entries/part-236.txt#L9035) |

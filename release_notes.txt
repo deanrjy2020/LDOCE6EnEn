@@ -182,6 +182,13 @@ tsarist, wiretap.
 "Until Rainbow spins her wheel and hurtles towards towards them." -> "Until Rainbow spins her wheel and hurtles towards them." (1 处).
 "a garden or area that has has been specially designed so that it needs very little water:" -> "a garden or area that has been specially designed so that it needs very little water:" (1 处).
 
+17, 修复 21 处正文, 涉及 19 个词条.
+"in general, a general, a" -> "in general, a" (2 处).
+"a small area of land of land" -> "a small area of land" (14 处).
+"used used by planes" -> "used by planes" (3 处).
+"Thers's a a" -> "There's a" (1 处, 同时修复拼写).
+"They have me the number of of Lomond Books" -> "They gave me the number of Lomond Books" (1 处, 同时 have 变 gave).
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.
