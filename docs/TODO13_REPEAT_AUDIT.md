@@ -13,9 +13,9 @@ The forum lists 357 historical regex strings, not 357 confirmed errors. This rev
 
 ## Recommended scope
 
-- 197 occurrences in 164 records: delete a duplicated word or phrase in the selected contexts, covering 38 normalized repetition types.
+- 102 occurrences in 91 records: delete a duplicated word or phrase in the selected contexts, covering 31 normalized repetition types.
 - 15 occurrences in 14 records: substitute the intended word, covering six context groups. Deleting one copy would leave a defective sentence.
-- Together: 212 occurrences in 177 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
+- Together: 117 occurrences in 104 records. These are source-review recommendations, not applied fixes or publisher-verified corrections.
 - Separately found: 17 occurrences of two additional clear repetition types not listed in post 93.
 - Original baseline remains the 2024.02.02 MDX recorded in config/baseline.json. No dictionary body, manifest, key, ID, shard, version or checksum was changed by this audit. No build or reader check was run for this documentation-only review.
 - The existing staged TODO 13 work was preserved. This audit does not establish that all other corpus text is correct. Do not globally replace any repeated word, including the types listed below.
@@ -27,19 +27,13 @@ The table gives the complete recommended inventory by repetition type. Links ide
 | Repetition | Occurrences | Affected records |
 | --- | ---: | --- |
 | `a a` | 16 | [curl (r010831)](../dictionary/entries/part-116.txt#L3312), [depend (r011930)](../dictionary/entries/part-127.txt#L10136), [kiss (r025299)](../dictionary/entries/part-271.txt#L2544), [linger (r026567)](../dictionary/entries/part-284.txt#L10729), [lingering (r026569)](../dictionary/entries/part-284.txt#L11187), [lingeringly (r026570)](../dictionary/entries/part-284.txt#L11327), [long (r026939)](../dictionary/entries/part-288.txt#L14483), [maker (r027666)](../dictionary/entries/part-296.txt#L8745), [pond (r035554)](../dictionary/entries/part-376.txt#L5405), [proposition (r036772)](../dictionary/entries/part-390.txt#L12141), [propositional (r036774)](../dictionary/entries/part-390.txt#L13010), [reputation (r038759)](../dictionary/entries/part-413.txt#L15620), [slight (r042755)](../dictionary/entries/part-457.txt#L14121) |
-| `and and` | 9 | [bounce (r005154)](../dictionary/entries/part-050.txt#L20921), [debate (r011406)](../dictionary/entries/part-121.txt#L11327), [lariat (r025766)](../dictionary/entries/part-274.txt#L17265), [Mingus, Charles (r029231)](../dictionary/entries/part-310.txt#L20411), [rage (r037659)](../dictionary/entries/part-400.txt#L8891), [target (r046342)](../dictionary/entries/part-499.txt#L834), [whip (r051600)](../dictionary/entries/part-552.txt#L18152) |
-| `are are` | 3 | [along (r001216)](../dictionary/entries/part-012.txt#L14029), [big (r004083)](../dictionary/entries/part-040.txt#L16455), [move (r030141)](../dictionary/entries/part-319.txt#L11531) |
 | `at at` | 2 | [employee (r014711)](../dictionary/entries/part-159.txt#L9809), [newscast (r031057)](../dictionary/entries/part-328.txt#L18099) |
-| `been been` | 5 | [bloc (r004559)](../dictionary/entries/part-045.txt#L10230), [city (r008008)](../dictionary/entries/part-080.txt#L11297), [limit (r026503)](../dictionary/entries/part-283.txt#L14811), [Soviet (r043618)](../dictionary/entries/part-466.txt#L21663), [stalemate (r044295)](../dictionary/entries/part-474.txt#L4433) |
-| `for for` | 12 | [breakthrough (r005390)](../dictionary/entries/part-053.txt#L9782), [consult (r009519)](../dictionary/entries/part-099.txt#L14668), [consultation (r009522)](../dictionary/entries/part-099.txt#L16052), [cure (r010823)](../dictionary/entries/part-116.txt#L559), [cut (r010903)](../dictionary/entries/part-117.txt#L3941), [pay (r033803)](../dictionary/entries/part-358.txt#L18572), [public (r036995)](../dictionary/entries/part-393.txt#L5537), [technological (r046551)](../dictionary/entries/part-501.txt#L11174), [technologically (r046552)](../dictionary/entries/part-501.txt#L11686) |
 | `for literature for literature` | 1 | [Neruda, Pablo (r030921)](../dictionary/entries/part-327.txt#L4953) |
 | `general, a general, a` | 2 | [concrete (r009198)](../dictionary/entries/part-095.txt#L14966), [concretely (r009200)](../dictionary/entries/part-095.txt#L15758) |
 | `has has` | 2 | [self-serving (r041281)](../dictionary/entries/part-440.txt#L6352), [xeriscape (r052426)](../dictionary/entries/part-562.txt#L4543) |
 | `have have` | 4 | [New Year resolution (r031097)](../dictionary/entries/part-329.txt#L2532), [resolution (r038833)](../dictionary/entries/part-414.txt#L16971), [tuna (r048528)](../dictionary/entries/part-524.txt#L15354) |
 | `held held` | 1 | [contractor (r009632)](../dictionary/entries/part-101.txt#L6350) |
 | `his his` | 1 | [average (r002763)](../dictionary/entries/part-027.txt#L10096) |
-| `in in` | 4 | [industry (r023286)](../dictionary/entries/part-251.txt#L14696), [oil (r032096)](../dictionary/entries/part-338.txt#L19302), [pal (r033223)](../dictionary/entries/part-351.txt#L23349) |
-| `is is` | 19 | [action (r000431)](../dictionary/entries/part-005.txt#L3363), [body (r004805)](../dictionary/entries/part-047.txt#L18242), [carcass (r006615)](../dictionary/entries/part-066.txt#L5518), [certain (r007183)](../dictionary/entries/part-072.txt#L7852), [corpse (r009948)](../dictionary/entries/part-105.txt#L8593), [definite (r011635)](../dictionary/entries/part-124.txt#L8995), [inevitable (r023329)](../dictionary/entries/part-251.txt#L18464), [legal (r026095)](../dictionary/entries/part-278.txt#L16945), [new (r030999)](../dictionary/entries/part-328.txt#L10177), [newness (r031046)](../dictionary/entries/part-328.txt#L15376), [phenomenon (r034511)](../dictionary/entries/part-365.txt#L4920), [plan (r035047)](../dictionary/entries/part-370.txt#L15308), [proceeding (r036527)](../dictionary/entries/part-387.txt#L1790), [remains (r038543)](../dictionary/entries/part-411.txt#L2890), [script (r040827)](../dictionary/entries/part-436.txt#L827) |
 | `like to like to` | 2 | [glimpse (r019112)](../dictionary/entries/part-208.txt#L13827), [withdrawal (r052009)](../dictionary/entries/part-557.txt#L5816) |
 | `most most` | 1 | [Madonna (r027495)](../dictionary/entries/part-294.txt#L4078) |
 | `no no` | 9 | [decline (r011511)](../dictionary/entries/part-122.txt#L12574), [declining (r011513)](../dictionary/entries/part-122.txt#L13412), [draw (r013556)](../dictionary/entries/part-147.txt#L494), [line (r026540)](../dictionary/entries/part-284.txt#L1888), [refusal (r038362)](../dictionary/entries/part-408.txt#L14226), [refuse (r038363)](../dictionary/entries/part-408.txt#L14994), [say (r040482)](../dictionary/entries/part-432.txt#L5011), [won't (r052104)](../dictionary/entries/part-558.txt#L1814) |
@@ -54,7 +48,6 @@ The table gives the complete recommended inventory by repetition type. Links ide
 | `stringent stringent` | 1 | [exacting (r015468)](../dictionary/entries/part-167.txt#L12205) |
 | `take take` | 2 | [cut (r010903)](../dictionary/entries/part-117.txt#L1632), [job (r024676)](../dictionary/entries/part-265.txt#L14293) |
 | `that that` | 2 | [galling (r018397)](../dictionary/entries/part-200.txt#L20748), [installation (r023729)](../dictionary/entries/part-256.txt#L7267) |
-| `the the` | 43 | [attraction (r002586)](../dictionary/entries/part-025.txt#L15296), [blaze (r004475)](../dictionary/entries/part-044.txt#L10640), [chain (r007223)](../dictionary/entries/part-072.txt#L16588), [collar (r008681)](../dictionary/entries/part-088.txt#L1788), [command (r008860)](../dictionary/entries/part-090.txt#L4870), [comparison (r008993)](../dictionary/entries/part-091.txt#L19489), [condominium (r009233)](../dictionary/entries/part-096.txt#L5892), [detail (r012143)](../dictionary/entries/part-129.txt#L14549), [direct (r012518)](../dictionary/entries/part-134.txt#L1464), [federal (r016363)](../dictionary/entries/part-178.txt#L8379), [first class (r016811)](../dictionary/entries/part-184.txt#L9434), [first-class (r016812)](../dictionary/entries/part-184.txt#L9813), [forehead (r017480)](../dictionary/entries/part-192.txt#L775), [government (r019493)](../dictionary/entries/part-213.txt#L10744), [joy (r024809)](../dictionary/entries/part-266.txt#L10867), [line (r026540)](../dictionary/entries/part-284.txt#L3947), [lord (r027022)](../dictionary/entries/part-289.txt#L16236), [maintenance (r027640)](../dictionary/entries/part-295.txt#L14232), [module (r029614)](../dictionary/entries/part-314.txt#L10731), [nationalization (r030677)](../dictionary/entries/part-324.txt#L14914), [nationalize (r030678)](../dictionary/entries/part-324.txt#L15236), [public (r036995)](../dictionary/entries/part-393.txt#L5221), [public house (r037009)](../dictionary/entries/part-393.txt#L8623), [pull-down menu (r037081)](../dictionary/entries/part-394.txt#L2597), [race (r037554)](../dictionary/entries/part-399.txt#L10454), [right (r039232)](../dictionary/entries/part-420.txt#L4997), [riot (r039313)](../dictionary/entries/part-421.txt#L5585), [sensational (r041376)](../dictionary/entries/part-441.txt#L6873), [sensationally (r041380)](../dictionary/entries/part-441.txt#L6990), [state (r044438)](../dictionary/entries/part-476.txt#L2700), [tax (r046428)](../dictionary/entries/part-499.txt#L22189), [type (r048767)](../dictionary/entries/part-526.txt#L15768), [visual (r050557)](../dictionary/entries/part-542.txt#L3087), [worker (r052184)](../dictionary/entries/part-559.txt#L6418), [worldwide (r052251)](../dictionary/entries/part-559.txt#L17373) |
 | `their their` | 4 | [leave (r026025)](../dictionary/entries/part-278.txt#L3199), [mark (r028010)](../dictionary/entries/part-299.txt#L14905), [sallow (r040189)](../dictionary/entries/part-429.txt#L18531), [sallowness (r040190)](../dictionary/entries/part-429.txt#L19069) |
 | `to help to help` | 2 | [rehabilitate (r038433)](../dictionary/entries/part-409.txt#L10831), [rehabilitation (r038434)](../dictionary/entries/part-409.txt#L11183) |
 | `to to` | 15 | [breed (r005422)](../dictionary/entries/part-053.txt#L16192), [bug (r005799)](../dictionary/entries/part-057.txt#L14446), [build (r005811)](../dictionary/entries/part-057.txt#L16903), [church (r007885)](../dictionary/entries/part-079.txt#L11454), [howler (r022054)](../dictionary/entries/part-240.txt#L9333), [most (r029989)](../dictionary/entries/part-317.txt#L17786), [orchid (r032523)](../dictionary/entries/part-344.txt#L8561), [prevent (r036295)](../dictionary/entries/part-384.txt#L3472), [preventable (r036296)](../dictionary/entries/part-384.txt#L3799), [promotion (r036691)](../dictionary/entries/part-389.txt#L10339), [pursue (r037211)](../dictionary/entries/part-395.txt#L12931), [ride (r039204)](../dictionary/entries/part-419.txt#L11296), [store (r044861)](../dictionary/entries/part-480.txt#L21483), [UN (r048898)](../dictionary/entries/part-527.txt#L14736) |
@@ -94,7 +87,6 @@ These are not included in the 474 recommendations. Some are likely errors, but d
 | `to to` | `to to inch from stem end` appears to have lost a measurement. Do not guess the number. | [drain (r013520)](../dictionary/entries/part-146.txt#L13017) |
 | `to to` | `for somebody to to the rescue` lacks a verb. `to come to the rescue` is plausible, but needs source evidence. | [private parts (r036469)](../dictionary/entries/part-386.txt#L5848) |
 | `to to` | `Add these to to pigeon` may need `to the pigeon`, not just deletion. | [stock (r044756)](../dictionary/entries/part-479.txt#L18701) |
-| `in in` | `Go to Lutece in in expert drag` may involve `in an expert drag`; establish the source wording first. | [do (r013075)](../dictionary/entries/part-141.txt#L3948) |
 | `ninety ninety` | The date and surrounding sentence are malformed; do not turn a possible spoken restart into an invented date. | [lock (r026831)](../dictionary/entries/part-287.txt#L14876) |
 | `or she was in the or she was in the` | The whole sentence is corrupted, including `She got it her`; a local deletion does not recover it. | [bathtub (r003476)](../dictionary/entries/part-034.txt#L19139) |
 | `this is this is` | May be a spoken restart in `It was like this is this is the look of puzzlement`. | [like (r026462)](../dictionary/entries/part-283.txt#L5288) |
@@ -138,24 +130,8 @@ The following inventory lists the selected deletion contexts and their occurrenc
 | `a a` | He gave her a a long, slow, lingering kiss. | 8 | [kiss (r025299)](../dictionary/entries/part-271.txt#L2354) |
 | `a a` | Jaguar had a a hectic session, with one | 1 | [maker (r027666)](../dictionary/entries/part-296.txt#L8745) |
 | `a a` | Thers's a a | 1 | [slight (r042755)](../dictionary/entries/part-457.txt#L14121) |
-| `and and` | better for Steve White, who took aim and and hit the target with some style. | 1 | [bounce (r005154)](../dictionary/entries/part-050.txt#L20921) |
-| `and and` | . In the 1940s and 1950s he played in various bands including Duke Ellington's band. In the early 1950s he played with Charlie Parker and and started his own record company called Debut Records. He recorded many records, especially during the 1960s. He was known for sometimes being very | 1 | [Mingus, Charles (r029231)](../dictionary/entries/part-310.txt#L20411) |
-| `and and` | The ball couldn't have bounced better for Steve White, who took aim and and | 1 | [target (r046342)](../dictionary/entries/part-499.txt#L834) |
-| `and and` | The vice president grabbed Cyrus's long microphone cord and and began | 1 | [whip (r051600)](../dictionary/entries/part-552.txt#L18152) |
-| `and and` | The vice president grabbed Cyrus's long microphone cord and and began whipping it around like a | 1 | [lariat (r025766)](../dictionary/entries/part-274.txt#L17265) |
-| `and and` | happens over a period of time and and involves strong feelings | 4 | [debate (r011406)](../dictionary/entries/part-121.txt#L10984) |
-| `are are` | We are are | 1 | [big (r004083)](../dictionary/entries/part-040.txt#L16455) |
-| `are are` | We are are so big, and | 2 | [along (r001216)](../dictionary/entries/part-012.txt#L14029) |
 | `at at` | are offered a position at at least the same level as their last job. | 1 | [employee (r014711)](../dictionary/entries/part-159.txt#L9809) |
 | `at at` | It is at at least a little hidden in the fabric of movies and | 1 | [newscast (r031057)](../dictionary/entries/part-328.txt#L18099) |
-| `been been` | had been been broken. | 1 | [stalemate (r044295)](../dictionary/entries/part-474.txt#L4433) |
-| `been been` | Since then, 1, 434 other people have been been killed in the | 2 | [city (r008008)](../dictionary/entries/part-080.txt#L11297) |
-| `been been` | The president himself ordered studies of the feasibility of tougher policies than had been been pursued under Truman against the | 2 | [bloc (r004559)](../dictionary/entries/part-045.txt#L10230) |
-| `for for` | for for a disease or a technological breakthrough. | 1 | [cure (r010823)](../dictionary/entries/part-116.txt#L559) |
-| `for for` | to go to someone and ask them for for their advice, especially a professional person such as a lawyer or doctor. | 2 | [consult (r009519)](../dictionary/entries/part-099.txt#L14401) |
-| `for for` | were highlighted by researchers for for the Halifax Building Society who quizzed 4,000 youngsters aged 12 to 16. | 2 | [cut (r010903)](../dictionary/entries/part-117.txt#L3941) |
-| `for for` | If I was a scientist it would be like finding a cure for for a disease or a | 3 | [breakthrough (r005390)](../dictionary/entries/part-053.txt#L9782) |
-| `for for` | asking for for ordinary people's views | 4 | [consultation (r009522)](../dictionary/entries/part-099.txt#L15804) |
 | `for literature for literature` | , and Communist leader from Chile who won the Nobel Prize for Literature for Literature in 1971 | 1 | [Neruda, Pablo (r030921)](../dictionary/entries/part-327.txt#L4953) |
 | `general, a general, a` | Mastic asphalt can be laid over any deck but, in general, a general, a | 2 | [concrete (r009198)](../dictionary/entries/part-095.txt#L14966) |
 | `has has` | a garden or area that has has been specially designed so that it needs very little water | 1 | [xeriscape (r052426)](../dictionary/entries/part-562.txt#L4543) |
@@ -166,14 +142,6 @@ The following inventory lists the selected deletion contexts and their occurrenc
 | `have have` | With the New Year legislation, many drivers have have been making a | 1 | [New Year resolution (r031097)](../dictionary/entries/part-329.txt#L2532) |
 | `held held` | Formal meetings are held held bi-monthly when all the | 1 | [contractor (r009632)](../dictionary/entries/part-101.txt#L6350) |
 | `his his` | Health bosses say his his night payments are five times | 1 | [average (r002763)](../dictionary/entries/part-027.txt#L10096) |
-| `in in` | are the women who shared her bachelor-girl pad in in Knightsbridge before she was married. | 1 | [pal (r033223)](../dictionary/entries/part-351.txt#L23349) |
-| `in in` | He works in in the oil industry. | 3 | [industry (r023286)](../dictionary/entries/part-251.txt#L14696) |
-| `is is` | is is used when you are thinking about the body as an object rather than a person | 5 | [body (r004805)](../dictionary/entries/part-047.txt#L17076) |
-| `is is` | He is is now | 1 | [plan (r035047)](../dictionary/entries/part-370.txt#L15308) |
-| `is is` | He is is now planning | 4 | [action (r000431)](../dictionary/entries/part-005.txt#L2977) |
-| `is is` | He is is virtually assured of becoming the next prime minister. | 4 | [certain (r007183)](../dictionary/entries/part-072.txt#L7160) |
-| `is is` | He lives in South Stoke in Oxfordshire and is is working flat out on a | 1 | [script (r040827)](../dictionary/entries/part-436.txt#L827) |
-| `is is` | The idea that we may be able to live forever is is not a new phenomenon. | 4 | [new (r030999)](../dictionary/entries/part-328.txt#L10177) |
 | `like to like to` | of how he would like to like to see himself. | 1 | [glimpse (r019112)](../dictionary/entries/part-208.txt#L13827) |
 | `like to like to` | , he offered a glimpse of how he would like to like to see himself. | 1 | [withdrawal (r052009)](../dictionary/entries/part-557.txt#L5816) |
 | `most most` | ) a US singer and film actress, one of the most most successful | 1 | [Madonna (r027495)](../dictionary/entries/part-294.txt#L4078) |
@@ -196,30 +164,6 @@ The following inventory lists the selected deletion contexts and their occurrenc
 | `take take` | In part two: Clean round the bend.Sweepers offer to take take a pay cut to | 1 | [job (r024676)](../dictionary/entries/part-265.txt#L14293) |
 | `that that` | that that animals have suffered and they need not have. | 1 | [galling (r018397)](../dictionary/entries/part-200.txt#L20748) |
 | `that that` | One of the cost-cutting measures that that the company is examining is to share the | 1 | [installation (r023729)](../dictionary/entries/part-256.txt#L7267) |
-| `the the` | and pride, as the the veterans of the resistance are reunited in Brussels. | 1 | [joy (r024809)](../dictionary/entries/part-266.txt#L10867) |
-| `the the` | for the the Duchess - and by now she was totally out of the Palace's control. | 2 | [attraction (r002586)](../dictionary/entries/part-025.txt#L15246) |
-| `the the` | name can be specified so that only the the names of packages | 1 | [module (r029614)](../dictionary/entries/part-314.txt#L10731) |
-| `the the` | of the the product. | 1 | [worldwide (r052251)](../dictionary/entries/part-559.txt#L17373) |
-| `the the` | on peace time service graves in the the county. | 1 | [maintenance (r027640)](../dictionary/entries/part-295.txt#L14232) |
-| `the the` | picture yet of the the world's largest intelligence-gathering organization. | 1 | [detail (r012143)](../dictionary/entries/part-129.txt#L14549) |
-| `the the` | was knit in concentration as she listened to the the litigator. | 1 | [forehead (r017480)](../dictionary/entries/part-192.txt#L775) |
-| `the the` | , the characters shift to the left, instead of the the right as normal. | 1 | [type (r048767)](../dictionary/entries/part-526.txt#L15768) |
-| `the the` | -down menu of directories whose contents are displayed within the open window when the the directory is highlighted. | 1 | [pull-down menu (r037081)](../dictionary/entries/part-394.txt#L2597) |
-| `the the` | Almost thirty percent of the the population are employers, managers or | 1 | [worker (r052184)](../dictionary/entries/part-559.txt#L6418) |
-| `the the` | Almost thirty percent of the the population are employers, managers or white | 1 | [collar (r008681)](../dictionary/entries/part-088.txt#L1788) |
-| `the the` | But the the | 1 | [lord (r027022)](../dictionary/entries/part-289.txt#L16236) |
-| `the the` | He re-did the the | 1 | [condominium (r009233)](../dictionary/entries/part-096.txt#L5892) |
-| `the the` | He was the leader of the Labour controlled council which came into conflict with the the Government over | 1 | [tax (r046428)](../dictionary/entries/part-499.txt#L22189) |
-| `the the` | In 1971, the General Nursing Council convened a committee to look into the the use of | 1 | [visual (r050557)](../dictionary/entries/part-542.txt#L3087) |
-| `the the` | Notice that as you type the number, the characters shift to the left, instead of the the | 1 | [right (r039232)](../dictionary/entries/part-420.txt#L4997) |
-| `the the` | Notting Hill Carnival began unofficially in 1959 as a response to the the previous year's | 2 | [race (r037554)](../dictionary/entries/part-399.txt#L10454) |
-| `the the` | Others are in the the Eagle and Child | 1 | [public house (r037009)](../dictionary/entries/part-393.txt#L8623) |
-| `the the` | She is the the | 2 | [sensational (r041376)](../dictionary/entries/part-441.txt#L6873) |
-| `the the` | The government has promised increased spending on the the state education system. | 7 | [federal (r016363)](../dictionary/entries/part-178.txt#L8379) |
-| `the the` | Two appliances from the the town's fire station raced to the scene to | 1 | [blaze (r004475)](../dictionary/entries/part-044.txt#L10640) |
-| `the the` | You can't really make a direct comparison between the the two schools. | 5 | [comparison (r008993)](../dictionary/entries/part-091.txt#L19250) |
-| `the the` | Your calls should cost around the the price of a | 2 | [first class (r016811)](../dictionary/entries/part-184.txt#L9434) |
-| `the the` | a system of passing decisions from people at the the top to the bottom | 6 | [chain (r007223)](../dictionary/entries/part-072.txt#L16211) |
 | `their their` | their their sallow | 2 | [leave (r026025)](../dictionary/entries/part-278.txt#L3199) |
 | `their their` | The drip, drip of winter skis propped up outside rooms have left their their | 2 | [sallow (r040189)](../dictionary/entries/part-429.txt#L18531) |
 | `to help to help` | This fund was set up to help to help | 2 | [rehabilitate (r038433)](../dictionary/entries/part-409.txt#L10831) |

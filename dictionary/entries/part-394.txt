@@ -2594,7 +2594,7 @@ pull-down menu
 <span class="entry">
 <span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
 <ul class="exas">
-<li>It contains a <span class="nodeword">pull</span>-down menu of directories whose contents are displayed within the open window when the the directory is highlighted.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
+<li>It contains a <span class="nodeword">pull</span>-down menu of directories whose contents are displayed within the open window when the directory is highlighted.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
 <div class="at-link">
 <span class="entry">
 <span class="popheader popthes">WORD SETS</span>
