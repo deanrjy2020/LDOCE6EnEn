@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 import subprocess
 import sys
+from time import perf_counter
 from tools.build_version import read_version
 
 ROOT = Path(__file__).resolve().parent
@@ -36,17 +37,23 @@ def run_tests():
     env = {**os.environ, 'PYTHONUTF8': '1'}
     print('=== 1/3 Running Unit Tests ===', flush=True)
     unittest_cmd = [str(python), '-m', 'unittest', 'discover', '-s', 'tests', '-v']
+    started = perf_counter()
     ret = subprocess.call(unittest_cmd, cwd=str(ROOT), env=env)
+    print(f'Unit tests: {perf_counter() - started:.3f} s (exit {ret})', flush=True)
     if ret != 0:
         return ret
     print('\n=== 2/3 Running Smoke Test ===', flush=True)
     smoke_cmd = [str(python), str(ROOT / 'tests/smoke.py'), str(ROOT)]
+    started = perf_counter()
     ret = subprocess.call(smoke_cmd, cwd=str(ROOT), env=env)
+    print(f'Smoke test: {perf_counter() - started:.3f} s (exit {ret})', flush=True)
     if ret != 0:
         return ret
     print('\n=== 3/3 Running Reference MDX Test ===', flush=True)
     ref_cmd = [str(python), str(ROOT / 'tests/reference.py')]
+    started = perf_counter()
     ret = subprocess.call(ref_cmd, cwd=str(ROOT), env=env)
+    print(f'Reference test: {perf_counter() - started:.3f} s (exit {ret})', flush=True)
     if ret != 0:
         return ret
     try:

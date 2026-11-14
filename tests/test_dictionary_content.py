@@ -7,27 +7,14 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 from dictionary_tools import lookup_records
+from content_test_source import source_for
 
 PROJECT = ROOT / 'dictionary'
 
 
 def bodies(key):
     """Return the body (LF-joined source lines) of every record with this key."""
-    found = []
-    for name in sorted({record['file'] for record in lookup_records(PROJECT, key)}):
-        lines = (PROJECT / name).read_text(encoding='utf-8').split('\n')
-        index = 0
-        while index < len(lines):
-            current = lines[index]
-            index += 1
-            body = []
-            while index < len(lines) and lines[index] != '</>':
-                body.append(lines[index])
-                index += 1
-            index += 1
-            if current.lstrip('﻿').casefold() == key.casefold():
-                found.append('\n'.join(body))
-    return found
+    return source_for(PROJECT).bodies(key)
 
 
 class LlaGetOffHeadingTests(unittest.TestCase):
