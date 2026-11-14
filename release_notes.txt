@@ -189,6 +189,14 @@ tsarist, wiretap.
 "Thers's a a" -> "There's a" (1 处, 同时修复拼写).
 "They have me the number of of Lomond Books" -> "They gave me the number of Lomond Books" (1 处, 同时 have 变 gave).
 
+18, 修复 15 处需要替换词语的重复文本, 涉及 14 个词条.
+"an an advertising campaign" -> "and an advertising campaign" (2 处).
+"involved in in collision" -> "involved in a collision" (3 处).
+"Is is worth" -> "Is it worth" (2 处).
+"heart just wasn't it it" -> "heart just wasn't in it" (4 处).
+"is on on increase" -> "is on the increase" (1 处).
+"At the same same" -> "At the same time" (3 处).
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.

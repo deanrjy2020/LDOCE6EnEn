@@ -1,34 +1,10 @@
-# TODO 13: repeated-text audit
+# Repeated-text review
 
-Audit date: 2026-11-12. Source: [forum post 93](https://forum.freemdict.com/t/topic/24705/93), retrieved through [topic page 5](https://forum.freemdict.com/t/topic/24705?page=5).
+The reviewed correction queue was completed on 2026-11-13. Completed corrections and automated checks are recorded in [VALIDATION.md](VALIDATION.md) and release_notes.txt. Eudic verification remains pending user review. This does not establish that all corpus text is correct.
 
-The forum lists 357 historical regex strings, not 357 confirmed errors. This review checks their types against the maintained source after the ten age corrections. Case variants and repeated copies are not separate editorial decisions. Counts below are current source occurrences, including copies in different records and multiple copies in one record.
+The original audit was performed on 2026-11-12 using [forum post 93](https://forum.freemdict.com/t/topic/24705/93). Its 357 historical regex strings were candidates, not 357 confirmed errors. Keep the deferred, valid and unmatched cases below as permanent review context; do not apply global repeated-word deletion.
 
-## Incremental maintenance
-
-- Treat this file as a remaining-work queue. Batch reviewed, unambiguous corrections together, including synchronized copies. Keep simple duplicate-text batches within 100 dictionary-body changes; use smaller batches for complex fixes. Keep each correction context-specific; split the batch into two changes if review reveals a problem.
-- Complete the risk-based tests, fresh build and diff review for each fix. Remove the completed context from both the summary table and the appendix, and update remaining counts and record links. Keep completed-fix evidence in docs/VALIDATION.md and release_notes.txt, not in this queue.
-- Do not delete unresolved candidates merely to finish the queue. Resolve them with evidence or record an explicit keep/defer decision in the appropriate permanent documentation. Once no work remains, remove this file.
-- Source links and context tables below are the tracked details. Generated files under build/ are optional investigation artifacts, not prerequisites for future fixes. Re-run lookup and corpus searches before editing because source line numbers can move.
-
-## Recommended scope
-
-- 15 occurrences in 14 records: substitute the intended word, covering six context groups. Deleting one copy would leave a defective sentence.
-- Original baseline remains the 2024.02.02 MDX recorded in config/baseline.json. No dictionary body, manifest, key, ID, shard, version or checksum was changed by this audit. No build or reader check was run for this documentation-only review.
-- The existing staged TODO 13 work was preserved. This audit does not establish that all other corpus text is correct. Do not globally replace any repeated word, including the types listed below.
-
-## Substitute, do not merely delete
-
-These corrections follow the complete sentence and its grammar or idiom. They still require focused verification when implemented.
-
-| Current text -> proposed text | Occurrences | Affected records |
-| --- | ---: | --- |
-| `an an advertising campaign -> and an advertising campaign` | 2 | [intensive (r023840)](../dictionary/entries/part-257.txt#L14196), [intensively (r023842)](../dictionary/entries/part-257.txt#L14755) |
-| `involved in in collision -> involved in a collision` | 3 | [articulated (r002236)](../dictionary/entries/part-022.txt#L648), [collision (r008723)](../dictionary/entries/part-088.txt#L9811), [lorry (r027053)](../dictionary/entries/part-289.txt#L17252) |
-| `Is is worth -> Is it worth` | 2 | [propose (r036769)](../dictionary/entries/part-390.txt#L11065), [resolution (r038833)](../dictionary/entries/part-414.txt#L17009) |
-| `heart just wasn't it it -> heart just wasn't in it` | 4 | [heart (r020920)](../dictionary/entries/part-229.txt#L16297), [it (r024362)](../dictionary/entries/part-263.txt#L5687), [t (r046090)](../dictionary/entries/part-495.txt#L13953) |
-| `is on on increase -> is on the increase` | 1 | [multi-storey (r030314)](../dictionary/entries/part-321.txt#L4979) |
-| `At the same same -> At the same time` | 3 | [propaganda (r036723)](../dictionary/entries/part-389.txt#L21056), [propagandist (r036724)](../dictionary/entries/part-390.txt#L278), [propagandize (r036725)](../dictionary/entries/part-390.txt#L599) |
+Source checks on 2026-11-13: official LDOCE pages for signet, descendant and soppy returned HTTP 502. Searches found dictionary mirrors retaining the suspect wording in [signet](https://sta.findwords.info/term/signet), [right](https://cdn-3.findwords.info/term/right) and [soppy](https://cdn.findwords.info/term/soppy). These are not independent evidence for a correction. No reliable original quotation was established for these deferred cases.
 
 ## Hold for source evidence
 
@@ -36,7 +12,6 @@ These candidates require source evidence. Some are likely errors, but deletion a
 
 | Candidate | Reason to defer | Source |
 | --- | --- | --- |
-| `They have me the number` | The verb is defective, but the intended tense is not established. The adjacent duplicated `of` was corrected separately. | [holiday (r021595)](../dictionary/entries/part-236.txt#L9035) |
 | `ninety ninety` | The date and surrounding sentence are malformed; do not turn a possible spoken restart into an invented date. | [lock (r026831)](../dictionary/entries/part-287.txt#L14876) |
 | `or she was in the or she was in the` | The whole sentence is corrupted, including `She got it her`; a local deletion does not recover it. | [bathtub (r003476)](../dictionary/entries/part-034.txt#L19139) |
 | `this is this is` | May be a spoken restart in `It was like this is this is the look of puzzlement`. | [like (r026462)](../dictionary/entries/part-283.txt#L5288) |
