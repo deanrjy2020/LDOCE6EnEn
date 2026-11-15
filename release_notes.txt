@@ -4,6 +4,10 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
+
+
+v2026.11.14
+
 1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.
 这些词条 LLA 扩展区里 "SOMEONE'S ADVICE ABOUT WHAT YOU SHOULD DO" section 的 "tip" 的例句把 "tip:" 截成了 "ti", 现已将 "Here's a good ti if" 改为 "Here's a good tip: if".
 
