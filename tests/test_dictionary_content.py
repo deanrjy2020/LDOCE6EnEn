@@ -298,5 +298,58 @@ class RepeatedLoyalBookingAffectionHeadTests(unittest.TestCase):
                            ('lowered', 1), ('lowness', 1), ('your', 1)), expected)
 
 
+
+
+class SpendthriftDefinitionTests(unittest.TestCase):
+    """N003: spendthrift definition must not contain the ungrammatical 'they do cannot afford to'."""
+
+    KEYS = ('big', 'extravagance', 'extravagant', 'extravagantly', 'spender', 'spendthrift')
+    BAD = 'they do cannot afford to'
+    GOOD = 'they cannot afford to'
+
+    def test_bad_phrase_absent(self):
+        for key in self.KEYS:
+            with self.subTest(key=key):
+                for body in bodies(key):
+                    self.assertNotIn(self.BAD, body, f'Ungrammatical phrase found in key {key!r}')
+
+    def test_good_phrase_present(self):
+        total = sum(body.count(self.GOOD) for key in self.KEYS for body in bodies(key))
+        self.assertEqual(total, 6)
+
+
+
+class SignetDateExampleTests(unittest.TestCase):
+    """N007: signet corpus example OCR error 'I I June' fixed to '11 June'."""
+
+    KEY = 'signet'
+    BAD = 'issued on I I June.'
+    GOOD = 'issued on 11 June.'
+
+    def test_bad_phrase_absent(self):
+        for body in bodies(self.KEY):
+            self.assertNotIn(self.BAD, body, f'OCR typo {self.BAD!r} found in key {self.KEY!r}')
+
+    def test_good_phrase_present(self):
+        total = sum(body.count(self.GOOD) for body in bodies(self.KEY))
+        self.assertEqual(total, 1)
+
+
+
+class FeedbackNeedExampleTests(unittest.TestCase):
+    """N008: feedback collocation example grammar error 'give you want you want' fixed to 'give you what you want'."""
+
+    KEY = 'feedback'
+    BAD = 'give you want you want'
+    GOOD = 'give you what you want'
+
+    def test_bad_phrase_absent(self):
+        for body in bodies(self.KEY):
+            self.assertNotIn(self.BAD, body, f'Grammar typo {self.BAD!r} found in key {self.KEY!r}')
+
+    def test_good_phrase_present(self):
+        total = sum(body.count(self.GOOD) for body in bodies(self.KEY))
+        self.assertEqual(total, 1)
+
 if __name__ == '__main__':
     unittest.main()

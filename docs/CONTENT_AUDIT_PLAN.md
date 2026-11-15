@@ -90,14 +90,6 @@
 - 全库 exact source 搜索命中 10 处, 9 records: r003521 bawl, part-035.txt:3086; r010697 cry, part-114.txt:16349/17610; r043063 sniffle, part-461.txt:2238; r043076 snivel, part-461.txt:4311; r043174 sob, part-462.txt:2853; r046509 tear, part-500.txt:17174; r051072 water, part-547.txt:5991; r051304 weep, part-549.txt:20572; r051592 whimper, part-552.txt:16906.
 - 证据日期: 2026-11-14. 各记录 lookup 和完整 bawl exponent 已在 G0325 核实. 原文证据未补齐; 不作为阻塞其他内容扫描的条件, 不计入已确认的正文语法错误数量.
 
-### N003: spendthrift 释义中的 they do cannot afford to
-
-- 状态: 已确认语法错误, 待全部扫描后统一修复 (正文暂未修改). 对应 S1-G0378, 6 处, 6 records.
-- 错误起因与语境: `someone who spends money carelessly even when they know that they do cannot afford to`. `do cannot` 连用造成语法错误; 句尾 `to` 本身是合法省略.
-- 修复方案: 仅将 `they do cannot afford to` 修正为 `they cannot afford to`, 保留否定含义、例句及 formal 标签.
-- 全库 exact source 命中 6 处: r004083 big, part-040.txt:15888, def#110; r015823 extravagance, part-172.txt:16535, def#6; r015824 extravagant, part-172.txt:16667, def#6; r015825 extravagantly, part-172.txt:16799, def#6; r043839 spender, part-469.txt:9330, def#2; r043843 spendthrift, part-469.txt:9854, def#2.
-- 相邻两个例句需完整保留: `I remember him as a charming but irresponsible spendthrift.` 和 `She was by no means a spendthrift, but somehow all the money disappeared anyway.`.
-- 待统一修复时执行: 添加 focused regression test 覆盖 6 个 key, fresh build --update-md5 并审查 md5 diff.
 
 ### N004: constituent 例句的 salt 成分
 
@@ -138,21 +130,6 @@
   - `beautiful` (part-036.txt, part-558.txt, 3 处): `the most wonderful visions visions of a beautiful house` 重复 `visions`.
 - 待修建议: 去除断句时误重叠的连续词组.
 
-### N007: signet 例句中 OCR 数字识别错误 (OCR Numeral Glyph Corruption)
-
-- 状态: 已确认 OCR 损坏, 待集中修复. 对应历史队列 H13.
-- 精确位置: part-452.txt:20242, key `signet`.
-- 当前原文: `in the signet office, the last dated document to survive was issued on I I June.`
-- 证据与分析: `I I June` 为 OCR 误把阿拉伯数字 `11` 识别为两个大写字母 `I I`.
-- 待修建议: 将 `I I June` 修正为 `11 June`.
-
-### N008: need 例句错词/语法损坏 (Corpus Grammar Corruption)
-
-- 状态: 已确认词法错误, 待集中修复.
-- 精确位置: part-178.txt, key `need`.
-- 当前原文: `But, to help us give you want you want, we need your...`
-- 证据与分析: `give you want you want` 为明显语病, 正确宾语从句应为 `give you what you want`.
-- 待修建议: 将第一个 `want` 替换为 `what`.
 
 ### N009: 学习与搭配区块空标题标签 (Empty secheading Tags)
 

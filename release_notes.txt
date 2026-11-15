@@ -197,6 +197,15 @@ tsarist, wiretap.
 "is on on increase" -> "is on the increase" (1 处).
 "At the same same" -> "At the same time" (3 处).
 
+19, 修复 spendthrift 释义中的语法错误. 涉及 6 个词条: big, extravagance, extravagant, extravagantly, spender, spendthrift.
+"they do cannot afford to" -> "they cannot afford to". (6 处)
+
+20, 修复 signet 语料库例句中的 OCR 数字识别错误. 涉及 1 个词条: signet.
+"issued on I I June." -> "issued on 11 June.". (1 处)
+
+21, 修复 feedback 搭配例句中的语法/错词错误. 涉及 1 个词条: feedback.
+"give you want you want" -> "give you what you want". (1 处)
+
 v2026.11.10
 
 1, 把从 MDX 解压出的完整 TXT 纳入 Git 跟踪, 由 AI 协助修改, 每次修改都以 diff 的形式 review.
