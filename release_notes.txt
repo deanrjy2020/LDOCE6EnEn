@@ -4,7 +4,9 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
-
+1, 修复 fulfil 词条.
+"fulfil a prophesy" -> "fulfil a prophecy" (2 处)
+"prophesy is fulfilled" -> "prophecy is fulfilled"  (1 处)
 
 v2026.11.14
 

@@ -169,7 +169,7 @@
      - `García Lorca, Federico`, `García Márquez, Gabriel`, `Kempis, Thomas à`, `La Bohème`, `Pétain, Marshal Henri`.
 - 待修建议: 将变音符与实体错误修正为词典实际收录的有效 key, 对未收录目标做合理容错或正名.
 
-### N011: fulfil 词条短语菜单中 prophesy 拼写错误 (Spelling Typo)
+### N011: fulfil 词条短语菜单中 prophesy 拼写错误 – 已修复
 
 - 状态: 已确认拼写错误, 待集中修复. 对应历史队列 H15.
 - 精确位置: part-198.txt, key `fulfil`.
@@ -177,13 +177,11 @@
 - 证据与分析: 正文中搭配区块明确收录 `prophecy ... fulfilled`, 例句为 `the prophecy was fulfilled`. 名词标准拼写为 `prophecy` (以 c 结尾), `prophesy` 为动词 (以 s 结尾). 在不定冠词 `a` 后的名词短语中误拼为动词 `prophesy`.
 - 待修建议: 将该短语中的 `prophesy` 修正为名词 `prophecy`.
 
-### N012: Hegira calendar 音标破损为占位符点号 (Corrupted Pronunciation Placeholder)
+### N012: Hegira calendar 音标破损为占位符点号 – Won't fix
 
-- 状态: 已确认数据损坏, 待集中修复. 对应历史队列 H16.
+- 状态: 决定不修复. 已移入 README.md Won't fix 第 5 项. 对应历史队列 H16.
 - 精确位置: part-231.txt, key `Hegira calendar` (r021035).
-- 当前原文: `<span class="proncodes"><span class="neutral"> /</span><span class="pron">ˌ... ˈ...,.ˌ.. ˈ...</span><span class="neutral">/</span></span>`.
-- 证据与分析: 全库 52,745 条记录中唯一一处音标包含省略点号 `...` 的损坏数据. 音频文件为 `sound://hwd/bre/5/p028-000005954.mp3`. 对应的真实 IPA 音标应为主词条 Hegira (`ˈhedʒərə` / `hɪˈdʒaɪrə`) 加 calendar (`ˌkæləndə`).
-- 待修建议: 参考官方原声音频与标准词典注音, 替换占位符点号为真实 IPA 音标.
+- 不修复原因: 替换需要出版方原文依据, 当前无法从可靠来源核实 "Hegira calendar" 组合音标, 不自行填写.
 
 ### 历史内容队列
 

@@ -351,5 +351,27 @@ class FeedbackNeedExampleTests(unittest.TestCase):
         total = sum(body.count(self.GOOD) for body in bodies(self.KEY))
         self.assertEqual(total, 1)
 
+
+class FulfilProphecySpellingTests(unittest.TestCase):
+    """N011: fulfil phrase and sense 7 definition typo 'prophesy' fixed to 'prophecy'."""
+
+    KEY = 'fulfil'
+    BAD_PHRASE = 'fulfil a prophesy'
+    BAD_DEF = 'if a <span class="nondv"><span class="refhwd">prophesy</span></span> is fulfilled'
+    GOOD_PHRASE = 'fulfil a prophecy'
+    GOOD_DEF = 'if a <span class="nondv"><span class="refhwd">prophecy</span></span> is fulfilled'
+
+    def test_bad_prophesy_absent(self):
+        for body in bodies(self.KEY):
+            self.assertNotIn(self.BAD_PHRASE, body, f'Typo {self.BAD_PHRASE!r} found in key {self.KEY!r}')
+            self.assertNotIn(self.BAD_DEF, body, f'Typo {self.BAD_DEF!r} found in key {self.KEY!r}')
+
+    def test_good_prophecy_present(self):
+        total_phrase = sum(body.count(self.GOOD_PHRASE) for body in bodies(self.KEY))
+        self.assertEqual(total_phrase, 2)
+        total_def = sum(body.count(self.GOOD_DEF) for body in bodies(self.KEY))
+        self.assertEqual(total_def, 1)
+
+
 if __name__ == '__main__':
     unittest.main()

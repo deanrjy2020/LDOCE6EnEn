@@ -7248,7 +7248,7 @@ fulfil
 <div class="at-link">
 <span class="entry">
 <span class="popheader popphrase">PHRASES FROM THE ENTRY</span>
-<span class="phrase"><span>► </span><span class="phrasetext"><span class="text">fulfil a prophesy</span></span></span>
+<span class="phrase"><span>► </span><span class="phrasetext"><span class="text">fulfil a prophecy</span></span></span>
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">fulfil a promise/pledge etc</span></span>
 <div class="content">
 <ul class="exas">
@@ -7296,8 +7296,8 @@ fulfil
 <span class="sense newline"><span class="sensenum">6</span><a name="6504937708254a64972bf4d4ccdfcc9d_fulfil_s9"></a><span class="lexunit"> fulfil yourself</span>
 <span class="def"> to feel satisfied because you are using all your skills, qualities etc</span><span class="neutral">: </span>
 <span class="example"><a href="sound://exa/bre/2/p008-001312964.mp3"><img src="img/spkr_g.png"></a>&nbsp;She succeeded in fulfilling herself both as an actress and as a mother.</span></span><a name="6504937708254a64972bf4d4ccdfcc9d_fulfil_s10"></a>
-<span class="sense newline"><span class="sensenum">7</span><a name="6504937708254a64972bf4d4ccdfcc9d_fulfil_s11"></a><span class="lexunit"> fulfil a prophesy</span>
-<span class="def"> if a <span class="nondv"><span class="refhwd">prophesy</span></span> is fulfilled, something happens that someone said would happen</span></span></span></div>
+<span class="sense newline"><span class="sensenum">7</span><a name="6504937708254a64972bf4d4ccdfcc9d_fulfil_s11"></a><span class="lexunit"> fulfil a prophecy</span>
+<span class="def"> if a <span class="nondv"><span class="refhwd">prophecy</span></span> is fulfilled, something happens that someone said would happen</span></span></span></div>
 <script type="text/javascript" src="LDOCE6EnEn.js"></script>
 </>
 fulfilled

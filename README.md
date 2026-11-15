@@ -259,6 +259,15 @@ UNVERIFIED: 未做实际 reader 检查, 官方页面和论坛截图未能获取.
 
 UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和发音. Reader 检查由用户完成. 本次仅整理文档, 不修改这 37 条正文或 manifest.
 
+### 5. Hegira calendar 音标破损为占位符点号 (N012)
+
+来源: CONTENT_AUDIT_PLAN.md N012, 对应历史队列 H16. 决定不修复, 保留原状.
+
+- 位置: r021035 Hegira calendar, `part-231.txt:1699`.
+- 当前原文音标: `ˌ... ˈ...,.ˌ.. ˈ...` (占位符点号, 全库唯一一处).
+- 音频文件存在: `sound://hwd/bre/5/p028-000005954.mp3`.
+- 不修复原因: 替换为正确 IPA 需要出版方原文作为依据. 主词条 Hegira 音标 `/ˈhedʒərə, hɪˈdʒaɪrə/` 可参考, 但 "Hegira calendar" 组合音标未能从可靠来源核实, 不在缺乏证据的情况下自行填写.
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.
