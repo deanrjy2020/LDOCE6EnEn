@@ -1,9 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
-if [[ ! -f "$ROOT/.venv/Scripts/python.exe" ]]; then
+if [[ -f "$ROOT/.venv/bin/python" ]]; then
+    VENV_PYTHON="$ROOT/.venv/bin/python"
+elif [[ -f "$ROOT/.venv/Scripts/python.exe" ]]; then
+    VENV_PYTHON="$ROOT/.venv/Scripts/python.exe"
+else
     echo "Run bash scripts/setup.sh first." >&2
     exit 1
 fi
 export PYTHONUTF8=1
-exec "$ROOT/.venv/Scripts/python.exe" "$ROOT/tools/tool.py" unpack "$@"
+exec "$VENV_PYTHON" "$ROOT/tools/tool.py" unpack "$@"

@@ -18,12 +18,16 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def check_environment():
     cfg = json.loads((ROOT / 'tools/toolchain.json').read_text())
-    minor = '.'.join(platform.python_version_tuple()[:2])
-    if (minor, platform.system(), platform.machine().upper()) != (cfg['python'], cfg['system'], cfg['machine']):
-        raise ValueError('Python runtime differs from toolchain.json')
+    min_py = tuple(int(x) for x in cfg.get('python_min', '3.10').split('.'))
+    if sys.version_info < min_py:
+        raise ValueError(f"Requires Python >={cfg.get('python_min', '3.10')}; got {platform.python_version()}")
+    allowed_systems = cfg.get('systems', [cfg.get('system')])
+    allowed_machines = [m.upper() for m in cfg.get('machines', [cfg.get('machine', '')])]
+    if platform.system() not in allowed_systems or platform.machine().upper() not in allowed_machines:
+        raise ValueError(f'Unsupported platform: {platform.system()} {platform.machine()}')
     for name, version in cfg['packages'].items():
         if importlib.metadata.version(name) != version:
-            raise ValueError(f'{name} version changed; run setup.sh')
+            raise ValueError(f'{name} version changed; run run.py --setup')
 
 def run(*args):
     subprocess.run([sys.executable, '-m', 'mdict_utils', *map(str, args)], check=True,

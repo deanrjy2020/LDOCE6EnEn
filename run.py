@@ -29,8 +29,18 @@ def get_default_build_output():
     return ROOT / 'build' / f'LDOCE6EnEn_{version}' / 'LDOCE6EnEn.mdx'
 
 
+def get_venv_python():
+    candidate_win = ROOT / '.venv/Scripts/python.exe'
+    candidate_posix = ROOT / '.venv/bin/python'
+    if candidate_win.is_file():
+        return candidate_win
+    if candidate_posix.is_file():
+        return candidate_posix
+    return candidate_win if os.name == 'nt' else candidate_posix
+
+
 def run_tests():
-    python = ROOT / '.venv/Scripts/python.exe'
+    python = get_venv_python()
     if not python.is_file():
         print('Environment missing. Run: python run.py --setup', file=sys.stderr)
         return 1
@@ -134,7 +144,7 @@ def main():
         result = run_tests()
         if result:
             return result
-        command = [str(ROOT / '.venv/Scripts/python.exe'), str(ROOT / 'tools/build_dictionary.py'),
+        command = [str(get_venv_python()), str(ROOT / 'tools/build_dictionary.py'),
                    '--project', str(ROOT / 'dictionary'), '--output', str(target),
                    '--resources', str(ROOT / 'dictionary/resources')]
         if reference is not None:
@@ -183,7 +193,7 @@ def main():
     elif args.build and not args.no_reference and source.is_file() and source.suffix.lower() == '.txt':
         ref_arg = get_default_reference()
 
-    python = ROOT / '.venv/Scripts/python.exe'
+    python = get_venv_python()
     if not python.is_file():
         parser.error('Environment missing. Run: python run.py --setup')
     action = 'pack' if is_build else 'unpack' if args.verify is False and args.unpack else 'verify'

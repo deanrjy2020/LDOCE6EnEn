@@ -26,9 +26,10 @@ class BuildWorkflowTests(unittest.TestCase):
         for contents, result in ((False, 0), (True, 0), (True, 7)):
             with self.subTest(contents=contents, result=result), tempfile.TemporaryDirectory() as temp:
                 root = Path(temp)
-                python = root / '.venv/Scripts/python.exe'
-                python.parent.mkdir(parents=True)
-                python.touch()
+                for rel in ('.venv/Scripts/python.exe', '.venv/bin/python'):
+                    python = root / rel
+                    python.parent.mkdir(parents=True, exist_ok=True)
+                    python.touch()
                 scratch = root / 'build/tests'
                 scratch.mkdir(parents=True)
                 if contents:
