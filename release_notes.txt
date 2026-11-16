@@ -49,6 +49,11 @@ hostel (part-254.txt), protest (part-393.txt), sleep (part-429.txt), taste (part
 去除例句首部误拼贴的重复主题词/标签 (如 "Employee trusts Employee trusts...", "Valtr Komarek Valtr Komarek...", "Strawberry and the Sensations...", "Working Model Working Model...", "Pierry Pierry...", "Tropic Marin Tropic Marin..." 等).
 涉及分片: part-356.txt 至 part-501.txt.
 
+9, 修复语料库例句开头短语/词条名系统性重复 (N005 第 5 批最终批, 涉及 19 个分片文件共 32 处).
+去除例句首部误拼贴的重复主题词/标签 (如 "Rooms Rooms...", "Textual criticism Textual criticism...", "Collage Collage...", "Anaxagoras Anaxagoras...", "Rawcliffe Rawcliffe...", "Garda Garda...", "Altdorf Altdorf...", "Commas Commas...", "Thrush Thrush..." 等).
+至此 N005 语料库例句句首重复短语全部修复完成 (全库共修复 228 处, 跳过 4 处真实人名/重叠名).
+涉及分片: part-503.txt 至 part-562.txt.
+
 v2026.11.14
 
 1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.

@@ -706,5 +706,52 @@ class SentenceInitialStutterN005BatchFourTests(unittest.TestCase):
                                   f'Clean fragment not found in {shard_rel}')
 
 
+class SentenceInitialStutterN005BatchFiveTests(unittest.TestCase):
+    """N005 Batch 5 (final batch): sentence-initial duplicated topic/header stutter (32 items fixed)."""
+
+    SAMPLE_CHECKS = (
+        ('dictionary/entries/part-503.txt',
+         '· </span>Rooms Rooms',
+         '· </span>Rooms in both hotels'),
+        ('dictionary/entries/part-504.txt',
+         '· </span>Textual criticism Textual criticism',
+         '· </span>Textual criticism is concerned'),
+        ('dictionary/entries/part-505.txt',
+         '· </span>Collage Collage',
+         '· </span>Collage work with paper'),
+        ('dictionary/entries/part-507.txt',
+         '· </span>Anaxagoras Anaxagoras',
+         '· </span>Anaxagoras\' view of the universe'),
+        ('dictionary/entries/part-517.txt',
+         '· </span>Rawcliffe Rawcliffe',
+         '· </span>Rawcliffe can '),
+        ('dictionary/entries/part-537.txt',
+         '· </span>Completion accounts Completion accounts',
+         '· </span>Completion accounts will usually'),
+        ('dictionary/entries/part-540.txt',
+         '· </span>Garda Garda',
+         '· </span>Garda is a charming '),
+        ('dictionary/entries/part-548.txt',
+         '· </span>Altdorf Altdorf',
+         '· </span>Altdorf is the capital'),
+        ('dictionary/entries/part-554.txt',
+         '· </span>Commas Commas',
+         '· </span>Commas are perhaps'),
+        ('dictionary/entries/part-562.txt',
+         '· </span>Thrush Thrush',
+         '· </span>Thrush is caused by'),
+    )
+
+    def test_batch_five_stutter_removed(self):
+        for shard_rel, bad_fragment, good_fragment in self.SAMPLE_CHECKS:
+            with self.subTest(shard=shard_rel, bad=bad_fragment):
+                content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                self.assertNotIn(bad_fragment, content,
+                                 f'Stutter fragment still present in {shard_rel}')
+                if good_fragment:
+                    self.assertIn(good_fragment, content,
+                                  f'Clean fragment not found in {shard_rel}')
+
+
 if __name__ == '__main__':
     unittest.main()
