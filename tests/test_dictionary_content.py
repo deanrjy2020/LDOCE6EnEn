@@ -403,5 +403,32 @@ class BrokenEntryLinksN010Tests(unittest.TestCase):
             self.assertIn(good, body, f'Fixed link {good!r} not found in part-399.txt')
 
 
+class EmptySecHeadingTagsN009Tests(unittest.TestCase):
+    """N009: empty <span class="secheading"></span> tags across 13 shards."""
+
+    SHARDS = (
+        'dictionary/entries/part-005.txt',
+        'dictionary/entries/part-009.txt',
+        'dictionary/entries/part-019.txt',
+        'dictionary/entries/part-032.txt',
+        'dictionary/entries/part-139.txt',
+        'dictionary/entries/part-202.txt',
+        'dictionary/entries/part-237.txt',
+        'dictionary/entries/part-254.txt',
+        'dictionary/entries/part-393.txt',
+        'dictionary/entries/part-429.txt',
+        'dictionary/entries/part-499.txt',
+        'dictionary/entries/part-504.txt',
+        'dictionary/entries/part-547.txt',
+    )
+    EMPTY_TAG = '<span class="secheading"></span>'
+
+    def test_no_empty_secheading_in_affected_shards(self):
+        for shard_rel in self.SHARDS:
+            with self.subTest(shard=shard_rel):
+                content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                self.assertNotIn(self.EMPTY_TAG, content, f'Empty secheading tag still found in {shard_rel}')
+
+
 if __name__ == '__main__':
     unittest.main()

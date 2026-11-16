@@ -131,25 +131,13 @@
 - 待修建议: 去除断句时误重叠的连续词组.
 
 
-### N009: 学习与搭配区块空标题标签 (Empty secheading Tags)
+### N009: 学习与搭配区块空标题标签 – 已修复
 
-- 状态: 已确认格式/结构残缺, 待集中修复. 影响 19 处.
-- 错误模式: 区块内存在 `<span class="secheading"></span>`, 内部无任何文本或属性, 属于未清理的空标题标签.
-- 精确位置 (13 个 shards, 19 处):
-  - part-005.txt (2 处, key `action`)
-  - part-009.txt (2 处, key `age`)
-  - part-019.txt (2 处, key `approval`)
-  - part-032.txt (2 处, key `bar`)
-  - part-139.txt (1 处, key `drama`)
-  - part-202.txt (1 处, key `give`)
-  - part-237.txt (1 处, key `holiday`)
-  - part-254.txt (1 处, key `hostel`)
-  - part-393.txt (2 处, key `protest`)
-  - part-429.txt (1 处, key `sleep`)
-  - part-499.txt (1 处, key `taste`)
-  - part-504.txt (2 处, key `test`)
-  - part-547.txt (1 处, key `water`)
-- 待修建议: 审查前后区块结构, 移除多余的空标签 `<span class="secheading"></span>`.
+- 状态: 已全部清理修复（13 个分片共 19 处）。
+- 修复范围:
+  - 15 处独立行 `<span class="secheading"></span>\n` 已整行删除（part-009, 019, 032, 139, 202, 237, 254, 393, 429, 499, 547）。
+  - 4 处嵌入行标签 `<span class="secheading"></span>` 已精确剔除并保持前后结构闭合（part-005: 2 处, part-504: 2 处）。
+- 回归测试: tests/test_dictionary_content.py EmptySecHeadingTagsN009Tests.
 
 ### N010: 跨词条内部跳转链接 Key 变音符/实体不匹配导致死链 – 已修复
 

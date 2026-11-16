@@ -22,6 +22,11 @@ HTML 实体修正 (href 中 &amp; 应为 &):
   "entry://R &amp; D#..." -> "entry://R & D#..."  (part-399.txt)
   "entry://R &amp; R#..." -> "entry://R & R#..."  (part-399.txt)
 
+3, 清理搭配与学习词典区块中未闭合残留的空标题标签 "<span class=\"secheading\"></span>", 共 13 个分片文件 19 处. 对内容无影响.
+涉及词条与分片:
+action (part-005.txt), age (part-009.txt), approval (part-019.txt), bar (part-032.txt), drama (part-139.txt), give (part-202.txt), holiday (part-237.txt),
+hostel (part-254.txt), protest (part-393.txt), sleep (part-429.txt), taste (part-499.txt), test (part-504.txt), water (part-547.txt).
+
 v2026.11.14
 
 1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.
