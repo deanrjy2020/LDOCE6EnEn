@@ -647,5 +647,64 @@ class SentenceInitialStutterN005BatchThreeTests(unittest.TestCase):
                                       f'Clean fragment not found in {shard_rel}')
 
 
+class SentenceInitialStutterN005BatchFourTests(unittest.TestCase):
+    """N005 Batch 4: sentence-initial duplicated topic/header stutter (50 items fixed)."""
+
+    SAMPLE_CHECKS = (
+        ('dictionary/entries/part-356.txt',
+         '· </span>Employee trusts Employee trusts',
+         '· </span>Employee trusts have increased'),
+        ('dictionary/entries/part-362.txt',
+         '· </span>Crying Crying',
+         '· </span>Crying is a'),
+        ('dictionary/entries/part-365.txt',
+         '· </span>Kant Kant',
+         '· </span>Kant\'s <span class="colloinexa">moral philosophy</span>'),
+        ('dictionary/entries/part-366.txt',
+         '· </span>Benzodiazepines Benzodiazepines',
+         '· </span>Benzodiazepines '),
+        ('dictionary/entries/part-374.txt',
+         '· </span>Carbon monoxide Carbon monoxide',
+         '· </span>Carbon monoxide '),
+        ('dictionary/entries/part-380.txt',
+         '· </span>Meetings Meetings',
+         '· </span>Meetings '),
+        ('dictionary/entries/part-385.txt',
+         '· </span>Valtr Komarek Valtr Komarek',
+         '· </span>Valtr Komarek, aged 59'),
+        ('dictionary/entries/part-420.txt',
+         '· </span>Two point perspective Two point perspective',
+         '· </span>Two point perspective '),
+        ('dictionary/entries/part-422.txt',
+         '· </span>Strawberry and the Sensations Strawberry and the Sensations',
+         '· </span>Strawberry and the Sensations are a'),
+        ('dictionary/entries/part-463.txt',
+         '· </span>Working Model Working Model',
+         '· </span>Working Model is award-winning'),
+        ('dictionary/entries/part-466.txt',
+         '· </span>Pierry Pierry',
+         '· </span>Pierry, once a separate village'),
+        ('dictionary/entries/part-486.txt',
+         '· </span>Pierry Pierry',
+         '· </span>Pierry, once a separate village'),
+        ('dictionary/entries/part-499.txt',
+         '· </span>Pupils with physical disabilities Pupils with physical disabilities',
+         '· </span>Pupils with physical disabilities '),
+        ('dictionary/entries/part-501.txt',
+         '· </span>Tropic Marin Tropic Marin',
+         '· </span>Tropic Marin\'s philosophy'),
+    )
+
+    def test_batch_four_stutter_removed(self):
+        for shard_rel, bad_fragment, good_fragment in self.SAMPLE_CHECKS:
+            with self.subTest(shard=shard_rel, bad=bad_fragment):
+                content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                self.assertNotIn(bad_fragment, content,
+                                 f'Stutter fragment still present in {shard_rel}')
+                if good_fragment:
+                    self.assertIn(good_fragment, content,
+                                  f'Clean fragment not found in {shard_rel}')
+
+
 if __name__ == '__main__':
     unittest.main()
