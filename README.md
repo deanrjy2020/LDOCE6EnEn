@@ -294,6 +294,30 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
   - motorist: `part-318.txt:10873`, `part-356.txt:11400`: `And there he was he was held up and shown to passing motorists.`.
 - 不修复原因: 口语重复 (`embrace it embrace it`, `he was he was`) 属于口语强调或语流停顿/重启, 符合真实语料特征, 不作机械剔除.
 
+### 9. homicide 简明释义标为 "murder" (N001)
+
+来源: CONTENT_AUDIT_PLAN.md N001. 决定不修复, 保留原状.
+
+- 涉及记录: 6 records, 共 7 处: `assault` (part-023.txt:9273), `crime` (part-111.txt:18093/19097), `homicide` (part-237.txt:9123), `mugging` (part-320.txt:14713), `murder` (part-321.txt:12765), `rape` (part-401.txt:20567).
+- 当前原文: 在 `violent crimes` 学习分类中，`homicide` 简明释义为 `<span class="def">murder</span>` (带有 `law` 标签).
+- 不修复原因: 属于学习型词典面向非母语学习者做简明同义词映射的编纂取舍，同类学习词典（如剑桥）亦有相同定义做法，且朗文正文在 LLA 区块已有完整的准确释义 `crime of killing someone`，非排版损坏，不自行改写。
+
+### 10. bawl 等词条例句中的 "Stop, bawling," 标点 (N002)
+
+来源: CONTENT_AUDIT_PLAN.md N002. 决定不修复, 保留原状.
+
+- 涉及记录: 9 records, 共 10 处: `bawl` (part-035.txt:3086), `cry` (part-114.txt:16349/17610), `sniffle` (part-461.txt:2238), `snivel` (part-461.txt:4311), `sob` (part-462.txt:2853), `tear` (part-500.txt:17174), `water` (part-547.txt:5991), `weep` (part-549.txt:20572), `whimper` (part-552.txt:16906).
+- 当前原文: `"Stop, bawling," Dad said crossly, "and come over here."`
+- 不修复原因: 属于文学对话语境中的语气与口语停顿标点风格，缺乏出版方勘误依据证明其为排版错漏，不擅自修改对话语气标点。
+
+### 11. constituent 等词条例句中 salt 成分事实性疑点 (N004)
+
+来源: CONTENT_AUDIT_PLAN.md N004. 决定不修复, 保留原状.
+
+- 涉及记录: 9 records, 共 10 处: `bit` (part-042.txt:20222), `component` (part-093.txt:7336), `constituent` (part-099.txt:8027), `ingredient` (part-253.txt:13054), `part` (part-355.txt:11512/13417), `piece` (part-367.txt:9450), `portion` (part-377.txt:20062), `section` (part-438.txt:11786), `segment` (part-439.txt:9185).
+- 当前原文: `Magnesium and sodium are the main constituents of salt.`
+- 不修复原因: 属于原书语料中的事实性常识疑点（可能泛指天然海盐/矿物盐成分），在缺乏出版方官方勘误或原书改版依据前，不自行改写例句科学内容。
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.

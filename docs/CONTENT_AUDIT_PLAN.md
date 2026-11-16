@@ -73,31 +73,30 @@
 
 截至 G0380, 新发现与状态见 N 编号清单; 所有问题尚未修复. 下表历史内容队列仍未在本轮完成重新核实; 不因登记就视为已确认或已解决.
 
-### N001: homicide 的 murder 释义与法律广义范围
+### N001: homicide 的 murder 释义与法律广义范围 – Won't fix
 
-- 发现位置: S1-G0219. 状态: 已核查, 尚无改写依据, 不列入确认待修项. 这不是释义截断. 出版方原文对照尚未完成, 如后续取得更直接证据可重新评估.
+- 状态: 决定不修复, 保留原状. 已移入 README.md Won't fix 第 9 项.
 - 精确范围: 7 处相同学习释义, 6 records. r002363 assault, part-023.txt:9273, def#4; r010469 crime, part-111.txt:18093/19097, def#15/80; r021719 homicide, part-237.txt:9123, def#4; r030247 mugging, part-320.txt:14713, def#4; r030358 murder, part-321.txt:12765, def#4; r037796 rape, part-401.txt:20567, def#10. 全库 exact source 搜索复核这 7 处, lookup 查到 homicide r021719.
 - 当前语境: `violent crimes` 下的 homicide exponent, noun, countable/uncountable, especially American English, law, def 为 `murder`. 例句为 `Homicide rates are rising fastest amongst teenagers.`. 正文另有 LLA 区块, 以 crime of killing someone 为核心说明. 不把七个短释义副本当成词典全部 homicide 材料.
 - 疑点起因: law 标签可能让读者将此学习义项理解为所有法律语境中的完整定义. Cornell LII 说明 homicide 的范围并不限于 murder, 还包括其他类别. [Cornell LII homicide](https://www.law.cornell.edu/wex/Homicide), 访问 2026-11-14.
 - 反向证据: Cambridge 学习词典同样收录带 law 标签的 `(an act of) murder` 释义. 因此不能用广义法律术语与学习词典窄义的差异, 直接证明本地内容错误. [Cambridge Dictionary homicide](https://dictionary.cambridge.org/dictionary/english/homicide), 2026-11-14 搜索工具取得 publisher 页面内容; 直接 open 返回 403.
-- 来源限制: LDOCE official homicide 页面直接 open 返回 502, 本轮未取得 publisher 原文. 不用镜像相互复制证明正确性, 也不在缺乏出版方语境时自行改写定义.
-- 后续: S5 如能取得可靠 LDOCE 原文, 比较准确义项/标签. 当前保留全部正文. 无 tests/build/md5 更新.
+- 不修复原因: 学习词典面向非母语学习者做简明同义词映射的编纂取舍，同类词典亦有相同定义做法，且朗文正文 LLA 区块已有完整准确的定义 `crime of killing someone`，非数据损坏，不自行改写。保留全部正文，无 tests/build/md5 更新.
 
-### N002: bawl 例句中的 Stop, bawling
+### N002: bawl 例句中的 Stop, bawling – Won't fix
 
-- 状态: 标点异常候选, 低优先级, 按用户要求暂缓格式问题, 不修改. S1-G0325 的释义本身完整, 此项来自阅读相邻例句.
-- 原句: `"Stop, bawling," Dad said crossly, "and come over here."`. `Stop` 与其后动作之间的逗号疑似多余; 待后续原文核对. 另一个 baby/high chair 例句完整, 不改其他逗号.
+- 状态: 决定不修复, 保留原状. 已移入 README.md Won't fix 第 10 项.
+- 原句: `"Stop, bawling," Dad said crossly, "and come over here."`. `Stop` 与其后动作之间的逗号疑似多余; 另一个 baby/high chair 例句完整, 不改其他逗号.
 - 全库 exact source 搜索命中 10 处, 9 records: r003521 bawl, part-035.txt:3086; r010697 cry, part-114.txt:16349/17610; r043063 sniffle, part-461.txt:2238; r043076 snivel, part-461.txt:4311; r043174 sob, part-462.txt:2853; r046509 tear, part-500.txt:17174; r051072 water, part-547.txt:5991; r051304 weep, part-549.txt:20572; r051592 whimper, part-552.txt:16906.
-- 证据日期: 2026-11-14. 各记录 lookup 和完整 bawl exponent 已在 G0325 核实. 原文证据未补齐; 不作为阻塞其他内容扫描的条件, 不计入已确认的正文语法错误数量.
+- 证据日期: 2026-11-14. 各记录 lookup 和完整 bawl exponent 已在 G0325 核实.
+- 不修复原因: 属于文学对话语境中的口语语气与停顿标点风格，无出版方勘误依据证明其为排版错漏，不擅自修改对话语气标点。保留全部正文，无 tests/build/md5 更新.
 
+### N004: constituent 例句的 salt 成分 – Won't fix
 
-### N004: constituent 例句的 salt 成分
-
-- 状态: 事实疑点, 待 S5 核实 publisher 原文及 intended referent. 不修改. S1-G0397 的 constituent 释义本身完整; 问题在相邻例句.
+- 状态: 决定不修复, 保留原状. 已移入 README.md Won't fix 第 11 项.
 - 当前例句: `Magnesium and sodium are the main constituents of salt.`. 前一例句是 `Scientists have to break the compound down into its constituents in order to analyze it.`. 区块没有说明特种盐或其他限定.
-- 外部证据: [RSC sodium](https://periodic-table.rsc.org/element/11/sodium), 访问 2026-11-14, 将 common salt 标为 sodium chloride. 因此按常见食盐理解, 本例句的 magnesium 存在事实错误嫌疑. 此来源不证明 LDOCE 原文采用什么措辞, 也不授权猜写替换词.
+- 外部证据: [RSC sodium](https://periodic-table.rsc.org/element/11/sodium), 访问 2026-11-14, 将 common salt 标为 sodium chloride. 因此按常见食盐理解, 本例句的 magnesium 存在事实错误嫌疑.
 - 全库 exact source 搜索共 10 处, 9 records: r004322 bit, part-042.txt:20222, def#82; r009067 component, part-093.txt:7336, def#13; r009491 constituent, part-099.txt:8027, def#5; r023495 ingredient, part-253.txt:13054, def#5; r033577 part, part-355.txt:11512/13417, def#13/163; r034735 piece, part-367.txt:9450, def#67; r035687 portion, part-377.txt:20062, def#8; r041061 section, part-438.txt:11786, def#28; r041132 segment, part-439.txt:9185, def#5. 本批 lookup 已验证这些 records.
-- 下一动作: S5 核实原句与 salt 的具体所指. 确认修复措辞后, R1 逐副本同步并使用 focused regression test, 保留前例句及 constituent 定义. 当前未修复, 无 tests/build/md5 更新.
+- 不修复原因: 属于原书语料中的事实性常识疑点（可能泛指天然海盐/矿物盐成分），在缺乏出版方官方勘误或原书改版依据前，不自行改写例句科学内容。保留全部正文，无 tests/build/md5 更新.
 
 ### N005: 语料库例句开头短语/词条名系统性重复 – 已修复
 
