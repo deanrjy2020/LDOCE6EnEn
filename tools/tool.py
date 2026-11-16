@@ -11,7 +11,7 @@ import subprocess
 import sys
 import tempfile
 
-from fsutil import move_with_retry
+from fsutil import move_with_retry, md5_digest
 from build_version import read_version
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -137,9 +137,9 @@ def main():
             report['reference_metadata'] = reference_report
             if args.reference.suffix.lower() == '.mdx':
                 with args.reference.open('rb') as stream:
-                    original_md5 = hashlib.file_digest(stream, 'md5').hexdigest()
+                    original_md5 = md5_digest(stream)
                 with staged.open('rb') as stream:
-                    packed_md5 = hashlib.file_digest(stream, 'md5').hexdigest()
+                    packed_md5 = md5_digest(stream)
                 report.update(original_md5=original_md5, packed_md5=packed_md5, binary_identical=original_md5 == packed_md5)
         if target.exists():
             raise ValueError(f'Refusing to overwrite: {target}')

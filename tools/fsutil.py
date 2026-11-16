@@ -13,3 +13,15 @@ def move_with_retry(source, target, replace=False, attempts=20, delay=0.25):
             if attempt == attempts - 1:
                 raise
             time.sleep(delay)
+
+
+def md5_digest(stream):
+    """Compute MD5 hexdigest from an open binary stream, compatible across Python >= 3.10."""
+    import hashlib
+    file_digest = getattr(hashlib, 'file_digest', None)
+    if callable(file_digest):
+        return file_digest(stream, 'md5').hexdigest()
+    hasher = hashlib.md5()
+    while chunk := stream.read(65536):
+        hasher.update(chunk)
+    return hasher.hexdigest()

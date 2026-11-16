@@ -8,7 +8,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import fsutil
-from fsutil import move_with_retry
+from fsutil import move_with_retry, md5_digest
 
 
 class MoveWithRetryTests(unittest.TestCase):
@@ -48,6 +48,24 @@ class MoveWithRetryTests(unittest.TestCase):
                     with self.assertRaises(PermissionError):
                         move_with_retry(source, Path(temp) / 'b', attempts=4)
             self.assertEqual(call.call_count, 4)
+
+    def test_md5_digest_matches_expected_hash(self):
+        import io
+        import hashlib
+        data = b'The quick brown fox jumps over the lazy dog'
+        expected = hashlib.md5(data).hexdigest()
+        self.assertEqual(md5_digest(io.BytesIO(data)), expected)
+
+    def test_md5_digest_fallback_without_file_digest(self):
+        import io
+        import hashlib
+        data = b'The quick brown fox jumps over the lazy dog'
+        expected = hashlib.md5(data).hexdigest()
+        if hasattr(hashlib, 'file_digest'):
+            with patch.object(hashlib, 'file_digest', new=None):
+                self.assertEqual(md5_digest(io.BytesIO(data)), expected)
+        else:
+            self.assertEqual(md5_digest(io.BytesIO(data)), expected)
 
 
 if __name__ == '__main__':

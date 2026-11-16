@@ -8,6 +8,7 @@ import sys
 from dictionary_tools import merge_dictionary
 from reference_mdx import validate_reference
 from build_checksums import verify_md5
+from fsutil import md5_digest
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,7 +19,7 @@ def print_md5s(directory):
         if not path.is_file():
             continue
         with path.open('rb') as stream:
-            digest = hashlib.file_digest(stream, 'md5').hexdigest()
+            digest = md5_digest(stream)
         absolute = path.resolve()
         if absolute.is_relative_to(ROOT):
             display = absolute.relative_to(ROOT).as_posix()
