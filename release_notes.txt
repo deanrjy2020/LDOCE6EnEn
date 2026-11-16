@@ -31,6 +31,10 @@ hostel (part-254.txt), protest (part-393.txt), sleep (part-429.txt), taste (part
 涉及分片: part-128.txt (descendant), part-134.txt (direct).
 "practice of polling because of polling because it is" -> "practice of polling because it is"
 
+5, 修复语料库例句开头短语/词条名系统性重复 (N005 第 1 批, 涉及 37 个分片文件共 50 处).
+去除例句首部误拼贴的重复主题词/标签 (如 "Carbon monoxide Carbon monoxide...", "Mathematics Mathematics...", "Pupils with physical disabilities Pupils with physical disabilities...").
+涉及分片: part-002.txt 至 part-130.txt.
+
 v2026.11.14
 
 1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.

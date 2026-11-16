@@ -5524,7 +5524,7 @@ approval
 <span class="example"><span class="neutral">· </span>His study was reviewed by the manager of the team, and he was <span class="colloinexa">given approval</span> to implement it.</span></div></span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">grant</span></span>
 <div class="content">
-<span class="example"><span class="neutral">· </span>Quality Assurer Quality Assurer privilege allows you to <span class="colloinexa">grant</span> or deny <span class="colloinexa">approval</span> to packages using option 1.5.3.</span>
+<span class="example"><span class="neutral">· </span>Quality Assurer privilege allows you to <span class="colloinexa">grant</span> or deny <span class="colloinexa">approval</span> to packages using option 1.5.3.</span>
 <span class="example"><span class="neutral">· </span>This parameter is only used by the routine if the package is being <span class="colloinexa">granted approval</span>.</span></div></span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">meet</span></span>
 <div class="content">

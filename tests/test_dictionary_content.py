@@ -448,5 +448,58 @@ class DescendantPollingStutterN006Tests(unittest.TestCase):
                 self.assertEqual(content.count(self.GOOD_PHRASE), 2, f'Expected 2 clean copies in {shard_rel}')
 
 
+class SentenceInitialStutterN005BatchOneTests(unittest.TestCase):
+    """N005 Batch 1: sentence-initial duplicated topic/header stutter (50 items across 37 shards)."""
+
+    SAMPLE_CHECKS = (
+        ('dictionary/entries/part-002.txt',
+         '· </span>Carbon monoxide Carbon monoxide',
+         '· </span>Carbon monoxide is a poisonous gas'),
+        ('dictionary/entries/part-002.txt',
+         '· </span>Mathematics Mathematics',
+         '· </span>Mathematics is concerned essentially'),
+        ('dictionary/entries/part-006.txt',
+         '· </span>Adverbs Adverbs',
+         '· </span>Adverbs <span class="colloinexa">describe</span>'),
+        ('dictionary/entries/part-012.txt',
+         '· </span>Archelaus Archelaus',
+         '· </span>Archelaus, who was roughly contemporary'),
+        ('dictionary/entries/part-014.txt',
+         '· </span>Working Model Working Model',
+         '· </span>Working Model is award-winning desktop based software'),
+        ('dictionary/entries/part-025.txt',
+         '· </span>Pupils with physical disabilities Pupils with physical disabilities',
+         '· </span>Pupils with physical disabilities should in general have the same'),
+        ('dictionary/entries/part-038.txt',
+         '· </span>D 2 D 2',
+         '· </span>D 2 shows the'),
+        ('dictionary/entries/part-044.txt',
+         '· </span>Toilet training Toilet training',
+         '· </span>Toilet training covers three main areas'),
+        ('dictionary/entries/part-071.txt',
+         '· </span>Multiples Multiples',
+         '· </span>Multiples are organisations with ten or more shops'),
+        ('dictionary/entries/part-099.txt',
+         '· </span>Aerobic activity Aerobic activity',
+         '· </span>Aerobic activity is a form of training'),
+        ('dictionary/entries/part-110.txt',
+         '· </span>Hyphens Hyphens',
+         '· </span>Hyphens, perhaps the'),
+        ('dictionary/entries/part-128.txt',
+         '· </span>Store cards Store cards',
+         '· </span>Store cards do not'),
+        ('dictionary/entries/part-130.txt',
+         '· </span>Cost Cost',
+         '· </span>Cost is usually the major'),
+    )
+
+    def test_batch_one_stutter_removed(self):
+        for shard_rel, bad_fragment, good_fragment in self.SAMPLE_CHECKS:
+            with self.subTest(shard=shard_rel, bad=bad_fragment):
+                content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                self.assertNotIn(bad_fragment, content, f'Stutter fragment still in {shard_rel}')
+                self.assertIn(good_fragment, content, f'Clean fragment not found in {shard_rel}')
+
+
 if __name__ == '__main__':
     unittest.main()

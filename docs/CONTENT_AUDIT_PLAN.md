@@ -99,25 +99,13 @@
 - 全库 exact source 搜索共 10 处, 9 records: r004322 bit, part-042.txt:20222, def#82; r009067 component, part-093.txt:7336, def#13; r009491 constituent, part-099.txt:8027, def#5; r023495 ingredient, part-253.txt:13054, def#5; r033577 part, part-355.txt:11512/13417, def#13/163; r034735 piece, part-367.txt:9450, def#67; r035687 portion, part-377.txt:20062, def#8; r041061 section, part-438.txt:11786, def#28; r041132 segment, part-439.txt:9185, def#5. 本批 lookup 已验证这些 records.
 - 下一动作: S5 核实原句与 salt 的具体所指. 确认修复措辞后, R1 逐副本同步并使用 focused regression test, 保留前例句及 constituent 定义. 当前未修复, 无 tests/build/md5 更新.
 
-### N005: 语料库例句开头短语/词条名系统性重复 (Header/Collocation Stutter)
+### N005: 语料库例句开头短语/词条名系统性重复 – 修复中 (Batch 1 已完成)
 
-- 状态: 已确认系统性损坏, 待全部扫描后集中修复. 影响全库 275 处例句 (分布在 140 个独立短语/词条名中).
+- 状态: 全库扫描确认 232 处例句。按计划分批（<= 50 处/批）逐步提交修复。
+- 批次进度:
+  - Batch 1 (已修复): 涉及 part-002.txt 至 part-130.txt 共 37 个分片文件 50 处例句（如 Carbon monoxide, Mathematics, Pupils with physical disabilities, Hyphens, Multiples, Adverbs 等）。
 - 错误模式: 制作语料库例句时, 将例句首个主题词或搭配标签机械重复复制一次于句首.
-- 典型证据与分布:
-  - `Aerobic activity Aerobic activity is a form of training...` (part-099.txt)
-  - `Carbon monoxide Carbon monoxide is a poisonous gas...` (part-069.txt)
-  - `Catastrophic fragmentation Catastrophic fragmentation of asteroids...` (part-171.txt)
-  - `Completion accounts Completion accounts are prepared...` (part-092.txt)
-  - `Cultural differences Cultural differences can lead to...` (part-116.txt)
-  - `Working Model Working Model is award-winning desktop based software...` (part-014.txt, part-463.txt)
-  - `Background noise Background noise preventing speech reception...` (part-196.txt)
-  - `Stress and trauma Stress and trauma are encountered...` (part-160.txt)
-  - `Two point perspective Two point perspective is based on...` (part-420.txt)
-  - `Adverbs Adverbs describe verbs...` (part-006.txt)
-  - `Antidepressants Antidepressants with sedative effects...` (part-128.txt)
-  - `Auctions Auctions offer the most exciting...` (part-168.txt)
-  - `Benzodiazepines Benzodiazepines are much safer...` (part-366.txt, part-376.txt)
-- 待修建议: 修复时删除句首多余的重复单词/短语, 保留标准句首大写及原标签.
+- 回归测试: tests/test_dictionary_content.py SentenceInitialStutterN005BatchOneTests.
 
 ### N006: 例句内部连续词组断句重复损坏 – 已修复 / 部分 Won't fix
 
