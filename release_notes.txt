@@ -40,6 +40,11 @@ hostel (part-254.txt), protest (part-393.txt), sleep (part-429.txt), taste (part
 注: part-179.txt 中 "A A Gill" (即 A.A. Gill, 真实人名) 经确认后保留不改.
 涉及分片: part-132.txt 至 part-231.txt.
 
+7, 修复语料库例句开头短语/词条名系统性重复 (N005 第 3 批, 共 47 处).
+去除例句首部误拼贴的重复主题词/标签 (如 "Wallingford Wallingford...", "Gastric varices Gastric varices...", "Econometrics Econometrics...", "Secondary data Secondary data...", "Archelaus Archelaus..." 等).
+注: part-234.txt 中 "Ce Ce"、part-267.txt 中 "Chrys Chrys"、part-301.txt 中 "Gordon Gordon" 经确认属可能的人名/重叠名, 保留不改.
+涉及分片: part-235.txt 至 part-350.txt.
+
 v2026.11.14
 
 1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.

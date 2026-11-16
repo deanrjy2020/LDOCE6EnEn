@@ -99,14 +99,15 @@
 - 全库 exact source 搜索共 10 处, 9 records: r004322 bit, part-042.txt:20222, def#82; r009067 component, part-093.txt:7336, def#13; r009491 constituent, part-099.txt:8027, def#5; r023495 ingredient, part-253.txt:13054, def#5; r033577 part, part-355.txt:11512/13417, def#13/163; r034735 piece, part-367.txt:9450, def#67; r035687 portion, part-377.txt:20062, def#8; r041061 section, part-438.txt:11786, def#28; r041132 segment, part-439.txt:9185, def#5. 本批 lookup 已验证这些 records.
 - 下一动作: S5 核实原句与 salt 的具体所指. 确认修复措辞后, R1 逐副本同步并使用 focused regression test, 保留前例句及 constituent 定义. 当前未修复, 无 tests/build/md5 更新.
 
-### N005: 语料库例句开头短语/词条名系统性重复 – 修复中 (Batch 1 已完成)
+### N005: 语料库例句开头短语/词条名系统性重复 – 修复中 (Batch 1-3 已完成)
 
 - 状态: 全库扫描确认 232 处例句。按计划分批（<= 50 处/批）逐步提交修复。
 - 批次进度:
   - Batch 1 (已修复): 涉及 part-002.txt 至 part-130.txt 共 37 个分片文件 50 处例句（如 Carbon monoxide, Mathematics, Pupils with physical disabilities, Hyphens, Multiples, Adverbs 等）。
   - Batch 2 (已修复): 涉及 part-132.txt 至 part-231.txt 共 31 个分片文件 49 处例句（如 Groups, Smoking, Catastrophic fragmentation, Cultural differences, Auctions 等）。注: "A A Gill" (part-179.txt) 为真实人名，已跳过。
+  - Batch 3 (已修复): 涉及 part-235.txt 至 part-350.txt 共 47 处例句（如 Wallingford, Gastric varices, Econometrics, Secondary data, Archelaus 等）。注: "Ce Ce" (part-234.txt)、"Chrys Chrys" (part-267.txt)、"Gordon Gordon" (part-301.txt) 属可能的人名/重叠名，已跳过。
 - 错误模式: 制作语料库例句时, 将例句首个主题词或搭配标签机械重复复制一次于句首.
-- 回归测试: tests/test_dictionary_content.py SentenceInitialStutterN005BatchOneTests, SentenceInitialStutterN005BatchTwoTests.
+- 回归测试: tests/test_dictionary_content.py SentenceInitialStutterN005BatchOneTests, SentenceInitialStutterN005BatchTwoTests, SentenceInitialStutterN005BatchThreeTests.
 
 ### N006: 例句内部连续词组断句重复损坏 – 已修复 / 部分 Won't fix
 

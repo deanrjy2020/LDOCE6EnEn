@@ -557,5 +557,95 @@ class SentenceInitialStutterN005BatchTwoTests(unittest.TestCase):
                         self.assertIn(good_fragment, content, f'Clean fragment not found in {shard_rel}')
 
 
+class SentenceInitialStutterN005BatchThreeTests(unittest.TestCase):
+    """N005 Batch 3: sentence-initial duplicated topic/header stutter (47 items fixed,
+    skipped: Ce Ce idx=100, Chrys Chrys idx=111, Gordon Gordon idx=126)."""
+
+    SAMPLE_CHECKS = (
+        # (shard_rel, bad_fragment, good_fragment_or_empty)
+        ('dictionary/entries/part-235.txt',
+         '· </span>Wallingford Wallingford',
+         '· </span>Wallingford '),
+        ('dictionary/entries/part-242.txt',
+         '· </span>Gastric varices Gastric varices',
+         '· </span>Gastric varices '),
+        ('dictionary/entries/part-243.txt',
+         '· </span>Humour Humour',
+         '· </span>Humour '),
+        ('dictionary/entries/part-250.txt',
+         '· </span>Unemployment Unemployment',
+         '· </span>Unemployment '),
+        ('dictionary/entries/part-251.txt',
+         '· </span>Instruction Instruction',
+         '· </span>Instruction '),
+        ('dictionary/entries/part-258.txt',
+         '· </span>Restrictive practices Restrictive practices',
+         '· </span>Restrictive practices, in the form'),
+        ('dictionary/entries/part-268.txt',
+         '· </span>Shocked Shocked',
+         '· </span>Shocked '),
+        ('dictionary/entries/part-299.txt',
+         '· </span>Hyphens Hyphens',
+         '· </span>Hyphens, perhaps'),
+        ('dictionary/entries/part-299.txt',
+         '· </span>Secondary data Secondary data',
+         '· </span>Secondary data '),
+        ('dictionary/entries/part-301.txt',
+         '· </span>Econometrics Econometrics',
+         '· </span>Econometrics '),
+        ('dictionary/entries/part-302.txt',
+         '· </span>Price competition Price competition',
+         '· </span>Price competition '),
+        ('dictionary/entries/part-311.txt',
+         '· </span>Archelaus Archelaus',
+         '· </span>Archelaus, who was roughly'),
+        ('dictionary/entries/part-313.txt',
+         '· </span>Problem people Problem people',
+         '· </span>Problem people '),
+        ('dictionary/entries/part-316.txt',
+         '· </span>Kant Kant',
+         '· </span>Kant '),
+        ('dictionary/entries/part-331.txt',
+         '· </span>St Gilgen St Gilgen',
+         '· </span>St Gilgen '),
+        ('dictionary/entries/part-347.txt',
+         '· </span>Win-win Win-win',
+         '· </span>Win-win '),
+        # Preserved proper double-names (intentionally skipped)
+        ('dictionary/entries/part-234.txt',
+         '· </span>Ce Ce',
+         ''),  # presence check below
+        ('dictionary/entries/part-267.txt',
+         '· </span>Chrys Chrys',
+         ''),  # presence check below
+        ('dictionary/entries/part-301.txt',
+         '· </span>Gordon Gordon',
+         ''),  # presence check below
+    )
+
+    # Proper names that must still be present (skipped intentionally)
+    PRESERVED_DOUBLES = {
+        'dictionary/entries/part-234.txt': '· </span>Ce Ce',
+        'dictionary/entries/part-267.txt': '· </span>Chrys Chrys',
+        'dictionary/entries/part-301.txt': '· </span>Gordon Gordon',
+    }
+
+    def test_batch_three_stutter_removed(self):
+        for shard_rel, bad_fragment, good_fragment in self.SAMPLE_CHECKS:
+            if shard_rel in self.PRESERVED_DOUBLES and bad_fragment == self.PRESERVED_DOUBLES[shard_rel]:
+                # Intentionally skipped – should still be present
+                content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                self.assertIn(bad_fragment, content,
+                              f'Preserved double-name should still exist in {shard_rel}')
+            else:
+                with self.subTest(shard=shard_rel, bad=bad_fragment):
+                    content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                    self.assertNotIn(bad_fragment, content,
+                                     f'Stutter fragment still present in {shard_rel}')
+                    if good_fragment:
+                        self.assertIn(good_fragment, content,
+                                      f'Clean fragment not found in {shard_rel}')
+
+
 if __name__ == '__main__':
     unittest.main()
