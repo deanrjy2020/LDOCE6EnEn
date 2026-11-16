@@ -268,6 +268,32 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
 - 音频文件存在: `sound://hwd/bre/5/p028-000005954.mp3`.
 - 不修复原因: 替换为正确 IPA 需要出版方原文作为依据. 主词条 Hegira 音标 `/ˈhedʒərə, hɪˈdʒaɪrə/` 可参考, 但 "Hegira calendar" 组合音标未能从可靠来源核实, 不在缺乏证据的情况下自行填写.
 
+### 6. beautiful 词条中的 visions visions 句式 (N006)
+
+来源: CONTENT_AUDIT_PLAN.md N006, 对应历史队列 H08. 决定不修改正文, 保留现状.
+
+- 位置: `part-036.txt` (行 6684, 7484) 及 `part-558.txt` (行 1313), 共 3 处: `the most wonderful visions visions of a beautiful house...`.
+- 不修复原因: 原句具有修辞复叠或标点脱落特征, 在未确定原作者原本标点设计之前不擅自删改单词. 备选方案记录如下:
+  • 方案一：保留原意并修正标点（最自然、有文学感）"But before she died, she had the most wonderful visions—visions of a beautiful house, and of her deceased grandmother." (利用破折号引出具体内容，增强情感张力，适合故事或回忆录语境。)
+  • 方案二：删去重复词（最简洁、标准）"But before she died, she had the most wonderful visions of a beautiful house and her deceased grandmother." (直接去掉多余的 "visions"，句式最紧凑清晰。)
+  • 方案三：加强排比节奏（更具画面感）"But before she died, she had the most wonderful visions: a beautiful house, and her deceased grandmother." (用冒号总起，让幻象的具体画面更突出。)
+
+### 7. bathtub 例句中的口语重复与残句 (N006)
+
+来源: CONTENT_AUDIT_PLAN.md N006, 对应历史队列 H05. 决定不修复, 保留原状.
+
+- 位置: r003444 bathtub, `part-034.txt:19139`: `She got it her or she was in the or she was in the bathtub.`.
+- 不修复原因: 朗文官网在线页面存在完全一致的文本; 该例句本身包含口语残句与语病 (`She got it her...`), 属于录音语料直接转录, 保留原貌.
+
+### 8. right 与 motorist 例句中的口语重复强调 (N006)
+
+来源: CONTENT_AUDIT_PLAN.md N006, 对应历史队列 H07, H09. 决定不修复, 保留原状.
+
+- 位置:
+  - right: `part-420.txt:3359`, `part-544.txt:11797`: `Walk right at it and threaten to embrace it embrace it if you must.`.
+  - motorist: `part-318.txt:10873`, `part-356.txt:11400`: `And there he was he was held up and shown to passing motorists.`.
+- 不修复原因: 口语重复 (`embrace it embrace it`, `he was he was`) 属于口语强调或语流停顿/重启, 符合真实语料特征, 不作机械剔除.
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.

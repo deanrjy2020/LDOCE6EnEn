@@ -119,16 +119,16 @@
   - `Benzodiazepines Benzodiazepines are much safer...` (part-366.txt, part-376.txt)
 - 待修建议: 修复时删除句首多余的重复单词/短语, 保留标准句首大写及原标签.
 
-### N006: 例句内部连续词组断句重复损坏 (In-sentence Phrase Stutter)
+### N006: 例句内部连续词组断句重复损坏 – 已修复 / 部分 Won't fix
 
-- 状态: 已确认文本损坏, 待集中修复. 对应历史队列 H05, H07, H08, H09, H12.
-- 典型证据与分布:
-  - `bathtub` (part-034.txt, 2 处): `She got it her or she was in the or she was in the bathtub.` 多出重复短语 `or she was in the`.
-  - `descendant` (part-128.txt, part-134.txt, 8 处): `I don't care for the practice of polling because of polling because it is direct descendant...` 重复 `of polling because`.
-  - `right` (part-420.txt, part-544.txt, 2 处): `Walk right at it and threaten to embrace it embrace it if you must.` 重复 `embrace it`.
-  - `motorist` (part-318.txt, part-356.txt, 2 处): `And there he was he was held up and shown to passing motorists.` 重复 `he was`.
-  - `beautiful` (part-036.txt, part-558.txt, 3 处): `the most wonderful visions visions of a beautiful house` 重复 `visions`.
-- 待修建议: 去除断句时误重叠的连续词组.
+- 状态: 机械重复已修复，口语/修辞项已归入 Won't fix. 对应历史队列 H05, H07, H08, H09, H12.
+- 修复范围:
+  - `descendant` (part-128.txt: 2 处) & `direct` (part-134.txt: 2 处): 删除重复拼接的 `of polling because`，恢复为 `practice of polling because it is`。
+- Won't fix 范围 (见 README.md 第 6, 7, 8 项):
+  - `beautiful` (part-036.txt, part-558.txt, 3 处): `visions visions` 属修辞/标点问题，记录 3 种备选方案，保留正文不作删减。
+  - `bathtub` (part-034.txt: 1 处): 官网一致，口语录音转录残句，保留原貌。
+  - `right` (part-420.txt, part-544.txt: 2 处) & `motorist` (part-318.txt, part-356.txt: 2 处): 口语重复强调与语流停顿，符合语料特征，保留现状。
+- 回归测试: tests/test_dictionary_content.py DescendantPollingStutterN006Tests.
 
 
 ### N009: 学习与搭配区块空标题标签 – 已修复

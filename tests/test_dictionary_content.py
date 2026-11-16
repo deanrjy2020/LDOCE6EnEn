@@ -430,5 +430,23 @@ class EmptySecHeadingTagsN009Tests(unittest.TestCase):
                 self.assertNotIn(self.EMPTY_TAG, content, f'Empty secheading tag still found in {shard_rel}')
 
 
+class DescendantPollingStutterN006Tests(unittest.TestCase):
+    """N006: repeated 'of polling because' stutter in descendant example."""
+
+    SHARDS = (
+        'dictionary/entries/part-128.txt',
+        'dictionary/entries/part-134.txt',
+    )
+    BAD_PHRASE = 'because of polling because'
+    GOOD_PHRASE = "I don't care for the practice of polling because it is"
+
+    def test_descendant_stutter_removed(self):
+        for shard_rel in self.SHARDS:
+            with self.subTest(shard=shard_rel):
+                content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                self.assertNotIn(self.BAD_PHRASE, content, f'Stutter phrase still in {shard_rel}')
+                self.assertEqual(content.count(self.GOOD_PHRASE), 2, f'Expected 2 clean copies in {shard_rel}')
+
+
 if __name__ == '__main__':
     unittest.main()
