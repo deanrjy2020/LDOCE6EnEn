@@ -373,5 +373,35 @@ class FulfilProphecySpellingTests(unittest.TestCase):
         self.assertEqual(total_def, 1)
 
 
+class BrokenEntryLinksN010Tests(unittest.TestCase):
+    """N010: entry:// hrefs with diacritic or &amp; entity mismatch caused dead links."""
+
+    def _body_of_shard(self, shard_path):
+        return (ROOT / shard_path).read_text(encoding='utf-8')
+
+    def test_diacritic_links_corrected(self):
+        cases = [
+            ('dictionary/entries/part-314.txt', 'entry://\u00e0 la mode#', 'entry://a la mode#'),
+            ('dictionary/entries/part-065.txt', 'entry://cr\u00e8me caramel#', 'entry://creme caramel#'),
+            ('dictionary/entries/part-047.txt', 'entry://La Boh\u00e8me#', 'entry://La Boheme#'),
+            ('dictionary/entries/part-289.txt', 'entry://Garc\u00eda Lorca', 'entry://Garcia Lorca'),
+            ('dictionary/entries/part-300.txt', 'entry://Garc\u00eda M\u00e1rquez', 'entry://Garcia Marquez'),
+            ('dictionary/entries/part-507.txt', 'entry://Kempis, Thomas \u00e0#', 'entry://Kempis, Thomas a#'),
+            ('dictionary/entries/part-539.txt', 'entry://P\u00e9tain, Marshal Henri#', 'entry://Petain, Marshal Henri#'),
+        ]
+        for shard, bad, good in cases:
+            with self.subTest(shard=shard):
+                body = self._body_of_shard(shard)
+                self.assertNotIn(bad, body, f'Bad link {bad!r} still present in {shard}')
+                self.assertIn(good, body, f'Fixed link {good!r} not found in {shard}')
+
+    def test_ampersand_entity_links_corrected(self):
+        body = self._body_of_shard('dictionary/entries/part-399.txt')
+        for bad in ('entry://R &amp; B#', 'entry://R &amp; D#', 'entry://R &amp; R#'):
+            self.assertNotIn(bad, body, f'Bad link {bad!r} still present in part-399.txt')
+        for good in ('entry://R & B#', 'entry://R & D#', 'entry://R & R#'):
+            self.assertIn(good, body, f'Fixed link {good!r} not found in part-399.txt')
+
+
 if __name__ == '__main__':
     unittest.main()

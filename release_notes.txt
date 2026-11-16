@@ -8,6 +8,20 @@ vYYYY.MM.DD (next release)
 "fulfil a prophesy" -> "fulfil a prophecy" (2 处)
 "prophesy is fulfilled" -> "prophecy is fulfilled"  (1 处)
 
+2, 修复 10 处 entry:// 跳转链接中变音符和 HTML 实体编码错误导致的死链.
+变音符修正 (href 中与词典实际 key 不符):
+  "entry://à la mode#..." -> "entry://a la mode#..."  (part-314.txt)
+  "entry://crème caramel#..." -> "entry://creme caramel#..."  (part-065.txt)
+  "entry://La Bohème#..." -> "entry://La Boheme#..."  (part-047.txt)
+  "entry://García Lorca, Federico#..." -> "entry://Garcia Lorca, Federico#..."  (part-289.txt)
+  "entry://García Márquez, Gabriel#..." -> "entry://Garcia Marquez, Gabriel#..."  (part-300.txt)
+  "entry://Kempis, Thomas à#..." -> "entry://Kempis, Thomas a#..."  (part-507.txt)
+  "entry://Pétain, Marshal Henri#..." -> "entry://Petain, Marshal Henri#..."  (part-539.txt)
+HTML 实体修正 (href 中 &amp; 应为 &):
+  "entry://R &amp; B#..." -> "entry://R & B#..."  (part-399.txt)
+  "entry://R &amp; D#..." -> "entry://R & D#..."  (part-399.txt)
+  "entry://R &amp; R#..." -> "entry://R & R#..."  (part-399.txt)
+
 v2026.11.14
 
 1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.

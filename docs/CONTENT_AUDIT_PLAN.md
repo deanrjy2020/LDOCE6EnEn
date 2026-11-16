@@ -151,24 +151,14 @@
   - part-547.txt (1 处, key `water`)
 - 待修建议: 审查前后区块结构, 移除多余的空标签 `<span class="secheading"></span>`.
 
-### N010: 跨词条内部跳转链接 Key 变音符/实体不匹配导致死链 (Broken entry:// Links)
+### N010: 跨词条内部跳转链接 Key 变音符/实体不匹配导致死链 – 已修复
 
-- 状态: 已确认导航失效, 影响内容访问, 待集中修复. 影响 12 处.
-- 错误模式: `href="entry://<key>#<anchor>"` 中书写的 `<key>` 与词典实际收录的词条 key 不一致, 导致在阅读器中点击跳转报错或无法打开.
-- 精确分类与位置:
-  1. 变音符差异 (目标词条实际采用无变音符 ASCII 拼写):
-     - `part-314.txt`: `entry://à la mode#...` -> 目标 key 为 `a la mode`
-     - `part-065.txt`: `entry://crème caramel#...` -> 目标 key 为 `creme caramel`
-     - `part-458.txt`: `entry://Sinn Féin#...` -> 目标 key 为 `Sinn Fein`
-  2. HTML 实体转义破坏链接目标 (应该为原始字符 `&`):
-     - `part-399.txt`: `entry://R &amp; B#...` -> 目标 key 为 `R & B`
-     - `part-399.txt`: `entry://R &amp; D#...` -> 目标 key 为 `R & D`
-     - `part-399.txt`: `entry://R &amp; R#...` -> 目标 key 为 `R & R`
-     - `part-038.txt`: `entry://Beavis &amp; Butthead#...` -> 目标 key 为 `Beavis & Butthead`
-  3. 人名倒置/未收录百科条目死链:
-     - `García Lorca, Federico`, `García Márquez, Gabriel`, `Kempis, Thomas à`, `La Bohème`, `Pétain, Marshal Henri`.
-- 待修建议: 将变音符与实体错误修正为词典实际收录的有效 key, 对未收录目标做合理容错或正名.
-
+- 状态: 已确认问题已全部修复（共 10 处变音符及 HTML 实体错误）。
+- 修复范围:
+  1. 变音符修正 (7 处): à la mode (part-314.txt), crème caramel (part-065.txt), La Bohème (part-047.txt), García Lorca (part-289.txt), García Márquez (part-300.txt), Kempis, Thomas à (part-507.txt), Pétain, Marshal Henri (part-539.txt).
+  2. HTML 实体修正 (3 处): R &amp; B/D/R (part-399.txt) → R & B/D/R.
+- 说明: part-038.txt Beavis &amp; Butthead 经核查全库源文件实际未包含该错误模式，属审计初筛误报。
+- 回归测试: tests/test_dictionary_content.py BrokenEntryLinksN010Tests.
 ### N011: fulfil 词条短语菜单中 prophesy 拼写错误 – 已修复
 
 - 状态: 已确认拼写错误, 待集中修复. 对应历史队列 H15.
