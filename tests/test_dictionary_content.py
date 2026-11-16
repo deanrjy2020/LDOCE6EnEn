@@ -501,5 +501,61 @@ class SentenceInitialStutterN005BatchOneTests(unittest.TestCase):
                 self.assertIn(good_fragment, content, f'Clean fragment not found in {shard_rel}')
 
 
+class SentenceInitialStutterN005BatchTwoTests(unittest.TestCase):
+    """N005 Batch 2: sentence-initial duplicated topic/header stutter (49 items, skipped A.A. Gill)."""
+
+    SAMPLE_CHECKS = (
+        ('dictionary/entries/part-132.txt',
+         '· </span>Groups Groups',
+         '· </span>Groups, like the people that comprise them'),
+        ('dictionary/entries/part-132.txt',
+         '· </span>Pupils with impaired vision Pupils with impaired vision',
+         '· </span>Pupils with impaired vision will obviously'),
+        ('dictionary/entries/part-139.txt',
+         '· </span>Smoking Smoking',
+         '· </span>Smoking, of either cigarettes'),
+        ('dictionary/entries/part-144.txt',
+         '· </span>Chrys Chrys',
+         '· </span>Chrys recommends a'),
+        ('dictionary/entries/part-160.txt',
+         '· </span>Stress and trauma Stress and trauma',
+         '· </span>Stress and trauma are'),
+        ('dictionary/entries/part-168.txt',
+         '· </span>Auctions Auctions',
+         '· </span>Auctions offer the'),
+        ('dictionary/entries/part-168.txt',
+         '· </span>Giulianova Giulianova',
+         '· </span>Giulianova is an'),
+        ('dictionary/entries/part-171.txt',
+         '· </span>Catastrophic fragmentation Catastrophic fragmentation',
+         '· </span>Catastrophic fragmentation is a likely means'),
+        ('dictionary/entries/part-196.txt',
+         '· </span>Background noise Background noise',
+         '· </span>Background noise preventing speech reception'),
+        ('dictionary/entries/part-218.txt',
+         '· </span>Primary Primary',
+         '· </span>Primary publishing remains'),
+        ('dictionary/entries/part-224.txt',
+         '· </span>Cultural differences Cultural differences',
+         '· </span>Cultural differences are often the'),
+        # Confirm A.A. Gill was NOT changed (intentionally skipped)
+        ('dictionary/entries/part-179.txt',
+         '· </span>A A Gill',
+         ''),
+    )
+
+    def test_batch_two_stutter_removed(self):
+        for shard_rel, bad_fragment, good_fragment in self.SAMPLE_CHECKS:
+            with self.subTest(shard=shard_rel, bad=bad_fragment):
+                content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                if bad_fragment == '· </span>A A Gill':
+                    # This was intentionally skipped – should still be present
+                    self.assertIn(bad_fragment, content, f'A A Gill should be preserved in {shard_rel}')
+                else:
+                    self.assertNotIn(bad_fragment, content, f'Stutter fragment still in {shard_rel}')
+                    if good_fragment:
+                        self.assertIn(good_fragment, content, f'Clean fragment not found in {shard_rel}')
+
+
 if __name__ == '__main__':
     unittest.main()

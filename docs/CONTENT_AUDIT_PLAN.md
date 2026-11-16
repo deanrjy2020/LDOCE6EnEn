@@ -104,8 +104,9 @@
 - 状态: 全库扫描确认 232 处例句。按计划分批（<= 50 处/批）逐步提交修复。
 - 批次进度:
   - Batch 1 (已修复): 涉及 part-002.txt 至 part-130.txt 共 37 个分片文件 50 处例句（如 Carbon monoxide, Mathematics, Pupils with physical disabilities, Hyphens, Multiples, Adverbs 等）。
+  - Batch 2 (已修复): 涉及 part-132.txt 至 part-231.txt 共 31 个分片文件 49 处例句（如 Groups, Smoking, Catastrophic fragmentation, Cultural differences, Auctions 等）。注: "A A Gill" (part-179.txt) 为真实人名，已跳过。
 - 错误模式: 制作语料库例句时, 将例句首个主题词或搭配标签机械重复复制一次于句首.
-- 回归测试: tests/test_dictionary_content.py SentenceInitialStutterN005BatchOneTests.
+- 回归测试: tests/test_dictionary_content.py SentenceInitialStutterN005BatchOneTests, SentenceInitialStutterN005BatchTwoTests.
 
 ### N006: 例句内部连续词组断句重复损坏 – 已修复 / 部分 Won't fix
 
