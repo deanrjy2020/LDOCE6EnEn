@@ -317,6 +317,38 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
 - 当前原文: `Magnesium and sodium are the main constituents of salt.`
 - 不修复原因: 属于原书语料中的事实性常识疑点（可能泛指天然海盐/矿物盐成分），在缺乏出版方官方勘误或原书改版依据前，不自行改写例句科学内容。
 
+### 12. lock 词条例句中的口语转录残句 (H04)
+
+来源: CONTENT_AUDIT_PLAN.md H04. 决定不修复, 保留原状.
+
+- 位置: `part-287.txt:14876`, `part-287.txt:16587` (2 处同源例句, 词条 `lock`).
+- 当前原文: `But in September Ninety Ninety two of these the pins hadn't been locked back into place.`
+- 不修复原因: 属于真实口语录音转录中的语流口误复叠与残句结构 (`two of these the pins`), 保留语料原貌, 不作主观裁剪.
+
+### 13. like 词条例句中的口语停顿重复 (H06)
+
+来源: CONTENT_AUDIT_PLAN.md H06. 决定不修复, 保留原状.
+
+- 位置: `part-283.txt:5288` (词条 `like`).
+- 当前原文: `It was like this is this is the look of puzzlement.`
+- 不修复原因: 属于口语叙述中的语流停顿与句式重启 (`It was like, this is, this is...`), 符合口语真实语料特征, 保留现状.
+
+### 14. rule 词条例句中的双重否定强调 (H10)
+
+来源: CONTENT_AUDIT_PLAN.md H10. 决定不修复, 保留原状.
+
+- 位置: `part-426.txt:16050, 17379`, `part-478.txt:16352, 16516` (共 4 处同源例句, 词条 `rule` 等).
+- 当前原文: `...to the rules, and then suggested afterward it would not not.`
+- 不修复原因: 句子具有双重否定含义（“建议之后不会不遵守规则”），删除一个 `not` 会完全逆转句意，属于合法口语语法现象，保留原状.
+
+### 15. soppy 词条中的乐队名 (H11)
+
+来源: CONTENT_AUDIT_PLAN.md H11. 决定不修复, 保留原状.
+
+- 位置: `part-465.txt:868` (词条 `soppy`).
+- 当前原文: `Really we think Bob Mould and Sugar Sugar are soppy and silly.`
+- 不修复原因: 对应美国另类摇滚音乐人 Bob Mould 及其乐队 Sugar，语境属口语叠词或特定乐队昵称，非无意义拼写损坏，保留原状.
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.

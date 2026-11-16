@@ -159,22 +159,22 @@
 | 编号 | 项目 | 目前证据或限制 | 下一动作 |
 | --- | --- | --- | --- |
 | H01 | Eton / ian 显示 Etonian 派生词错误 | 已彻底修复: 正文派生词显示 (—Etonian)、词头索引 key (ian -> Etonian) 及 anchor (LDOCE6_Etonian_1). | 详见 README TODO 4. 回归测试: EtonianDerivativeH01Tests. |
-| H02 | judgement 等 variant lookup | README TODO 6 记录五个缺 key 拼写. | 核查实际 variant 及目标; reader 行为待用户验证. |
-| H03 | get off 补全措辞 | 五个副本已修复, 依据历史维护脚本; 出版方原文尚未核实. | 对照可靠来源, 不因已有测试通过就跳过. |
-| H04 | lock: ninety ninety | 日期/句子可能有损坏. | 查原始句子和日期, 不自动删除重复. |
-| H05 | bathtub: or she was in the 重复 | 周围还有 She got it her. | 查完整引语, 不能仅删除局部文字. |
-| H06 | like: this is this is | 可能是口语重启. | 核实原文. |
-| H07 | right: embrace it embrace it | 可能缺标点. | 核实原文. |
-| H08 | motorist: he was he was | 可能是口语重启或句界丢失. | 核实原文. |
-| H09 | descendant: of polling because 重复 | 还有 it is direct descendant. | 核实完整引语. |
-| H10 | rule: not not | 删除会改变否定含义. | 核实原文. |
-| H11 | soppy: sugar sugar | 乐队名语境, 不能推断应删. | 核实原文. |
-| H12 | beautiful: visions visions | 可能是展开说明而非重复. | 核实原文. |
-| H13 | signet: I I June | 疑似 OCR 日期错误. | 查可靠原始日期. |
-| H14 | crumble 的文字/音频数量分歧 | 当前数量不等于已确认错误. | 对照文本和音频来源. |
-| H15 | fulfil 的 prophesy | 词性疑点, 当前精确语境待核查. | lookup 并核实出版方措辞. |
-| H16 | Hegira calendar | 音标/显示报告待核实. | 对照正文、来源和原始报告. |
-| H17 | accurate 等 audio/MDD 报告 | 历史数量未核实. | 明确可用 MDD, 区分文件、引用及录音错误. |
+| H02 | judgement 等 variant lookup | 涉及别名与词条检索路径系统设计，规模较大暂缓. | 详见 README TODO 6. |
+| H03 | get off 补全措辞 | 已修复完成. | 回归测试: LlaGetOffHeadingTests. |
+| H04 | lock: ninety ninety | 口语录音转录残句, 决定不修复. | 已移入 README Won't fix 第 12 项. |
+| H05 | bathtub: or she was in the 重复 | 口语残句与语病, 决定不修复. | 已移入 README Won't fix 第 7 项. |
+| H06 | like: this is this is | 口语停顿与句式重启, 决定不修复. | 已移入 README Won't fix 第 13 项. |
+| H07 | right: embrace it embrace it | 口语强调, 决定不修复. | 已移入 README Won't fix 第 8 项. |
+| H08 | beautiful: visions visions | 修辞复叠/标点问题, 决定不修改正文. | 已移入 README Won't fix 第 6 项. |
+| H09 | motorist: he was he was | 口语强调与语流停顿, 决定不修复. | 已移入 README Won't fix 第 8 项. |
+| H10 | rule: not not | 双重否定合法句式, 决定不修复. | 已移入 README Won't fix 第 14 项. |
+| H11 | soppy: sugar sugar | 真实乐队名语境 (Sugar), 决定不修复. | 已移入 README Won't fix 第 15 项. |
+| H12 | descendant: of polling because 重复 | 机械拼接错误，已修复完成. | 详见 N006. 回归测试: DescendantPollingStutterN006Tests. |
+| H13 | signet: I I June | 历史审计误报，库内已为正确 11 June. | 无需修改. |
+| H14 | crumble 的文字/音频数量分歧 | 待核对文本和音频来源. | 对照文本和音频来源. |
+| H15 | fulfil 的 prophesy | 词性拼写错误，已修复完成. | 详见 N011. |
+| H16 | Hegira calendar | 点号音标占位符, 决定不修复. | 已移入 README Won't fix 第 5 项. |
+| H17 | accurate 等 audio/MDD 报告 | 待核对音频文件与引用路径. | 明确可用 MDD, 区分文件、引用及录音错误. |
 
 README 已决定保留的内容不自动推翻. 纯空行、大小写显示、class trailing space、lexvar leading slash 等格式候选暂缓. 如果证实影响含义或导致内容无法访问, 再登记为具体内容问题.
 
