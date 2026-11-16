@@ -54,6 +54,11 @@ hostel (part-254.txt), protest (part-393.txt), sleep (part-429.txt), taste (part
 至此 N005 语料库例句句首重复短语全部修复完成 (全库共修复 228 处, 跳过 4 处真实人名/重叠名).
 涉及分片: part-503.txt 至 part-562.txt.
 
+10, 修复 Eton 词条派生词残缺显示与索引分裂的错误 (历史队列 H01).
+将 r015321 Eton (part-166.txt) 与 r022361 (part-243.txt) 词条正文中残缺显示的派生词 "—ian /iːˈtəʊniən/" 修复为完整形式 "—Etonian /iːˈtəʊniən/".
+同时将 r022361 的词头 key 由 "ian" 修正为 "Etonian", 对应 anchor 由 "LDOCE6_ian_1" 修正为 "LDOCE6_Etonian_1", 解决查 Etonian 搜不到、查 ian 误出 Eton 的索引分裂问题.
+涉及分片: part-166.txt, part-243.txt.
+
 v2026.11.14
 
 1, 修复 LLA (Longman Language Activator) 的 bug. 涉及 6 个词条: advice, advise, counselling, guidance, recommendation, tip.

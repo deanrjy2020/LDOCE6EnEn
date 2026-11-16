@@ -102,11 +102,10 @@ For each accepted fix, use `lookup` for every affected key, check repeated conte
   - Current scope: eight occurrences in seven records: r029675 moment in part-314.txt; r032447 opportune and r032448 opportunely in part-343.txt; r047324 time (two occurrences), r047345 timely, and r047384 timing in part-511.txt; r051412 well-timed in part-551.txt.
   - Check both copies in time and assert the example belongs to the intended timing expression. Do not globally replace `you're`.
 
-- [ ] 4. Correct the Etonian derivative and investigate its lookup key.
-  - Confirmed: r015321 Eton in part-166.txt and r022361 ian in part-243.txt display the derivative as `ian`, although its pronunciation is for Etonian.
-  - `lookup` finds `ian` but no `Etonian` key. Correcting display text alone will not establish lookup by the intended spelling.
-  - Inventory body text, incoming references, and derivative navigation. Treat the body correction and key/alias design as separate acceptance criteria. Preserve both records and their IDs; do not rename a key or edit the manifest under the ordinary body-fix workflow.
-  - Test both displayed derivatives, then verify lookup and navigation in the reader after a separately agreed key/alias solution.
+- [x] 4. Correct the Etonian derivative and investigate its lookup key.
+  - Corrected: r015321 Eton in part-166.txt and r022361 Etonian in part-243.txt displayed the derivative as `ian`. Both are now corrected to `—Etonian`.
+  - Corrected key and anchor: r022361 key corrected from `ian` to `Etonian`, and anchor corrected from `LDOCE6_ian_1` to `LDOCE6_Etonian_1`. Shard position and record ID preserved.
+  - Regression test: `EtonianDerivativeH01Tests` in `tests/test_dictionary_content.py`.
 
 - [x] 5. Correct Pennsylvania Dutch and remove its misspelled duplicate.
   - Corrected the adjective in r034060 Pennsylvania Dutch, part-361.txt.

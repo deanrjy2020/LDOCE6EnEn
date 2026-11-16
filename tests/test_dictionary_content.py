@@ -753,5 +753,37 @@ class SentenceInitialStutterN005BatchFiveTests(unittest.TestCase):
                                   f'Clean fragment not found in {shard_rel}')
 
 
+class EtonianDerivativeH01Tests(unittest.TestCase):
+    """H01: Etonian derivative displayed as 'ian' in Eton (part-166) and ian (part-243), with key and anchor corrected."""
+
+    TARGET_SHARDS = ('dictionary/entries/part-166.txt', 'dictionary/entries/part-243.txt')
+    BAD_FRAGMENT = '<span class="deriv"><span>—</span>ian</span>'
+    GOOD_FRAGMENT = '<span class="deriv"><span>—</span>Etonian</span>'
+    PRON_FRAGMENT = '<span class="pron">iːˈtəʊniən</span>'
+    BAD_ANCHOR = 'LDOCE6_ian_1'
+    GOOD_ANCHOR = 'LDOCE6_Etonian_1'
+
+    def test_etonian_derivative_corrected(self):
+        for shard_rel in self.TARGET_SHARDS:
+            with self.subTest(shard=shard_rel):
+                content = (ROOT / shard_rel).read_text(encoding='utf-8')
+                self.assertNotIn(self.BAD_FRAGMENT, content, f'Truncated derivative still in {shard_rel}')
+                self.assertIn(self.GOOD_FRAGMENT, content, f'Corrected Etonian derivative missing from {shard_rel}')
+                self.assertIn(self.PRON_FRAGMENT, content, f'Etonian pronunciation missing from {shard_rel}')
+
+    def test_etonian_key_and_anchor_corrected(self):
+        part243 = (ROOT / 'dictionary/entries/part-243.txt').read_text(encoding='utf-8')
+        self.assertNotIn(self.BAD_ANCHOR, part243, 'Stale LDOCE6_ian_1 anchor still present in part-243.txt')
+        self.assertIn(self.GOOD_ANCHOR, part243, 'Corrected LDOCE6_Etonian_1 anchor missing from part-243.txt')
+
+        etonian_records = lookup_records(PROJECT, 'Etonian')
+        self.assertEqual(len(etonian_records), 1, 'Lookup for Etonian should return exactly one record')
+        self.assertEqual(etonian_records[0]['id'], 'r022361')
+        self.assertEqual(etonian_records[0]['file'], 'entries/part-243.txt')
+
+        ian_records = lookup_records(PROJECT, 'ian')
+        self.assertEqual(len(ian_records), 0, 'Lookup for ian should not return any records')
+
+
 if __name__ == '__main__':
     unittest.main()

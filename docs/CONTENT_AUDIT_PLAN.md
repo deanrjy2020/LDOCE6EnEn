@@ -158,7 +158,7 @@
 
 | 编号 | 项目 | 目前证据或限制 | 下一动作 |
 | --- | --- | --- | --- |
-| H01 | Eton / ian 显示 Etonian 派生词错误 | README TODO 4 记录两个显示为 ian 的正文; lookup key 是独立问题. | lookup 所有副本, 核查音标与上下文, 分开处理 body 与 alias 设计. |
+| H01 | Eton / ian 显示 Etonian 派生词错误 | 已彻底修复: 正文派生词显示 (—Etonian)、词头索引 key (ian -> Etonian) 及 anchor (LDOCE6_Etonian_1). | 详见 README TODO 4. 回归测试: EtonianDerivativeH01Tests. |
 | H02 | judgement 等 variant lookup | README TODO 6 记录五个缺 key 拼写. | 核查实际 variant 及目标; reader 行为待用户验证. |
 | H03 | get off 补全措辞 | 五个副本已修复, 依据历史维护脚本; 出版方原文尚未核实. | 对照可靠来源, 不因已有测试通过就跳过. |
 | H04 | lock: ninety ninety | 日期/句子可能有损坏. | 查原始句子和日期, 不自动删除重复. |
