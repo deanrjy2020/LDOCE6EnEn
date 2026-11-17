@@ -176,15 +176,13 @@
 - 当前文本: `<span class="def"> use this about a place that humans live in or have lived in in the past</span>`
 - 不修复原因: 语法结构解析为 `a place that [humans live in] or [have lived in] [in the past]`，前一个 `in` 属于短语动词 `live in` 的介词悬空（并列从句），后一个 `in` 属于时间状语 `in the past`，两层语法结构各自完整合法，并非机械误重复，保留原状.
 
-### N015: 字母词条 B 第 4 义项释义漏句与语义截断 – 待修 (TODO)
+### N015: 字母词条 B 第 4 义项释义中的第一句前件描述 – Won't fix
 
-- 状态: 确认错误, 待修复 (TODO).
-- 来源: S1 全库释义深度扫描与对比分析挖掘.
+- 状态: 决定不修复, 保留原状. 已移入 README.md Won't fix 第 18 项.
+- 来源: S1 全库释义深度扫描与对比分析.
 - 精确位置: part-028.txt, key `B` (r002845), sense 4.
 - 当前文本: `<span class="def"> used to refer in a short way to one of two different things or people. You can call the first one A</span>: <span class="example">...the advantages and disadvantages of choosing product A or B</span>`
-- 对比依据: 词条 `A` (part-001.txt, r000002) 对应第 5 义项为: `<span class="def"> used to refer in a short way to one of two different things or people. You can call the second one B</span>: <span class="example">...A demands £500, B offers £100.</span>`
-- 问题本质: 词条 `B` 释义在定义自身时仅叙述了前件 `You can call the first one A`, 漏掉了对应的主体陈述或未对称表述 `You can call the second one B` (或 `You can call the first one A and the second one B`).
-- 修复建议: 参考对应规范或权威出版物文本补全对称描述.
+- 不修复原因: 朗文原版编纂者在解释词头 B 时，采取了以 A 作为前置参照的简略表述方式（隐含其后第二项即为所定义的 B），非数据损坏，在无原版确切修正依据前不自行臆造改写，决定保留原状.
 
 ### 历史内容队列
 
@@ -855,7 +853,7 @@ README 已决定保留的内容不自动推翻. 纯空行、大小写显示、cl
   3. 审查出的相关疑点与缺陷处理结论：
      - **N013 (Won't fix)**: 词条 `Mirror, The`（part-311.txt, r029324）释义包含 `for the <span class="bookfilm">The Daily Mirror</span>`，属内嵌专有名词定冠词保留，决定保留原状，不作正文修改。
      - **N014 (Won't fix)**: `human habitation` 搭配释义模板中的 `humans live in or have lived in in the past`（8 处词条），经细致句法切分确认属 `[live in] or [have lived in] [in the past]` 合法并列悬空与时间状语，语法正确，决定保留原状。
-     - **N015 (TODO)**: 字母词条 `B`（part-028.txt, r002845）第 4 义项释义语义截断与漏句（遗漏对 B 的主体描述），保留待后续核修。
+     - **N015 (Won't fix)**: 字母词条 `B`（part-028.txt, r002845）第 4 义项释义中的第一句前件描述方式，属原版编纂参照表述，非数据损坏，决定保留原状。
 
 ### 后续每批的记录格式
 

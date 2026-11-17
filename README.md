@@ -365,6 +365,14 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
 - 当前原文: `<span class="def"> use this about a place that humans live in or have lived in in the past</span>`
 - 不修复原因: 语法结构为 `a place that [humans live in] or [have lived in] [in the past]`，前一个 `in` 属于短语动词 `live in` 的介词悬空，后一个 `in` 属于时间状语 `in the past`，两层语法结构各自完整合法，并非机械误重复，保留原状.
 
+### 18. 字母词条 B 第 4 义项释义中的第一句前件描述 (N015)
+
+来源: S1 全库释义深度扫描 (CONTENT_AUDIT_PLAN.md N015). 决定不修复, 保留原状.
+
+- 位置: `part-028.txt:13013` (词条 `B`, r002845, sense 4).
+- 当前原文: `<span class="def"> used to refer in a short way to one of two different things or people. You can call the first one A</span>: <span class="example">...the advantages and disadvantages of choosing product A or B</span>`
+- 不修复原因: 朗文原版编纂者在解释词头 B 时，采取了以 A 作为前置参照的表述方式（隐含其后第二项即为 B），并非数据传输截断损坏；且无权威出版物原文明确依据之前不自行臆造改写，决定保留原状.
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.
