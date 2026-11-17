@@ -349,6 +349,22 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
 - 当前原文: `Really we think Bob Mould and Sugar Sugar are soppy and silly.`
 - 不修复原因: 对应美国另类摇滚音乐人 Bob Mould 及其乐队 Sugar，语境属口语叠词或特定乐队昵称，非无意义拼写损坏，保留原状.
 
+### 16. Mirror, The 词条释义机械重复冠词 the The (N013)
+
+来源: S1 全库释义深度扫描 (CONTENT_AUDIT_PLAN.md N013). 决定不修复, 保留原状.
+
+- 位置: `part-311.txt:21608` (词条 `Mirror, The`, r029324).
+- 当前原文: `<span class="def">another name for the <span class="bookfilm">The Daily Mirror</span></span>`
+- 不修复原因: 属于内嵌 `<span class="bookfilm">` 书报专名完整保留专有名词定冠词 `The Daily Mirror` 与外层引导词 `for the` 的结构重叠，为既有标记层级特征，决定不修改正文，保留原状.
+
+### 17. human habitation 释义中的 live in or have lived in in the past (N014)
+
+来源: S1 全库释义深度扫描 (CONTENT_AUDIT_PLAN.md N014). 决定不修复, 保留原状.
+
+- 位置: 共 8 处: r002079 `area`, r020231 `habitation`, r022113 `human`, r023500 `inhabit`, r023501 `inhabitable`, r031908 `occupied`, r035638 `populate`, r038806 `residential`.
+- 当前原文: `<span class="def"> use this about a place that humans live in or have lived in in the past</span>`
+- 不修复原因: 语法结构为 `a place that [humans live in] or [have lived in] [in the past]`，前一个 `in` 属于短语动词 `live in` 的介词悬空，后一个 `in` 属于时间状语 `in the past`，两层语法结构各自完整合法，并非机械误重复，保留原状.
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.

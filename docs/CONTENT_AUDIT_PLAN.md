@@ -152,19 +152,18 @@
 - 精确位置: part-231.txt, key `Hegira calendar` (r021035).
 - 不修复原因: 替换需要出版方原文依据, 当前无法从可靠来源核实 "Hegira calendar" 组合音标, 不自行填写.
 
-### N013: Mirror, The 词条释义机械重复冠词 the The – 待修 (TODO)
+### N013: Mirror, The 词条释义机械重复冠词 the The – Won't fix
 
-- 状态: 确认错误, 待修复 (TODO).
-- 来源: S1 全库释义深度扫描挖掘.
+- 状态: 决定不修复, 保留原状. 已移入 README.md Won't fix 第 16 项.
+- 来源: S1 全库释义深度扫描.
 - 精确位置: part-311.txt, key `Mirror, The` (r029324).
 - 当前文本: `<span class="def">another name for the <span class="bookfilm">The Daily Mirror</span></span>`
-- 问题本质: 外层已包含定冠词 `for the`, 内层书名/报纸名标签 `<span class="bookfilm">` 又包含 `The`, 导致阅读器渲染展示为机械重复双冠词 `another name for the The Daily Mirror`.
-- 修复建议: 将 `another name for the <span class="bookfilm">The Daily Mirror</span>` 修正为 `another name for <span class="bookfilm">The Daily Mirror</span>` 或 `another name for the <span class="bookfilm">Daily Mirror</span>`.
+- 不修复原因: 属于内嵌 `<span class="bookfilm">` 书报专名完整保留专有名词定冠词 `The Daily Mirror` 与外层引导词 `for the` 的结构重叠，为既有标记层级特征，决定不修改正文，保留原状.
 
-### N014: human habitation 搭配释义模板机械重复介词 in in – 待修 (TODO)
+### N014: human habitation 搭配释义模板中的 in in the past – Won't fix
 
-- 状态: 确认错误, 待修复 (TODO). 共涉及 8 个词条 8 处副本.
-- 来源: S1 全库释义深度扫描挖掘.
+- 状态: 决定不修复, 保留原状. 已移入 README.md Won't fix 第 17 项.
+- 来源: S1 全库释义深度扫描. 共涉及 8 个词条 8 处副本.
 - 精确位置:
   - r002079 `area` (part-020.txt)
   - r020231 `habitation` (part-221.txt)
@@ -175,8 +174,7 @@
   - r035638 `populate` (part-377.txt)
   - r038806 `residential` (part-414.txt)
 - 当前文本: `<span class="def"> use this about a place that humans live in or have lived in in the past</span>`
-- 问题本质: `lived in in the past` 中介词 `in` 出现机械连续重复, 属模板录入错误.
-- 修复建议: 统一将 `have lived in in the past` 修正为 `have lived in the past`.
+- 不修复原因: 语法结构解析为 `a place that [humans live in] or [have lived in] [in the past]`，前一个 `in` 属于短语动词 `live in` 的介词悬空（并列从句），后一个 `in` 属于时间状语 `in the past`，两层语法结构各自完整合法，并非机械误重复，保留原状.
 
 ### N015: 字母词条 B 第 4 义项释义漏句与语义截断 – 待修 (TODO)
 
@@ -854,10 +852,10 @@ README 已决定保留的内容不自动推翻. 纯空行、大小写显示、cl
 - 结论:
   1. 734 组 function_word_ending 中绝大部分均为自然英语定义中合法的 Preposition Stranding（介词悬空，如 "...deal with", "...care for", "...pay for", "...choose from"）或动词不定式省略（"...want to"），未发现缺失宾语的非法机械截断。
   2. 1,385 组 short 均为词典常规简短释义、同义词指向、缩写或词性引申定义（如 'a zoo', 'evening', 'dyslexia', 'very boring' 等），属正常编纂风格。
-  3. 成功挖掘出 3 项高价值正文缺陷，均已立项登记至【集中问题清单】待后续修复：
-     - **N013 (TODO)**: 词条 `Mirror, The`（part-311.txt, r029324）释义机械重复冠词 `the The`。
-     - **N014 (TODO)**: `human habitation` 搭配释义模板机械重复介词 `in in`（共涉及 `area`, `habitation`, `human`, `inhabit`, `inhabitable`, `occupied`, `populate`, `residential` 8 处词条）。
-     - **N015 (TODO)**: 字母词条 `B`（part-028.txt, r002845）第 4 义项释义语义截断与漏句（遗漏对 B 的主体描述）。
+  3. 审查出的相关疑点与缺陷处理结论：
+     - **N013 (Won't fix)**: 词条 `Mirror, The`（part-311.txt, r029324）释义包含 `for the <span class="bookfilm">The Daily Mirror</span>`，属内嵌专有名词定冠词保留，决定保留原状，不作正文修改。
+     - **N014 (Won't fix)**: `human habitation` 搭配释义模板中的 `humans live in or have lived in in the past`（8 处词条），经细致句法切分确认属 `[live in] or [have lived in] [in the past]` 合法并列悬空与时间状语，语法正确，决定保留原状。
+     - **N015 (TODO)**: 字母词条 `B`（part-028.txt, r002845）第 4 义项释义语义截断与漏句（遗漏对 B 的主体描述），保留待后续核修。
 
 ### 后续每批的记录格式
 
