@@ -152,6 +152,42 @@
 - 精确位置: part-231.txt, key `Hegira calendar` (r021035).
 - 不修复原因: 替换需要出版方原文依据, 当前无法从可靠来源核实 "Hegira calendar" 组合音标, 不自行填写.
 
+### N013: Mirror, The 词条释义机械重复冠词 the The – 待修 (TODO)
+
+- 状态: 确认错误, 待修复 (TODO).
+- 来源: S1 全库释义深度扫描挖掘.
+- 精确位置: part-311.txt, key `Mirror, The` (r029324).
+- 当前文本: `<span class="def">another name for the <span class="bookfilm">The Daily Mirror</span></span>`
+- 问题本质: 外层已包含定冠词 `for the`, 内层书名/报纸名标签 `<span class="bookfilm">` 又包含 `The`, 导致阅读器渲染展示为机械重复双冠词 `another name for the The Daily Mirror`.
+- 修复建议: 将 `another name for the <span class="bookfilm">The Daily Mirror</span>` 修正为 `another name for <span class="bookfilm">The Daily Mirror</span>` 或 `another name for the <span class="bookfilm">Daily Mirror</span>`.
+
+### N014: human habitation 搭配释义模板机械重复介词 in in – 待修 (TODO)
+
+- 状态: 确认错误, 待修复 (TODO). 共涉及 8 个词条 8 处副本.
+- 来源: S1 全库释义深度扫描挖掘.
+- 精确位置:
+  - r002079 `area` (part-020.txt)
+  - r020231 `habitation` (part-221.txt)
+  - r022113 `human` (part-240.txt)
+  - r023500 `inhabit` (part-253.txt)
+  - r023501 `inhabitable` (part-253.txt)
+  - r031908 `occupied` (part-336.txt)
+  - r035638 `populate` (part-377.txt)
+  - r038806 `residential` (part-414.txt)
+- 当前文本: `<span class="def"> use this about a place that humans live in or have lived in in the past</span>`
+- 问题本质: `lived in in the past` 中介词 `in` 出现机械连续重复, 属模板录入错误.
+- 修复建议: 统一将 `have lived in in the past` 修正为 `have lived in the past`.
+
+### N015: 字母词条 B 第 4 义项释义漏句与语义截断 – 待修 (TODO)
+
+- 状态: 确认错误, 待修复 (TODO).
+- 来源: S1 全库释义深度扫描与对比分析挖掘.
+- 精确位置: part-028.txt, key `B` (r002845), sense 4.
+- 当前文本: `<span class="def"> used to refer in a short way to one of two different things or people. You can call the first one A</span>: <span class="example">...the advantages and disadvantages of choosing product A or B</span>`
+- 对比依据: 词条 `A` (part-001.txt, r000002) 对应第 5 义项为: `<span class="def"> used to refer in a short way to one of two different things or people. You can call the second one B</span>: <span class="example">...A demands £500, B offers £100.</span>`
+- 问题本质: 词条 `B` 释义在定义自身时仅叙述了前件 `You can call the first one A`, 漏掉了对应的主体陈述或未对称表述 `You can call the second one B` (或 `You can call the first one A and the second one B`).
+- 修复建议: 参考对应规范或权威出版物文本补全对称描述.
+
 ### 历史内容队列
 
 以下来自现有仓库记录, 尚未在本轮重新核实. 这里是续接任务, 不是已批准的替换列表.
@@ -810,6 +846,18 @@ README 已决定保留的内容不自动推翻. 纯空行、大小写显示、cl
   - 短释义与同义词: the deep ('the sea'), britches ('trousers'), bro ('your brother'), bust/chipped/fractured ('broken'), brolly ('an umbrella'), bronc ('a bronco'), brow ('an eyebrow'), Brum ('birmingham'), champers ('champagne'), buddy/mate ('a friend'), budgerigar ('a budgie'), buffalo ('a bison'), buggery ('anal sex'), buster ('unusually large'), host/number/quite ('many'), barney/dust-up ('an argument'), bunkum ('bunk'), blazing ('on fire'), millstone ('a burden'), but/exclusively/nothing/one/simply ('only'), butty/sarnie ('a sandwich'), secondary ('less important'), by yourself ('completely alone'), cab/taxicab ('a taxi'), cablegram/wire ('a telegram'), café ('a café'), cakehole ('someone's mouth'), call ('a decision'), calorific ('producing heat'), Cambridge ('Cambridge University'), can/clink/cooler ('a prison'), cans ('headphones'), dog/cur/hound ('a dog'), Canuck ('a Canadian'), carb ('a carburettor'), carbon ('carbon paper'), carcinoma ('a cancer'), cardie ('a cardigan'), carnality/sex ('sexual activity'), cartoon ('a cartoon(3)'), casket ('a coffin'), dress-down Friday, catty-corner ('kitty-corner'), causality, cease/stop ('to stop'), unceasingly ('without stopping'), celeb ('a celebrity'), big-name ('famous'), ravishing/ravishingly/drop-dead gorgeous ('very beautiful'), C ('a hundred'), Centigrade ('Celsius'), first/prime/chief ('most important'), COI ('the COI'), CPU ('a CPU').
   - 合法介词与从句省略结尾: bring back ('...where you got it from'), broad ('...where you come from'), brush aside ('...especially someone that you used to be friendly with'), buck ('...something that you should deal with yourself'), address book ('...people and organizations that you send email to'), affordable ('...buy or pay for'), build someone's hopes up ('...what they want when this is not likely to happen'), building block ('...build things with'), bulb ('...light shines from'), bump into ('...when you were not expecting to'), bundle of nerves ('...whether he or she has cancer, diabetes etc'), burden ('...responsible for'), burn your boats/bridges ('...not be able to change your mind afterwards'), bury your head in the sand ('...difficult or unpleasant to deal with'), snowed under ('...work to deal with'), apart from, by ('...somebody touches or holds'), call-screening ('...before deciding whether you want to speak to them'), capacity ('...can produce or deal with'), captive ('...cannot escape or leave'), careful ('...than you need to'), carry on ('...say how long something continues for'), catch-22 ('...caused by two completely opposite things that you cannot change'), make-up ('...family, company, or country is arranged, and the people that it consists of'), case history ('...problem that a particular person has had to deal with'), caseload ('...has to deal with at one time'), intensive care ('...care for'), let the cat out of the bag ('...without intending to'), trap ('...cannot escape from'), catch somebody napping ('...they are not prepared to deal with it'), catchment area ('...gets water from'), category ('...divided into'), date ('...romantic or sexual relationship with'), cause ('...dealt with' / '...deal with' / '...difficult to deal with' / '...be angry or upset about'), cause ('...support or fight for'), cede ('...control over to another country or person'), central ('...people consider most important when they are thinking about it or discussing it').
 - 无新正文错误, 均符合词典正常释义习惯.
+
+### S1.2 G0601-G2721 (全库剩余组深度核验与挖掘), 2026-11-16
+
+- 范围: S1-G0601 至 S1-G2721，共计 2,119 组 pending 候选（涵盖 1,385 组 short 极短释义及 734 组 function_word_ending 虚词结尾释义）。
+- 核查方法: 编写并运行专用多维语法与截断扫描脚本，遍历全库全部 52,745 条记录及 328,571 处 `<span class="def">` 释义，结合双助动词、重复词、悬空连词/介词/代词、截断标点及跨词条对照规则进行深度挖掘与样本审查。
+- 结论:
+  1. 734 组 function_word_ending 中绝大部分均为自然英语定义中合法的 Preposition Stranding（介词悬空，如 "...deal with", "...care for", "...pay for", "...choose from"）或动词不定式省略（"...want to"），未发现缺失宾语的非法机械截断。
+  2. 1,385 组 short 均为词典常规简短释义、同义词指向、缩写或词性引申定义（如 'a zoo', 'evening', 'dyslexia', 'very boring' 等），属正常编纂风格。
+  3. 成功挖掘出 3 项高价值正文缺陷，均已立项登记至【集中问题清单】待后续修复：
+     - **N013 (TODO)**: 词条 `Mirror, The`（part-311.txt, r029324）释义机械重复冠词 `the The`。
+     - **N014 (TODO)**: `human habitation` 搭配释义模板机械重复介词 `in in`（共涉及 `area`, `habitation`, `human`, `inhabit`, `inhabitable`, `occupied`, `populate`, `residential` 8 处词条）。
+     - **N015 (TODO)**: 字母词条 `B`（part-028.txt, r002845）第 4 义项释义语义截断与漏句（遗漏对 B 的主体描述）。
 
 ### 后续每批的记录格式
 
