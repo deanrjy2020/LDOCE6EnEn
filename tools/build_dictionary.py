@@ -4,6 +4,7 @@ import hashlib
 import shutil
 import subprocess
 import sys
+from time import perf_counter
 
 from dictionary_tools import merge_dictionary
 from reference_mdx import validate_reference
@@ -66,7 +67,10 @@ def build_dictionary(project, target, reference, pack_runner=None, resources=Non
     plan = plan_resources(resources, target) if resources is not None else []
     target.parent.mkdir(parents=True, exist_ok=True)
     print(f'Merging current shards to {merged} ...', flush=True)
+    t0 = perf_counter()
     merge_dictionary(project, merged)
+    print(f'Merge: {perf_counter() - t0:.1f} s', flush=True)
+    t1 = perf_counter()
     if pack_runner is not None:
         pack_runner(merged, target, reference)
     else:
@@ -74,6 +78,7 @@ def build_dictionary(project, target, reference, pack_runner=None, resources=Non
         if reference is not None:
             command.extend(['--reference', str(reference)])
         subprocess.run(command, check=True)
+    print(f'Pack + verify: {perf_counter() - t1:.1f} s', flush=True)
     for source, destination in plan:
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, destination)

@@ -33,26 +33,32 @@ def run(*args):
     subprocess.run([sys.executable, '-m', 'mdict_utils', *map(str, args)], check=True,
                    env={**os.environ, 'PYTHONUTF8': '1'})
 
+_IO_BUF = 2 * 1024 * 1024  # 2 MiB read/write buffer for large TXT files
+
 def entries(path):
     """Compare unordered entries, preserving duplicate multiplicity and body whitespace.
     Only CRLF/LF differences are normalized. An end marker must occupy its own line.
     """
     result = Counter()
-    key, body = None, []
-    with Path(path).open(encoding='utf-8-sig', newline=None) as stream:
+    key = None
+    body_parts = []
+    with Path(path).open('rb', buffering=_IO_BUF) as stream:
         for line in stream:
-            if line.rstrip('\n') == '</>':
-                if key is None or not body:
+            stripped = line.rstrip(b'\r\n')
+            if stripped == b'</>':
+                if key is None or not body_parts:
                     raise ValueError(f'Malformed entry in {path}')
-                value = ''.join(body)
-                result[(key, hashlib.sha256(value.encode()).hexdigest())] += 1
-                key, body = None, []
+                # Reconstruct body with LF line endings (same as text newline=None).
+                value = b'\n'.join(body_parts) + b'\n'
+                result[(key, hashlib.sha256(value).hexdigest())] += 1
+                key = None
+                body_parts = []
             elif key is None:
-                key = line.rstrip('\n')
+                key = stripped.lstrip(b'\xef\xbb\xbf').decode('utf-8')
                 if not key or key != key.strip():
                     raise ValueError('Empty or padded headword is unsupported')
             else:
-                body.append(line)
+                body_parts.append(stripped)
     if key is not None:
         raise ValueError('Missing final </> marker')
     if not result:

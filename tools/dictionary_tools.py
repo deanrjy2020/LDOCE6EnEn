@@ -22,6 +22,7 @@ class DictionaryError(ValueError):
 FORMAT_VERSION = 1
 DEFAULT_TARGET_BYTES = 2 * 1024 * 1024
 SEPARATOR = b"</>"
+_IO_BUF = 2 * 1024 * 1024  # 2 MiB read/write buffer for large shard files
 BODY_BREAK = re.compile(
     rb'(?=<(?:div\b|ul\b|li\b|link\b|script\b|'
     rb'span\s+class="(?:entry|entryhead|sense|def|example|collocate|'
@@ -249,7 +250,7 @@ def _load_manifest(project_dir: Path) -> dict:
 
 def _source_records(project_dir: Path, manifest: dict):
     for chunk in manifest["chunks"]:
-        with (project_dir / chunk["file"]).open("rb") as source:
+        with (project_dir / chunk["file"]).open("rb", buffering=_IO_BUF) as source:
             for metadata in chunk["records"]:
                 key_line = source.readline()
                 expected_key = metadata["key"].encode("utf-8")
@@ -291,7 +292,8 @@ def merge_dictionary(project_dir: Path, output_path: Path, pristine: bool = Fals
     records = 0
     temporary = None
     try:
-        with tempfile.NamedTemporaryFile(prefix=".dict-build-", dir=output_path.parent, delete=False) as build:
+        with tempfile.NamedTemporaryFile(prefix=".dict-build-", dir=output_path.parent,
+                                         delete=False, buffering=_IO_BUF) as build:
             temporary = Path(build.name)
             for metadata, body, raw in _source_records(project_dir, manifest):
                 if pristine and _digest(raw) != metadata["sha256"]:

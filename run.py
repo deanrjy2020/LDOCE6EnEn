@@ -151,7 +151,12 @@ def main():
             command.extend(['--reference', str(reference)])
         if args.update_md5:
             command.append('--update-md5')
-        return subprocess.call(command, env=env)
+        build_started = perf_counter()
+        ret = subprocess.call(command, env=env)
+        elapsed = perf_counter() - build_started
+        status = 'OK' if ret == 0 else f'FAILED (exit {ret})'
+        print(f'\n=== Build {status}: {elapsed:.1f} s total ===', flush=True)
+        return ret
 
     source_input = args.file or args.input
     if source_input is None:
