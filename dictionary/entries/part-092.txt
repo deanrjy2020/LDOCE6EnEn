@@ -6555,7 +6555,7 @@ compete
 <span class="example"><span class="neutral">· </span>Gary can't find a job, so he's signed up for Unemployment Training.</span><span class="thespropform">sign up to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I signed up to take an art class just to get out of the house in the evenings.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">enrol</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/enroll</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">enroll</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to formally arrange to take part in a course of study</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The course is very popular, so it's best to enrol as soon as possible.</span><span class="thespropform">enrol on<span class="registerlab">British</span> /+ in<span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'd like to enrol on the German course, please.</span>
@@ -13751,7 +13751,7 @@ complain
 <span class="example"><span class="neutral">· </span>Write to this address if you wish to make a complaint.</span><span class="thespropform">make a complaint to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Parents made a complaint to the principal about bullying in the school.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lodge a complaint</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/file a complaint</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">file a complaint</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to make an official complaint, usually in writing, to someone in authority</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She went to the city council and lodged a complaint.</span><span class="thespropform">lodge a complaint with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The company said it plans to file a complaint with the International Trade Commission.</span><span class="thespropform">lodge a complaint against</span><span class="neutral">: </span>
@@ -14914,7 +14914,7 @@ complaint
 <span class="example"><span class="neutral">· </span>Write to this address if you wish to make a complaint.</span><span class="thespropform">make a complaint to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Parents made a complaint to the principal about bullying in the school.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lodge a complaint</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/file a complaint</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">file a complaint</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to make an official complaint, usually in writing, to someone in authority</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She went to the city council and lodged a complaint.</span><span class="thespropform">lodge a complaint with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The company said it plans to file a complaint with the International Trade Commission.</span><span class="thespropform">lodge a complaint against</span><span class="neutral">: </span>

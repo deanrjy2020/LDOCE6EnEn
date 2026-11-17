@@ -1346,7 +1346,7 @@ morning
 <span class="example"><span class="neutral">· </span>Hello. Could I speak to someone in customer service?</span>
 <span class="example"><span class="neutral">· </span>"Hello, Mr Decker." "Hello, John. I didn't expect to see you here."</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hi</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">informal</span><span class="variant"> <span class="lexvar">/hiya</span><span class="neutral"> </span><span class="registerlab">informal</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/hey</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">informal</span><span class="variant"> <span class="lexvar">hiya</span><span class="neutral"> </span><span class="registerlab">informal</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">hey</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
 <span class="def"> say this when you are greeting someone, especially a friend or relative. Hiya and hey are more informal than hi , and you say them to people you know very well</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Hi, Gwen - did you have a nice weekend?</span>
 <span class="example"><span class="neutral">· </span>Hi. I'm just calling to see if you'd like to come over for dinner tonight.</span>
@@ -1358,7 +1358,7 @@ morning
 <span class="example"><span class="neutral">· </span>Hi there, Mark! Did you have trouble getting here?</span>
 <span class="example"><span class="neutral">· </span>Hey there, stranger. We haven't seen you around here for a long time.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">how are you?/how are you doing?</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/how's it going?</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="variant"> <span class="lexvar">how's it going?</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> say this when you are greeting someone and starting a conversation</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>How's it going, Tom? I haven't seen you for a long time.</span>
 <span class="example"><span class="neutral">· </span>Morning, Bob. How are you today?</span>
@@ -20131,7 +20131,7 @@ mother
 <span class="example"><span class="neutral">· </span>The 29-year-old mother of two was attacked while walking her dog in woods near her home.</span><span class="thespropform">a single mother</span><span class="gloss"><span class="neutral"> (=</span>a mother who looks after her children on her own, without a husband or partner<span class="neutral">)</span></span> 
 <span class="example"><span class="neutral">· </span>As a single mother, Linda relies on state benefits which are nowhere near enough.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mum</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/mom</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">mom</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> someone's mother</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My mum and dad won't mind if you want to stay the night.</span>
 <span class="example"><span class="neutral">· </span>Alex's mom does all his cooking, washing, and ironing for him!</span>
@@ -20139,13 +20139,13 @@ mother
 <span class="example"><span class="neutral">· </span>Being a single mum is never easy.</span><span class="thespropform">a stay-at-home-mom</span><span class="neutral"> </span><span class="registerlab">American</span><span class="gloss"><span class="neutral"> (=</span>a mother who stays at home to take care of her children rather than working elsewhere<span class="neutral">)</span></span></div></span></span><span class="section">
 <span class="secheading">what you call your mother</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">Mum</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/Mom</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">Mom</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> a name you use to talk to your mother</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Mum, where can we play?</span>
 <span class="example"><span class="neutral">· </span>Happy birthday, Mom!</span>
 <span class="example"><span class="neutral">· </span>I told Mum that I wasn't going to be home for dinner tonight.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">Mummy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/Mommy</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">Mommy</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> a name for your mother - used especially by young children or when you are talking to young children</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>'Good night Mummy,' said Ben.</span>
 <span class="example"><span class="neutral">· </span>Don't cry - Mommy'll be back soon.</span></div></span>
@@ -20196,7 +20196,7 @@ mother
 <span class="example"><span class="neutral">· </span>Samuel's mother died in childbirth, and he was brought up by his aunt.</span><span class="thespropform">natural childbirth</span><span class="gloss"><span class="neutral"> (=</span>without drugs, medical operations etc<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Natural childbirth has become more popular over the last 20 years.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">labour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/labor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">labor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the whole process of giving birth, from the time when the baby starts to be pushed out of its mother's body</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When Connie realized that her labor was starting, she quickly phoned both her husband and doctor.</span><span class="thespropform">in labour</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Sara was in labor for sixteen hours with our first child.</span><span class="thespropform">go into labour</span><span class="gloss"><span class="neutral"> (=</span>begin the process of giving birth<span class="neutral">)</span></span><span class="neutral">: </span>

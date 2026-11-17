@@ -1556,7 +1556,7 @@ carbonated
 <span class="example"><span class="neutral">· </span>a sweet, sparkling wine</span>
 <span class="example"><span class="neutral">· </span>a bottle of sparkling mineral water</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">still</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> still or uncarbonated drinks, especially water, do not have gas in them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Would you like that still or sparkling, madam?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flat</span></span>
@@ -15907,7 +15907,7 @@ care
 <span class="example"><span class="neutral">· </span>You should allow two weeks for your visa application to be processed.</span>
 <span class="example"><span class="neutral">· </span>Computers have given banks the power to process millions of transactions a day.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">follow up</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/follow up on</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">follow up on</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to take further action in order to deal with a complaint, request, letter etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I got your e-mail but I'm afraid I forgot to follow it up.</span>
 <span class="example"><span class="neutral">· </span>Our rule is that the complaints department must follow up a letter within two days.</span>
@@ -16018,7 +16018,7 @@ care
 <span class="example"><span class="neutral">· </span>Irina had wanted to nurse him, but the doctors had sent her away.</span><span class="thespropform">nurse somebody back to health</span><span class="gloss"><span class="neutral"> (=</span>look after a sick person until they are well again<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The monks tended his wounds and nursed him back to health.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">carer</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/caregiver</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">caregiver</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who looks after another person who is too young or ill to look after himself or herself - used especially on official forms, in official letters, in newspapers etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Hospital staff can provide additional home support for carers.</span>
 <span class="example"><span class="neutral">· </span>We have a high number of volunteer carers at the day centre.</span>
@@ -16977,7 +16977,7 @@ care
 <span class="example"><span class="neutral">· </span>Irina had wanted to nurse him, but the doctors had sent her away.</span><span class="thespropform">nurse somebody back to health</span><span class="gloss"><span class="neutral"> (=</span>look after a sick person until they are well again<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The monks tended his wounds and nursed him back to health.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">carer</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/caregiver</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">caregiver</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who looks after another person who is too young or ill to look after himself or herself - used especially on official forms, in official letters, in newspapers etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Hospital staff can provide additional home support for carers.</span>
 <span class="example"><span class="neutral">· </span>We have a high number of volunteer carers at the day centre.</span>

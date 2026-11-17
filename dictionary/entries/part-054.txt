@@ -5562,7 +5562,7 @@ bridal
 <span class="example"><span class="neutral">· </span>We came to Paris on our honeymoon, and fell in love with the place.</span><span class="thespropform">honeymoon couple</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Maldives is a popular destination for honeymoon couples.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">stag night</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/bachelor party</span></span><span class="variant"><span class="neutral">, </span><span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">stag party</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">bachelor party</span></span><span class="variant"><span class="neutral">, </span><span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">stag party</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a party for a man and his male friends just before he gets married</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's the best man's job to arrange the groom's stag night.</span>
 <span class="example"><span class="neutral">· </span>This is the club where John F. Kennedy had his bachelor party.</span></div></span>
@@ -5668,11 +5668,11 @@ bride
 <span class="def"> the chief man who helps the groom on his wedding day, and who stands with him during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I was honoured that he asked me to be his best man.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">matron of honour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/matron of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">matron of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the chief married woman who helps the bride on the day of her wedding, and who stands with her during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I asked my older sister, Louise, to be my matron of honor.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">maid of honour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/maid of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">maid of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the chief unmarried woman who helps the bride on the day of her wedding and who stands with her during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Leslie couldn't decide which of her college friends she wanted for her maid of honor.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">groomsman</span></span>
@@ -5771,11 +5771,11 @@ bridegroom
 <span class="def"> the chief man who helps the groom on his wedding day, and who stands with him during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I was honoured that he asked me to be his best man.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">matron of honour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/matron of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">matron of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the chief married woman who helps the bride on the day of her wedding, and who stands with her during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I asked my older sister, Louise, to be my matron of honor.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">maid of honour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/maid of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">maid of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the chief unmarried woman who helps the bride on the day of her wedding and who stands with her during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Leslie couldn't decide which of her college friends she wanted for her maid of honor.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">groomsman</span></span>
@@ -5842,11 +5842,11 @@ bridesmaid
 <span class="def"> the chief man who helps the groom on his wedding day, and who stands with him during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I was honoured that he asked me to be his best man.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">matron of honour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/matron of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">matron of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the chief married woman who helps the bride on the day of her wedding, and who stands with her during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I asked my older sister, Louise, to be my matron of honor.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">maid of honour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/maid of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">maid of honor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the chief unmarried woman who helps the bride on the day of her wedding and who stands with her during the ceremony</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Leslie couldn't decide which of her college friends she wanted for her maid of honor.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">groomsman</span></span>
@@ -11296,7 +11296,7 @@ brigade
 <span class="example"><span class="neutral">· </span>Two firemen died in a blaze.</span>
 <span class="example"><span class="neutral">· </span>I wanted to be a fireman when I was a child.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">the fire brigade</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/the fire department</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">the fire department</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the organization in a town or area that works to prevent fires and to stop fires burning</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The fire brigade arrived promptly and the fire was quickly brought under control.</span>
 <span class="example"><span class="neutral">· </span>Spending on police and fire departments accounts for about 55 percent of the city's general fund.</span></div></span></span></span>
@@ -12024,7 +12024,7 @@ bright
 <span class="example"><span class="neutral">· </span>The front door was painted bright red.</span>
 <span class="example"><span class="neutral">· </span>a bright yellow van</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">colourful</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having a lot of different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden was full of colourful and fascinating flowers.</span>
 <span class="example"><span class="neutral">· </span>That's a really colourful tie you're wearing.</span>
@@ -12035,7 +12035,7 @@ bright
 <span class="example"><span class="neutral">· </span>a brilliant blue sky</span>
 <span class="example"><span class="neutral">· </span>The room was painted a brilliant white.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">multicoloured</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having several different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A giant multicoloured flag waved in the midday sun.</span>
 <span class="example"><span class="neutral">· </span>A group of women sat around talking, their multi-coloured dresses radiant.</span></div></span>
@@ -12094,7 +12094,7 @@ bright
 <span class="example"><span class="neutral">· </span>Why not ask Sylvia? She's always full of bright ideas.</span><span class="thespropform">whose bright idea was it ...</span><span class="gloss"><span class="neutral"> (=</span>used when you think something is a bad idea<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Whose bright idea was it to start major road repairs right at the start of the holiday season?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">brainwave</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/brainstorm</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">brainstorm</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> a sudden, very good idea</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Unless someone comes up with a brainwave soon, I can't see how we can possibly get out of this mess.</span><span class="thespropform">have a brainwave</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Then Mo had a brainstorm. She would start her own coffee bar for teenagers.</span></div></span>
@@ -12118,7 +12118,7 @@ bright
 <span class="example"><span class="neutral">· </span>Some scientists claim that dolphins are more intelligent than humans.</span><span class="thespropform">highly intelligent</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"We're looking for highly intelligent young people, with a genuine interest in their subject," a university spokesman said.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">clever</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> good at learning and understanding things quickly, and at thinking how to solve problems</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's a smart kid who works hard and is focused on what he wants to do.</span>
 <span class="example"><span class="neutral">· </span>My sister was always much cleverer than me at school.</span><span class="thespropform">it is clever/smart of somebody</span><span class="neutral">: </span>
@@ -13096,7 +13096,7 @@ brightly
 <span class="example"><span class="neutral">· </span>The front door was painted bright red.</span>
 <span class="example"><span class="neutral">· </span>a bright yellow van</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">colourful</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having a lot of different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden was full of colourful and fascinating flowers.</span>
 <span class="example"><span class="neutral">· </span>That's a really colourful tie you're wearing.</span>
@@ -13107,7 +13107,7 @@ brightly
 <span class="example"><span class="neutral">· </span>a brilliant blue sky</span>
 <span class="example"><span class="neutral">· </span>The room was painted a brilliant white.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">multicoloured</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having several different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A giant multicoloured flag waved in the midday sun.</span>
 <span class="example"><span class="neutral">· </span>A group of women sat around talking, their multi-coloured dresses radiant.</span></div></span>
@@ -13166,7 +13166,7 @@ brightly
 <span class="example"><span class="neutral">· </span>Why not ask Sylvia? She's always full of bright ideas.</span><span class="thespropform">whose bright idea was it ...</span><span class="gloss"><span class="neutral"> (=</span>used when you think something is a bad idea<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Whose bright idea was it to start major road repairs right at the start of the holiday season?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">brainwave</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/brainstorm</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">brainstorm</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> a sudden, very good idea</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Unless someone comes up with a brainwave soon, I can't see how we can possibly get out of this mess.</span><span class="thespropform">have a brainwave</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Then Mo had a brainstorm. She would start her own coffee bar for teenagers.</span></div></span>
@@ -13190,7 +13190,7 @@ brightly
 <span class="example"><span class="neutral">· </span>Some scientists claim that dolphins are more intelligent than humans.</span><span class="thespropform">highly intelligent</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"We're looking for highly intelligent young people, with a genuine interest in their subject," a university spokesman said.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">clever</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> good at learning and understanding things quickly, and at thinking how to solve problems</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's a smart kid who works hard and is focused on what he wants to do.</span>
 <span class="example"><span class="neutral">· </span>My sister was always much cleverer than me at school.</span><span class="thespropform">it is clever/smart of somebody</span><span class="neutral">: </span>
@@ -14054,7 +14054,7 @@ brightness
 <span class="example"><span class="neutral">· </span>The front door was painted bright red.</span>
 <span class="example"><span class="neutral">· </span>a bright yellow van</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">colourful</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having a lot of different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden was full of colourful and fascinating flowers.</span>
 <span class="example"><span class="neutral">· </span>That's a really colourful tie you're wearing.</span>
@@ -14065,7 +14065,7 @@ brightness
 <span class="example"><span class="neutral">· </span>a brilliant blue sky</span>
 <span class="example"><span class="neutral">· </span>The room was painted a brilliant white.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">multicoloured</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having several different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A giant multicoloured flag waved in the midday sun.</span>
 <span class="example"><span class="neutral">· </span>A group of women sat around talking, their multi-coloured dresses radiant.</span></div></span>
@@ -14124,7 +14124,7 @@ brightness
 <span class="example"><span class="neutral">· </span>Why not ask Sylvia? She's always full of bright ideas.</span><span class="thespropform">whose bright idea was it ...</span><span class="gloss"><span class="neutral"> (=</span>used when you think something is a bad idea<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Whose bright idea was it to start major road repairs right at the start of the holiday season?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">brainwave</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/brainstorm</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">brainstorm</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> a sudden, very good idea</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Unless someone comes up with a brainwave soon, I can't see how we can possibly get out of this mess.</span><span class="thespropform">have a brainwave</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Then Mo had a brainstorm. She would start her own coffee bar for teenagers.</span></div></span>
@@ -14148,7 +14148,7 @@ brightness
 <span class="example"><span class="neutral">· </span>Some scientists claim that dolphins are more intelligent than humans.</span><span class="thespropform">highly intelligent</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"We're looking for highly intelligent young people, with a genuine interest in their subject," a university spokesman said.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">clever</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> good at learning and understanding things quickly, and at thinking how to solve problems</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's a smart kid who works hard and is focused on what he wants to do.</span>
 <span class="example"><span class="neutral">· </span>My sister was always much cleverer than me at school.</span><span class="thespropform">it is clever/smart of somebody</span><span class="neutral">: </span>
@@ -15661,7 +15661,7 @@ brilliant
 <span class="example"><span class="neutral">· </span>The front door was painted bright red.</span>
 <span class="example"><span class="neutral">· </span>a bright yellow van</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">colourful</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having a lot of different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden was full of colourful and fascinating flowers.</span>
 <span class="example"><span class="neutral">· </span>That's a really colourful tie you're wearing.</span>
@@ -15672,7 +15672,7 @@ brilliant
 <span class="example"><span class="neutral">· </span>a brilliant blue sky</span>
 <span class="example"><span class="neutral">· </span>The room was painted a brilliant white.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">multicoloured</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having several different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A giant multicoloured flag waved in the midday sun.</span>
 <span class="example"><span class="neutral">· </span>A group of women sat around talking, their multi-coloured dresses radiant.</span></div></span>
@@ -16577,7 +16577,7 @@ brilliantly
 <span class="example"><span class="neutral">· </span>The front door was painted bright red.</span>
 <span class="example"><span class="neutral">· </span>a bright yellow van</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">colourful</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">colorful</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having a lot of different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden was full of colourful and fascinating flowers.</span>
 <span class="example"><span class="neutral">· </span>That's a really colourful tie you're wearing.</span>
@@ -16588,7 +16588,7 @@ brilliantly
 <span class="example"><span class="neutral">· </span>a brilliant blue sky</span>
 <span class="example"><span class="neutral">· </span>The room was painted a brilliant white.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">multicoloured</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">multicolored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> having several different colours, especially bright colours</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A giant multicoloured flag waved in the midday sun.</span>
 <span class="example"><span class="neutral">· </span>A group of women sat around talking, their multi-coloured dresses radiant.</span></div></span>
@@ -17152,7 +17152,7 @@ brim
 <span class="example"><span class="neutral">· </span>a bulging wallet full of credit cards</span><span class="thespropform">bulging with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The files are bulging with letters, mailing lists, and information on the subject.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be full to the brim</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/be filled to the brim</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">be filled to the brim</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if a container is full to the brim , it is full right to the very top, especially with liquid</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The reservoirs are filled to the brim after the spring floods.</span><span class="thespropform">be full to the brim with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The sink was full to the brim with dirty water and dishes.</span></div></span>

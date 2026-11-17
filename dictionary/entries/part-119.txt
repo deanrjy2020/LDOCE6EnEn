@@ -12325,7 +12325,7 @@ darling
 <span class="popheader popthes">Longman Language Activator</span><span class="section last">
 <span class="secheading">someone who is liked more than other people</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">favourite</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/favorite</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">favorite</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is liked better, especially by someone in authority, than the others in a group, and who is often treated better</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Admit it, you were always Mom's favourite.</span>
 <span class="example"><span class="neutral">· </span>Of all my customers, Sherman was easily my favorite.</span></div></span>
@@ -13923,12 +13923,12 @@ dash
 <span class="example"><span class="neutral">· </span>In his haste to leave, he almost forgot his coat.</span></div></span></span><span class="section">
 <span class="secheading">what you say when you are going to leave</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I'm off</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/I'm outta here</span><span class="neutral"> </span><span class="registerlab">American informal</span></span> 
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">I'm outta here</span><span class="neutral"> </span><span class="registerlab">American informal</span></span> 
 <span class="example"><span class="neutral">· </span>Okay, I'm off now.</span>
 <span class="example"><span class="neutral">· </span>Right. I'm off to bed.</span>
 <span class="example"><span class="neutral">· </span>That's it. I'm outta here!</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I must go</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/I gotta go</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">I gotta go</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> said when you have to go somewhere</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Anyway, I gotta go. Catch up with you later.</span><span class="thespropform">I must be going</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I must be going. I've got to pick the kids up at four.</span></div></span>

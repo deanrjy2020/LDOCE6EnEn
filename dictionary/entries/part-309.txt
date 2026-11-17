@@ -625,12 +625,12 @@ midpoint
 <span class="example"><span class="neutral">· </span>the tropical rainforest in central Africa</span>
 <span class="example"><span class="neutral">· </span>central London</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">centre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/center</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="thespropform"><span class="neutral">: </span>centre door/panel/page etc</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">center</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="thespropform"><span class="neutral">: </span>centre door/panel/page etc</span>
 <span class="def"> the door etc that is in the middle with others on either side</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>On the center panel of the screen there is a painting of a Greek goddess.</span>
 <span class="example"><span class="neutral">· </span>There's usually a picture of some glamorous girl on the centre page.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at/in the centre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/at/in the center</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">at/in the center</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> exactly in the middle of something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was a huge room with a high ceiling and an oak table in the centre.</span><span class="thespropform">at/in the centre of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>At the center of the atom is the nucleus.</span>
@@ -2484,12 +2484,12 @@ midway
 <span class="example"><span class="neutral">· </span>the tropical rainforest in central Africa</span>
 <span class="example"><span class="neutral">· </span>central London</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">centre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/center</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="thespropform"><span class="neutral">: </span>centre door/panel/page etc</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">center</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="thespropform"><span class="neutral">: </span>centre door/panel/page etc</span>
 <span class="def"> the door etc that is in the middle with others on either side</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>On the center panel of the screen there is a painting of a Greek goddess.</span>
 <span class="example"><span class="neutral">· </span>There's usually a picture of some glamorous girl on the centre page.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at/in the centre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/at/in the center</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">at/in the center</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> exactly in the middle of something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was a huge room with a high ceiling and an oak table in the centre.</span><span class="thespropform">at/in the centre of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>At the center of the atom is the nucleus.</span>
@@ -7625,7 +7625,7 @@ mild
 <span class="example"><span class="neutral">· </span>The most disappointing dish was the chicken-filled tortellini with a pesto sauce that had almost no taste.</span>
 <span class="example"><span class="neutral">· </span>You need to add salt or something - this doesn't have any taste at all.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not taste of anything</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">/not taste like anything</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">not taste like anything</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
 <span class="def"> to have no particular taste</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'm not sure what kind of soup this is supposed to be. It doesn't taste of anything to me.</span>
 <span class="example"><span class="neutral">· </span>The dessert wasn't awful, but it didn't taste like anything.</span></div></span>
@@ -9070,7 +9070,7 @@ mildness
 <span class="example"><span class="neutral">· </span>The most disappointing dish was the chicken-filled tortellini with a pesto sauce that had almost no taste.</span>
 <span class="example"><span class="neutral">· </span>You need to add salt or something - this doesn't have any taste at all.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not taste of anything</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">/not taste like anything</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">not taste like anything</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
 <span class="def"> to have no particular taste</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'm not sure what kind of soup this is supposed to be. It doesn't taste of anything to me.</span>
 <span class="example"><span class="neutral">· </span>The dessert wasn't awful, but it didn't taste like anything.</span></div></span>
@@ -16000,7 +16000,7 @@ military service
 <span class="example"><span class="neutral">· </span>Some of the men were volunteers, but most of them had been conscripted.</span><span class="thespropform">be conscripted into the army/the armed forces etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many of the young soldiers who were conscripted into the army in World War I did not want to fight.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">military service</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/national service</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">national service</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> the system in which everyone has to be a member of the armed forces for a period of time</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All males between the ages of 18 and 60 were liable for military service.</span>
 <span class="example"><span class="neutral">· </span>My father was exempted from military service on the grounds of ill health.</span>

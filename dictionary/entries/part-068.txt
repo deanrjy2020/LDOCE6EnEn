@@ -4216,7 +4216,7 @@ carve
 <span class="example"><span class="neutral">· </span>You start carving while I fetch the vegetables.</span>
 <span class="example"><span class="neutral">· </span>Who's going to carve the turkey?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mince</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/grind</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">grind</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to cut raw meat into very small pieces, usually in a machine</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Mince the meat and mix in the remaining ingredients.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">grate</span></span>
@@ -20452,7 +20452,7 @@ cast
 <span class="example"><span class="neutral">· </span>Eddie Murphy is one of the most successful stars in Hollywood.</span><span class="thespropform">big star</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>James Caan was a big star in the '70s.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">film star</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/movie star</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">movie star</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a famous actor or actress who acts in films</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Her real ambition is to be a movie star, not just an actress on the stage.</span>
 <span class="example"><span class="neutral">· </span>Film stars like Michael Caine are trying to revive the British film industry by making movies in England.</span></div></span>

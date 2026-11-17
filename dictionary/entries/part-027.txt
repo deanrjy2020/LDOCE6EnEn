@@ -4942,7 +4942,7 @@ autopsy
 <span class="example"><span class="neutral">· </span>an inquest into the death of a 54-year-old woman</span><span class="thespropform">hold an inquest</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>An inquest will be held into the actor's death.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">autopsy</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/post mortem</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">post mortem</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> a medical examination of a dead person's body, done in order to officially find out why the person died</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If she died of a drug overdose, it will show up in the autopsy.</span>
 <span class="example"><span class="neutral">· </span>The post mortem revealed that the man had been shot in the back.</span></div></span></span></span>
@@ -9169,7 +9169,7 @@ avenue
 <span class="example"><span class="neutral">· </span>She had lived in the same street in London all her life.</span><span class="thespropform">somebody's street</span><span class="gloss"><span class="neutral"> (=</span>the street where someone lives<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Our street was just a row of brick terraced houses.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">high street</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/main street</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">main street</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the main street in the middle of a town where most of the shops and offices are</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Our bank used to have a branch in every high street.</span>
 <span class="example"><span class="neutral">· </span>The small town of Whitehorse, Alaska consists of a half-mile long main street and a few scattered houses.</span>
@@ -12456,7 +12456,7 @@ avoid
 <span class="example"><span class="neutral">· </span>Even if you don't agree with him, you have to admit Senator Connors never ducks a question.</span>
 <span class="example"><span class="neutral">· </span>He sidestepped the question, and talked instead about plans for the future.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">beat about the bush</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/beat around the bush</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">beat around the bush</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to avoid talking about the most important detail of something and talk about other details instead, because you are embarrassed, not confident etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Don't beat about the bush - get to the point.</span>
 <span class="example"><span class="neutral">· </span>If you want to leave, just say so instead of beating around the bush.</span></div></span>

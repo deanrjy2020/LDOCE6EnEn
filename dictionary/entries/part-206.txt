@@ -652,7 +652,7 @@ get
 <span class="example"><span class="neutral">· </span>They got married! You're kidding!</span>
 <span class="example"><span class="neutral">· </span>"When he sat down, the chair just collapsed." "You're joking."</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">come off it</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/come on</span></span><span class="neutral"> </span><span class="registerlab">spoken informal</span>
+<div class="content"><span class="variant"> <span class="lexvar">come on</span></span><span class="neutral"> </span><span class="registerlab">spoken informal</span>
 <span class="def"> say this when you cannot believe what someone has said, and you think they do not really believe it themselves</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"He kind of reminds me of myself at that age." "Oh come off it. When you were that age all you wanted to do was have fun."</span>
 <span class="example"><span class="neutral">· </span>Oh come on Keith - do you really expect me to believe that?</span></div></span>
@@ -984,7 +984,7 @@ get
 <span class="example"><span class="neutral">· </span>The disease is spreading so fast that it is going to take years to bring it under control.</span><span class="thespropform">keep something under control</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>During the 1990s low oil prices helped to keep inflation under control.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get over</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially spoken</span><span class="variant"> <span class="lexvar">/overcome</span></span><span class="neutral"> </span><span class="registerlab">especially written</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially spoken</span><span class="variant"> <span class="lexvar">overcome</span></span><span class="neutral"> </span><span class="registerlab">especially written</span>
 <span class="def"> to deal successfully with a problem so that it no longer exists or is not as bad</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've always wanted to overcome my fear of spiders.</span>
 <span class="example"><span class="neutral">· </span>It's perfectly normal to be a bit nervous. I'm sure you'll get over it once you start your presentation.</span>
@@ -1316,7 +1316,7 @@ get
 <span class="example"><span class="neutral">· </span>When Joshua walked across the room for the first time, the smile on his face said it all.</span><span class="thespropform">say a lot about</span><span class="gloss"><span class="neutral"> (=</span>express something very clearly<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The fact she didn't invite her mother to her wedding says a lot about their relationship.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get something over</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/get something across</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">get something across</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to express an idea or feeling to someone, especially something that is difficult to explain, so that they can understand</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I always try to get this idea over to my students.</span><span class="thespropform">get something over to somebody</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Gina felt trapped and insecure but found it difficult to get this over to her husband.</span></div></span>
@@ -1518,7 +1518,7 @@ get
 <span class="example"><span class="neutral">· </span>They dismounted and led their horses through the forest.</span></div></span></span><span class="section">
 <span class="secheading">to go for a holiday somewhere</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go on holiday</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go on vacation</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go on vacation</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to go away from your home, especially for a holiday</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We used to go on holiday in Scotland when we were kids.</span>
 <span class="example"><span class="neutral">· </span>Make sure you get insurance before you go on holiday.</span>
@@ -1635,7 +1635,7 @@ get
 <span class="example"><span class="neutral">· </span>A heightened awareness of healthy eating may lead to considerable benefits.</span></div></span></span><span class="section">
 <span class="secheading">to gently persuade someone to do something</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get round</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/get around</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">get around</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to persuade someone to do something that you want them to do by being very nice to them, making them laugh etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I managed to get round him by saying he could borrow my car on Saturday.</span>
 <span class="example"><span class="neutral">· </span>She can always manage to get around her dad.</span></div></span>
@@ -2177,7 +2177,7 @@ get
 <span class="example"><span class="neutral">· </span>He sent a dozen red roses to his girlfriend on her birthday.</span>
 <span class="example"><span class="neutral">· </span>MI5 intercepted a message sent from a business firm in Paris to The Hague.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">post</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/mail</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">mail</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> to send a letter, package etc by putting it in a letter box or taking it to the post office</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I must remember to post Joey's birthday card.</span>
 <span class="example"><span class="neutral">· </span>You may choose not to mail the payment until the due date.</span><span class="thespropform">post/mail something to somebody</span><span class="neutral">: </span>
@@ -2533,7 +2533,7 @@ get
 <span class="example"><span class="neutral">· </span>Mr Dodd telephoned this morning.</span><span class="thespropform">telephone for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Write or telephone for more information.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">ring/phone up</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/call up</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">call up</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to speak to someone by telephone, especially in order to have a friendly conversation with them or to ask for information</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Your uncle rang up about an hour ago.</span>
 <span class="example"><span class="neutral">· </span>"I don't know what time the last train is." "Well, phone up and find out."</span><span class="thespropform">ring/call/phone up somebody</span><span class="neutral">: </span>
@@ -8925,7 +8925,7 @@ get-up-and-go
 <span class="example"><span class="neutral">· </span>She's got tremendous energy and a huge capacity for hard work.</span>
 <span class="example"><span class="neutral">· </span>I don't have the time or the energy to go out in the evenings.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">vigour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vigor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vigor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> physical and mental energy, determination, and strength</span><span class="thespropform"><span class="neutral">: </span>with vigour</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>His new job was certainly a challenge, but Edward tackled it with vigour and imagination.</span><span class="thespropform">renewed/new vigour</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Holidays make it possible for you to return to your normal routine with renewed vigour and enthusiasm.</span></div></span>
@@ -10898,7 +10898,7 @@ ghost
 <span class="example"><span class="neutral">· </span>The women said they saw an apparition in the church, next to the altar.</span>
 <span class="example"><span class="neutral">· </span>The apparition ran silently across the lobby and disappeared through a window.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">spectre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/specter</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">specter</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a ghost, especially a frightening one - used especially in literature</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They say that the spectres of the murdered children walk through the grounds at night.</span>
 <span class="example"><span class="neutral">· </span>The spectre is reputed to be that of Frances Culpepper, daughter of Lord John Freschville. </span></div></span>
@@ -12694,7 +12694,7 @@ ghostly
 <span class="example"><span class="neutral">· </span>The women said they saw an apparition in the church, next to the altar.</span>
 <span class="example"><span class="neutral">· </span>The apparition ran silently across the lobby and disappeared through a window.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">spectre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/specter</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">specter</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a ghost, especially a frightening one - used especially in literature</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They say that the spectres of the murdered children walk through the grounds at night.</span>
 <span class="example"><span class="neutral">· </span>The spectre is reputed to be that of Frances Culpepper, daughter of Lord John Freschville. </span></div></span>
@@ -19473,7 +19473,7 @@ gifted
 <span class="example"><span class="neutral">· </span>Some scientists claim that dolphins are more intelligent than humans.</span><span class="thespropform">highly intelligent</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"We're looking for highly intelligent young people, with a genuine interest in their subject," a university spokesman said.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">clever</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> good at learning and understanding things quickly, and at thinking how to solve problems</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's a smart kid who works hard and is focused on what he wants to do.</span>
 <span class="example"><span class="neutral">· </span>My sister was always much cleverer than me at school.</span><span class="thespropform">it is clever/smart of somebody</span><span class="neutral">: </span>

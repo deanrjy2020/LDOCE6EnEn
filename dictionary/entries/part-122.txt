@@ -98,7 +98,7 @@ decay
 <span class="example"><span class="neutral">· </span>As household refuse decomposes, it produces an explosive gas, methane.</span>
 <span class="example"><span class="neutral">· </span>A dead fish in the aquarium will decompose rapidly, fouling the water badly.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if food goes mouldy , a soft green or black substance starts to grow on the surface, and it is not good to eat any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Throw that bread away. It's gone mouldy.</span>
 <span class="example"><span class="neutral">· </span>If you don't keep cheese in the fridge, it goes mouldy very quickly.</span></div></span>
@@ -131,7 +131,7 @@ decay
 <span class="example"><span class="neutral">· </span>Coal is the partially decomposed remains of forests that covered the earth millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>Both men's bodies were badly decomposed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> something that is mouldy has a soft green or black substance growing on its surface</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All there was in the fridge was a piece of mouldy cheese and some tomatoes.</span>
 <span class="example"><span class="neutral">· </span>The cupboards were damp and full of moldy old clothes.</span><span class="thespropform">go mouldy</span><span class="neutral">: </span>
@@ -687,7 +687,7 @@ decay
 <span class="example"><span class="neutral">· </span>As household refuse decomposes, it produces an explosive gas, methane.</span>
 <span class="example"><span class="neutral">· </span>A dead fish in the aquarium will decompose rapidly, fouling the water badly.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if food goes mouldy , a soft green or black substance starts to grow on the surface, and it is not good to eat any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Throw that bread away. It's gone mouldy.</span>
 <span class="example"><span class="neutral">· </span>If you don't keep cheese in the fridge, it goes mouldy very quickly.</span></div></span>
@@ -720,7 +720,7 @@ decay
 <span class="example"><span class="neutral">· </span>Coal is the partially decomposed remains of forests that covered the earth millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>Both men's bodies were badly decomposed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> something that is mouldy has a soft green or black substance growing on its surface</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All there was in the fridge was a piece of mouldy cheese and some tomatoes.</span>
 <span class="example"><span class="neutral">· </span>The cupboards were damp and full of moldy old clothes.</span><span class="thespropform">go mouldy</span><span class="neutral">: </span>
@@ -1504,7 +1504,7 @@ deceitful
 <span class="example"><span class="neutral">· </span>In court Robbins made misleading statements about his involvement.</span><span class="thespropform">it is misleading to say/treat/speak of etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It would be misleading to say that the recession will soon be over.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">under false pretences</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if you do something under false pretences , you do it by pretending that the situation is different from what it really is</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He got a loan from the bank under false pretences.</span>
 <span class="example"><span class="neutral">· </span>Immigration officers attempt to catch people entering the country under false pretenses.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -1563,7 +1563,7 @@ deceitfully
 <span class="example"><span class="neutral">· </span>In court Robbins made misleading statements about his involvement.</span><span class="thespropform">it is misleading to say/treat/speak of etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It would be misleading to say that the recession will soon be over.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">under false pretences</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if you do something under false pretences , you do it by pretending that the situation is different from what it really is</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He got a loan from the bank under false pretences.</span>
 <span class="example"><span class="neutral">· </span>Immigration officers attempt to catch people entering the country under false pretenses.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -1622,7 +1622,7 @@ deceitfulness
 <span class="example"><span class="neutral">· </span>In court Robbins made misleading statements about his involvement.</span><span class="thespropform">it is misleading to say/treat/speak of etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It would be misleading to say that the recession will soon be over.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">under false pretences</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if you do something under false pretences , you do it by pretending that the situation is different from what it really is</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He got a loan from the bank under false pretences.</span>
 <span class="example"><span class="neutral">· </span>Immigration officers attempt to catch people entering the country under false pretenses.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -1938,7 +1938,7 @@ deceive
 <span class="example"><span class="neutral">· </span>In court Robbins made misleading statements about his involvement.</span><span class="thespropform">it is misleading to say/treat/speak of etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It would be misleading to say that the recession will soon be over.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">under false pretences</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if you do something under false pretences , you do it by pretending that the situation is different from what it really is</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He got a loan from the bank under false pretences.</span>
 <span class="example"><span class="neutral">· </span>Immigration officers attempt to catch people entering the country under false pretenses.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -2317,7 +2317,7 @@ deceiver
 <span class="example"><span class="neutral">· </span>In court Robbins made misleading statements about his involvement.</span><span class="thespropform">it is misleading to say/treat/speak of etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It would be misleading to say that the recession will soon be over.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">under false pretences</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">under false pretenses</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if you do something under false pretences , you do it by pretending that the situation is different from what it really is</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He got a loan from the bank under false pretences.</span>
 <span class="example"><span class="neutral">· </span>Immigration officers attempt to catch people entering the country under false pretenses.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -3035,7 +3035,7 @@ decent
 <span class="example"><span class="neutral">· </span>Perhaps Jack wanted to do something decent, for a change.</span><span class="thespropform">it is decent of somebody to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's very decent of you to be so pleased for me -- I know how much you wanted to win this competition.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">honourable</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/honorable</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">honorable</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> morally correct and showing that you have high moral standards, especially if you are doing something that you feel is your duty</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It would not be honourable for me, as a solicitor, to reveal my client's business to anyone.</span>
 <span class="example"><span class="neutral">· </span>The most honorable thing that he can do in these circumstances is to resign.</span></div></span>
@@ -3463,7 +3463,7 @@ decently
 <span class="example"><span class="neutral">· </span>Perhaps Jack wanted to do something decent, for a change.</span><span class="thespropform">it is decent of somebody to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's very decent of you to be so pleased for me -- I know how much you wanted to win this competition.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">honourable</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/honorable</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">honorable</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> morally correct and showing that you have high moral standards, especially if you are doing something that you feel is your duty</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It would not be honourable for me, as a solicitor, to reveal my client's business to anyone.</span>
 <span class="example"><span class="neutral">· </span>The most honorable thing that he can do in these circumstances is to resign.</span></div></span>
@@ -5129,7 +5129,7 @@ decide
 <span class="example"><span class="neutral">· </span>I resolved to keep quiet about what I had heard, since it would only cause trouble.</span>
 <span class="example"><span class="neutral">· </span>After the divorce she resolved never to marry again.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">come down in favour of</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/come down in favor of</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">come down in favor of</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to decide finally to support one plan or action instead of another</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Following a heated debate, the House of Commons came down in favour of the treaty.</span>
 <span class="example"><span class="neutral">· </span>The Senate came down in favor of the appointment of Judge Thomas to the US Supreme Court.</span></div></span>
@@ -7845,7 +7845,7 @@ decision
 <span class="example"><span class="neutral">· </span>I resolved to keep quiet about what I had heard, since it would only cause trouble.</span>
 <span class="example"><span class="neutral">· </span>After the divorce she resolved never to marry again.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">come down in favour of</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/come down in favor of</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">come down in favor of</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to decide finally to support one plan or action instead of another</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Following a heated debate, the House of Commons came down in favour of the treaty.</span>
 <span class="example"><span class="neutral">· </span>The Senate came down in favor of the appointment of Judge Thomas to the US Supreme Court.</span></div></span>
@@ -16553,7 +16553,7 @@ decompose
 <span class="example"><span class="neutral">· </span>As household refuse decomposes, it produces an explosive gas, methane.</span>
 <span class="example"><span class="neutral">· </span>A dead fish in the aquarium will decompose rapidly, fouling the water badly.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if food goes mouldy , a soft green or black substance starts to grow on the surface, and it is not good to eat any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Throw that bread away. It's gone mouldy.</span>
 <span class="example"><span class="neutral">· </span>If you don't keep cheese in the fridge, it goes mouldy very quickly.</span></div></span>
@@ -16586,7 +16586,7 @@ decompose
 <span class="example"><span class="neutral">· </span>Coal is the partially decomposed remains of forests that covered the earth millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>Both men's bodies were badly decomposed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> something that is mouldy has a soft green or black substance growing on its surface</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All there was in the fridge was a piece of mouldy cheese and some tomatoes.</span>
 <span class="example"><span class="neutral">· </span>The cupboards were damp and full of moldy old clothes.</span><span class="thespropform">go mouldy</span><span class="neutral">: </span>
@@ -17117,7 +17117,7 @@ decomposition
 <span class="example"><span class="neutral">· </span>As household refuse decomposes, it produces an explosive gas, methane.</span>
 <span class="example"><span class="neutral">· </span>A dead fish in the aquarium will decompose rapidly, fouling the water badly.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if food goes mouldy , a soft green or black substance starts to grow on the surface, and it is not good to eat any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Throw that bread away. It's gone mouldy.</span>
 <span class="example"><span class="neutral">· </span>If you don't keep cheese in the fridge, it goes mouldy very quickly.</span></div></span>
@@ -17150,7 +17150,7 @@ decomposition
 <span class="example"><span class="neutral">· </span>Coal is the partially decomposed remains of forests that covered the earth millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>Both men's bodies were badly decomposed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> something that is mouldy has a soft green or black substance growing on its surface</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All there was in the fridge was a piece of mouldy cheese and some tomatoes.</span>
 <span class="example"><span class="neutral">· </span>The cupboards were damp and full of moldy old clothes.</span><span class="thespropform">go mouldy</span><span class="neutral">: </span>

@@ -2770,7 +2770,7 @@ doze
 <span class="popheader popthes">Longman Language Activator</span><span class="section">
 <span class="secheading">to sleep for a short time</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have a nap</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/take a nap</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">take a nap</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> to sleep for a short time during the day</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I was having a nap by the fire one evening when I was woken up by the doorbell</span>
 <span class="example"><span class="neutral">· </span>Try to take a nap in the afternoons if you're feeling tired.</span>
@@ -2782,7 +2782,7 @@ doze
 <span class="example"><span class="neutral">· </span>Geoff lay dozing gently in a sunlounger.</span><span class="thespropform">doze fitfully</span><span class="gloss"><span class="neutral"> (=</span>to sleep for very short periods<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Some people managed to sleep, but most of us just dozed fitfully.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">snooze</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/have/take a snooze</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">have/take a snooze</span></span>
 <span class="def"> to sleep for a short time, especially during the day when you do not usually sleep</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The baby was snoozing peacefully in her stroller, so we stopped to have a drink.</span>
 <span class="example"><span class="neutral">· </span>The study showed that if pilots on long-haul flights take a brief snooze in the cockpit, they're more alert for the landing.</span></div></span>
@@ -15025,7 +15025,7 @@ drama
 <span class="example"><span class="neutral">· </span>You shouldn't take up acting as a career; it's a very risky business.</span>
 <span class="example"><span class="neutral">· </span>Gloria Reuben quit acting to join Tina Turner on stage as a backing singer and dancer.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">theatre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the business and activity of arranging, acting in, and performing plays in theatres</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She does some TV work, but theatre remains her first love.</span>
 <span class="example"><span class="neutral">· </span>the use of theatre in primary school education</span><span class="thespropform">the theatre/the theater</span><span class="neutral">: </span>
@@ -16376,7 +16376,7 @@ dramatics
 <span class="example"><span class="neutral">· </span>You shouldn't take up acting as a career; it's a very risky business.</span>
 <span class="example"><span class="neutral">· </span>Gloria Reuben quit acting to join Tina Turner on stage as a backing singer and dancer.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">theatre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the business and activity of arranging, acting in, and performing plays in theatres</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She does some TV work, but theatre remains her first love.</span>
 <span class="example"><span class="neutral">· </span>the use of theatre in primary school education</span><span class="thespropform">the theatre/the theater</span><span class="neutral">: </span>
@@ -19758,7 +19758,7 @@ draughty
 <span class="example"><span class="neutral">· </span>They have to get washed and dressed in a chilly bathroom.</span><span class="thespropform">it's chilly</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's chilly in the house, even when it's sunny outside.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">draughty</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/drafty</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">drafty</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a room that is draughty has cold air blowing into it from outside</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The two women live in a drafty old farmhouse.</span><span class="thespropform">it's draughty/drafty</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's so draughty in here. Is there a window open?</span></div></span>

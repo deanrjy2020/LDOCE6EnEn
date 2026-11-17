@@ -211,7 +211,7 @@ course
 <span class="example"><span class="neutral">· </span>My favourite Italian dish is lasagne.</span>
 <span class="example"><span class="neutral">· </span>In addition to the extensive Tandoori menu, there is a wide selection of vegetarian dishes.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">starter</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/appetizer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">appetizer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the first part of a meal in a restaurant</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What would you like for a starter - soup or garlic mushrooms?</span>
 <span class="example"><span class="neutral">· </span>a delightful appetizer of small clams</span></div></span>
@@ -3820,7 +3820,7 @@ court
 <span class="example"><span class="neutral">· </span> The accused is being held in the Pelham County Jail on charges of assault and battery.</span>
 <span class="example"><span class="neutral">· </span>According to the sixth amendment, the accused has the right to a fair and public trial.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">the defence</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/the defense</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">the defense</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the lawyers in a court who try to prove that someone is not guilty of a crime</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The defence plans to call only one witness to testify.</span>
 <span class="example"><span class="neutral">· </span>Today, the defence makes its final presentation to the jury.</span>

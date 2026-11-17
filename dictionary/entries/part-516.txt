@@ -300,7 +300,7 @@ touch
 <span class="example"><span class="neutral">· </span>I'll have orange juice please. I don't drink.</span>
 <span class="example"><span class="neutral">· </span>Ben is the only one of my friends who doesn't drink.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">teetotaller</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/teetotaler</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">teetotaler</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who never drinks anything containing alcohol, often for religious or moral reasons</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's recently become a strict teetotaller.</span>
 <span class="example"><span class="neutral">· </span>We're not teetotalers, but we recommend sensible drinking limits.</span></div></span>
@@ -326,7 +326,7 @@ touch
 <span class="example"><span class="neutral">· </span>We were so full by the time dessert came that we hardly touched it.</span></div></span></span><span class="section">
 <span class="secheading">things you say when hoping for good luck</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">touch wood</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/knock on wood</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">knock on wood</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> say this when you have been lucky up to now and you hope that you will not have any bad luck in the future</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've never been in trouble with the police, touch wood.</span>
 <span class="example"><span class="neutral">· </span>We haven't missed a deadline yet, knock on wood.</span></div></span>
@@ -436,7 +436,7 @@ touch
 <span class="example"><span class="neutral">· </span>Many older academics turn their noses up at subjects such as Media and Film studies.</span>
 <span class="example"><span class="neutral">· </span>He turned up his nose at a job washing dishes.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I wouldn't touch it with a barge pole</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/I wouldn't touch it with a ten-foot pole</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">I wouldn't touch it with a ten-foot pole</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> use this to say that you will definitely not accept something, buy something, or get involved in something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My nephew wants me to invest in his business, but frankly I wouldn't touch it with a barge pole.</span>
 <span class="example"><span class="neutral">· </span>Millions of people buy those cars, but I wouldn't touch one with a ten-foot pole.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -7032,7 +7032,7 @@ tough
 <span class="example"><span class="neutral">· </span>Children love crunchy breakfast cereals and they're full of vitamins too.</span>
 <span class="example"><span class="neutral">· </span>For lunch I usually have something simple, with a fresh crunchy salad.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">crisp</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/crispy</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">crispy</span></span>
 <span class="def"> food, especially fruit or vegetables, that is crisp is firm and fresh, or has been cooked until it is quite hard and slightly brown</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>a delicious crisp green apple</span>
 <span class="example"><span class="neutral">· </span>You can serve the chicken with a crispy stir fry of mixed vegetables.</span>
@@ -9491,7 +9491,7 @@ toughly
 <span class="example"><span class="neutral">· </span>Children love crunchy breakfast cereals and they're full of vitamins too.</span>
 <span class="example"><span class="neutral">· </span>For lunch I usually have something simple, with a fresh crunchy salad.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">crisp</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/crispy</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">crispy</span></span>
 <span class="def"> food, especially fruit or vegetables, that is crisp is firm and fresh, or has been cooked until it is quite hard and slightly brown</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>a delicious crisp green apple</span>
 <span class="example"><span class="neutral">· </span>You can serve the chicken with a crispy stir fry of mixed vegetables.</span>
@@ -11403,7 +11403,7 @@ toughness
 <span class="example"><span class="neutral">· </span>Children love crunchy breakfast cereals and they're full of vitamins too.</span>
 <span class="example"><span class="neutral">· </span>For lunch I usually have something simple, with a fresh crunchy salad.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">crisp</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/crispy</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">crispy</span></span>
 <span class="def"> food, especially fruit or vegetables, that is crisp is firm and fresh, or has been cooked until it is quite hard and slightly brown</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>a delicious crisp green apple</span>
 <span class="example"><span class="neutral">· </span>You can serve the chicken with a crispy stir fry of mixed vegetables.</span>
@@ -13207,7 +13207,7 @@ tour
 <span class="example"><span class="neutral">· </span>The tour includes stops in Salzburg and Vienna.</span><span class="thespropform">package tour</span><span class="gloss"><span class="neutral"> (=</span>a tour in which all the travel arrangements are made by the tour company<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Package tours that include tickets to Olympic events have sold well.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">holiday home </span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a house that someone owns in a place such as the mountains or the coast where they go for their holidays</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many Swedes have small vacation homes on a lake shore.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">timeshare</span></span>
@@ -13215,7 +13215,7 @@ tour
 <span class="def"> a holiday home that you buy with other people, so that each person can spend a period of time there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They have a timeshare in Majorca.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">campground</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">/campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> a place where people can bring tents or vehicles that they sleep in, to stay in while they are on holiday </span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Campgrounds in Glacier National Park open in late May and early June.</span>
 <span class="example"><span class="neutral">· </span>Most French towns have a municipal campsite.</span></div></span>
@@ -14313,7 +14313,7 @@ tourist
 <span class="example"><span class="neutral">· </span>More than 3 million American tourists visit Britain every year.</span>
 <span class="example"><span class="neutral">· </span>Tourists can use the colour-coded map to guide themselves on walks of the city.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">holidaymaker</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vacationer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vacationer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is spending time in another place or country for enjoyment - used especially in newspapers and advertising</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The town seems so empty in the autumn when all the holidaymakers have gone home.</span>
 <span class="example"><span class="neutral">· </span>In the 1950s, vacationers flocked to resorts in the Catskills.</span></div></span>
@@ -14362,7 +14362,7 @@ tourist
 <span class="example"><span class="neutral">· </span>The tour includes stops in Salzburg and Vienna.</span><span class="thespropform">package tour</span><span class="gloss"><span class="neutral"> (=</span>a tour in which all the travel arrangements are made by the tour company<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Package tours that include tickets to Olympic events have sold well.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">holiday home </span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a house that someone owns in a place such as the mountains or the coast where they go for their holidays</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many Swedes have small vacation homes on a lake shore.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">timeshare</span></span>
@@ -14370,7 +14370,7 @@ tourist
 <span class="def"> a holiday home that you buy with other people, so that each person can spend a period of time there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They have a timeshare in Majorca.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">campground</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">/campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> a place where people can bring tents or vehicles that they sleep in, to stay in while they are on holiday </span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Campgrounds in Glacier National Park open in late May and early June.</span>
 <span class="example"><span class="neutral">· </span>Most French towns have a municipal campsite.</span></div></span>
@@ -14400,7 +14400,7 @@ tourist
 <span class="example"><span class="neutral">· </span>According to our tour guide, Gibraltar is the largest fortress in the world.</span></div></span></span><span class="section last">
 <span class="secheading">someone who is travelling</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">traveller</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/traveler</span><span class="neutral"> </span><span class="registerlab">American</span></span> 
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">traveler</span><span class="neutral"> </span><span class="registerlab">American</span></span> 
 <span class="example"><span class="neutral">· </span>Many travellers find that facilities for young children are often inadequate.</span>
 <span class="example"><span class="neutral">· </span>Travelers going to malarial regions should see their doctor before they start.</span><span class="thespropform">air/rail/sea etc traveller</span> 
 <span class="example"><span class="neutral">· </span>80,000 air travellers pass through the terminal every day.</span><span class="thespropform">business travellers</span><span class="gloss"><span class="neutral"> (=</span>people travelling as part of their job<span class="neutral">)</span></span> 
@@ -14422,12 +14422,12 @@ tourist
 <span class="example"><span class="neutral">· </span>A park ranger was answering the tourists' questions as they looked out over the canyon.</span>
 <span class="example"><span class="neutral">· </span>A tourist visa is required for most nationalities.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">travelling</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/traveling</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">traveling</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> moving from place to place in order to work, perform etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>His father was a travelling salesman and was very rarely at home.</span>
 <span class="example"><span class="neutral">· </span>The traveling show includes historical films as well as 300 genuine artifacts that kids can handle.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">well-travelled</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/well-traveled</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">well-traveled</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is well-travelled has visited a lot of different places around the world</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Sanders' parents were well-traveled, well-educated people.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">jet-setter</span></span>
@@ -15242,7 +15242,7 @@ tourist trap
 <span class="example"><span class="neutral">· </span>The tour includes stops in Salzburg and Vienna.</span><span class="thespropform">package tour</span><span class="gloss"><span class="neutral"> (=</span>a tour in which all the travel arrangements are made by the tour company<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Package tours that include tickets to Olympic events have sold well.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">holiday home </span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a house that someone owns in a place such as the mountains or the coast where they go for their holidays</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many Swedes have small vacation homes on a lake shore.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">timeshare</span></span>
@@ -15250,7 +15250,7 @@ tourist trap
 <span class="def"> a holiday home that you buy with other people, so that each person can spend a period of time there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They have a timeshare in Majorca.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">campground</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">/campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> a place where people can bring tents or vehicles that they sleep in, to stay in while they are on holiday </span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Campgrounds in Glacier National Park open in late May and early June.</span>
 <span class="example"><span class="neutral">· </span>Most French towns have a municipal campsite.</span></div></span>
@@ -16679,7 +16679,7 @@ tout
 <span class="example"><span class="neutral">· </span>Drug pushers have been warned to stay away from the club.</span>
 <span class="example"><span class="neutral">· </span>Residents complain of cocaine and heroin dealers selling on the streets outside their homes.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">tout</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/scalper</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">scalper</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who stands outside a sports event or concert and sells tickets for it at high prices</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Touts were selling tickets to the match for £50 or more.</span>
 <span class="example"><span class="neutral">· </span>Organisers of the concert were worried there would be trouble from ticket touts.</span>
@@ -16995,7 +16995,7 @@ towards
 <span class="example"><span class="neutral">· </span>Douglas was treated with much more respect after his promotion.</span><span class="thespropform">treat somebody with kid gloves</span><span class="gloss"><span class="neutral"> (=</span>be very careful how you deal with someone so that they do not become upset, angry etc.<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>After my nervous breakdown, everyone kept treating me with kid gloves.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">behave towards</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/toward</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">toward</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to behave in a particular way when you are with someone</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Sometimes he behaves very strangely towards me.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">handle</span></span>
@@ -17017,7 +17017,7 @@ towards
 <span class="example"><span class="neutral">· </span>We're shocked by the government's treatment of young homeless people.</span><span class="thespropform">special/preferential treatment</span><span class="gloss"><span class="neutral"> (=</span>when one person is treated better than everyone else<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Although I was the boss's daughter, I didn't get preferential treatment.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">behaviour towards somebody</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/behavior toward somebody</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">behavior toward somebody</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the way in which one person behaves towards someone else</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Your behaviour towards Lilly was disgusting.</span>
 <span class="example"><span class="neutral">· </span>I was confused by her behavior toward me - one minute she was cold and unfriendly, the next she was all smiles.</span></div></span></span><span class="section">
@@ -17044,7 +17044,7 @@ towards
 <span class="example"><span class="neutral">· </span>When Mona retired, all her co-workers chipped in and bought her a lovely dinner service. </span><span class="thespropform">chip in with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Electronics firm Compol chipped in with over $20,000.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pay/give towards</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/give toward something</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">give toward something</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to give part of the money needed to pay for something</span><span class="thespropform"><span class="neutral">: </span>pay/give something towards something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I don't mind paying something towards Samantha's wedding present.</span>
 <span class="example"><span class="neutral">· </span>She feels it's partly her fault the TV's broken, so she's ready to pay $50 toward a new one.</span><span class="thespropform">pay/give towards something</span><span class="neutral">: </span>

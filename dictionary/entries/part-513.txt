@@ -8383,7 +8383,7 @@ toil
 <span class="example"><span class="neutral">· </span>It's a hard slog isn't it? I wish we'd got further yesterday.</span>
 <span class="example"><span class="neutral">· </span>Cutting all the wood before nightfall was a long, hard slog.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">donkey work</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/grunt work</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">grunt work</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> work that is boring or takes a lot of time and effort, but that has to be done as part of a job or larger piece of work</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I was doing grunt work for the secretary in the department, twenty hours a week.</span>
 <span class="example"><span class="neutral">· </span>The real donkey work was actually done by those guys.</span></div></span>
@@ -8520,7 +8520,7 @@ toilet
 <span class="example"><span class="neutral">· </span>The bathroom is next to Jack's room.</span>
 <span class="example"><span class="neutral">· </span>"Can I use your bathroom?" "Sure, go ahead."</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">loo/bog</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">/john</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">john</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
 <span class="def"> a toilet</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Where's the loo?</span>
 <span class="example"><span class="neutral">· </span>Tony's in the john. He'll be back in a minute.</span>
@@ -8531,12 +8531,12 @@ toilet
 <span class="example"><span class="neutral">· </span>Do you have restrooms here?</span>
 <span class="example"><span class="neutral">· </span>There's no paper in the washroom.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">the gents</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/the men's room</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">the men's room</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the men's toilets in a public place</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Can you tell me where the men's room is please?</span>
 <span class="example"><span class="neutral">· </span>"Where's Kevin?" "He went to the gents."</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">the ladies</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/the ladies' room</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">the ladies' room</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the women's toilets in a public place</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Wait for me outside. I'm going to the ladies.</span>
 <span class="example"><span class="neutral">· </span>The ladies' room is just around the corner.</span></div></span>

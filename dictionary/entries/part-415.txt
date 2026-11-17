@@ -69,7 +69,7 @@ resort
 <span class="example"><span class="neutral">· </span>The tour includes stops in Salzburg and Vienna.</span><span class="thespropform">package tour</span><span class="gloss"><span class="neutral"> (=</span>a tour in which all the travel arrangements are made by the tour company<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Package tours that include tickets to Olympic events have sold well.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">holiday home </span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a house that someone owns in a place such as the mountains or the coast where they go for their holidays</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many Swedes have small vacation homes on a lake shore.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">timeshare</span></span>
@@ -77,7 +77,7 @@ resort
 <span class="def"> a holiday home that you buy with other people, so that each person can spend a period of time there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They have a timeshare in Majorca.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">campground</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">/campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> a place where people can bring tents or vehicles that they sleep in, to stay in while they are on holiday </span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Campgrounds in Glacier National Park open in late May and early June.</span>
 <span class="example"><span class="neutral">· </span>Most French towns have a municipal campsite.</span></div></span>
@@ -2953,7 +2953,7 @@ resourceful
 <span class="popheader popthes">Longman Language Activator</span><span class="section last">
 <span class="secheading">someone who is clever at dealing with people or situations</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">clever</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> intelligent in a practical way, and able to use your intelligence to get advantages for yourself</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Ben Gurion was a cool, calculating and clever politician.</span>
 <span class="example"><span class="neutral">· </span>They won the case by being clever and hiring influential lawyers to help them.</span>
@@ -3022,7 +3022,7 @@ resourcefully
 <span class="popheader popthes">Longman Language Activator</span><span class="section last">
 <span class="secheading">someone who is clever at dealing with people or situations</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">clever</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> intelligent in a practical way, and able to use your intelligence to get advantages for yourself</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Ben Gurion was a cool, calculating and clever politician.</span>
 <span class="example"><span class="neutral">· </span>They won the case by being clever and hiring influential lawyers to help them.</span>
@@ -3091,7 +3091,7 @@ resourcefulness
 <span class="popheader popthes">Longman Language Activator</span><span class="section last">
 <span class="secheading">someone who is clever at dealing with people or situations</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">clever</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> intelligent in a practical way, and able to use your intelligence to get advantages for yourself</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Ben Gurion was a cool, calculating and clever politician.</span>
 <span class="example"><span class="neutral">· </span>They won the case by being clever and hiring influential lawyers to help them.</span>
@@ -10396,7 +10396,7 @@ responsibility
 <span class="example"><span class="neutral">· </span>The UN officer is in charge of coordinating all refugee programs in the region.</span>
 <span class="example"><span class="neutral">· </span>The agency in charge of enforcing Mexico's gun laws declined requests for an interview.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take care of</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/look after</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">look after</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> to be responsible for a particular part or area of an organization, process, system etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My assistant takes care of all the travel arrangements - you'll have to ask him.</span>
 <span class="example"><span class="neutral">· </span>Sally looks after the accounts, and I'm in charge of the building itself.</span></div></span>
@@ -11117,7 +11117,7 @@ responsible
 <span class="example"><span class="neutral">· </span>The UN officer is in charge of coordinating all refugee programs in the region.</span>
 <span class="example"><span class="neutral">· </span>The agency in charge of enforcing Mexico's gun laws declined requests for an interview.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take care of</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/look after</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">look after</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> to be responsible for a particular part or area of an organization, process, system etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My assistant takes care of all the travel arrangements - you'll have to ask him.</span>
 <span class="example"><span class="neutral">· </span>Sally looks after the accounts, and I'm in charge of the building itself.</span></div></span>
@@ -11467,7 +11467,7 @@ responsible
 <span class="def"> if someone talks sense , they express sensible ideas or opinions that you agree with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Someone who could talk sense would get my vote, but most politicians don't.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have your head screwed on</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/have your head screwed on right</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">have your head screwed on right</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> use this about someone who will always behave sensibly in a difficult or confusing situation</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Don't worry about Sheila. She's got her head screwed on.</span>
 <span class="example"><span class="neutral">· </span>Anyone who can raise three such normal kids in Hollywood must have their head screwed on right.</span></div></span>
@@ -12576,7 +12576,7 @@ rest
 <span class="example"><span class="neutral">· </span>Harry had worked for eight hours without a break.</span><span class="thespropform">coffee/tea/lunch break</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'll phone you in my lunch break.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">break</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/recess</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">recess</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a time between classes when the children in a school can go outside and play, in order to rest from studying and learning</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The children played kickball during recess.</span>
 <span class="example"><span class="neutral">· </span>Come and see me at break, Tom.</span></div></span>
@@ -13694,7 +13694,7 @@ rest
 <span class="example"><span class="neutral">· </span>Harry had worked for eight hours without a break.</span><span class="thespropform">coffee/tea/lunch break</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'll phone you in my lunch break.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">break</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/recess</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">recess</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a time between classes when the children in a school can go outside and play, in order to rest from studying and learning</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The children played kickball during recess.</span>
 <span class="example"><span class="neutral">· </span>Come and see me at break, Tom.</span></div></span>

@@ -13321,7 +13321,7 @@ proprietor
 <span class="example"><span class="neutral">· </span>Local merchants have had trouble with vandals breaking windows.</span>
 <span class="example"><span class="neutral">· </span>Merchants say sales have not been affected by the road repairs.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sales assistant</span></span>
-<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">shop assistant</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/sales clerk</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">shop assistant</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">sales clerk</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who deals with customers in a shop and sells them things</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Rowan worked as a sales assistant in a Beverly Hills shopping mall.</span>
 <span class="example"><span class="neutral">· </span>She's a shop assistant in the shoe department.</span>
@@ -18334,7 +18334,7 @@ prosecution
 <span class="example"><span class="neutral">· </span> The accused is being held in the Pelham County Jail on charges of assault and battery.</span>
 <span class="example"><span class="neutral">· </span>According to the sixth amendment, the accused has the right to a fair and public trial.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">the defence</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/the defense</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">the defense</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the lawyers in a court who try to prove that someone is not guilty of a crime</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The defence plans to call only one witness to testify.</span>
 <span class="example"><span class="neutral">· </span>Today, the defence makes its final presentation to the jury.</span>

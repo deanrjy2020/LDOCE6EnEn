@@ -123,7 +123,7 @@ blind
 <span class="def"> unable to see things that are far away</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>'Are you short-sighted then?' 'Yeah, can't see a thing without my lenses.'</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">long-sighted</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/far-sighted</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">far-sighted</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> only able to see things that are far away and unable to see things that are close to you such as the writing in a book</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My daughter's long-sighted and wears reading glasses.</span>
 <span class="example"><span class="neutral">· </span>Many people become far-sighted as they grow older.</span></div></span>
@@ -2880,7 +2880,7 @@ blindness
 <span class="def"> unable to see things that are far away</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>'Are you short-sighted then?' 'Yeah, can't see a thing without my lenses.'</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">long-sighted</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/far-sighted</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">far-sighted</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> only able to see things that are far away and unable to see things that are close to you such as the writing in a book</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My daughter's long-sighted and wears reading glasses.</span>
 <span class="example"><span class="neutral">· </span>Many people become far-sighted as they grow older.</span></div></span>
@@ -10444,7 +10444,7 @@ block
 <span class="example"><span class="neutral">· </span>Their apartment is in the Chongwen district of Peking.</span><span class="thespropform">business/financial/historical etc district</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Blaine works in the financial district.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">neighbourhood</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/neighborhood</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">neighborhood</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> one of the parts of a town or city</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Cranstons live in a very wealthy neighbourhood.</span><span class="thespropform">neighbourhood of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I grew up in a quiet neighborhood of Birmingham.</span><span class="thespropform">in the neighbourhood/neighborhood</span><span class="neutral">: </span>
@@ -17274,7 +17274,7 @@ blood
 <span class="example"><span class="neutral">· </span>It was rookie coach, Ray Rhodes, who got the most credit for keeping the team in check.</span>
 <span class="example"><span class="neutral">· </span>a rookie cop</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fresher</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/freshman</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">freshman</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a student who has just started at a university or college</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I was eighteen years old and a freshman at Harvard.</span>
 <span class="example"><span class="neutral">· </span>a freshers' party</span>

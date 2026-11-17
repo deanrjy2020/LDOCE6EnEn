@@ -593,7 +593,7 @@ amount
 <span class="example"><span class="neutral">· </span>There's been quite a bit of conflict between the new director and his staff.</span><span class="thespropform">quite a bit/a fair amount more/less</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The tickets will cost quite a bit less money if you stay over the weekend.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">tons</span></span>
-<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">loads</span><span class="neutral"> </span><span class="registerlab">especially British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/masses</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">loads</span><span class="neutral"> </span><span class="registerlab">especially British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">masses</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> a very large amount of something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"How much space is there in the back of your car?" "Masses."</span>
 <span class="example"><span class="neutral">· </span>It was a fantastic meal - there was loads to eat.</span><span class="thespropform">tons of</span><span class="neutral">: </span>
@@ -11988,7 +11988,7 @@ analyse
 <span class="example"><span class="neutral">· </span>The discovery will be of great interest to scientists studying the origins of the universe.</span><span class="thespropform">study how/why/when etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>NASA has used the space shuttle to study how materials perform in a weightless environment.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">analyse</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/analyze</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">analyze</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to carefully examine information, reports, the results of tests etc, in order to understand something better</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We use a special computer program to analyse all the sales figures.</span>
 <span class="example"><span class="neutral">· </span>We will have to analyze the results of the survey before making any decisions.</span></div></span>
@@ -12996,7 +12996,7 @@ analyst
 <span class="example"><span class="neutral">· </span>He admitted to his psychologist that he had been too shy to talk to women.</span><span class="thespropform">child/educational/occupational etc psychologist</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She told us she worked as an educational psychologist in Athens.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">counsellor</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/counselor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">counselor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who helps people with mental or emotional problems by talking with them and giving them advice</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Blau has been a counselor at the school since 1987. </span>
 <span class="example"><span class="neutral">· </span>Maybe we should see a marriage counsellor.</span></div></span>
@@ -15806,7 +15806,7 @@ anchor
 <span class="example"><span class="neutral">· </span>Minelli was the host for the two-hour awards program.</span>
 <span class="example"><span class="neutral">· </span>Jay Leno, the host of the "Tonight" show</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">newsreader</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/anchor/newscaster</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">anchor/newscaster</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who reads the news on TV or radio, and introduces news reports</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Lehrer is the respected anchor of the News Hour.</span>
 <span class="example"><span class="neutral">· </span>John Humphrys became a top BBC foreign correspondent, newsreader, and co-presenter of Radio 4's Today programme.</span>

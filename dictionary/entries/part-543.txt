@@ -2830,7 +2830,7 @@ volume
 <span class="example"><span class="neutral">· </span>Joey was in his bedroom playing his CDs at full volume.</span>
 <span class="example"><span class="neutral">· </span>The radio was on at full blast, and everyone was dancing wildly.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at the top of your voice</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/at the top of your lungs</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">at the top of your lungs</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> shouting as loudly as you can</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>George ran after her, shouting, "Stop!" at the top of his lungs.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">thunderous</span></span>
@@ -4002,7 +4002,7 @@ voluntary
 <span class="example"><span class="neutral">· </span>A group of amateur actors performed 'Romeo and Juliet'.</span>
 <span class="example"><span class="neutral">· </span>an amateur photographer</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">voluntary</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/volunteer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">volunteer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> voluntary or volunteer work is done by people who do it because they believe it is useful, and do not expect to be paid</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When she retired, she did a lot of voluntary work for the Red Cross.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">unpaid</span></span>
@@ -6164,7 +6164,7 @@ vomit
 <span class="def"> to bring food or drink up from your stomach out through your mouth - used especially in medical contexts</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If she starts vomiting, contact the doctor immediately.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">puke</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/barf</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="variant"> <span class="lexvar">barf</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to bring food or drink up from your stomach out through your mouth because you are ill, drunk etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It smells like someone puked in here.</span>
 <span class="example"><span class="neutral">· </span>I could barely stand up without barfing.</span></div></span>
@@ -19107,7 +19107,7 @@ vulnerability
 <span class="example"><span class="neutral">· </span>Wild animals are at their most vulnerable when they are asleep.</span><span class="thespropform">vulnerable to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The virus leaves sufferers vulnerable to a range of infections.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">defenceless</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/defenseless</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">defenseless</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> not strong enough or not able to protect yourself against an attack</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>No one is doing anything to help these poor defenceless children.</span>
 <span class="example"><span class="neutral">· </span>While the mother bird searches for food she has to leave her chicks alone and defenseless in the nest.</span><span class="thespropform">defenceless against</span><span class="neutral">: </span>
@@ -19371,7 +19371,7 @@ vulnerable
 <span class="example"><span class="neutral">· </span>Wild animals are at their most vulnerable when they are asleep.</span><span class="thespropform">vulnerable to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The virus leaves sufferers vulnerable to a range of infections.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">defenceless</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/defenseless</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">defenseless</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> not strong enough or not able to protect yourself against an attack</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>No one is doing anything to help these poor defenceless children.</span>
 <span class="example"><span class="neutral">· </span>While the mother bird searches for food she has to leave her chicks alone and defenseless in the nest.</span><span class="thespropform">defenceless against</span><span class="neutral">: </span>
@@ -19635,7 +19635,7 @@ vulnerably
 <span class="example"><span class="neutral">· </span>Wild animals are at their most vulnerable when they are asleep.</span><span class="thespropform">vulnerable to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The virus leaves sufferers vulnerable to a range of infections.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">defenceless</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/defenseless</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">defenseless</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> not strong enough or not able to protect yourself against an attack</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>No one is doing anything to help these poor defenceless children.</span>
 <span class="example"><span class="neutral">· </span>While the mother bird searches for food she has to leave her chicks alone and defenseless in the nest.</span><span class="thespropform">defenceless against</span><span class="neutral">: </span>
@@ -19894,7 +19894,7 @@ vulture
 <span class="example"><span class="neutral">· </span>While the culture vultures looked round the ruined temples, the rest of us headed straight for the beach.</span>
 <span class="example"><span class="neutral">· </span>He's a bit of a culture vulture - he goes to the theatre just about every week.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">arty</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/artsy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">artsy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is interested in or knows about art and culture - use this when you do not approve of people like this</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Jake's having a party for all his arty friends.</span><span class="thespropform">arty-farty/artsy-fartsy</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He thought of the band as just an artsy-fartsy bunch of students pretending to play rock 'n' roll.</span></div></span></span></span>
@@ -21165,7 +21165,7 @@ wade
 <span class="popheader popthes">Longman Language Activator</span><span class="section">
 <span class="secheading">to read something long or boring</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">plough through</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/plow through</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">plow through</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to read all of something even though it takes a long time and is boring</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I ploughed through all the documents related to the case.</span>
 <span class="example"><span class="neutral">· </span>After plowing through so many huge textbooks it was a relief to pick up a novel again.</span></div></span>
@@ -21180,7 +21180,7 @@ wade
 <span class="def"> to walk through deep water</span><span class="thespropform"><span class="neutral">: </span>wade across/towards/through etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They waded across the river.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">paddle</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/wade</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">wade</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to walk in water that is not very deep, for enjoyment</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>One of my earliest memories is paddling in the sea with my parents.</span>
 <span class="example"><span class="neutral">· </span>Ryan took off his shoes and socks to wade in the stream.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>

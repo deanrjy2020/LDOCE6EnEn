@@ -3113,7 +3113,7 @@ from
 <span class="def"> use this especially in letters or e-mails to people you know or work with, especially people who are not family or close friends</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Regards, Jonathan Pryor</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">PS</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/P.S.</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">P.S.</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> use this when you want to add something after the end of a letter</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>PS I love you.</span>
 <span class="example"><span class="neutral">· </span>PS Send my regards to Pauline.</span></div></span></span><span class="section">
@@ -6691,7 +6691,7 @@ front
 <span class="example"><span class="neutral">· </span>I'd like to put this sweater on layaway, please.</span></div></span></span><span class="section">
 <span class="secheading">an attempt to pretend that something is true</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pretence</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/pretense</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">pretense</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> an attempt to pretend that something is true, especially in order to deceive people</span><span class="thespropform"><span class="neutral">: </span>pretence of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>After my mother left, my father gave up even the pretense of caring for anyone besides himself.</span><span class="thespropform">pretence that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The worst thing about liberal academics is the pretence that they are somehow more open-minded than their opponents.</span><span class="thespropform">on the pretence that/of</span><span class="gloss"><span class="neutral"> (=</span>pretending that it is the reason for what you are doing<span class="neutral">)</span></span><span class="neutral">: </span>
@@ -6758,7 +6758,7 @@ front
 <span class="example"><span class="neutral">· </span>The new weapon has not yet been tried out in the field.</span>
 <span class="example"><span class="neutral">· </span>He was awarded a medal for distinguished service in the field.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">theatre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a large area in which a war is being fought, especially when the war is taking place in several different areas or countries</span><span class="thespropform"><span class="neutral">: </span>Pacific/European/Middle East etc theatre</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was in the Pacific theater of the war that the US won its first major victories.</span>
 <span class="example"><span class="neutral">· </span>Many of NATO's nuclear weapons in the European theatre are obsolete.</span></div></span>
@@ -6780,7 +6780,7 @@ front
 <span class="example"><span class="neutral">· </span>That hat looks a bit strange -- have you got it on the wrong way around?</span>
 <span class="example"><span class="neutral">· </span>The torch won't work if you put the batteries in the wrong way round.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">back to front</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">backwards</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/backward</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">backwards</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">backward</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if something, especially a piece of clothing, is back to front , the back of it is where the front should be</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You've got your sweater on back to front.</span>
 <span class="example"><span class="neutral">· </span>Dan appeared in jeans, wearing his cap backward as usual.</span></div></span>
@@ -10502,7 +10502,7 @@ front-line
 <span class="example"><span class="neutral">· </span>The new weapon has not yet been tried out in the field.</span>
 <span class="example"><span class="neutral">· </span>He was awarded a medal for distinguished service in the field.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">theatre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a large area in which a war is being fought, especially when the war is taking place in several different areas or countries</span><span class="thespropform"><span class="neutral">: </span>Pacific/European/Middle East etc theatre</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was in the Pacific theater of the war that the US won its first major victories.</span>
 <span class="example"><span class="neutral">· </span>Many of NATO's nuclear weapons in the European theatre are obsolete.</span></div></span>
@@ -10576,7 +10576,7 @@ front line
 <span class="example"><span class="neutral">· </span>The new weapon has not yet been tried out in the field.</span>
 <span class="example"><span class="neutral">· </span>He was awarded a medal for distinguished service in the field.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">theatre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a large area in which a war is being fought, especially when the war is taking place in several different areas or countries</span><span class="thespropform"><span class="neutral">: </span>Pacific/European/Middle East etc theatre</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was in the Pacific theater of the war that the US won its first major victories.</span>
 <span class="example"><span class="neutral">· </span>Many of NATO's nuclear weapons in the European theatre are obsolete.</span></div></span>
@@ -21930,7 +21930,7 @@ frustrated
 <span class="example"><span class="neutral">· </span>Frustrated parents were calling the school to complain.</span><span class="thespropform">frustrated with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My boss is frustrated with me for coming in late.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hacked off</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/ticked off</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">ticked off</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a little angry about something that annoys you, especially something that happens a lot</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Mick was hacked off when he saw his girlfriend dancing with another guy.</span><span class="thespropform">hacked off with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Lee's ticked off with me for not inviting him to the party.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>

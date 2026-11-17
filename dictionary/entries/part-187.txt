@@ -6119,7 +6119,7 @@ flicker
 <span class="example"><span class="neutral">· </span>They sat on the sofa in front of a blazing fire.</span>
 <span class="example"><span class="neutral">· </span>The heat from the blazing car could be felt several metres away.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">smoulder</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/smolder</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">smolder</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to burn slowly, producing smoke but no flames</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The fire in the chemical factory was so intense that it was still smouldering a week later.</span>
 <span class="example"><span class="neutral">· </span>A cigarette smoldered in the ashtray.</span>
@@ -6848,7 +6848,7 @@ flies
 <span class="example"><span class="neutral">· </span>If you look straight ahead, you'll see the church in the distance.</span>
 <span class="example"><span class="neutral">· </span>Jane was walking purposefully along the hall, straight towards us.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go straight on</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go straight</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go straight</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> to continue travelling ahead in the same direction as before, without turning left or right - use this when you are telling people which way to go</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When you get to the intersection, go straight.</span>
 <span class="example"><span class="neutral">· </span>Keep going straight on through the town and when you come to the school, turn left.</span></div></span>

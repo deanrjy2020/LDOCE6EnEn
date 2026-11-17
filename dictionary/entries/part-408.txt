@@ -2380,7 +2380,7 @@ refine
 <span class="example"><span class="neutral">· </span>After the first refining process the metal is washed.</span>
 <span class="example"><span class="neutral">· </span>refined petroleum</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">distil</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/distill</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">distill</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to make a liquid, for example alcohol or water, purer by heating it so that it becomes a gas and then allowing it to go cold again</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My grandfather used to distil whisky on the farm.</span>
 <span class="example"><span class="neutral">· </span>The solution is distilled until it is 95% pure.</span>
@@ -15966,7 +15966,7 @@ regain
 <span class="example"><span class="neutral">· </span>The doctors don't know when he'll regain consciousness.</span>
 <span class="example"><span class="neutral">· </span>She died without regaining consciousness.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">come round</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/come around</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">come around</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to become conscious again gradually, especially after an accident or injury</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Sue was coming around, but she still felt dizzy.</span>
 <span class="example"><span class="neutral">· </span>The police are waiting for him to come round so they can question him about the attack.</span></div></span>

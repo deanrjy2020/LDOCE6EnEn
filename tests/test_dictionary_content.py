@@ -785,5 +785,28 @@ class EtonianDerivativeH01Tests(unittest.TestCase):
         self.assertEqual(len(ian_records), 0, 'Lookup for ian should not return any records')
 
 
+class LexvarLeadingSlashTests(unittest.TestCase):
+    """Rule 69 / README TODO 14: leading slash must be absent in lexvar spans.
+
+    <span class="lexvar">/word</span> was a systematic import artefact.
+    After the fix, no shard may contain the pattern.
+    """
+
+    def test_no_leading_slash_in_lexvar(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        pattern = re.compile(r'<span class="lexvar">/')
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8')
+            if pattern.search(text):
+                offenders.append(shard.name)
+        self.assertEqual(
+            offenders,
+            [],
+            'Leading slash found in <span class="lexvar"> in shards: '
+            + ', '.join(offenders),
+        )
+
+
 if __name__ == '__main__':
     unittest.main()

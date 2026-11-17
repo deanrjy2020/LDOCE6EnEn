@@ -80,7 +80,7 @@ partly
 <span class="example"><span class="neutral">· </span>Do you think there's any truth to these rumours?</span>
 <span class="example"><span class="neutral">· </span>There's some truth in the old belief that carrots are good for the eyesight.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">there's something in something</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/there's something to something</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">there's something to something</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> use this to say that there is some value or truth in an idea or statement, even if most of it seems unlikely or untrue</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The more I study astrology, the more I'm convinced that there could be something in it.</span>
 <span class="example"><span class="neutral">· </span>There might just be something to what she's been teaching.</span></div></span>
@@ -6528,7 +6528,7 @@ pass
 <span class="example"><span class="neutral">· </span>I don't care how annoyed she is - she's got no absolutely no right to sit in judgement.</span><span class="thespropform">sit in judgement on/upon/over</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It seems wrong that 12 white men could sit in judgment on one black woman.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">judgemental</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/judgmental</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">judgmental</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> too ready to judge and criticize other people</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I try not to be judgmental, but if I think someone's being stupid, I'll say so.</span>
 <span class="example"><span class="neutral">· </span>The parenting class is run in an open, non-judgmental manner that lets people speak freely.</span><span class="thespropform">judgemental about</span><span class="neutral">: </span>
@@ -9493,7 +9493,7 @@ passenger
 <span class="popheader popthes">Longman Language Activator</span><span class="section last">
 <span class="secheading">someone who is travelling</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">traveller</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/traveler</span><span class="neutral"> </span><span class="registerlab">American</span></span> 
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">traveler</span><span class="neutral"> </span><span class="registerlab">American</span></span> 
 <span class="example"><span class="neutral">· </span>Many travellers find that facilities for young children are often inadequate.</span>
 <span class="example"><span class="neutral">· </span>Travelers going to malarial regions should see their doctor before they start.</span><span class="thespropform">air/rail/sea etc traveller</span> 
 <span class="example"><span class="neutral">· </span>80,000 air travellers pass through the terminal every day.</span><span class="thespropform">business travellers</span><span class="gloss"><span class="neutral"> (=</span>people travelling as part of their job<span class="neutral">)</span></span> 
@@ -9515,12 +9515,12 @@ passenger
 <span class="example"><span class="neutral">· </span>A park ranger was answering the tourists' questions as they looked out over the canyon.</span>
 <span class="example"><span class="neutral">· </span>A tourist visa is required for most nationalities.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">travelling</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/traveling</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">traveling</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> moving from place to place in order to work, perform etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>His father was a travelling salesman and was very rarely at home.</span>
 <span class="example"><span class="neutral">· </span>The traveling show includes historical films as well as 300 genuine artifacts that kids can handle.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">well-travelled</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/well-traveled</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">well-traveled</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is well-travelled has visited a lot of different places around the world</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Sanders' parents were well-traveled, well-educated people.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">jet-setter</span></span>

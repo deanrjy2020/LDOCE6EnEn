@@ -7784,7 +7784,7 @@ vacation
 <span class="example"><span class="neutral">· </span>The roads are always busy on bank holidays.</span></div></span></span><span class="section">
 <span class="secheading">time when you travel to another place for enjoyment</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">holiday</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vacation</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vacation</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a period of days or weeks that you spend in another place or country for enjoyment</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>France is the ideal place for a romantic holiday.</span><span class="thespropform">be on holiday/vacation</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Mrs Southey is on holiday in Florida.</span>
@@ -7811,7 +7811,7 @@ vacation
 <span class="example"><span class="neutral">· </span>More than 3 million American tourists visit Britain every year.</span>
 <span class="example"><span class="neutral">· </span>Tourists can use the colour-coded map to guide themselves on walks of the city.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">holidaymaker</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vacationer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vacationer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is spending time in another place or country for enjoyment - used especially in newspapers and advertising</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The town seems so empty in the autumn when all the holidaymakers have gone home.</span>
 <span class="example"><span class="neutral">· </span>In the 1950s, vacationers flocked to resorts in the Catskills.</span></div></span>
@@ -7821,7 +7821,7 @@ vacation
 <span class="example"><span class="neutral">· </span>All the honeymooners will receive a free bottle of champagne.</span></div></span></span><span class="section">
 <span class="secheading">to go for a holiday somewhere</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go on holiday</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go on vacation</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go on vacation</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to go away from your home, especially for a holiday</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We used to go on holiday in Scotland when we were kids.</span>
 <span class="example"><span class="neutral">· </span>Make sure you get insurance before you go on holiday.</span>
@@ -7881,7 +7881,7 @@ vacation
 <span class="example"><span class="neutral">· </span>The tour includes stops in Salzburg and Vienna.</span><span class="thespropform">package tour</span><span class="gloss"><span class="neutral"> (=</span>a tour in which all the travel arrangements are made by the tour company<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Package tours that include tickets to Olympic events have sold well.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">holiday home </span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">vacation home</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a house that someone owns in a place such as the mountains or the coast where they go for their holidays</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many Swedes have small vacation homes on a lake shore.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">timeshare</span></span>
@@ -7889,7 +7889,7 @@ vacation
 <span class="def"> a holiday home that you buy with other people, so that each person can spend a period of time there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They have a timeshare in Majorca.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">campground</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">/campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">American</span><span class="variant"> <span class="lexvar">campsite</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> a place where people can bring tents or vehicles that they sleep in, to stay in while they are on holiday </span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Campgrounds in Glacier National Park open in late May and early June.</span>
 <span class="example"><span class="neutral">· </span>Most French towns have a municipal campsite.</span></div></span>
@@ -14744,7 +14744,7 @@ vain
 <span class="example"><span class="neutral">· </span>Police have spent hours searching in vain for the missing teenager.</span><span class="thespropform">be in vain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It took a great deal of courage to admit that all her efforts had been in vain.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">draw a blank</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/come up empty-handed</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">come up empty-handed</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> fail to find or discover information or a person or thing you are looking for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Once again police investigators have drawn a blank.</span>
 <span class="example"><span class="neutral">· </span>The private detective she hired to look for him had come up empty-handed.</span></div></span></span><span class="section last">
@@ -14797,7 +14797,7 @@ vain
 <span class="example"><span class="neutral">· </span>It's not surprising that young rock bands let success go to their heads.</span>
 <span class="example"><span class="neutral">· </span>I know you did well, but don't let it go to your head -- the hardest part's still to come.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get too big for your boots</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/too big for your britches</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">too big for your britches</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to start thinking you are more important than you really are, especially because you have been successful in something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Bonaparte wasn't all that bad. He was just a soldier who got too big for his boots.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
@@ -15087,7 +15087,7 @@ vainly
 <span class="example"><span class="neutral">· </span>Police have spent hours searching in vain for the missing teenager.</span><span class="thespropform">be in vain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It took a great deal of courage to admit that all her efforts had been in vain.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">draw a blank</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/come up empty-handed</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">come up empty-handed</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> fail to find or discover information or a person or thing you are looking for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Once again police investigators have drawn a blank.</span>
 <span class="example"><span class="neutral">· </span>The private detective she hired to look for him had come up empty-handed.</span></div></span></span><span class="section last">
@@ -15140,7 +15140,7 @@ vainly
 <span class="example"><span class="neutral">· </span>It's not surprising that young rock bands let success go to their heads.</span>
 <span class="example"><span class="neutral">· </span>I know you did well, but don't let it go to your head -- the hardest part's still to come.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get too big for your boots</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/too big for your britches</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">too big for your britches</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to start thinking you are more important than you really are, especially because you have been successful in something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Bonaparte wasn't all that bad. He was just a soldier who got too big for his boots.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">

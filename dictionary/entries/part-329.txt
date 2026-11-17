@@ -44,7 +44,7 @@ newsreader
 <span class="example"><span class="neutral">· </span>He left his local paper to become the Daily Telegraph's defence correspondent.</span>
 <span class="example"><span class="neutral">· </span>He joined ABC as its chief foreign correspondent in 2000.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">newsreader</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/newscaster</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">newscaster</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone whose job is to read the news on the television, radio etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've always thought you have the right voice to be a newsreader.</span>
 <span class="example"><span class="neutral">· </span>She became well-known as a newscaster before getting her own talk show in Chicago.</span></div></span>
@@ -87,7 +87,7 @@ newsreader
 <span class="example"><span class="neutral">· </span>Minelli was the host for the two-hour awards program.</span>
 <span class="example"><span class="neutral">· </span>Jay Leno, the host of the "Tonight" show</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">newsreader</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/anchor/newscaster</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">anchor/newscaster</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who reads the news on TV or radio, and introduces news reports</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Lehrer is the respected anchor of the News Hour.</span>
 <span class="example"><span class="neutral">· </span>John Humphrys became a top BBC foreign correspondent, newsreader, and co-presenter of Radio 4's Today programme.</span>
@@ -1194,7 +1194,7 @@ newsstand
 <span class="def"> a shop in your local area that sells food, alcohol, magazines etc and is often open 24 hours a day</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Believe me, if his father wasn't so rich, that guy would be working in a convenience store.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">corner shop</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/corner store</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">corner store</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a small local shop, usually on the corner of a street, that sells food, newspapers, cigarettes etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The corner shop's started selling sandwiches now, and I'd rather go there than the supermarket.</span>
 <span class="example"><span class="neutral">· </span>His parents ran a little corner store in the Castro in San Francisco.</span></div></span>
@@ -1203,7 +1203,7 @@ newsstand
 <span class="def"> a shop that sells bread and cakes, especially one that also makes the bread and cakes</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She runs a French bakery in North London.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">butcher</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/butcher shop</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">butcher shop</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a shop that sells meat</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many small independent butchers are closing down.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">delicatessen</span></span>
@@ -1215,7 +1215,7 @@ newsstand
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">offie</span><span class="neutral"> </span><span class="registerlab">informal</span></span><span class="variant"><span class="neutral">, </span><span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">liquor store</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a shop that sells beer, wine, and other alcoholic drinks that you drink at home</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">chemist</span></span>
-<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">chemist's</span></span><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/drugstore</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">chemist's</span></span><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">drugstore</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a shop that sells medicines, beauty and baby products etc</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pharmacy</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially American</span>
@@ -1236,7 +1236,7 @@ newsstand
 <span class="def"> a very small shop on a street, that has an open window where you can buy newspapers, cigarettes, chocolate etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There must be a kiosk selling phone cards around here somewhere.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">stall</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/stand</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">stand</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a table, especially in a market, where goods are placed</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Justin used to mind the stall while his father was in the cafe, drinking.</span>
 <span class="example"><span class="neutral">· </span>I bought a few trinkets at the souvenir stand.</span><span class="thespropform">market stall</span><span class="neutral">: </span>
@@ -3737,7 +3737,7 @@ next
 <span class="example"><span class="neutral">· </span>The cost of maintaining the machine is negligible.</span>
 <span class="example"><span class="neutral">· </span>Expenses for maintaining the investment fund are negligible - just half a percentage point of profit.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">a drop in the ocean</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/a drop in the bucket</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">a drop in the bucket</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> an amount is a drop in the ocean or a drop in the bucket when it seems very small compared with what is really needed</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The United States pledge of $100 million to the rainforest fund is a drop in the ocean.</span>
 <span class="example"><span class="neutral">· </span>Third World debt is so massive that recent pledges to reduce it are just a drop in the bucket.</span></div></span></span><span class="section">
@@ -7618,7 +7618,7 @@ nice
 <span class="example"><span class="neutral">· </span>Old Dr Macintosh was a lovely man.</span>
 <span class="example"><span class="neutral">· </span>The staff at the hotel were lovely - so helpful and polite.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">good-natured</span></span>
-<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">good-humoured</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/good-humored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">good-humoured</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">good-humored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is good-natured is kind, helpful, and does not get angry easily</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Neil was a gentle good-natured chap, the type of man you instantly trust and feel comfortable around.</span>
 <span class="example"><span class="neutral">· </span>Ann's always good-humored, no matter what happens.</span>
@@ -7711,7 +7711,7 @@ nice
 <span class="example"><span class="neutral">· </span>We met some really nice people at the party - friends of my sister.</span><span class="thespropform">nice to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All Brad's friends were very nice to me, but I was too shy to join in their chat.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">easy to get on with</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> friendly, relaxed, and not the type of person who causes unnecessary problems or arguments</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What's he like? Is he easy to get on with?</span>
 <span class="example"><span class="neutral">· </span>As a director, I'm always looking for good actors, but it's a bonus if they are easy to get along with too. </span></div></span>
@@ -7968,7 +7968,7 @@ nice
 <span class="example"><span class="neutral">· </span>Ooh, gross! I hate spinach!</span>
 <span class="example"><span class="neutral">· </span>Brad threw up on the floor at the party. It was really gross.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not very nice</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> a taste or smell that is not very nice or not very good is slightly unpleasant</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This cheese isn't very good. How long have we had it?</span>
 <span class="example"><span class="neutral">· </span>The first time I smoked a cigarette it didn't taste very nice.</span>
@@ -9070,7 +9070,7 @@ niceness
 <span class="example"><span class="neutral">· </span>Old Dr Macintosh was a lovely man.</span>
 <span class="example"><span class="neutral">· </span>The staff at the hotel were lovely - so helpful and polite.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">good-natured</span></span>
-<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">good-humoured</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/good-humored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">good-humoured</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">good-humored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is good-natured is kind, helpful, and does not get angry easily</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Neil was a gentle good-natured chap, the type of man you instantly trust and feel comfortable around.</span>
 <span class="example"><span class="neutral">· </span>Ann's always good-humored, no matter what happens.</span>
@@ -9163,7 +9163,7 @@ niceness
 <span class="example"><span class="neutral">· </span>We met some really nice people at the party - friends of my sister.</span><span class="thespropform">nice to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All Brad's friends were very nice to me, but I was too shy to join in their chat.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">easy to get on with</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> friendly, relaxed, and not the type of person who causes unnecessary problems or arguments</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What's he like? Is he easy to get on with?</span>
 <span class="example"><span class="neutral">· </span>As a director, I'm always looking for good actors, but it's a bonus if they are easy to get along with too. </span></div></span>
@@ -9420,7 +9420,7 @@ niceness
 <span class="example"><span class="neutral">· </span>Ooh, gross! I hate spinach!</span>
 <span class="example"><span class="neutral">· </span>Brad threw up on the floor at the party. It was really gross.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not very nice</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> a taste or smell that is not very nice or not very good is slightly unpleasant</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This cheese isn't very good. How long have we had it?</span>
 <span class="example"><span class="neutral">· </span>The first time I smoked a cigarette it didn't taste very nice.</span>
@@ -10606,7 +10606,7 @@ nick
 <span class="example"><span class="neutral">· </span>The letters were all addressed and stamped, and there was still plenty of time to catch the post.</span><span class="thespropform">catch the news/a TV programme etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was rushing to catch her favorite show on TV.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cut it fine</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/cut it close</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">cut it close</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to have very little time left before you have to be somewhere or do something, so that you are almost late</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Kelly had 10 minutes to reach the studio -- even in normal traffic that was cutting it close.</span><span class="thespropform">cut it a bit fine</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You're cutting it a bit fine aren't you? The show starts in 2 minutes.</span><span class="thespropform">cut it pretty close</span><span class="neutral">: </span>
@@ -12155,7 +12155,7 @@ night
 <span class="example"><span class="neutral">· </span>The women said they saw an apparition in the church, next to the altar.</span>
 <span class="example"><span class="neutral">· </span>The apparition ran silently across the lobby and disappeared through a window.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">spectre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/specter</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">specter</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a ghost, especially a frightening one - used especially in literature</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They say that the spectres of the murdered children walk through the grounds at night.</span>
 <span class="example"><span class="neutral">· </span>The spectre is reputed to be that of Frances Culpepper, daughter of Lord John Freschville. </span></div></span>

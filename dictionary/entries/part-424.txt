@@ -731,7 +731,7 @@ room
 <span class="example"><span class="neutral">· </span>Do you remember Diane? I roomed with her at college.</span>
 <span class="example"><span class="neutral">· </span>Have you decided who you're going to room with next year?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flatmate</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/roommate</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">roommate</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone that you share an apartment with, who is not a member of your family and not your sexual partner</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This is Rosalind, my flatmate.</span>
 <span class="example"><span class="neutral">· </span>You can't have a party without asking your flatmate first.</span>
@@ -11186,7 +11186,7 @@ rot
 <span class="example"><span class="neutral">· </span>As household refuse decomposes, it produces an explosive gas, methane.</span>
 <span class="example"><span class="neutral">· </span>A dead fish in the aquarium will decompose rapidly, fouling the water badly.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if food goes mouldy , a soft green or black substance starts to grow on the surface, and it is not good to eat any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Throw that bread away. It's gone mouldy.</span>
 <span class="example"><span class="neutral">· </span>If you don't keep cheese in the fridge, it goes mouldy very quickly.</span></div></span>
@@ -15223,7 +15223,7 @@ rotten
 <span class="example"><span class="neutral">· </span>Coal is the partially decomposed remains of forests that covered the earth millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>Both men's bodies were badly decomposed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> something that is mouldy has a soft green or black substance growing on its surface</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All there was in the fridge was a piece of mouldy cheese and some tomatoes.</span>
 <span class="example"><span class="neutral">· </span>The cupboards were damp and full of moldy old clothes.</span><span class="thespropform">go mouldy</span><span class="neutral">: </span>
@@ -15476,7 +15476,7 @@ rottenness
 <span class="example"><span class="neutral">· </span>Coal is the partially decomposed remains of forests that covered the earth millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>Both men's bodies were badly decomposed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mouldy</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">moldy</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> something that is mouldy has a soft green or black substance growing on its surface</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All there was in the fridge was a piece of mouldy cheese and some tomatoes.</span>
 <span class="example"><span class="neutral">· </span>The cupboards were damp and full of moldy old clothes.</span><span class="thespropform">go mouldy</span><span class="neutral">: </span>
@@ -17243,7 +17243,7 @@ rough
 <span class="example"><span class="neutral">· </span>Let's see if she's at Fiona's house. It's a shot in the dark, but we've got to start looking somewhere.</span></div></span></span><span class="section">
 <span class="secheading">to feel ill</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">feel ill</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/feel sick</span><span class="neutral"> </span><span class="registerlab">American</span></span> 
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">feel sick</span><span class="neutral"> </span><span class="registerlab">American</span></span> 
 <span class="example"><span class="neutral">· </span>"Do you feel ill, darling?" asked Rosie anxiously.</span>
 <span class="example"><span class="neutral">· </span>I was feeling ill, so I went home.</span>
 <span class="example"><span class="neutral">· </span>Mark said he felt sick, so I've made an appointment with the doctor.</span></div></span>
@@ -17264,7 +17264,7 @@ rough
 <span class="example"><span class="neutral">· </span>Don't get up if you're feeling rough - I'll bring you some breakfast in bed.</span>
 <span class="example"><span class="neutral">· </span>Liz said she was feeling pretty rough yesterday -- I don't think she'll come to work today.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">feel sick</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/feel sick to your stomach</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">feel sick to your stomach</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to feel as if you are going to vomit<span class="gloss"><span class="neutral"> (=</span>bring food up from your stomach<span class="neutral">)</span></span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We'd only been in the car two minutes when David said he felt sick.</span>
 <span class="example"><span class="neutral">· </span>When I was pregnant, the smell of coffee made me feel sick to my stomach.</span></div></span>
@@ -19769,7 +19769,7 @@ roughness
 <span class="example"><span class="neutral">· </span>Let's see if she's at Fiona's house. It's a shot in the dark, but we've got to start looking somewhere.</span></div></span></span><span class="section">
 <span class="secheading">to feel ill</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">feel ill</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/feel sick</span><span class="neutral"> </span><span class="registerlab">American</span></span> 
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">feel sick</span><span class="neutral"> </span><span class="registerlab">American</span></span> 
 <span class="example"><span class="neutral">· </span>"Do you feel ill, darling?" asked Rosie anxiously.</span>
 <span class="example"><span class="neutral">· </span>I was feeling ill, so I went home.</span>
 <span class="example"><span class="neutral">· </span>Mark said he felt sick, so I've made an appointment with the doctor.</span></div></span>
@@ -19790,7 +19790,7 @@ roughness
 <span class="example"><span class="neutral">· </span>Don't get up if you're feeling rough - I'll bring you some breakfast in bed.</span>
 <span class="example"><span class="neutral">· </span>Liz said she was feeling pretty rough yesterday -- I don't think she'll come to work today.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">feel sick</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/feel sick to your stomach</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">feel sick to your stomach</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to feel as if you are going to vomit<span class="gloss"><span class="neutral"> (=</span>bring food up from your stomach<span class="neutral">)</span></span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We'd only been in the car two minutes when David said he felt sick.</span>
 <span class="example"><span class="neutral">· </span>When I was pregnant, the smell of coffee made me feel sick to my stomach.</span></div></span>

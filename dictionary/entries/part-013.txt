@@ -450,7 +450,7 @@ alternative
 <span class="example"><span class="neutral">· </span>Simon knew that he needed to raise the money quickly.</span>
 <span class="example"><span class="neutral">· </span>Do I really need to go to this meeting?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be forced to do something</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/be compelled to do something/be obliged to do something</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">be compelled to do something/be obliged to do something</span></span>
 <span class="def"> to have to do something that you do not want to do because you are in a situation that makes it impossible to avoid</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was forced to retire early due to ill health.</span>
 <span class="example"><span class="neutral">· </span>We may be obliged to scrap the project if we don't get more funding.</span>
@@ -3042,7 +3042,7 @@ always
 <span class="example"><span class="neutral">· </span>There will be discounts available for students as usual.</span>
 <span class="example"><span class="neutral">· </span>As usual, there was far too much food.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">as ever/as always</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/like always</span><span class="neutral"> </span><span class="registerlab">American informal</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">like always</span><span class="neutral"> </span><span class="registerlab">American informal</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> use this to say that something is not surprising because it is what almost always happens</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Jim was the first to arrive, as always.</span>
 <span class="example"><span class="neutral">· </span>As ever, her work has been excellent this term.</span>
@@ -4890,7 +4890,7 @@ amateur
 <span class="example"><span class="neutral">· </span>You shouldn't take up acting as a career; it's a very risky business.</span>
 <span class="example"><span class="neutral">· </span>Gloria Reuben quit acting to join Tina Turner on stage as a backing singer and dancer.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">theatre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the business and activity of arranging, acting in, and performing plays in theatres</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She does some TV work, but theatre remains her first love.</span>
 <span class="example"><span class="neutral">· </span>the use of theatre in primary school education</span><span class="thespropform">the theatre/the theater</span><span class="neutral">: </span>
@@ -4917,7 +4917,7 @@ amateur
 <span class="example"><span class="neutral">· </span>A group of amateur actors performed 'Romeo and Juliet'.</span>
 <span class="example"><span class="neutral">· </span>an amateur photographer</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">voluntary</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/volunteer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">volunteer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> voluntary or volunteer work is done by people who do it because they believe it is useful, and do not expect to be paid</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When she retired, she did a lot of voluntary work for the Red Cross.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">unpaid</span></span>
@@ -5114,7 +5114,7 @@ amateurism
 <span class="example"><span class="neutral">· </span>You shouldn't take up acting as a career; it's a very risky business.</span>
 <span class="example"><span class="neutral">· </span>Gloria Reuben quit acting to join Tina Turner on stage as a backing singer and dancer.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">theatre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the business and activity of arranging, acting in, and performing plays in theatres</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She does some TV work, but theatre remains her first love.</span>
 <span class="example"><span class="neutral">· </span>the use of theatre in primary school education</span><span class="thespropform">the theatre/the theater</span><span class="neutral">: </span>
@@ -5141,7 +5141,7 @@ amateurism
 <span class="example"><span class="neutral">· </span>A group of amateur actors performed 'Romeo and Juliet'.</span>
 <span class="example"><span class="neutral">· </span>an amateur photographer</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">voluntary</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/volunteer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">volunteer</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> voluntary or volunteer work is done by people who do it because they believe it is useful, and do not expect to be paid</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When she retired, she did a lot of voluntary work for the Red Cross.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">unpaid</span></span>
@@ -14604,7 +14604,7 @@ amiability
 <span class="example"><span class="neutral">· </span>We met some really nice people at the party - friends of my sister.</span><span class="thespropform">nice to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All Brad's friends were very nice to me, but I was too shy to join in their chat.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">easy to get on with</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> friendly, relaxed, and not the type of person who causes unnecessary problems or arguments</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What's he like? Is he easy to get on with?</span>
 <span class="example"><span class="neutral">· </span>As a director, I'm always looking for good actors, but it's a bonus if they are easy to get along with too. </span></div></span>
@@ -14746,7 +14746,7 @@ amiable
 <span class="example"><span class="neutral">· </span>We met some really nice people at the party - friends of my sister.</span><span class="thespropform">nice to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All Brad's friends were very nice to me, but I was too shy to join in their chat.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">easy to get on with</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> friendly, relaxed, and not the type of person who causes unnecessary problems or arguments</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What's he like? Is he easy to get on with?</span>
 <span class="example"><span class="neutral">· </span>As a director, I'm always looking for good actors, but it's a bonus if they are easy to get along with too. </span></div></span>
@@ -14888,7 +14888,7 @@ amiably
 <span class="example"><span class="neutral">· </span>We met some really nice people at the party - friends of my sister.</span><span class="thespropform">nice to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All Brad's friends were very nice to me, but I was too shy to join in their chat.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">easy to get on with</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">easy to get along with</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> friendly, relaxed, and not the type of person who causes unnecessary problems or arguments</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What's he like? Is he easy to get on with?</span>
 <span class="example"><span class="neutral">· </span>As a director, I'm always looking for good actors, but it's a bonus if they are easy to get along with too. </span></div></span>

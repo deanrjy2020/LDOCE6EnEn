@@ -3532,7 +3532,7 @@ veejay
 <span class="example"><span class="neutral">· </span>Minelli was the host for the two-hour awards program.</span>
 <span class="example"><span class="neutral">· </span>Jay Leno, the host of the "Tonight" show</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">newsreader</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/anchor/newscaster</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">anchor/newscaster</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who reads the news on TV or radio, and introduces news reports</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Lehrer is the respected anchor of the News Hour.</span>
 <span class="example"><span class="neutral">· </span>John Humphrys became a top BBC foreign correspondent, newsreader, and co-presenter of Radio 4's Today programme.</span>
@@ -12694,7 +12694,7 @@ vendor
 <span class="example"><span class="neutral">· </span>Local merchants have had trouble with vandals breaking windows.</span>
 <span class="example"><span class="neutral">· </span>Merchants say sales have not been affected by the road repairs.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sales assistant</span></span>
-<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">shop assistant</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/sales clerk</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">shop assistant</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">sales clerk</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who deals with customers in a shop and sells them things</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Rowan worked as a sales assistant in a Beverly Hills shopping mall.</span>
 <span class="example"><span class="neutral">· </span>She's a shop assistant in the shoe department.</span>

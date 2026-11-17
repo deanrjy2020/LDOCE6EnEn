@@ -76,7 +76,7 @@ mall
 <span class="popheader popthes">Longman Language Activator</span><span class="section last">
 <span class="secheading">a lot of shops together in one place</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">shopping centre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/shopping center</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">shopping center</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> an area in a town where there are a lot of shops that have all been built together in the same place</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The boy was found dead two days after he disappeared from a shopping centre.</span>
 <span class="example"><span class="neutral">· </span>They had a big Santa exhibition on at the shopping center.</span></div></span>
@@ -9525,12 +9525,12 @@ man
 <span class="example"><span class="neutral">· </span>I'm sorry sir, we're not serving chicken tonight. Can I recommend the fish?</span><span class="thespropform">Dear Sir</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Dear Sir, I am writing to apply for the position of Sales Executive advertised in yesterday's "Times".</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">Mr</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/Mr.</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">Mr.</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> used before a man's family name when you are speaking or writing to him and want to be polite</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Mr Elstone, please may I borrow your pen?</span>
 <span class="example"><span class="neutral">· </span>Dear Mr. Pritchard, I am writing to remind you that your rent is now two months overdue.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mate</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">/buddy</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">buddy</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
 <span class="def"> use this to talk to a man in a friendly way. Mate and buddy are also often used when talking to a man you do not know, when you are annoyed with him</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You look like you need a drink, mate.</span>
 <span class="example"><span class="neutral">· </span>"Can I borrow your car" - "No chance, mate."</span>
@@ -11944,7 +11944,7 @@ manage
 <span class="example"><span class="neutral">· </span>The disease is spreading so fast that it is going to take years to bring it under control.</span><span class="thespropform">keep something under control</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>During the 1990s low oil prices helped to keep inflation under control.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get over</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially spoken</span><span class="variant"> <span class="lexvar">/overcome</span></span><span class="neutral"> </span><span class="registerlab">especially written</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially spoken</span><span class="variant"> <span class="lexvar">overcome</span></span><span class="neutral"> </span><span class="registerlab">especially written</span>
 <span class="def"> to deal successfully with a problem so that it no longer exists or is not as bad</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've always wanted to overcome my fear of spiders.</span>
 <span class="example"><span class="neutral">· </span>It's perfectly normal to be a bit nervous. I'm sure you'll get over it once you start your presentation.</span>
@@ -12495,7 +12495,7 @@ management
 <span class="example"><span class="neutral">· </span>Carmichael was appointed to the board in July.</span><span class="thespropform">board meeting</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>An emergency board meeting was hastily arranged.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">head office</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/the head office</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">the head office</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the group of top managers of a company who work in it's central office and control the rest of the company's offices from there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Head office must approve any order for new equipment.</span>
 <span class="example"><span class="neutral">· </span>In the past, strategy was dictated by the head office.</span></div></span>
@@ -13240,7 +13240,7 @@ manager
 <span class="example"><span class="neutral">· </span>Carmichael was appointed to the board in July.</span><span class="thespropform">board meeting</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>An emergency board meeting was hastily arranged.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">head office</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/the head office</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">the head office</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the group of top managers of a company who work in it's central office and control the rest of the company's offices from there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Head office must approve any order for new equipment.</span>
 <span class="example"><span class="neutral">· </span>In the past, strategy was dictated by the head office.</span></div></span>
@@ -13297,7 +13297,7 @@ manager
 <span class="example"><span class="neutral">· </span>Your most important working relationship is with your immediate superior.</span></div></span></span><span class="section last">
 <span class="secheading">people who work in a shop</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sales assistant/shop assistant</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/sales clerk</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">sales clerk</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone whose job is to serve customers and sell things in a shop, especially in a big shop such as a department store</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was a bit rude, that shop assistant, don't you think?</span>
 <span class="example"><span class="neutral">· </span>I'm working weekends as a sales clerk.</span></div></span>

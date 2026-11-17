@@ -860,7 +860,7 @@ drink
 <span class="example"><span class="neutral">· </span>a sweet, sparkling wine</span>
 <span class="example"><span class="neutral">· </span>a bottle of sparkling mineral water</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">still</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> still or uncarbonated drinks, especially water, do not have gas in them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Would you like that still or sparkling, madam?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flat</span></span>
@@ -934,7 +934,7 @@ drink
 <span class="example"><span class="neutral">· </span>I'll have orange juice please. I don't drink.</span>
 <span class="example"><span class="neutral">· </span>Ben is the only one of my friends who doesn't drink.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">teetotaller</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/teetotaler</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">teetotaler</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who never drinks anything containing alcohol, often for religious or moral reasons</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's recently become a strict teetotaller.</span>
 <span class="example"><span class="neutral">· </span>We're not teetotalers, but we recommend sensible drinking limits.</span></div></span>
@@ -970,7 +970,7 @@ drink
 <span class="example"><span class="neutral">· </span>Val's not the kind of person who would drink and drive.</span>
 <span class="example"><span class="neutral">· </span>I don't care if people who drink and drive kill themselves - what worries me is that they might kill someone else.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">drink driving</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/drunk/drunken driving</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">drunk/drunken driving</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the act of driving while under the influence of alcohol</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Drink driving causes over 800 deaths a year on the roads.</span>
 <span class="example"><span class="neutral">· </span>He was convicted of drunk driving and had his license suspended.</span></div></span>
@@ -1989,7 +1989,7 @@ drink
 <span class="example"><span class="neutral">· </span>a sweet, sparkling wine</span>
 <span class="example"><span class="neutral">· </span>a bottle of sparkling mineral water</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">still</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> still or uncarbonated drinks, especially water, do not have gas in them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Would you like that still or sparkling, madam?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flat</span></span>
@@ -2063,7 +2063,7 @@ drink
 <span class="example"><span class="neutral">· </span>I'll have orange juice please. I don't drink.</span>
 <span class="example"><span class="neutral">· </span>Ben is the only one of my friends who doesn't drink.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">teetotaller</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/teetotaler</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">teetotaler</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who never drinks anything containing alcohol, often for religious or moral reasons</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's recently become a strict teetotaller.</span>
 <span class="example"><span class="neutral">· </span>We're not teetotalers, but we recommend sensible drinking limits.</span></div></span>
@@ -2094,7 +2094,7 @@ drink
 <span class="example"><span class="neutral">· </span>Here's to Clare and Malcolm! May they have a long and happy marriage!</span></div></span></span><span class="section">
 <span class="secheading">able to drink a lot of alcohol</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">can hold your drink</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/can hold your liquor/alcohol</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">can hold your liquor/alcohol</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if you can hold your drink , you are able to drink a large amount of alcohol without getting drunk</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He can really hold his drink. I've seen him drink seven whiskies and still play a good game of billiards.</span>
 <span class="example"><span class="neutral">· </span>Debra giggled again - she'd never held her liquor very well. </span></div></span></span><span class="section">
@@ -2116,7 +2116,7 @@ drink
 <span class="example"><span class="neutral">· </span>Paul and Jane were both heavy drinkers and spent most of their time in the local bar.</span><span class="thespropform">hard drinker</span><span class="gloss"><span class="neutral"> (=</span>someone who regularly drinks a lot of alcohol<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He quickly earned the reputation as a hard drinker and hell-raiser.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have a drink problem</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/have a drinking problem</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">have a drinking problem</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to be unable to stop the habit of drinking too much alcohol, so that it has a bad effect on your life</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My sister has a drink problem but she won't admit it.</span>
 <span class="example"><span class="neutral">· </span>From everything you tell me, it sounds as if your husband may have a drinking problem.</span></div></span>
@@ -4763,7 +4763,7 @@ drinker
 <span class="example"><span class="neutral">· </span>Paul and Jane were both heavy drinkers and spent most of their time in the local bar.</span><span class="thespropform">hard drinker</span><span class="gloss"><span class="neutral"> (=</span>someone who regularly drinks a lot of alcohol<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He quickly earned the reputation as a hard drinker and hell-raiser.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have a drink problem</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/have a drinking problem</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">have a drinking problem</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to be unable to stop the habit of drinking too much alcohol, so that it has a bad effect on your life</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My sister has a drink problem but she won't admit it.</span>
 <span class="example"><span class="neutral">· </span>From everything you tell me, it sounds as if your husband may have a drinking problem.</span></div></span>
@@ -9630,7 +9630,7 @@ drive
 <span class="example"><span class="neutral">· </span>The President was driven away in a big black limousine.</span><span class="thespropform">drive somebody home/back</span> 
 <span class="example"><span class="neutral">· </span>He always expected his girlfriend to drive him home at the end of the night.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lift</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/ride</span></span><span class="neutral"> </span><span class="registerlab">American</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">ride</span></span><span class="neutral"> </span><span class="registerlab">American</span>
 <span class="def"> if you give someone a lift or a ride , you take them somewhere in your car</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Never accept lifts from strangers.</span><span class="thespropform">give somebody a lift/ride</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Pedro stopped to give me a lift.</span><span class="thespropform">lift to</span><span class="neutral">: </span>
@@ -11105,7 +11105,7 @@ drive
 <span class="example"><span class="neutral">· </span>The President was driven away in a big black limousine.</span><span class="thespropform">drive somebody home/back</span> 
 <span class="example"><span class="neutral">· </span>He always expected his girlfriend to drive him home at the end of the night.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lift</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/ride</span></span><span class="neutral"> </span><span class="registerlab">American</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">ride</span></span><span class="neutral"> </span><span class="registerlab">American</span>
 <span class="def"> if you give someone a lift or a ride , you take them somewhere in your car</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Never accept lifts from strangers.</span><span class="thespropform">give somebody a lift/ride</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Pedro stopped to give me a lift.</span><span class="thespropform">lift to</span><span class="neutral">: </span>
@@ -11275,7 +11275,7 @@ drive
 <span class="example"><span class="neutral">· </span>She had lived in the same street in London all her life.</span><span class="thespropform">somebody's street</span><span class="gloss"><span class="neutral"> (=</span>the street where someone lives<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Our street was just a row of brick terraced houses.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">high street</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/main street</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">main street</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the main street in the middle of a town where most of the shops and offices are</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Our bank used to have a branch in every high street.</span>
 <span class="example"><span class="neutral">· </span>The small town of Whitehorse, Alaska consists of a half-mile long main street and a few scattered houses.</span>

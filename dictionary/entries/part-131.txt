@@ -14252,7 +14252,7 @@ dice
 <span class="example"><span class="neutral">· </span>You start carving while I fetch the vegetables.</span>
 <span class="example"><span class="neutral">· </span>Who's going to carve the turkey?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mince</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/grind</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">grind</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to cut raw meat into very small pieces, usually in a machine</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Mince the meat and mix in the remaining ingredients.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">grate</span></span>

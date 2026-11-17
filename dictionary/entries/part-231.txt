@@ -2077,7 +2077,7 @@ height
 <span class="example"><span class="neutral">· </span>At his best, he's one of the most exciting tennis players in the world.</span>
 <span class="example"><span class="neutral">· </span>This recording captures Grappelli at his very best.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be on top form</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/be in top form</span></span><span class="neutral"> </span><span class="registerlab">American</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">be in top form</span></span><span class="neutral"> </span><span class="registerlab">American</span>
 <span class="def"> if someone who is good at doing something is on top form , they are doing it as well as they can</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"Sue gave a really good speech last night." "Yes, she was on top form."</span>
 <span class="example"><span class="neutral">· </span>If the Yankees are in top form there is no one that can beat them.</span></div></span>
@@ -7710,7 +7710,7 @@ hello
 <span class="example"><span class="neutral">· </span>Hello. Could I speak to someone in customer service?</span>
 <span class="example"><span class="neutral">· </span>"Hello, Mr Decker." "Hello, John. I didn't expect to see you here."</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hi</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">informal</span><span class="variant"> <span class="lexvar">/hiya</span><span class="neutral"> </span><span class="registerlab">informal</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/hey</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">informal</span><span class="variant"> <span class="lexvar">hiya</span><span class="neutral"> </span><span class="registerlab">informal</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">hey</span><span class="neutral"> </span><span class="registerlab">American informal</span></span>
 <span class="def"> say this when you are greeting someone, especially a friend or relative. Hiya and hey are more informal than hi , and you say them to people you know very well</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Hi, Gwen - did you have a nice weekend?</span>
 <span class="example"><span class="neutral">· </span>Hi. I'm just calling to see if you'd like to come over for dinner tonight.</span>
@@ -7722,7 +7722,7 @@ hello
 <span class="example"><span class="neutral">· </span>Hi there, Mark! Did you have trouble getting here?</span>
 <span class="example"><span class="neutral">· </span>Hey there, stranger. We haven't seen you around here for a long time.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">how are you?/how are you doing?</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/how's it going?</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="variant"> <span class="lexvar">how's it going?</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> say this when you are greeting someone and starting a conversation</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>How's it going, Tom? I haven't seen you for a long time.</span>
 <span class="example"><span class="neutral">· </span>Morning, Bob. How are you today?</span>
@@ -9219,7 +9219,7 @@ help
 <span class="example"><span class="neutral">· </span>If you're not feeling well, I'll do the shopping for you.</span>
 <span class="example"><span class="neutral">· </span>Did you have someone do your homework for you? It doesn't look like your writing.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">do somebody a favour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/favor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">favor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to do something to help someone, especially a friend or someone you know well</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Could you do me a favour and mail these letters for me?</span>
 <span class="example"><span class="neutral">· </span>She's always doing favours for us. The least we can do is help her out now.</span><span class="thespropform">do somebody a big favour/favor</span><span class="gloss"><span class="neutral"> (=</span>help someone a lot<span class="neutral">)</span></span><span class="neutral">: </span>
@@ -9238,7 +9238,7 @@ help
 <span class="example"><span class="neutral">· </span>She's always happy to do a stranger a good turn.</span>
 <span class="example"><span class="neutral">· </span>He did me a good turn when he advised me not to sell my house - it's worth twice as much now.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">do your bit</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/do your part</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">do your part</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to do what you can to help in a bad or difficult situation, especially because you think you are expected to do it or that it is your duty</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've done my bit - now it's up to you.</span><span class="thespropform">do your bit for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Brown feels that she's done her part for the Democratic Party.</span></div></span>
@@ -9318,7 +9318,7 @@ help
 <span class="example"><span class="neutral">· </span>The recent drop in interest rates has given the economy a much needed boost.</span><span class="thespropform">give sth a boost to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The central government also privatized farmland, giving a boost to food production.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be favourable for/to</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/be favorable for/to</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">written</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">be favorable for/to</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">written</span>
 <span class="def"> if conditions are favourable for or to something such as an agreement or an improvement in a situation, they make it more likely to happen</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The conditions are now favorable for job creation and economic growth.</span>
 <span class="example"><span class="neutral">· </span>The conference has produced a political climate that is favourable to a peace settlement.</span></div></span></span><span class="section">
@@ -10087,7 +10087,7 @@ help
 <span class="example"><span class="neutral">· </span>If you're not feeling well, I'll do the shopping for you.</span>
 <span class="example"><span class="neutral">· </span>Did you have someone do your homework for you? It doesn't look like your writing.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">do somebody a favour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/favor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">favor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to do something to help someone, especially a friend or someone you know well</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Could you do me a favour and mail these letters for me?</span>
 <span class="example"><span class="neutral">· </span>She's always doing favours for us. The least we can do is help her out now.</span><span class="thespropform">do somebody a big favour/favor</span><span class="gloss"><span class="neutral"> (=</span>help someone a lot<span class="neutral">)</span></span><span class="neutral">: </span>
@@ -10106,7 +10106,7 @@ help
 <span class="example"><span class="neutral">· </span>She's always happy to do a stranger a good turn.</span>
 <span class="example"><span class="neutral">· </span>He did me a good turn when he advised me not to sell my house - it's worth twice as much now.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">do your bit</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/do your part</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">do your part</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to do what you can to help in a bad or difficult situation, especially because you think you are expected to do it or that it is your duty</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've done my bit - now it's up to you.</span><span class="thespropform">do your bit for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Brown feels that she's done her part for the Democratic Party.</span></div></span>
@@ -10186,7 +10186,7 @@ help
 <span class="example"><span class="neutral">· </span>The recent drop in interest rates has given the economy a much needed boost.</span><span class="thespropform">give sth a boost to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The central government also privatized farmland, giving a boost to food production.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be favourable for/to</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/be favorable for/to</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">written</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">be favorable for/to</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">written</span>
 <span class="def"> if conditions are favourable for or to something such as an agreement or an improvement in a situation, they make it more likely to happen</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The conditions are now favorable for job creation and economic growth.</span>
 <span class="example"><span class="neutral">· </span>The conference has produced a political climate that is favourable to a peace settlement.</span></div></span></span><span class="section">
@@ -20172,7 +20172,7 @@ hen
 <span class="example"><span class="neutral">· </span>We came to Paris on our honeymoon, and fell in love with the place.</span><span class="thespropform">honeymoon couple</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Maldives is a popular destination for honeymoon couples.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">stag night</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/bachelor party</span></span><span class="variant"><span class="neutral">, </span><span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">stag party</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">bachelor party</span></span><span class="variant"><span class="neutral">, </span><span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">stag party</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a party for a man and his male friends just before he gets married</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's the best man's job to arrange the groom's stag night.</span>
 <span class="example"><span class="neutral">· </span>This is the club where John F. Kennedy had his bachelor party.</span></div></span>
@@ -21535,7 +21535,7 @@ hen party
 <span class="example"><span class="neutral">· </span>We came to Paris on our honeymoon, and fell in love with the place.</span><span class="thespropform">honeymoon couple</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Maldives is a popular destination for honeymoon couples.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">stag night</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/bachelor party</span></span><span class="variant"><span class="neutral">, </span><span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">stag party</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">bachelor party</span></span><span class="variant"><span class="neutral">, </span><span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">stag party</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a party for a man and his male friends just before he gets married</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's the best man's job to arrange the groom's stag night.</span>
 <span class="example"><span class="neutral">· </span>This is the club where John F. Kennedy had his bachelor party.</span></div></span>

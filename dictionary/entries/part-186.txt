@@ -52,7 +52,7 @@ flame
 <span class="example"><span class="neutral">· </span>They sat on the sofa in front of a blazing fire.</span>
 <span class="example"><span class="neutral">· </span>The heat from the blazing car could be felt several metres away.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">smoulder</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/smolder</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">smolder</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to burn slowly, producing smoke but no flames</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The fire in the chemical factory was so intense that it was still smouldering a week later.</span>
 <span class="example"><span class="neutral">· </span>A cigarette smoldered in the ashtray.</span>
@@ -10897,7 +10897,7 @@ flat
 <span class="example"><span class="neutral">· </span>a sweet, sparkling wine</span>
 <span class="example"><span class="neutral">· </span>a bottle of sparkling mineral water</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">still</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> still or uncarbonated drinks, especially water, do not have gas in them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Would you like that still or sparkling, madam?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flat</span></span>
@@ -16611,7 +16611,7 @@ flatmate
 <span class="example"><span class="neutral">· </span>Do you remember Diane? I roomed with her at college.</span>
 <span class="example"><span class="neutral">· </span>Have you decided who you're going to room with next year?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flatmate</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/roommate</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">roommate</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone that you share an apartment with, who is not a member of your family and not your sexual partner</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This is Rosalind, my flatmate.</span>
 <span class="example"><span class="neutral">· </span>You can't have a party without asking your flatmate first.</span>
@@ -16837,7 +16837,7 @@ flatness
 <span class="example"><span class="neutral">· </span>a sweet, sparkling wine</span>
 <span class="example"><span class="neutral">· </span>a bottle of sparkling mineral water</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">still</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">uncarbonated</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> still or uncarbonated drinks, especially water, do not have gas in them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Would you like that still or sparkling, madam?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flat</span></span>
@@ -21481,7 +21481,7 @@ flavour
 <span class="example"><span class="neutral">· </span>a sour taste</span><span class="thespropform">taste of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Have some water to take away the taste of the medicine.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flavour</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/flavor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">flavor</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the pleasant, interesting, or strong taste that a particular kind of food or drink has</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This sauce has a really unusual flavour.</span>
 <span class="example"><span class="neutral">· </span>We have three flavors of ice cream - strawberry, chocolate, and vanilla.</span>
@@ -21819,7 +21819,7 @@ flavoured
 <div class="content"> 
 <span class="example"><span class="neutral">· </span>The soup had a very strong, spicy taste.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flavoured</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/flavored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">flavored</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> use this to say what kind of taste something has</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We have a variety of flavored waters available.</span>
 <span class="example"><span class="neutral">· </span>The potato salad was flavored with onions, the way Mattie liked it.</span><span class="thespropform">lemon-flavoured/chocolate-flavoured etc</span><span class="gloss"><span class="neutral"> (=</span>having the taste of lemon, chocolate etc added<span class="neutral">)</span></span><span class="neutral">: </span>

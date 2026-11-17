@@ -271,7 +271,7 @@ film
 <span class="popheader popthes">Longman Language Activator</span><span class="section">
 <span class="secheading">films and going to see them</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">film</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/movie</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">movie</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> a story that is told using sound and moving pictures</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Are there any good movies on TV tonight?</span>
 <span class="example"><span class="neutral">· </span>What's your favourite James Bond film?</span>
@@ -283,12 +283,12 @@ film
 <span class="example"><span class="neutral">· </span>For months the town was full of cameras, lighting and members of the film crew.</span><span class="thespropform">feature film</span><span class="gloss"><span class="neutral"> (=</span>a full-length film that has a story and is acted by professional actors<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The story of Lawrence of Arabia was made into a feature film in 1962.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cinema</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/movie theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">movie theater</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a building where you go to see films</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>the MGM cinema in Leicester Square</span>
 <span class="example"><span class="neutral">· </span>The city put $6.5 million towards a 10-screen movie theater and retail complex in Main Street.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go to the cinema</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go to the movies</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go to the movies</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to go to a cinema in order to see a film</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Do you want to go the movies this weekend?</span>
 <span class="example"><span class="neutral">· </span>The last time I went to the cinema was when I saw 'Stigmata'.</span></div></span>
@@ -1598,7 +1598,7 @@ film star
 <span class="example"><span class="neutral">· </span>Eddie Murphy is one of the most successful stars in Hollywood.</span><span class="thespropform">big star</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>James Caan was a big star in the '70s.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">film star</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/movie star</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">movie star</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a famous actor or actress who acts in films</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Her real ambition is to be a movie star, not just an actress on the stage.</span>
 <span class="example"><span class="neutral">· </span>Film stars like Michael Caine are trying to revive the British film industry by making movies in England.</span></div></span>
@@ -8504,7 +8504,7 @@ finance
 <span class="popheader popthes">Longman Language Activator</span><span class="section">
 <span class="secheading">money for starting a new business or other activity</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">finance</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/financing</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">British</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">financing</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">British</span>
 <span class="def"> money that you borrow or receive in order to pay for something important and expensive, for example for starting a business</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We can't continue our research unless we get more finance.</span>
 <span class="example"><span class="neutral">· </span>The business plan is strong, but without financing, it will never work.</span><span class="thespropform">finance for</span><span class="neutral">: </span>
@@ -13907,7 +13907,7 @@ find
 <span class="example"><span class="neutral">· </span>Last month the club signed on a new player, Nate Tompkins, who has already proved to be a real find.</span></div></span></span><span class="section">
 <span class="secheading">to arrive somewhere without intending to</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">end up</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/fetch up</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">fetch up</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> to arrive in a place that you did not intend to go to</span><span class="thespropform"><span class="neutral">: </span>end up in/at</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I fell asleep on the bus and ended up in Denver.</span>
 <span class="example"><span class="neutral">· </span>I thought we were going straight home, but we all ended up at Tom's place.</span></div></span>

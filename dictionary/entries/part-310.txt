@@ -9932,7 +9932,7 @@ mince
 <span class="example"><span class="neutral">· </span>You start carving while I fetch the vegetables.</span>
 <span class="example"><span class="neutral">· </span>Who's going to carve the turkey?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mince</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/grind</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">grind</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to cut raw meat into very small pieces, usually in a machine</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Mince the meat and mix in the remaining ingredients.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">grate</span></span>
@@ -12352,7 +12352,7 @@ mind
 <span class="example"><span class="neutral">· </span>If I have to wait in one more line, I'm going to go out of my mind.</span>
 <span class="example"><span class="neutral">· </span>I'm with the kids all day, and I feel like I'm losing my mind.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go round the bend</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/go around the bend</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">go around the bend</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to start feeling as if you are crazy, for example because you have so much work to do, you are extremely worried about something, or you hate the situation you are in so much</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I had such a heavy workload last semester that I almost went round the bend.</span>
 <span class="example"><span class="neutral">· </span>We hadn't heard from our daughter in days, and we were practically going round the bend.</span></div></span></span><span class="section">
@@ -12491,7 +12491,7 @@ mind
 <span class="example"><span class="neutral">· </span>I resolved to keep quiet about what I had heard, since it would only cause trouble.</span>
 <span class="example"><span class="neutral">· </span>After the divorce she resolved never to marry again.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">come down in favour of</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/come down in favor of</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">come down in favor of</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to decide finally to support one plan or action instead of another</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Following a heated debate, the House of Commons came down in favour of the treaty.</span>
 <span class="example"><span class="neutral">· </span>The Senate came down in favor of the appointment of Judge Thomas to the US Supreme Court.</span></div></span>
@@ -12742,7 +12742,7 @@ mind
 <span class="example"><span class="neutral">· </span>Some scientists claim that dolphins are more intelligent than humans.</span><span class="thespropform">highly intelligent</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"We're looking for highly intelligent young people, with a genuine interest in their subject," a university spokesman said.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">clever</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">/smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span><span class="variant"> <span class="lexvar">smart</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> good at learning and understanding things quickly, and at thinking how to solve problems</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's a smart kid who works hard and is focused on what he wants to do.</span>
 <span class="example"><span class="neutral">· </span>My sister was always much cleverer than me at school.</span><span class="thespropform">it is clever/smart of somebody</span><span class="neutral">: </span>
@@ -15136,7 +15136,7 @@ mind
 <span class="example"><span class="neutral">· </span>Would you mind stopping at the Post Office on the way home?</span>
 <span class="example"><span class="neutral">· </span>Dinner won't be on the table for another half hour - do you mind waiting?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">(would/could you) do me a favour?</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/(would/could you) do me a favor?</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">(would/could you) do me a favor?</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> use this to ask someone to do something for you or help you with something. Using do me a favour alone is more informal than saying would or could you do me a favour</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Would you do me a favour and call Tom to tell him I'm on my way home?</span>
 <span class="example"><span class="neutral">· </span>Do me a favor - in that box over there, there's a screwdriver - can you hand it to me?</span>
@@ -15188,7 +15188,7 @@ mind
 <span class="example"><span class="neutral">· </span>Mind out -- there's a snowball coming towards you!</span></div></span></span><span class="section">
 <span class="secheading">when you do not care because you will be happy whatever happens</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">don't mind</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/don't care</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">don't care</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to not care because you will be happy with whatever happens or with whatever someone decides</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"What would you like to do tonight?" "I don't mind. You decide."</span>
 <span class="example"><span class="neutral">· </span>"Do you want white bread or wheat?" "I don't care. Either one is fine."</span><span class="thespropform">don't mind where/what/how etc</span><span class="neutral">: </span>
@@ -15299,7 +15299,7 @@ mind
 <span class="example"><span class="neutral">· </span>Irina had wanted to nurse him, but the doctors had sent her away.</span><span class="thespropform">nurse somebody back to health</span><span class="gloss"><span class="neutral"> (=</span>look after a sick person until they are well again<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The monks tended his wounds and nursed him back to health.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">carer</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/caregiver</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">caregiver</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who looks after another person who is too young or ill to look after himself or herself - used especially on official forms, in official letters, in newspapers etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Hospital staff can provide additional home support for carers.</span>
 <span class="example"><span class="neutral">· </span>We have a high number of volunteer carers at the day centre.</span>
@@ -17699,7 +17699,7 @@ mine
 <span class="def"> to know a lot about a particular subject or about various subjects, so that you are usually able to answer anything that people ask you</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The British Ambassador proved to be a mine of information on the subject of the Royal Family.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be well up on</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/be up on</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">be up on</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> to know a lot about something, including the most recent information</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>How well up are you on men's fashion?</span>
 <span class="example"><span class="neutral">· </span>Don't ask me - I'm not really up on current events in that part of the world.</span></div></span>

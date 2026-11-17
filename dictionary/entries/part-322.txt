@@ -9669,7 +9669,7 @@ must
 <span class="example"><span class="neutral">· </span>Simon knew that he needed to raise the money quickly.</span>
 <span class="example"><span class="neutral">· </span>Do I really need to go to this meeting?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be forced to do something</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/be compelled to do something/be obliged to do something</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">be compelled to do something/be obliged to do something</span></span>
 <span class="def"> to have to do something that you do not want to do because you are in a situation that makes it impossible to avoid</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was forced to retire early due to ill health.</span>
 <span class="example"><span class="neutral">· </span>We may be obliged to scrap the project if we don't get more funding.</span>
@@ -10089,7 +10089,7 @@ must
 <span class="example"><span class="neutral">· </span>Simon knew that he needed to raise the money quickly.</span>
 <span class="example"><span class="neutral">· </span>Do I really need to go to this meeting?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be forced to do something</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/be compelled to do something/be obliged to do something</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">be compelled to do something/be obliged to do something</span></span>
 <span class="def"> to have to do something that you do not want to do because you are in a situation that makes it impossible to avoid</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was forced to retire early due to ill health.</span>
 <span class="example"><span class="neutral">· </span>We may be obliged to scrap the project if we don't get more funding.</span>
@@ -12208,7 +12208,7 @@ musty
 <span class="example"><span class="neutral">· </span>The yards were full of stinking garbage cans, and untidy lines of washing.</span>
 <span class="example"><span class="neutral">· </span>He pointed to the stinking hole that we were to use as a toilet.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">stink the place out</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/stink the place up</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">stink the place up</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to make a whole room smell bad</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You're not bringing that cat in here - it'll stink the place out.</span>
 <span class="example"><span class="neutral">· </span>She made fish for dinner and stunk the place up.</span></div></span>

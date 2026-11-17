@@ -19506,7 +19506,7 @@ prise
 <span class="example"><span class="neutral">· </span>There's no key for the suitcase - we'll have to break it open.</span>
 <span class="example"><span class="neutral">· </span>Gulls carry shellfish into the air, then drop them onto hard surfaces to break them open.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">prise open</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/pry open</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">pry open</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to open something by forcing one part of it away from the other part, using a tool</span><span class="thespropform"><span class="neutral">: </span>prise something/it/them open</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All the flats were boarded up, but we managed to prise a few boards open.</span><span class="thespropform">prise open something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Laura leaned forward to pry open the crate.</span><span class="thespropform">prise the lid off</span><span class="gloss"><span class="neutral"> (=</span>remove the lid to open it<span class="neutral">)</span></span><span class="neutral">: </span>
@@ -20141,7 +20141,7 @@ prison
 <span class="example"><span class="neutral">· </span>Conditions were poor, and there were several prisoners to one cell.</span><span class="thespropform">prison/jail cell</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The prison cells have doors of heavy steel.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">detention centre</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/detention center</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">detention center</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> a place where young people who have done something illegal are kept, because they are too young to go to prison</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Kevin, who had been abandoned by his mother, had been in and out of detention centres all his life.</span>
 <span class="example"><span class="neutral">· </span>a juvenile detention center</span></div></span></span><span class="section">

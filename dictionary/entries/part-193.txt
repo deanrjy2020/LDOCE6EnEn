@@ -6941,7 +6941,7 @@ forth
 <span class="example"><span class="neutral">· </span>Stop harping on the weather - we can't change it.</span><span class="thespropform">harp on about</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If you harp on about their bad habits too long, the kids will just stop listening.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">labour/belabour the point</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/belabor the point</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">belabor the point</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> to express the same idea again and again with the intention of making it clear, but with the result that people get bored</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Everyone agrees with what you said - there's no need to belabor the point.</span>
 <span class="example"><span class="neutral">· </span>If the students aren't listening it may be because the teacher is labouring the point too much.</span></div></span>
@@ -14058,7 +14058,7 @@ forward
 <span class="example"><span class="neutral">· </span>By looking ahead, management are then in a good position to anticipate potential problems.</span><span class="thespropform">look ahead to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All footballers have to look ahead to the time when they leave the game.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">forward planning</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/future planning</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">future planning</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> the activity of thinking carefully about what will happen in the future, and including this in your present plans, especially in order to make possible problems easier to deal with when the time comes</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>With a little more forward planning, we could have avoided these problems.</span>
 <span class="example"><span class="neutral">· </span>Expert advice is available for investors who wish to engage in future planning.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -17395,7 +17395,7 @@ foul
 <span class="example"><span class="neutral">· </span>Ooh, gross! I hate spinach!</span>
 <span class="example"><span class="neutral">· </span>Brad threw up on the floor at the party. It was really gross.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not very nice</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> a taste or smell that is not very nice or not very good is slightly unpleasant</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This cheese isn't very good. How long have we had it?</span>
 <span class="example"><span class="neutral">· </span>The first time I smoked a cigarette it didn't taste very nice.</span>
@@ -19052,7 +19052,7 @@ foully
 <span class="example"><span class="neutral">· </span>Ooh, gross! I hate spinach!</span>
 <span class="example"><span class="neutral">· </span>Brad threw up on the floor at the party. It was really gross.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not very nice</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> a taste or smell that is not very nice or not very good is slightly unpleasant</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This cheese isn't very good. How long have we had it?</span>
 <span class="example"><span class="neutral">· </span>The first time I smoked a cigarette it didn't taste very nice.</span>
@@ -19745,7 +19745,7 @@ foulness
 <span class="example"><span class="neutral">· </span>Ooh, gross! I hate spinach!</span>
 <span class="example"><span class="neutral">· </span>Brad threw up on the floor at the party. It was really gross.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not very nice</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">/not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">not very good/not too good</span></span><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> a taste or smell that is not very nice or not very good is slightly unpleasant</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This cheese isn't very good. How long have we had it?</span>
 <span class="example"><span class="neutral">· </span>The first time I smoked a cigarette it didn't taste very nice.</span>

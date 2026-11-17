@@ -2406,7 +2406,7 @@ inquest
 <span class="example"><span class="neutral">· </span>an inquest into the death of a 54-year-old woman</span><span class="thespropform">hold an inquest</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>An inquest will be held into the actor's death.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">autopsy</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/post mortem</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">post mortem</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> a medical examination of a dead person's body, done in order to officially find out why the person died</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If she died of a drug overdose, it will show up in the autopsy.</span>
 <span class="example"><span class="neutral">· </span>The post mortem revealed that the man had been shot in the back.</span></div></span></span></span>
@@ -3555,7 +3555,7 @@ inquiry
 <span class="example"><span class="neutral">· </span>an inquest into the death of a 54-year-old woman</span><span class="thespropform">hold an inquest</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>An inquest will be held into the actor's death.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">autopsy</span></span>
-<div class="content"><span class="variant"> <span class="lexvar">/post mortem</span><span class="neutral"> </span><span class="registerlab">British</span></span>
+<div class="content"><span class="variant"> <span class="lexvar">post mortem</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> a medical examination of a dead person's body, done in order to officially find out why the person died</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If she died of a drug overdose, it will show up in the autopsy.</span>
 <span class="example"><span class="neutral">· </span>The post mortem revealed that the man had been shot in the back.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -5512,7 +5512,7 @@ insane
 <span class="example"><span class="neutral">· </span>I think Paul's cracking up under the strain of work.</span>
 <span class="example"><span class="neutral">· </span>Some people can't cope with the death of a loved one, and simply crack up.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go insane</span></span>
-<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">go mad</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/go crazy</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">go mad</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">go crazy</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> to become seriously and permanently mentally ill - used in ordinary English, but not official or medical contexts</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Eventually, rejected by Hamlet, Ophelia goes mad and drowns herself.</span>
 <span class="example"><span class="neutral">· </span>I wondered if I was going crazy. Everyone seemed to be against me.</span>
@@ -6555,7 +6555,7 @@ insanely
 <span class="example"><span class="neutral">· </span>I think Paul's cracking up under the strain of work.</span>
 <span class="example"><span class="neutral">· </span>Some people can't cope with the death of a loved one, and simply crack up.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go insane</span></span>
-<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">go mad</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/go crazy</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
+<div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">go mad</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">go crazy</span><span class="neutral"> </span><span class="registerlab">especially American</span></span>
 <span class="def"> to become seriously and permanently mentally ill - used in ordinary English, but not official or medical contexts</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Eventually, rejected by Hamlet, Ophelia goes mad and drowns herself.</span>
 <span class="example"><span class="neutral">· </span>I wondered if I was going crazy. Everyone seemed to be against me.</span>
@@ -15336,7 +15336,7 @@ inside
 <span class="example"><span class="neutral">· </span>That hat looks a bit strange -- have you got it on the wrong way around?</span>
 <span class="example"><span class="neutral">· </span>The torch won't work if you put the batteries in the wrong way round.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">back to front</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">backwards</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">/backward</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">backwards</span><span class="neutral"> </span><span class="registerlab">British</span></span><span class="variant"><span class="neutral">, </span><span class="lexvar">backward</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> if something, especially a piece of clothing, is back to front , the back of it is where the front should be</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You've got your sweater on back to front.</span>
 <span class="example"><span class="neutral">· </span>Dan appeared in jeans, wearing his cap backward as usual.</span></div></span>
