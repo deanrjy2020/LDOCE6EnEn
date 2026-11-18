@@ -81,10 +81,14 @@ def main():
             sys.path.insert(0, str(ROOT / 'tools'))
             from dictionary_tools import main as maintenance_main
             return maintenance_main(sys.argv[1:])
+        if cmd in ('extract-lla', 'extract'):
+            sys.path.insert(0, str(ROOT / 'tools'))
+            from extract_lla import main as extract_main
+            return extract_main(sys.argv[2:])
 
     parser = argparse.ArgumentParser(
         description='LDOCE6 dictionary maintenance and packaging.',
-        epilog='Maintenance: run.py check|lookup --help'
+        epilog='Maintenance: run.py check|lookup|extract-lla --help'
     )
     actions = parser.add_mutually_exclusive_group(required=True)
     actions.add_argument('--build', action='store_true', help='Run tests, merge current dictionary shards, pack and verify MDX')
