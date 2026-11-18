@@ -82,6 +82,7 @@ span.synopp{padding-left:3px;padding-right:3px;border-radius:2px 2px 2px 2px;bor
 .colloc.key{color:blue}
 span.keycollo{font-weight:bold;color:blue}
 .thespropform{font-weight:bold}
+.thespropform .littlewords{font-weight:normal;text-transform:uppercase;font-size:70%}
 .goodcollo{font-weight:bold}
 .badcollo{text-decoration:line-through}
 .defbold{font-weight:bold}

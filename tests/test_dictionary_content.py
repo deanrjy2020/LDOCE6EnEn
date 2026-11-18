@@ -808,5 +808,42 @@ class LexvarLeadingSlashTests(unittest.TestCase):
         )
 
 
+class LittlewordsFormatTests(unittest.TestCase):
+    """Littlewords in thespropform: must have leading space in source and uppercase in CSS."""
+
+    def test_no_unspaced_littlewords(self):
+        # Use bytes.find + single-char check instead of a leading negated-class
+        # regex, which cannot prefix-skip and scans every character (~69 s on
+        # 565 shards).  bytes.find uses Boyer-Moore and runs in ~1 s.
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        tag = b'<span class="littlewords">'
+        tag_len = len(tag)
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            raw = shard.read_bytes()
+            if tag not in raw:
+                continue
+            pos = 0
+            while True:
+                idx = raw.find(tag, pos)
+                if idx == -1:
+                    break
+                if idx > 0 and raw[idx - 1:idx] not in (b' ', b'\t', b'\r', b'\n', b'>'):
+                    offenders.append(shard.name)
+                    break
+                pos = idx + tag_len
+        self.assertEqual(
+            offenders,
+            [],
+            'Unspaced <span class="littlewords"> found in shards: '
+            + ', '.join(offenders),
+        )
+
+    def test_css_littlewords_uppercase(self):
+        css_file = ROOT / 'dictionary' / 'resources' / 'LDOCE6EnEn.css'
+        css_text = css_file.read_text(encoding='utf-8')
+        self.assertIn('.thespropform .littlewords{font-weight:normal;text-transform:uppercase;font-size:70%}', css_text)
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -9151,7 +9151,7 @@ au pair
 <span class="example"><span class="neutral">· </span>I'll come with you if I can get a babysitter for Friday.</span>
 <span class="example"><span class="neutral">· </span>I guess we should have some snacks around for the sitter.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">childminder</span></span>
-<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">babysitter<span class="littlewords">or</span> sitter</span><span class="neutral"> </span><span class="registerlab">American</span></span>
+<div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">babysitter <span class="littlewords">or</span> sitter</span><span class="neutral"> </span><span class="registerlab">American</span></span>
 <span class="def"> someone who is paid to look after children while their parents are at work</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Sheila's setting up in business as a registered childminder<span class="gloss"><span class="neutral"> (=</span>on a special list of childminders that have been approved by the authorities<span class="neutral">)</span></span>.</span>
 <span class="example"><span class="neutral">· </span>I asked my childminder to do what I do when Laura is naughty.</span></div></span>
