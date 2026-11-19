@@ -62,10 +62,10 @@
 
 | 序号 | 状态 | 行号 | 字段 | 错误类型 | 原文内容 | 建议修正 | 来源核实 |
 |---|---|---|---|---|---|---|---|
-| AR-01 | [ ] | 1070 | EXAMPLE0 | a + 元音开头的名词 | `Even a expert would find it hard to distinguish between the original painting and the copy.` | `Even an expert` | 原书 PDF 第 314 页印刷错误 |
-| AR-02 | [ ] | 1377 | DEFINE | a + 元音开头的名词 | `used in spoken English when you are giving a example which is typical of what you mean` | `giving an example` | 原书 PDF 第 401 页印刷错误 |
-| AR-03 | [ ] | 1414 | EXAMPLE0 | a + 元音开头的名词 | `If there's a fish down there he'll catch it - he's a old pro.` | `he's an old pro` | 原书 PDF 第 413 页印刷错误 |
-| AR-04 | [ ] | 2491 | EXAMPLE1 | 冗余冠词 a only a | `Japan is mostly mountainous and has a only a relatively narrow strip of habitable land along the coasts.` | `has only a relatively narrow strip` | 原书 PDF 第 713 页印刷错误 |
+| AR-01 | [x] 已修 (5 分片 11 处) | 1070 | EXAMPLE0 | a + 元音开头的名词 | `Even a expert would find it hard to distinguish between the original painting and the copy.` | `Even an expert` | 原书 PDF 第 314 页印刷错误 |
+| AR-02 | [x] 已修 (10 分片 10 处) | 1377 | DEFINE | a + 元音开头的名词 | `used in spoken English when you are giving a example which is typical of what you mean` | `giving an example` | 原书 PDF 第 401 页印刷错误 |
+| AR-03 | [x] 已修 (9 分片 9 处) | 1414 | EXAMPLE0 | a + 元音开头的名词 | `If there's a fish down there he'll catch it - he's a old pro.` | `he's an old pro` | 原书 PDF 第 413 页印刷错误 |
+| AR-04 | [x] 已修 (4 分片 6 处) | 2491 | EXAMPLE1 | 冗余冠词 a only a | `Japan is mostly mountainous and has a only a relatively narrow strip of habitable land along the coasts.` | `has only a relatively narrow strip` | 原书 PDF 第 713 页印刷错误 |
 | AR-05 | [ ] | 4710 | THESPROPFORM1 | 漏 a/ | `in an friendly/angry/embarrassed etc tone` | `in a/an friendly/angry/embarrassed etc tone` | friendly 为辅音开头 |
 
 ---

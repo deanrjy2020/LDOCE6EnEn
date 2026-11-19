@@ -58,6 +58,12 @@ vYYYY.MM.DD (next release)
 - "feel feel adjective" -> "feel adjective" (3 个分片共 6 处)
 - "noun thing thing" -> "noun thing" (3 个分片共 4 处)
 
+6, 修复 LLA 词条中的冠词错误 (AR-01 至 AR-04, 28 个分片共 36 处):
+- "Even a expert" -> "Even an expert" (5 个分片共 11 处)
+- "giving a example" -> "giving an example" (10 个分片共 10 处)
+- "he's a old pro" -> "he's an old pro" (9 个分片共 9 处)
+- "has a only a relatively" -> "has only a relatively" (4 个分片共 6 处)
+
 
 v2026.11.16
 

@@ -991,6 +991,17 @@ class LLASpellingErrataTests(unittest.TestCase):
                     offenders.append((shard.name, typo))
         self.assertEqual(offenders, [], f'Found uncorrected typos in shards: {offenders}')
 
+    def test_ar01_through_ar04_articles_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        patterns = ['Even a expert', 'giving a example', "he's a old pro", 'has a only a relatively']
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            for pat in patterns:
+                if pat in text:
+                    offenders.append((shard.name, pat))
+        self.assertEqual(offenders, [], f'Found uncorrected article errors in shards: {offenders}')
+
 
 if __name__ == '__main__':
     unittest.main()
