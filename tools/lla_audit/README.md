@@ -57,5 +57,43 @@
 
 ---
 
-## 配套文档
-- **`english_issues_report.md`**: 当前排查评审报告与修复进度跟踪清单（已标明各项 commit 记录）。
+## Won't Fix 清单 (保留原书排版与历史文本)
+
+以下内容经全书审计与原书扫描 PDF 核对，确认为标点/排版瑕疵或原书固有体例，决定**保留原状不予修改 (Won't Fix)**，以忠实原书排版风貌并避免过度改动非核心内容：
+
+### 1. 引号开闭不匹配与残缺 (原第 7 节, QM 系列)
+
+#### 1.1 双开单闭 (`"..."'`) 混杂引号 (QM-01 至 QM-49)
+原书排版中，书籍、戏剧、电影名或强调短语常以左双引号开始，右单引号闭合（可能源于原书字体混排）。全书共计 49 处典型条目，决定忠实原书版面保留：
+- **QM-01 ~ QM-07**: `marked "URGENT'.`, `"Gone with the Wind'`, `"head of the household'`, `"Paid in Full'`, `"Carmen'`, `"Sunflowers'`, `"What are you snivelling about, Jake?'`
+- **QM-08 ~ QM-19**: `"you'`, `"moonwalk'`, `"f'`, `"wonder product'`, `"good old days'`, `"category A'`, `"the right sort of person'`, `"Meals on Wheels'`, `"Henry IV'`, `"culture'`, `"kinsmen'`, `"Heimat'`
+- **QM-20 ~ QM-29**: `"The Birds'`, `"Le Monde'`, `"La Traviata'`, `"Jesus Christ Superstar'`, `"Hitler Diaries'`, `"The Jackal'`, `"The Merchant of Venice'`, `"King Lear'`, `"Phantom of the Opera'`, `"Sunflowers'`
+- **QM-30 ~ QM-39**: `"user-friendly banking'`, `"Superdiet'`, `"male'`, `"Hot City'`, `"nymphomaniac'`, `"Tom Jones'`, `"Search and Destroy'`, `"s'`, `"unacceptable risk to public safety'`, `"National Security'`
+- **QM-40 ~ QM-49**: `"Beowulf'`, `"Animal Farm'`, `"The Tortoise and the Hare'`, `"Tonight'`, `"the economic miracle'`, `"Benelux'`, `"the old boy network'`, `"the end of the beginning'`, `"Iron Curtain'`, `"It'll be alright in the end'`
+
+#### 1.2 对话引号缺失/残缺 (QM-50 至 QM-56)
+原书对话例句中印刷缺失前引号或末尾漏闭引号：
+- **QM-50**: `What colour are you going to paint your room?"` (行 993, 句首漏前引号)
+- **QM-51**: `Why would anyone want to kill Howard, do you think?"` (行 1993, 句首漏前引号)
+- **QM-52**: `"Shall I give him a message from you?" "Rosalie shook her head...` (行 2846, 插入多余前引号)
+- **QM-53**: `"Aha'!', he exclaimed...` (行 3619, 引号与感叹号杂糅)
+- **QM-54**: `"She's quit her job. "Seriously?"` (行 3702, 前半句漏闭引号)
+- **QM-55**: `...no trouble at all.` (行 4334, 句末漏后引号)
+- **QM-56**: `...forgot all about it.` (行 4376, 句末漏后引号)
+
+---
+
+### 2. 标点多余与异常 (原第 8 节, PU 系列)
+原书排版中的微小标点噪点与空格：
+- **PU-01 ~ PU-03**: 连续句点 `..` (行 1889 `tonight..`, 行 2203 `grapes..`, 行 2304 `beaches..`)
+- **PU-04**: 逗句点连缀 `,.` (行 3960 `person,.`)
+- **PU-05**: 完整句末漏句点 (行 20 `an accident`)
+- **PU-06 ~ PU-10**: 句末标点前空格 (行 79 `Mozart .`, 行 80 `earlier .`, 行 102 `in film .`, 行 106 `intact .`, 行 4924 `in pencil .`)
+
+---
+
+### 3. 特殊结构与孤立词条 (原第 10 节, ST 系列)
+- **ST-01**: `Yours truly,/Sincerely,/Yours sincerely,` (行 2403)
+  - **核对**: 原书 PDF 第 690 页及书末官方 Index 索引完全以此形式收录，带逗号与斜杠连写，完全忠实原书。
+- **ST-02**: `not know` 孤立空条目 (行 2286)
+  - **核对**: 原书 PDF 第 657 页第 1 栏独立排印为 `not know /nɒt 'nəʊ/ [v T not in progressive]`，与下文 `not be familiar with` 对应，保持原书版面布局。
