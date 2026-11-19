@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import re
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 PDF_PAGES_PATH = ROOT / "build" / "LLA" / "pdf_pages.json"
 
 with open(PDF_PAGES_PATH, "r", encoding="utf-8") as f:

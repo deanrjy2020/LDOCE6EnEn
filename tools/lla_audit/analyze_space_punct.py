@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 import re
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 LLA_PATH = ROOT / "dictionary" / "lla" / "extracted_lla.txt"
 
 with open(LLA_PATH, "r", encoding="utf-8") as f:

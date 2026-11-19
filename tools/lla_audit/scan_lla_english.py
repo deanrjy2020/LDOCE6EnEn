@@ -14,7 +14,7 @@ import re
 import sys
 from spellchecker import SpellChecker
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 LLA_PATH = ROOT / "dictionary" / "lla" / "extracted_lla.txt"
 OUT_REPORT = ROOT / "build" / "LLA" / "english_issues_report.json"
 
@@ -214,7 +214,7 @@ def scan():
                     "line": line_idx,
                     "tag": tag,
                     "type": "odd_double_quotes",
-                    "match": f'count(")=={val.count(\'"\')}',
+                    "match": 'count(")==' + str(val.count('"')),
                     "context": val
                 })
 

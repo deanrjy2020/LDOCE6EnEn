@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import re
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 ENTRIES_DIR = ROOT / "dictionary" / "entries"
 
 re_post_apo_space = re.compile(r"\b([A-Za-z]+)'\s+(s|t|d|m|ll|re|ve)\b")

@@ -5,7 +5,7 @@ for extracted_lla.txt
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 REPORT_MD_PATH = ROOT / "build" / "LLA" / "english_issues_report.md"
 
 content = """# Longman Language Activator (extracted_lla.txt) 英文问题排查清单与评审报告

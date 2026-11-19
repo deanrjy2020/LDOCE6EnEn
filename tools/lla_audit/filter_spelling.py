@@ -5,7 +5,7 @@ from collections import Counter
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 REPORT_PATH = ROOT / "build" / "LLA" / "english_issues_report.json"
 
 with open(REPORT_PATH, "r", encoding="utf-8") as f:

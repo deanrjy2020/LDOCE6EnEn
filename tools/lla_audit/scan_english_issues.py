@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import sys
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 LLA_PATH = ROOT / "dictionary" / "lla" / "extracted_lla.txt"
 
 

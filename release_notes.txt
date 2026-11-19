@@ -74,6 +74,10 @@ vYYYY.MM.DD (next release)
 - "the president's political enemies..." -> "The president's political enemies..." (2 个分片共 4 处)
 - "we'll pencil May 15 in as a reserve date." -> "We'll pencil May 15 in as a reserve date." (3 个分片共 4 处)
 
+9, 修复 LLA 词条中的单词拼写与粘连错误 (6 个分片共 12 处):
+- "buy him a giftvoucher" -> "buy him a gift voucher" (4 个分片共 4 处)
+- "thingamijig" -> "thingamajig" (3 个分片共 8 处)
+
 
 v2026.11.16
 
