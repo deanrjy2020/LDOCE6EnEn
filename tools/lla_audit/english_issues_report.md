@@ -37,15 +37,15 @@
 | SP-09 | [x] 已修 (8 分片 19 处) | 2878 | EXAMPLE1 | `poeple` | `Some poeple in the UK were worried that their country might be regarded as simply being a lackey of the US.` | `people` | 原书 PDF 第 838 页印刷错误 |
 | SP-10 | [x] 已修 (1 分片 5 处) | 3037 | EXAMPLE1 | `managd` | `For the next 25 years, Britain managd to remain at peace with France.` | `managed` | 原书 PDF 第 882 页印刷错误 |
 | SP-11 | [x] 已修 (3 分片 5 处) | 3099 | EXAMPLE0 | `revisting` | `Johnson will be revisting all his old haunts in Washington.` | `revisiting` | 原书 PDF 第 897 页印刷错误 |
-| SP-12 | [ ] | 3538 | EXAMPLE1 | `harrassment` | `Women felt that complaining about sexual harrassment was dangerous, as there was always the threat of losing their jobs.` | `harassment` | 原书 PDF 第 1024 页印刷错误 (双 r) |
-| SP-13 | [ ] | 3541 | EXAMPLE0 | `compamy` | `They seem to be gambling the whole future of the compamy in return for a quick short-term profit.` | `company` | 原书 PDF 第 1026 页印刷错误 |
-| SP-14 | [ ] | 3545 | EXAMPLE4 | `braod` | `There are plans to replace the old highway with a braod tree-lined boulevard.` | `broad` | 原书 PDF 第 1028 页印刷错误 |
-| SP-15 | [ ] | 3569 | EXAMPLE1 | `attourney` | `Judge Wagenbach ruled that the statement was inadmissible as evidence, after Mr. Lamb's attourney argued that it was hearsay.` | `attorney` | 原书 PDF 第 1034 页印刷错误 |
-| SP-16 | [ ] | 3572 | EXAMPLE0 | `scrurrying` | `We used to hear rats and mice scrurrying around in the attic at night.` | `scurrying` | 原书 PDF 第 1036 页印刷错误 |
-| SP-17 | [ ] | 3655 | EXAMPLE0 | `obained` | `Instructions can also be obained in Braille for the visually impaired.` | `obtained` | 原书 PDF 第 1062 页印刷错误 |
-| SP-18 | [ ] | 3928 | EXAMPLE0 | `frightrened` | `Small children are often frightrened of fireworks that make a bang.` | `frightened` | 原书 PDF 第 1139 页印刷错误 |
-| SP-19 | [ ] | 4700 | EXAMPLE0 | `aggresssion` | `Low-ranking male chimpanzees eat with the dominant females, who show no aggresssion towards them.` | `aggression` | 误打三个 s |
-| SP-20 | [ ] | 4715 | THESPROPFORM0 | `chariman` | `elect somebody leader/chariman/president etc` | `chairman` | 字母颠倒 |
+| SP-12 | [x] 已修 (10 分片 19 处) | 3538 | EXAMPLE1 | `harrassment` | `Women felt that complaining about sexual harrassment was dangerous, as there was always the threat of losing their jobs.` | `harassment` | 原书 PDF 第 1024 页印刷错误 (双 r) |
+| SP-13 | [x] 已修 (5 分片 6 处) | 3541 | EXAMPLE0 | `compamy` | `They seem to be gambling the whole future of the compamy in return for a quick short-term profit.` | `company` | 原书 PDF 第 1026 页印刷错误 |
+| SP-14 | [x] 已修 (12 分片 12 处) | 3545 | EXAMPLE4 | `braod` | `There are plans to replace the old highway with a braod tree-lined boulevard.` | `broad` | 原书 PDF 第 1028 页印刷错误 |
+| SP-15 | [x] 已修 (8 分片 11 处) | 3569 | EXAMPLE1 | `attourney` | `Judge Wagenbach ruled that the statement was inadmissible as evidence, after Mr. Lamb's attourney argued that it was hearsay.` | `attorney` | 原书 PDF 第 1034 页印刷错误 |
+| SP-16 | [x] 已修 (3 分片 5 处) | 3572 | EXAMPLE0 | `scrurrying` | `We used to hear rats and mice scrurrying around in the attic at night.` | `scurrying` | 原书 PDF 第 1036 页印刷错误 |
+| SP-17 | [x] 已修 (8 分片 14 处) | 3655 | EXAMPLE0 | `obained` | `Instructions can also be obained in Braille for the visually impaired.` | `obtained` | 原书 PDF 第 1062 页印刷错误 |
+| SP-18 | [x] 已修 (7 分片 12 处) | 3928 | EXAMPLE0 | `frightrened` | `Small children are often frightrened of fireworks that make a bang.` | `frightened` | 原书 PDF 第 1139 页印刷错误 |
+| SP-19 | [x] 已修 (6 分片 7 处) | 4700 | EXAMPLE0 | `aggresssion` | `Low-ranking male chimpanzees eat with the dominant females, who show no aggresssion towards them.` | `aggression` | 误打三个 s |
+| SP-20 | [x] 已修 (5 分片 7 处) | 4715 | THESPROPFORM0 | `chariman` | `elect somebody leader/chariman/president etc` | `chairman` | 字母颠倒 |
 
 ---
 

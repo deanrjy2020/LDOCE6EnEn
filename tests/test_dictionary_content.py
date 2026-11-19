@@ -977,6 +977,20 @@ class LLASpellingErrataTests(unittest.TestCase):
                     offenders.append((shard.name, typo))
         self.assertEqual(offenders, [], f'Found uncorrected typos in shards: {offenders}')
 
+    def test_sp12_through_sp20_spelling_errata_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        typos = [
+            'harrassment', 'compamy', 'braod', 'attourney',
+            'scrurrying', 'obained', 'frightrened', 'aggresssion', 'chariman'
+        ]
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            for typo in typos:
+                if typo in text:
+                    offenders.append((shard.name, typo))
+        self.assertEqual(offenders, [], f'Found uncorrected typos in shards: {offenders}')
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -27,7 +27,7 @@ vYYYY.MM.DD (next release)
 - "eight o' clock" -> "eight o'clock" (8 处)
 - "12 o' clock" -> "12 o'clock" (8 处)
 
-4, 修复 LLA 词条中的拼写与粘连错误 (SP-01 至 SP-04, SP-05 至 SP-11, SP-21, SP-22):
+4, 修复 LLA 词条中的拼写与粘连错误 (SP-01 至 SP-22 全部 22 项):
 - "armed/foreign/military etc agression" -> "armed/foreign/military etc aggression" (8 个分片共 9 处)
 - "defense laywer" -> "defense lawyer" (9 个分片共 10 处)
 - "were aquitted of all charges" -> "were acquitted of all charges" (2 个分片共 4 处)
@@ -41,6 +41,15 @@ vYYYY.MM.DD (next release)
 - "Some poeple in the UK" -> "Some people in the UK" (8 个分片共 19 处)
 - "Britain managd to remain" -> "Britain managed to remain" (1 个分片共 5 处)
 - "Johnson will be revisting" -> "Johnson will be revisiting" (3 个分片共 5 处)
+- "sexual harrassment" -> "sexual harassment" (10 个分片共 19 处)
+- "future of the compamy" -> "future of the company" (5 个分片共 6 处)
+- "a braod tree-lined boulevard" -> "a broad tree-lined boulevard" (12 个分片共 12 处)
+- "Mr. Lamb's attourney" -> "Mr. Lamb's attorney" (8 个分片共 11 处)
+- "scrurrying around in the attic" -> "scurrying around in the attic" (3 个分片共 5 处)
+- "obained in Braille" -> "obtained in Braille" (8 个分片共 14 处)
+- "often frightrened of fireworks" -> "often frightened of fireworks" (7 个分片共 12 处)
+- "show no aggresssion" -> "show no aggression" (6 个分片共 7 处)
+- "leader/chariman/president" -> "leader/chairman/president" (5 个分片共 7 处)
 
 5, 修复 LLA 词条语法标签中的连续重复词 (RP-01 至 RP-05, 24 个分片共 36 处):
 - "however however adj/adv" -> "however adj/adv" (9 个分片共 11 处)
