@@ -967,6 +967,19 @@ class LLASpellingErrataTests(unittest.TestCase):
                     offenders.append((shard.name, pat))
         self.assertEqual(offenders, [], f'Found uncorrected reduplications in shards: {offenders}')
 
+    def test_rp06_early_break_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        target_shards = ['part-080.txt', 'part-152.txt', 'part-357.txt']
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            if 'early-break' in text:
+                offenders.append(shard.name)
+            if shard.name in target_shards:
+                self.assertIn('taking an early break from their', text,
+                              f'Corrected "early break" missing in {shard.name}')
+        self.assertEqual(offenders, [], f'Found uncorrected "early-break" in shards: {offenders}')
+
     def test_sp05_through_sp11_spelling_errata_fixed(self):
         entries_dir = ROOT / 'dictionary' / 'entries'
         typos = ['critize', 'widepread', "vistors'", 'informaion', 'poeple', 'managd', 'revisting']

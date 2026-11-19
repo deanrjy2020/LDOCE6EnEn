@@ -78,6 +78,11 @@ vYYYY.MM.DD (next release)
 - "buy him a giftvoucher" -> "buy him a gift voucher" (4 个分片共 4 处)
 - "thingamijig" -> "thingamajig" (3 个分片共 8 处)
 
+10, 修复 Northern Ireland 词条中 entry:// 跳转链接变音符与词典实际 key 不符导致的死链 (1 个分片 1 处):
+- "entry://Sinn Féin#..." -> "entry://Sinn Fein#..." (part-331.txt, Northern Ireland)
+
+11, 修复例句中连字与单词重复的排版错误 (3 个分片共 4 处):
+- "an early-break break from their" -> "an early break from their" (part-080.txt, part-152.txt, part-357.txt)
 
 v2026.11.16
 
