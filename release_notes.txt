@@ -23,7 +23,11 @@ vYYYY.MM.DD (next release)
 - "Russia' s" -> "Russia's" (1 处)
 - "us' d" -> "us'd" (1 处)
 
-3, 修复 LLA 词条中的拼写与粘连错误 (SP-01, SP-02, SP-03, SP-04, SP-21, SP-22):
+3, 修复全词典中 "o' clock" 内部多余空格的排版错误 (10 个分片共 16 处):
+- "eight o' clock" -> "eight o'clock" (8 处)
+- "12 o' clock" -> "12 o'clock" (8 处)
+
+4, 修复 LLA 词条中的拼写与粘连错误 (SP-01, SP-02, SP-03, SP-04, SP-21, SP-22):
 - "armed/foreign/military etc agression" -> "armed/foreign/military etc aggression" (8 个分片共 9 处)
 - "defense laywer" -> "defense lawyer" (9 个分片共 10 处)
 - "were aquitted of all charges" -> "were acquitted of all charges" (2 个分片共 4 处)
