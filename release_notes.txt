@@ -4,15 +4,11 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
-1, 修复全词典中代词缩写撇号前多余空格的排版错误 (AP-02 第 1 批, 48 个分片共 234 处):
-- "I 'd" -> "I'd" (103 处)
-- "I 'll" -> "I'll" (83 处)
-- "I 'm" -> "I'm" (11 处)
-- "that 'd" -> "that'd" (10 处)
-- "we 're" -> "we're" (9 处)
-- "You 're" -> "You're" (7 处)
-- "we 'll" -> "we'll" (7 处)
-- "that 'll" -> "that'll" (4 处)
+1, 修复全词典中撇号前多余空格的排版错误 (AP-02, 59 个分片共 287 处):
+- 代词缩写 (第 1 批, 48 个分片共 234 处):
+  "I 'd" -> "I'd" (103 处), "I 'll" -> "I'll" (83 处), "I 'm" -> "I'm" (11 处), "that 'd" -> "that'd" (10 处), "we 're" -> "we're" (9 处), "You 're" -> "You're" (7 处), "we 'll" -> "we'll" (7 处), "that 'll" -> "that'll" (4 处)
+- 名词/专有名词所有格 (第 2 批, 30 个分片共 53 处):
+  "girl 's" -> "girl's" (15 处), "Allen 's" -> "Allen's" (15 处), "world 's" -> "world's" (10 处), "Gandhi 's" -> "Gandhi's" (6 处), "Nigeria 's" -> "Nigeria's" (4 处), "Mussolini 's" -> "Mussolini's" (3 处)
 
 2, 修复全词典中撇号后多余空格的排版错误 (AP-01, 25 个分片共 37 处):
 - "He' s" -> "He's" (11 处)
@@ -27,7 +23,7 @@ vYYYY.MM.DD (next release)
 - "Russia' s" -> "Russia's" (1 处)
 - "us' d" -> "us'd" (1 处)
 
-2, 修复 LLA 词条中的拼写与粘连错误 (SP-01, SP-02, SP-03, SP-04, SP-21, SP-22):
+3, 修复 LLA 词条中的拼写与粘连错误 (SP-01, SP-02, SP-03, SP-04, SP-21, SP-22):
 - "armed/foreign/military etc agression" -> "armed/foreign/military etc aggression" (8 个分片共 9 处)
 - "defense laywer" -> "defense lawyer" (9 个分片共 10 处)
 - "were aquitted of all charges" -> "were acquitted of all charges" (2 个分片共 4 处)
