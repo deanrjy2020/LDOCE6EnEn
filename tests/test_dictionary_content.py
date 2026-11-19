@@ -388,6 +388,7 @@ class BrokenEntryLinksN010Tests(unittest.TestCase):
             ('dictionary/entries/part-300.txt', 'entry://Garc\u00eda M\u00e1rquez', 'entry://Garcia Marquez'),
             ('dictionary/entries/part-507.txt', 'entry://Kempis, Thomas \u00e0#', 'entry://Kempis, Thomas a#'),
             ('dictionary/entries/part-539.txt', 'entry://P\u00e9tain, Marshal Henri#', 'entry://Petain, Marshal Henri#'),
+            ('dictionary/entries/part-331.txt', 'entry://Sinn F\u00e9in#', 'entry://Sinn Fein#'),
         ]
         for shard, bad, good in cases:
             with self.subTest(shard=shard):
