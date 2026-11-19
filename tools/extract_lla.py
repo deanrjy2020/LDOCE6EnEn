@@ -1,6 +1,7 @@
 """Longman Language Activator (LLA) extraction tool."""
 
 import argparse
+from collections import Counter
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -9,6 +10,15 @@ import sys
 from time import perf_counter
 
 ROOT = Path(__file__).resolve().parent.parent
+
+# Pre-compiled patterns used in _flush_current_capture
+_RE_SLASH_SPACE = re.compile(r'\s*/\s*')
+_RE_ALSO = re.compile(r'\s+also\s+', re.IGNORECASE)
+_RE_BR_SLASH = re.compile(r'^(.*?)(\s+(?:especially\s+)?British)\s+/\s*(.*)$')
+_RE_AM_SPOKEN = re.compile(r'\s+(?:especially\s+)?American(?:\s+spoken)?$')
+_RE_BR_SPOKEN = re.compile(r'\s+(?:British|spoken)$')
+_RE_BR_NOSLASH = re.compile(r'^(.*?)\s+(?:especially\s+)?British(?:\s+spoken)?\s+(.*?)(?:\s+(?:especially\s+)?American(?:\s+spoken)?)?$')
+_RE_BR_PAREN = re.compile(r'^(.*?)\s*\((?:American|British)\)\s*/\s*(.*?)\s*\((?:American|British)\)$')
 
 
 class SequentialLLAParser(HTMLParser):
@@ -36,7 +46,7 @@ class SequentialLLAParser(HTMLParser):
             elif self._current_exp is not None:
                 if self._capture_type == "exp_name" and not self._current_exp["phrase"]:
                     # Normalize spaces around '/' to match lla_plus_headings.txt format
-                    self._current_exp["phrase"] = re.sub(r'\s*/\s*', '/', text)
+                    self._current_exp["phrase"] = _RE_SLASH_SPACE.sub('/', text)
                 elif self._capture_type == "variant":
                     clean_v = text.strip(" ,;")
                     if clean_v:
@@ -50,20 +60,20 @@ class SequentialLLAParser(HTMLParser):
                     while clean_form.startswith(":") or clean_form.startswith(" ") or clean_form.startswith("·"):
                         clean_form = clean_form[1:].strip()
                     # Replace " also " / " ALSO " variant separators with @@VARIANT@@
-                    clean_form = re.sub(r'\s+also\s+', '@@VARIANT@@', clean_form, flags=re.IGNORECASE)
+                    clean_form = _RE_ALSO.sub('@@VARIANT@@', clean_form)
                     # Convert British/American variants into @@VARIANT@@
                     # e.g. "favouritism towards British /toward" -> "favouritism towards@@VARIANT@@toward"
                     #      "industrial relations British labor relations" -> "industrial relations@@VARIANT@@labor relations"
                     #      "young offender British /juvenile offender American" -> "young offender@@VARIANT@@juvenile offender"
-                    m = re.search(r'^(.*?)(\s+(?:especially\s+)?British)\s+/\s*(.*)$', clean_form)
+                    m = _RE_BR_SLASH.search(clean_form)
                     if m:
                         p1 = m.group(1).strip()
                         p2 = m.group(3).strip()
-                        p2 = re.sub(r'\s+(?:especially\s+)?American(?:\s+spoken)?$', '', p2)
-                        p2 = re.sub(r'\s+(?:British|spoken)$', '', p2)
+                        p2 = _RE_AM_SPOKEN.sub('', p2)
+                        p2 = _RE_BR_SPOKEN.sub('', p2)
                         clean_form = f"{p1}@@VARIANT@@{p2}"
                     else:
-                        m_no_slash = re.search(r'^(.*?)\s+(?:especially\s+)?British(?:\s+spoken)?\s+(.*?)(?:\s+(?:especially\s+)?American(?:\s+spoken)?)?$', clean_form)
+                        m_no_slash = _RE_BR_NOSLASH.search(clean_form)
                         if m_no_slash:
                             p1 = m_no_slash.group(1).strip()
                             p2 = m_no_slash.group(2).strip()
@@ -74,7 +84,7 @@ class SequentialLLAParser(HTMLParser):
                                 else:
                                     clean_form = f"{p1}@@VARIANT@@{p2}"
                         else:
-                            m_paren = re.search(r'^(.*?)\s*\((?:American|British)\)\s*/\s*(.*?)\s*\((?:American|British)\)$', clean_form)
+                            m_paren = _RE_BR_PAREN.search(clean_form)
                             if m_paren:
                                 p1 = m_paren.group(1).strip()
                                 p2 = m_paren.group(2).strip()
@@ -109,7 +119,7 @@ class SequentialLLAParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attr_dict = dict(attrs)
-        classes = attr_dict.get("class", "").split()
+        classes = set(attr_dict.get("class", "").split())
         self._tag_stack.append((tag, classes))
 
         if "popthes" in classes:
@@ -276,6 +286,92 @@ def get_default_order_file() -> Path | None:
     return None
 
 
+def format_statistics(
+    entries_with_lla: int,
+    total_raw_sections: int,
+    seen_records: dict,
+    occurrence_counts: dict,
+) -> str:
+    """Format detailed statistics about extracted LLA sections and contents."""
+    unique_sections = len(seen_records)
+    total_phrases = sum(len(s.get("phrases", [])) for s in seen_records.values())
+
+    total_examples = 0
+    total_defs = 0
+    total_forms = 0
+    total_variants = 0
+    total_glosses = 0
+
+    phrase_counts = []
+    example_counts = []
+
+    for s in seen_records.values():
+        phrases = s.get("phrases", [])
+        phrase_counts.append(len(phrases))
+        sec_examples = 0
+        for exp in phrases:
+            for kind, _ in exp.get("items", []):
+                if kind == "example":
+                    total_examples += 1
+                    sec_examples += 1
+                elif kind == "def":
+                    total_defs += 1
+                elif kind == "form":
+                    total_forms += 1
+                elif kind == "variant":
+                    total_variants += 1
+                elif kind == "gloss":
+                    total_glosses += 1
+        example_counts.append(sec_examples)
+
+    if unique_sections > 0:
+        avg_appearances = total_raw_sections / unique_sections
+        min_app = min(occurrence_counts.values()) if occurrence_counts else 0
+        max_app = max(occurrence_counts.values()) if occurrence_counts else 0
+
+        avg_phrases_sec = total_phrases / unique_sections
+        min_phrases = min(phrase_counts) if phrase_counts else 0
+        max_phrases = max(phrase_counts) if phrase_counts else 0
+
+        avg_examples_sec = total_examples / unique_sections
+        min_examples = min(example_counts) if example_counts else 0
+        max_examples = max(example_counts) if example_counts else 0
+    else:
+        avg_appearances = 0.0
+        min_app = max_app = 0
+        avg_phrases_sec = 0.0
+        min_phrases = max_phrases = 0
+        avg_examples_sec = 0.0
+        min_examples = max_examples = 0
+
+    avg_examples_phrase = (total_examples / total_phrases) if total_phrases > 0 else 0.0
+    avg_defs_phrase = (total_defs / total_phrases) if total_phrases > 0 else 0.0
+
+    lines = [
+        "=" * 70,
+        "Longman Language Activator (LLA) Statistics:",
+        "-" * 70,
+        "[Section Occurrences in MDX]",
+        f"  Dictionary entries with LLA : {entries_with_lla:,}",
+        f"  Total section occurrences   : {total_raw_sections:,}",
+        f"  Unique sections (topics)    : {unique_sections:,}",
+        f"  Avg appearances per section : {total_raw_sections} / {unique_sections} = {avg_appearances:.2f} times (range: {min_app} - {max_app})",
+        "",
+        "[Unique Content Breakdown]",
+        f"  Total phrases               : {total_phrases:,}",
+        f"  Avg phrases per section     : {total_phrases} / {unique_sections} = {avg_phrases_sec:.2f} (range: {min_phrases} - {max_phrases})",
+        f"  Total examples              : {total_examples:,}",
+        f"  Avg examples per section    : {total_examples} / {unique_sections} = {avg_examples_sec:.2f} (range: {min_examples} - {max_examples})",
+        f"  Avg examples per phrase     : {total_examples} / {total_phrases} = {avg_examples_phrase:.2f}",
+        f"  Total definitions           : {total_defs:,} (avg {total_defs} / {total_phrases} = {avg_defs_phrase:.2f} / phrase)",
+        f"  Total grammatical patterns  : {total_forms:,}",
+        f"  Total variants              : {total_variants:,}",
+        f"  Total glosses               : {total_glosses:,}",
+        "=" * 70,
+    ]
+    return "\n".join(lines)
+
+
 def run_extract(source_path: Path, output_path: Path, order_path: Path | None = None) -> int:
     if not source_path.is_file():
         print(f"Error: Source file does not exist: {source_path}", file=sys.stderr)
@@ -302,11 +398,15 @@ def run_extract(source_path: Path, output_path: Path, order_path: Path | None = 
         print(f"Loaded {len(order_map)} topic references for book-order sorting.")
 
     seen_records = {}
+    occurrence_counts = Counter()
+    entries_with_lla = 0
+    total_raw_sections = 0
 
     with open(source_path, "r", encoding="utf-8", errors="ignore") as f:
         for line in f:
             if '<span class="popheader popthes">Longman Language Activator</span>' not in line:
                 continue
+            entries_with_lla += 1
 
             for block in get_lla_blocks(line):
                 parser = SequentialLLAParser()
@@ -318,7 +418,9 @@ def run_extract(source_path: Path, output_path: Path, order_path: Path | None = 
                     if not heading or not sec["phrases"]:
                         continue
 
+                    total_raw_sections += 1
                     ck = composite_key(sec)
+                    occurrence_counts[ck] += 1
                     # Count total items across all phrases
                     item_count = sum(len(p["items"]) for p in sec["phrases"])
                     if ck in seen_records:
@@ -345,6 +447,13 @@ def run_extract(source_path: Path, output_path: Path, order_path: Path | None = 
         for ck in sorted_keys:
             topic_data = seen_records[ck]
             out.write(format_tag_line(topic_data) + "\n")
+
+    print(format_statistics(
+        entries_with_lla=entries_with_lla,
+        total_raw_sections=total_raw_sections,
+        seen_records=seen_records,
+        occurrence_counts=occurrence_counts,
+    ))
 
     elapsed = perf_counter() - started
     print(f"Done: {total_extracted} unique topics extracted and ordered in {elapsed:.2f}s")
