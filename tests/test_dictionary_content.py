@@ -844,6 +844,19 @@ class LittlewordsFormatTests(unittest.TestCase):
         css_text = css_file.read_text(encoding='utf-8')
         self.assertIn('.thespropform .littlewords{font-weight:normal;text-transform:uppercase;font-size:70%}', css_text)
 
+    def test_lla_unmatched_parens_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            if '(=(=decide where a boundary will be' in text:
+                offenders.append((shard.name, '(=(=decide where a boundary will be'))
+            if 'more than 9 and less than 100)<span class="neutral">)</span>' in text:
+                offenders.append((shard.name, 'more than 9 and less than 100)'))
+            if 'more people can read there than anywhere else in the world)<span class="neutral">)</span>' in text:
+                offenders.append((shard.name, 'more people can read...world)'))
+        self.assertEqual(offenders, [], f'Found LLA unmatched parens errata in shards: {offenders}')
+
 
 if __name__ == '__main__':
     unittest.main()
