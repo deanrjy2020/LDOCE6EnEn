@@ -27,13 +27,20 @@ vYYYY.MM.DD (next release)
 - "eight o' clock" -> "eight o'clock" (8 处)
 - "12 o' clock" -> "12 o'clock" (8 处)
 
-4, 修复 LLA 词条中的拼写与粘连错误 (SP-01, SP-02, SP-03, SP-04, SP-21, SP-22):
+4, 修复 LLA 词条中的拼写与粘连错误 (SP-01 至 SP-04, SP-05 至 SP-11, SP-21, SP-22):
 - "armed/foreign/military etc agression" -> "armed/foreign/military etc aggression" (8 个分片共 9 处)
 - "defense laywer" -> "defense lawyer" (9 个分片共 10 处)
 - "were aquitted of all charges" -> "were acquitted of all charges" (2 个分片共 4 处)
 - "A switch to completly different new foods" -> "A switch to completely different new foods" (5 个分片共 6 处)
 - "think somethingor someone is good or bad" -> "think something or someone is good or bad" (7 个分片共 8 处)
 - "take it out ofsb/do somebody in" -> "take it out of sb/do somebody in" (3 个分片共 7 处)
+- "not afraid to critize" -> "not afraid to criticize" (1 个分片共 3 处)
+- "widepread flooding" -> "widespread flooding" (7 个分片共 7 处)
+- "To satisfy vistors' curiosity" -> "To satisfy visitors' curiosity" (3 个分片共 9 处)
+- "not on informaion" -> "not on information" (4 个分片共 9 处)
+- "Some poeple in the UK" -> "Some people in the UK" (8 个分片共 19 处)
+- "Britain managd to remain" -> "Britain managed to remain" (1 个分片共 5 处)
+- "Johnson will be revisting" -> "Johnson will be revisiting" (3 个分片共 5 处)
 
 5, 修复 LLA 词条语法标签中的连续重复词 (RP-01 至 RP-05, 24 个分片共 36 处):
 - "however however adj/adv" -> "however adj/adv" (9 个分片共 11 处)

@@ -966,6 +966,17 @@ class LLASpellingErrataTests(unittest.TestCase):
                     offenders.append((shard.name, pat))
         self.assertEqual(offenders, [], f'Found uncorrected reduplications in shards: {offenders}')
 
+    def test_sp05_through_sp11_spelling_errata_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        typos = ['critize', 'widepread', "vistors'", 'informaion', 'poeple', 'managd', 'revisting']
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            for typo in typos:
+                if typo in text:
+                    offenders.append((shard.name, typo))
+        self.assertEqual(offenders, [], f'Found uncorrected typos in shards: {offenders}')
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -30,13 +30,13 @@
 | SP-02 | [x] 已修 (dc1dd6d) | 258 | EXAMPLE1 | `aquitted` | `Mrs Lundy's alleged assailants were aquitted of all charges.` | `acquitted` | 原书 PDF 第 91 页印刷错误 |
 | SP-03 | [x] 已修 (dc1dd6d) | 609 | EXAMPLE0 | `completly` | `A switch to completly different new foods may cause stomach upsets.` | `completely` | 转录遗漏字母 e |
 | SP-04 | [x] 已修 (47ed081) | 902 | THESPROPFORM1 | `laywer` | `defense laywer` | `defense lawyer` | 字母颠倒 |
-| SP-05 | [ ] | 922 | GLOSS | `critize` | `not afraid to critize strongly and publicly` | `criticize` | 原书 PDF 第 273 页印刷错误 |
-| SP-06 | [ ] | 1360 | EXAMPLE0 | `widepread` | `There has been widepread flooding in Germany, and the rivers are still rising.` | `widespread` | 原书 PDF 第 396 页印刷错误 |
-| SP-07 | [ ] | 1560 | EXAMPLE0 | `vistors'` | `To satisfy vistors' curiosity, park officials have prepared maps on which the historical sites are clearly marked.` | `visitors'` | 原书 PDF 第 455 页印刷错误 |
-| SP-08 | [ ] | 1829 | GLOSS | `informaion` | `guesses that are not sensible based only on guessing, and not on informaion` | `information` | 原书 PDF 第 527 页印刷错误 |
-| SP-09 | [ ] | 2878 | EXAMPLE1 | `poeple` | `Some poeple in the UK were worried that their country might be regarded as simply being a lackey of the US.` | `people` | 原书 PDF 第 838 页印刷错误 |
-| SP-10 | [ ] | 3037 | EXAMPLE1 | `managd` | `For the next 25 years, Britain managd to remain at peace with France.` | `managed` | 原书 PDF 第 882 页印刷错误 |
-| SP-11 | [ ] | 3099 | EXAMPLE0 | `revisting` | `Johnson will be revisting all his old haunts in Washington.` | `revisiting` | 原书 PDF 第 897 页印刷错误 |
+| SP-05 | [x] 已修 (1 分片 3 处) | 922 | GLOSS | `critize` | `not afraid to critize strongly and publicly` | `criticize` | 原书 PDF 第 273 页印刷错误 |
+| SP-06 | [x] 已修 (7 分片 7 处) | 1360 | EXAMPLE0 | `widepread` | `There has been widepread flooding in Germany, and the rivers are still rising.` | `widespread` | 原书 PDF 第 396 页印刷错误 |
+| SP-07 | [x] 已修 (3 分片 9 处) | 1560 | EXAMPLE0 | `vistors'` | `To satisfy vistors' curiosity, park officials have prepared maps on which the historical sites are clearly marked.` | `visitors'` | 原书 PDF 第 455 页印刷错误 |
+| SP-08 | [x] 已修 (4 分片 9 处) | 1829 | GLOSS | `informaion` | `guesses that are not sensible based only on guessing, and not on informaion` | `information` | 原书 PDF 第 527 页印刷错误 |
+| SP-09 | [x] 已修 (8 分片 19 处) | 2878 | EXAMPLE1 | `poeple` | `Some poeple in the UK were worried that their country might be regarded as simply being a lackey of the US.` | `people` | 原书 PDF 第 838 页印刷错误 |
+| SP-10 | [x] 已修 (1 分片 5 处) | 3037 | EXAMPLE1 | `managd` | `For the next 25 years, Britain managd to remain at peace with France.` | `managed` | 原书 PDF 第 882 页印刷错误 |
+| SP-11 | [x] 已修 (3 分片 5 处) | 3099 | EXAMPLE0 | `revisting` | `Johnson will be revisting all his old haunts in Washington.` | `revisiting` | 原书 PDF 第 897 页印刷错误 |
 | SP-12 | [ ] | 3538 | EXAMPLE1 | `harrassment` | `Women felt that complaining about sexual harrassment was dangerous, as there was always the threat of losing their jobs.` | `harassment` | 原书 PDF 第 1024 页印刷错误 (双 r) |
 | SP-13 | [ ] | 3541 | EXAMPLE0 | `compamy` | `They seem to be gambling the whole future of the compamy in return for a quick short-term profit.` | `company` | 原书 PDF 第 1026 页印刷错误 |
 | SP-14 | [ ] | 3545 | EXAMPLE4 | `braod` | `There are plans to replace the old highway with a braod tree-lined boulevard.` | `broad` | 原书 PDF 第 1028 页印刷错误 |
