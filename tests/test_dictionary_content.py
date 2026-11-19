@@ -894,6 +894,61 @@ class LLASpellingErrataTests(unittest.TestCase):
                               f'Corrected defense lawyer missing in {shard.name}')
         self.assertEqual(offenders, [], f'Found uncorrected "defense laywer" in shards: {offenders}')
 
+    def test_sp02_aquitted_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        target_shards = ['part-009.txt', 'part-025.txt']
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            if 'were aquitted of all charges' in text:
+                offenders.append(shard.name)
+            if shard.name in target_shards:
+                self.assertIn('were acquitted of all charges', text,
+                              f'Corrected acquitted missing in {shard.name}')
+        self.assertEqual(offenders, [], f'Found uncorrected "aquitted" in shards: {offenders}')
+
+    def test_sp03_completly_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        target_shards = ['part-073.txt', 'part-319.txt', 'part-417.txt', 'part-494.txt', 'part-536.txt']
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            if 'completly different' in text:
+                offenders.append(shard.name)
+            if shard.name in target_shards:
+                self.assertIn('completely different', text,
+                              f'Corrected completely missing in {shard.name}')
+        self.assertEqual(offenders, [], f'Found uncorrected "completly" in shards: {offenders}')
+
+    def test_sp21_somethingor_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        target_shards = [
+            'part-025.txt', 'part-243.txt', 'part-343.txt', 'part-441.txt',
+            'part-507.txt', 'part-540.txt', 'part-552.txt'
+        ]
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            if 'somethingor' in text:
+                offenders.append(shard.name)
+            if shard.name in target_shards:
+                self.assertIn('think something or someone', text,
+                              f'Corrected "something or" missing in {shard.name}')
+        self.assertEqual(offenders, [], f'Found uncorrected "somethingor" in shards: {offenders}')
+
+    def test_sp22_ofsb_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        target_shards = ['part-169.txt', 'part-270.txt', 'part-512.txt']
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            if 'ofsb' in text:
+                offenders.append(shard.name)
+            if shard.name in target_shards:
+                self.assertIn('take it out of sb/do somebody in', text,
+                              f'Corrected "of sb" missing in {shard.name}')
+        self.assertEqual(offenders, [], f'Found uncorrected "ofsb" in shards: {offenders}')
+
 
 if __name__ == '__main__':
     unittest.main()

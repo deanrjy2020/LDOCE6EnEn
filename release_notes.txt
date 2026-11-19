@@ -4,9 +4,13 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
-1, 修复 LLA 词条中的拼写错误 (SP-01, SP-04):
+1, 修复 LLA 词条中的拼写与粘连错误 (SP-01, SP-02, SP-03, SP-04, SP-21, SP-22):
 - "armed/foreign/military etc agression" -> "armed/foreign/military etc aggression" (8 个分片共 9 处)
 - "defense laywer" -> "defense lawyer" (9 个分片共 10 处)
+- "were aquitted of all charges" -> "were acquitted of all charges" (2 个分片共 4 处)
+- "A switch to completly different new foods" -> "A switch to completely different new foods" (5 个分片共 6 处)
+- "think somethingor someone is good or bad" -> "think something or someone is good or bad" (7 个分片共 8 处)
+- "take it out ofsb/do somebody in" -> "take it out of sb/do somebody in" (3 个分片共 7 处)
 
 
 v2026.11.16

@@ -434,6 +434,18 @@ def run_extract(source_path: Path, output_path: Path, order_path: Path | None = 
 
     # Sort topics by book order using composite key, fallback to key string
     if order_map:
+        unmatched = [ck for ck in seen_records if ck not in order_map]
+        if unmatched:
+            print(
+                f"WARNING: {len(unmatched)} extracted section(s) not found in order file"
+                f" -- they will be sorted to the end. Possible cause: order file is"
+                f" out of sync with the entry bodies (e.g. a phrase text was corrected"
+                f" in a shard but not updated in lla_plus_headings.txt).",
+                file=sys.stderr,
+            )
+            for ck in sorted(unmatched):
+                topic = ck.split("@@")[0]
+                print(f"  UNMATCHED: {topic!r}  key={ck!r}", file=sys.stderr)
         sorted_keys = sorted(
             seen_records.keys(),
             key=lambda ck: (order_map.get(ck, 999999), ck),
