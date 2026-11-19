@@ -1008,6 +1008,42 @@ class LLASpellingErrataTests(unittest.TestCase):
                     offenders.append((shard.name, pat))
         self.assertEqual(offenders, [], f'Found uncorrected article errors in shards: {offenders}')
 
+    def test_gr01_gr02_grammar_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        unwanted = [
+            'suffering for the effects of too much alcohol',
+            'use this at the end of letter to members',
+        ]
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            for pat in unwanted:
+                if pat in text:
+                    offenders.append((shard.name, pat))
+        self.assertEqual(offenders, [], f'Found uncorrected grammar errors in shards: {offenders}')
+        # Verify corrections exist
+        self.assertIn('suffering from the effects of too much alcohol', (entries_dir / 'part-121.txt').read_text(encoding='utf-8'))
+        self.assertIn('use this at the end of letters to members of your family, close friends etc', (entries_dir / 'part-039.txt').read_text(encoding='utf-8'))
+
+    def test_ca01_through_ca03_capitalization_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        unwanted = [
+            'if you had followed my instructions, none of this would have happened.',
+            "the president's political enemies were quick to denounce him.",
+            "we'll pencil May 15 in as a reserve date.",
+        ]
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            for pat in unwanted:
+                if pat in text:
+                    offenders.append((shard.name, pat))
+        self.assertEqual(offenders, [], f'Found uncorrected capitalization errors in shards: {offenders}')
+        # Verify corrections exist
+        self.assertIn('If you had followed my instructions, none of this would have happened.', (entries_dir / 'part-003.txt').read_text(encoding='utf-8'))
+        self.assertIn("The president's political enemies were quick to denounce him.", (entries_dir / 'part-161.txt').read_text(encoding='utf-8'))
+        self.assertIn("We'll pencil May 15 in as a reserve date.", (entries_dir / 'part-360.txt').read_text(encoding='utf-8'))
+
 
 if __name__ == '__main__':
     unittest.main()

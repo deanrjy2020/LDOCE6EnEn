@@ -65,6 +65,15 @@ vYYYY.MM.DD (next release)
 - "has a only a relatively" -> "has only a relatively" (4 个分片共 6 处)
 - "in an friendly/angry/embarrassed etc tone" -> "in a/an friendly/angry/embarrassed etc tone" (2 个分片共 3 处)
 
+7, 修复 LLA 词条释义中的语法与搭配错误 (GR-01 与 GR-02, 15 个分片共 17 处):
+- "suffering for the effects of too much alcohol" -> "suffering from the effects of too much alcohol" (8 个分片共 10 处)
+- "use this at the end of letter to members of your family, close friends etc" -> "use this at the end of letters to members of your family, close friends etc" (7 个分片共 7 处)
+
+8, 修复 LLA 例句句首小写首字母大写错误 (CA-01 至 CA-03, 8 个分片共 12 处):
+- "if you had followed my instructions..." -> "If you had followed my instructions..." (3 个分片共 4 处)
+- "the president's political enemies..." -> "The president's political enemies..." (2 个分片共 4 处)
+- "we'll pencil May 15 in as a reserve date." -> "We'll pencil May 15 in as a reserve date." (3 个分片共 4 处)
+
 
 v2026.11.16
 

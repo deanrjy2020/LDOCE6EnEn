@@ -95,8 +95,8 @@
 
 | 序号 | 状态 | 行号 | 字段 | 问题类型 | 原文内容 | 建议修正 |
 |---|---|---|---|---|---|---|
-| GR-01 | [ ] | 2058 | DEFINE | 介词错误 | `to look ill and pale, especially because you did not get enough sleep or are suffering for the effects of too much alcohol` | `suffering from the effects of too much alcohol` |
-| GR-02 | [ ] | 2403 | DEFINE | 漏冠词 a | `use this at the end of letter to members of your family, close friends etc` | `at the end of a letter to members` |
+| GR-01 | [x] 已修 (8 分片 10 处) | 2058 | DEFINE | 介词错误 | `to look ill and pale, especially because you did not get enough sleep or are suffering for the effects of too much alcohol` | `suffering from the effects of too much alcohol` |
+| GR-02 | [x] 已修 (7 分片 7 处) | 2403 | DEFINE | 复数 letters | `use this at the end of letter to members of your family, close friends etc` | `at the end of letters to members` |
 
 ---
 
@@ -193,9 +193,9 @@
 
 | 序号 | 状态 | 行号 | 字段 | 现状 | 原文内容 | 建议修正 | 来源核实 |
 |---|---|---|---|---|---|---|---|
-| CA-01 | [ ] | 1423 | EXAMPLE0 | 小写 `if` | `if you had followed my instructions, none of this would have happened.` | `If you had followed...` | 原书 PDF 第 415 页 |
-| CA-02 | [ ] | 1873 | EXAMPLE0 | 小写 `the` | `the president's political enemies were quick to denounce him.` | `The president's...` | 原书 PDF 第 540 页 |
-| CA-03 | [ ] | 4413 | EXAMPLE0 | 小写 `we'll` | `we'll pencil May 15 in as a reserve date.` | `We'll pencil...` | 原书 PDF 第 1278 页 |
+| CA-01 | [x] 已修 (3 分片 4 处) | 1423 | EXAMPLE0 | 小写 `if` | `if you had followed my instructions, none of this would have happened.` | `If you had followed...` | 原书 PDF 第 415 页 |
+| CA-02 | [x] 已修 (2 分片 4 处) | 1873 | EXAMPLE0 | 小写 `the` | `the president's political enemies were quick to denounce him.` | `The president's...` | 原书 PDF 第 540 页 |
+| CA-03 | [x] 已修 (3 分片 4 处) | 4413 | EXAMPLE0 | 小写 `we'll` | `we'll pencil May 15 in as a reserve date.` | `We'll pencil...` | 原书 PDF 第 1278 页 |
 
 ---
 
