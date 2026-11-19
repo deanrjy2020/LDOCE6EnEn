@@ -4,7 +4,17 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
-1, 修复全词典中撇号后多余空格的排版错误 (AP-01, 25 个分片共 37 处):
+1, 修复全词典中代词缩写撇号前多余空格的排版错误 (AP-02 第 1 批, 48 个分片共 234 处):
+- "I 'd" -> "I'd" (103 处)
+- "I 'll" -> "I'll" (83 处)
+- "I 'm" -> "I'm" (11 处)
+- "that 'd" -> "that'd" (10 处)
+- "we 're" -> "we're" (9 处)
+- "You 're" -> "You're" (7 处)
+- "we 'll" -> "we'll" (7 处)
+- "that 'll" -> "that'll" (4 处)
+
+2, 修复全词典中撇号后多余空格的排版错误 (AP-01, 25 个分片共 37 处):
 - "He' s" -> "He's" (11 处)
 - "It' s" / "it' s" -> "It's" / "it's" (7 处)
 - "person' s" -> "person's" (4 处)
