@@ -1248,7 +1248,7 @@ whatchamacallit
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">thing</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">spoken</span>
 <span class="def"> something whose name you do not know exactly but that has particular features or is a type of the thing you are mentioning</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>He's got one of those electronic things, you know, that you can record all your addresses in.</span><span class="thespropform">noun thing thing</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>He's got one of those electronic things, you know, that you can record all your addresses in.</span><span class="thespropform">noun thing</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What's that box thing on the table?</span>
 <span class="example"><span class="neutral">· </span>She was wearing one of those Spanish type jacket things.</span></div></span></span></span></div> </span></span><a name="6504937708254a64972bf4d4ccdfcc9d_whatchamacallit_s1"></a>
 <span class="sense"> <span class="registerlab">spoken</span>
@@ -1353,7 +1353,7 @@ whatever
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">however</span></span>
 <div class="content">
 <span class="def"> use this when the fact that something is very big, good etc does not change a situation</span><span class="thespropform"><span class="neutral">: </span>however much/many</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>However much I try, I just don't understand him at all.</span><span class="thespropform">however however adj/adv</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>However much I try, I just don't understand him at all.</span><span class="thespropform">however adj/adv</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I could never watch any movie more than once, however good it is.</span>
 <span class="example"><span class="neutral">· </span>Each one of us, however old or however young, is a valuable member of society.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">whatever/whichever/whoever</span></span>
@@ -15425,7 +15425,7 @@ whichever
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">however</span></span>
 <div class="content">
 <span class="def"> use this when the fact that something is very big, good etc does not change a situation</span><span class="thespropform"><span class="neutral">: </span>however much/many</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>However much I try, I just don't understand him at all.</span><span class="thespropform">however however adj/adv</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>However much I try, I just don't understand him at all.</span><span class="thespropform">however adj/adv</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I could never watch any movie more than once, however good it is.</span>
 <span class="example"><span class="neutral">· </span>Each one of us, however old or however young, is a valuable member of society.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">whatever/whichever/whoever</span></span>

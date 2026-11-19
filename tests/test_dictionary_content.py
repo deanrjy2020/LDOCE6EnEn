@@ -949,6 +949,23 @@ class LLASpellingErrataTests(unittest.TestCase):
                               f'Corrected "of sb" missing in {shard.name}')
         self.assertEqual(offenders, [], f'Found uncorrected "ofsb" in shards: {offenders}')
 
+    def test_rp01_through_rp05_reduplications_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        patterns = [
+            'however however adj/adv',
+            'taste taste adjective',
+            'adjective thing thing',
+            'noun thing thing',
+            'feel feel adjective',
+        ]
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            for pat in patterns:
+                if pat in text:
+                    offenders.append((shard.name, pat))
+        self.assertEqual(offenders, [], f'Found uncorrected reduplications in shards: {offenders}')
+
 
 if __name__ == '__main__':
     unittest.main()

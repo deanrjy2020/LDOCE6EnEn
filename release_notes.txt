@@ -35,6 +35,13 @@ vYYYY.MM.DD (next release)
 - "think somethingor someone is good or bad" -> "think something or someone is good or bad" (7 个分片共 8 处)
 - "take it out ofsb/do somebody in" -> "take it out of sb/do somebody in" (3 个分片共 7 处)
 
+5, 修复 LLA 词条语法标签中的连续重复词 (RP-01 至 RP-05, 24 个分片共 36 处):
+- "however however adj/adv" -> "however adj/adv" (9 个分片共 11 处)
+- "taste taste adjective" -> "taste adjective" (5 个分片共 8 处)
+- "adjective thing thing" -> "adjective thing" (6 个分片共 7 处)
+- "feel feel adjective" -> "feel adjective" (3 个分片共 6 处)
+- "noun thing thing" -> "noun thing" (3 个分片共 4 处)
+
 
 v2026.11.16
 

@@ -83,11 +83,11 @@
 
 | 序号 | 状态 | 行号 | 字段 | 重复词 | 原文内容 | 建议修正 |
 |---|---|---|---|---|---|---|
-| RP-01 | [ ] | 2847 | THESPROPFORM1 | however | `however however adj/adv` | `however adj/adv` |
-| RP-02 | [ ] | 4255 | THESPROPFORM0 | taste | `taste taste adjective` | `taste adjective` |
-| RP-03 | [ ] | 4367 | THESPROPFORM0 | thing | `adjective thing thing` | `adjective thing` |
-| RP-04 | [ ] | 4369 | THESPROPFORM0 | thing | `noun thing thing` | `noun thing` |
-| RP-05 | [ ] | 4457 | THESPROPFORM0 | feel | `feel feel adjective` | `feel adjective` |
+| RP-01 | [x] FIXED (9 分片 11 处) | 2847 | THESPROPFORM1 | however | `however however adj/adv` | `however adj/adv` |
+| RP-02 | [x] FIXED (5 分片 8 处) | 4255 | THESPROPFORM0 | taste | `taste taste adjective` | `taste adjective` |
+| RP-03 | [x] FIXED (6 分片 7 处) | 4367 | THESPROPFORM0 | thing | `adjective thing thing` | `adjective thing` |
+| RP-04 | [x] FIXED (3 分片 4 处) | 4369 | THESPROPFORM0 | thing | `noun thing thing` | `noun thing` |
+| RP-05 | [x] FIXED (3 分片 6 处) | 4457 | THESPROPFORM0 | feel | `feel feel adjective` | `feel adjective` |
 
 ---
 
