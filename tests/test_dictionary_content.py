@@ -1045,5 +1045,34 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertIn("We'll pencil May 15 in as a reserve date.", (entries_dir / 'part-360.txt').read_text(encoding='utf-8'))
 
 
+class UnicodeBomTests(unittest.TestCase):
+    """Ensure no invisible Unicode BOM characters (U+FEFF) exist in dictionary entry shards."""
+
+    def test_no_unicode_bom_in_entry_shards(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            if b'\xef\xbb\xbf' in shard.read_bytes():
+                offenders.append(shard.name)
+        self.assertEqual(offenders, [], f'Found Unicode BOM (U+FEFF) in shards: {offenders}')
+
+    def test_previously_affected_entries_clean(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        self.assertIn('mobile phone</span></span> uses when it is in a different country',
+                      (entries_dir / 'part-120.txt').read_text(encoding='utf-8'))
+        self.assertIn("areas of fat or muscle on a man's chest that look like breasts</span><span class=\"syn\">",
+                      (entries_dir / 'part-316.txt').read_text(encoding='utf-8'))
+        self.assertIn('a shop where you can have your nails made more attractive</span><span class="syn">',
+                      (entries_dir / 'part-323.txt').read_text(encoding='utf-8'))
+        self.assertIn('carbon neutral</span></span></span><span class="neutral">: </span>',
+                      (entries_dir / 'part-338.txt').read_text(encoding='utf-8'))
+        self.assertIn('show disapproval</span></span><span class="tail">',
+                      (entries_dir / 'part-377.txt').read_text(encoding='utf-8'))
+        self.assertIn('flash memory</span></span> to store information',
+                      (entries_dir / 'part-509.txt').read_text(encoding='utf-8'))
+        self.assertIn('recession</span></span>, and then twice begins to get better',
+                      (entries_dir / 'part-522.txt').read_text(encoding='utf-8'))
+
+
 if __name__ == '__main__':
     unittest.main()
