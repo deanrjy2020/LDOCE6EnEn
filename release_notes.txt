@@ -4,6 +4,10 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
+1, 修复 LLA 词条中的拼写错误 (SP-01, SP-04):
+- "armed/foreign/military etc agression" -> "armed/foreign/military etc aggression" (8 个分片共 9 处)
+- "defense laywer" -> "defense lawyer" (9 个分片共 10 处)
+
 
 v2026.11.16
 

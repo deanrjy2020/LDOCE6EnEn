@@ -858,5 +858,42 @@ class LittlewordsFormatTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found LLA unmatched parens errata in shards: {offenders}')
 
 
+class LLASpellingErrataTests(unittest.TestCase):
+    """Regression test for LLA spelling errata fixes (SP-01, SP-04)."""
+
+    def test_sp01_agression_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        target_shards = [
+            'part-009.txt', 'part-013.txt', 'part-023.txt', 'part-025.txt',
+            'part-260.txt', 'part-338.txt', 'part-400.txt', 'part-483.txt'
+        ]
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            if 'armed/foreign/military etc agression' in text:
+                offenders.append(shard.name)
+            if shard.name in target_shards:
+                self.assertIn('armed/foreign/military etc aggression', text,
+                              f'Corrected aggression missing in {shard.name}')
+        self.assertEqual(offenders, [], f'Found uncorrected "agression" in shards: {offenders}')
+
+    def test_sp04_defense_laywer_fixed(self):
+        entries_dir = ROOT / 'dictionary' / 'entries'
+        offenders = []
+        target_shards = [
+            'part-004.txt', 'part-108.txt', 'part-124.txt', 'part-266.txt',
+            'part-267.txt', 'part-276.txt', 'part-390.txt', 'part-521.txt',
+            'part-557.txt'
+        ]
+        for shard in sorted(entries_dir.glob('part-*.txt')):
+            text = shard.read_text(encoding='utf-8', errors='ignore')
+            if 'defense laywer' in text:
+                offenders.append(shard.name)
+            if shard.name in target_shards:
+                self.assertIn('defense lawyer', text,
+                              f'Corrected defense lawyer missing in {shard.name}')
+        self.assertEqual(offenders, [], f'Found uncorrected "defense laywer" in shards: {offenders}')
+
+
 if __name__ == '__main__':
     unittest.main()
