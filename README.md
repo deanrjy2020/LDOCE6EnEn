@@ -373,6 +373,31 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
 - 当前原文: `<span class="def"> used to refer in a short way to one of two different things or people. You can call the first one A</span>: <span class="example">...the advantages and disadvantages of choosing product A or B</span>`
 - 不修复原因: 朗文原版编纂者在解释词头 B 时，采取了以 A 作为前置参照的表述方式（隐含其后第二项即为 B），并非数据传输截断损坏；且无权威出版物原文明确依据之前不自行臆造改写，决定保留原状.
 
+### 19. puree, puree 畸形词头保留原状
+
+来源: report.md 第 4 项 (KEY CHANGE). 决定不修改 key, 保留原状.
+
+- 位置: `part-395.txt:6365` (词条 `puree, puree`, r037174).
+- 现状: 原词头为 `purée, puree` (动词词条), 在历史去重音折叠时变成了重复词头 `puree, puree`. `puree` (名词词条, r037173) 存在于 `part-395.txt:5582`.
+- 不修复原因: 依据词典维护规范, 默认仅修改 HTML 正文, 保持原始 manifest, keys, record IDs 与分片边界不变. 修改 key 属于 KEY CHANGE, 破坏 baseline key 契约. 决定保留现状, 不作修改.
+
+### 20. Zuni, Zuni 畸形词头保留原状
+
+来源: report.md 第 4 项 (KEY CHANGE). 决定不修改 key, 保留原状.
+
+- 位置: `part-565.txt:10578` (词条 `Zuni, Zuni`, r052741).
+- 现状: 原词头为 `Zuni, Zuñi`, 去重音折叠后变为 `Zuni, Zuni`. 词典中已存在 `Zuni` (r052740, `part-565.txt:10567`), 且两记录正文内容一致.
+- 不修复原因: 依据词典维护规范, 保持原始 manifest, keys, record IDs 不变. 修改 key 属于 KEY CHANGE, 破坏 baseline key 契约. 决定保留现状, 不作修改.
+
+### 21. 词典正文与例句中标点符号前的空格 (Space before punctuation)
+
+来源: report.md 第 5 项与第 6 项. 决定不批量修改, 保留原状.
+
+- 规模: 词典正文共 14,354 处出现, 分布于 4,666 个词条 (1,924 组 distinct contexts); 语料库例句列表 (`<ul class="exas">`) 共 32 处.
+  - 标点分布: `,` (13,318 处), `:` (877 处), `.` (110 处), `;` (25 处), `!` (13 处), `?` (11 处).
+- 现状与成因: 空格多跟在原印刷版中加粗词条/短语之后（如 `quarrel , they argue`、`quiet , there is` 等）, 且在 HTML 中常跨节点分布（如 `</span> ,` 或 `quiet </span>,`）. 此外 `:` 等冒号排版包含 Thesaurus 既有结构体例, 语料库例句属原始引文数据.
+- 不修复原因: 涉及超万处跨 HTML 标签节点的大规模文本修改, 风险极高且易误伤周围标签和既有排版结构. 决定保留原状 (Won't fix).
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.

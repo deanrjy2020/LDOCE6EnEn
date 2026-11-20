@@ -37,3 +37,27 @@ A full-corpus scan screened plain-text def spans whose text was empty, `to`, `..
 This targeted scan is not a comprehensive semantic audit. It does not cover every nested definition or verify the cross-reference targets in a reader. No new formatting issue was identified in this pass; the existing verb_form trailing-space TODO remains deferred.
 
 Detailed local scan context: build/content-audit-20261110.json (ignored generated artifact). No build or reader check was run because this change records findings only.
+
+## Possible AT&T truncation (needs evidence)
+
+Audit date: 2026-11-19 (report.md item 8). Status: deferred pending source evidence.
+
+The text `at AT&.` and `at AT.` appear to be `AT&T` with the final `T` truncated. UNVERIFIED: the original corpus text was not verified against external source publications.
+
+- `Job creation in some areas, such as health care, is likely to be offset by big cutbacks at AT&.`
+  - `health` (part-229.txt:5851, r021382)
+- `The number fired and to be fired at Burlington Northern pales in comparison with the number to be let go at AT.`
+  - `by` (part-061.txt:1536, r005886)
+  - `by` (part-061.txt:3210, r005887)
+  - `comparison` (part-091.txt:19448, r008620)
+  - `pale` (part-352.txt:3086, r033166)
+
+## Typo candidates pool (triage only)
+
+Audit date: 2026-11-19 (report.md item 9). Status: candidate pool archived for future triage in `docs/typo_candidates.json`.
+
+- Methodology: 4,492 rare words (frequency 1 or 2, at least 5 letters, not in american-english wordlist) with Levenshtein edit distance of 1 from a frequent word.
+- Precision: low (estimated 10% to 20% from sampling). Most entries are proper nouns, named entities, or morphological fragments (e.g. `marck`, `clast`, `keynesean`).
+- Guidance: Do not perform bulk or automatic replacements. Candidates should be inspected and verified one record at a time against authoritative dictionaries or corpora.
+- Candidate list: [docs/typo_candidates.json](typo_candidates.json) (4,492 pairs of `[key, suggestion]`).
+
