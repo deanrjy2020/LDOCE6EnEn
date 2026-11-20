@@ -986,7 +986,7 @@ class LLASpellingErrataTests(unittest.TestCase):
     def test_sp12_through_sp20_spelling_errata_fixed(self):
         shards = _all_shard_texts(_entries_dir())
         typos = [
-            'harrassment', 'compamy', 'braod', 'attourney',
+            'harrassment', 'Harrassment', 'compamy', 'braod', 'attourney',
             'scrurrying', 'obained', 'frightrened', 'aggresssion', 'chariman'
         ]
         offenders = [

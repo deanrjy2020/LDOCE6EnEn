@@ -84,6 +84,9 @@ vYYYY.MM.DD (next release)
 11, 修复例句中连字与单词重复的排版错误 (3 个分片共 4 处):
 - "an early-break break from their" -> "an early break from their" (part-080.txt, part-152.txt, part-357.txt)
 
+12, 修复例句句首大写单词拼写错误 (3 个分片共 5 处):
+- "Harrassment of ethnic or religious minorities" -> "Harassment of ethnic or religious minorities" (part-166.txt, part-311.txt, part-430.txt)
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
