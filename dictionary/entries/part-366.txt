@@ -2300,16 +2300,16 @@ phrase
 <span class="popheader popexa">EXAMPLES FROM OTHER DICTIONARIES</span>
 <ul class="exas">
 <li>"A bottle of whisky' is a noun <span class="nodeword">phrase</span>, and "really rather foolishly' is an adverb phrase.</li>
-<li>Are you familiar with the <span class="nodeword">phrase</span> "the old boy network'?</li>
+<li>Are you familiar with the <span class="nodeword">phrase</span> "the old boy network"?</li>
 <li>Darwin gave the world the <span class="nodeword">phrase</span>, "survival of the fittest."</li>
 <li>His campaign is, to use one of his favourite <span class="nodeword">phrases</span>, 'as dead as Elvis'.</li>
 <li>I'm trying to learn some French <span class="nodeword">phrases</span> for my trip to Paris.</li>
 <li>I was criticized for using the <span class="nodeword">phrase</span> 'gay lifestyles'.</li>
 <li>The <span class="nodeword">phrase</span> 'a big black dog' is the subject of the sentence.</li>
-<li>The battle of El Alamein was, in Churchill's <span class="nodeword">phrase</span>, "the end of the beginning'.</li>
+<li>The battle of El Alamein was, in Churchill's <span class="nodeword">phrase</span>, "the end of the beginning".</li>
 <li>The head of the bank described the salary cuts as 'peanuts', a turn of <span class="nodeword">phrase</span> which angered many bank workers.</li>
 <li>There are some useful words and <span class="nodeword">phrases</span> at the end of each chapter in the Student's Book.</li>
-<li>Who first coined the <span class="nodeword">phrase</span> "Iron Curtain'?</li></ul></span>
+<li>Who first coined the <span class="nodeword">phrase</span> "Iron Curtain"?</li></ul></span>
 <span class="entry">
 <span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
 <ul class="exas">
@@ -2373,16 +2373,16 @@ phrase
 <div class="content">
 <span class="def"> a combination of two or more words that has a particular meaning</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There are some useful words and phrases at the end of each chapter in the Student's Book.</span>
-<span class="example"><span class="neutral">· </span>Are you familiar with the phrase "the old boy network'?</span><span class="thespropform">use a phrase</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Are you familiar with the phrase "the old boy network"?</span><span class="thespropform">use a phrase</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I was criticized for using the phrase 'gay lifestyles'.</span>
 <span class="example"><span class="neutral">· </span>His campaign is, to use one of his favourite phrases, 'as dead as Elvis'.</span><span class="thespropform">in somebody's phrase</span><span class="gloss"><span class="neutral"> (=</span>according to a phrase which someone used<span class="neutral">)</span></span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>The battle of El Alamein was, in Churchill's phrase, "the end of the beginning'.</span><span class="thespropform">coin a phrase</span><span class="gloss"><span class="neutral"> (=</span>invent a phrase<span class="neutral">)</span></span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Who first coined the phrase "Iron Curtain'?</span><span class="thespropform">turn of phrase</span><span class="gloss"><span class="neutral"> (=</span>a particular phrase or word that someone uses<span class="neutral">)</span></span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>The battle of El Alamein was, in Churchill's phrase, "the end of the beginning".</span><span class="thespropform">coin a phrase</span><span class="gloss"><span class="neutral"> (=</span>invent a phrase<span class="neutral">)</span></span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Who first coined the phrase "Iron Curtain"?</span><span class="thespropform">turn of phrase</span><span class="gloss"><span class="neutral"> (=</span>a particular phrase or word that someone uses<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The head of the bank described the salary cuts as 'peanuts', a turn of phrase which angered many bank workers.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">expression</span></span>
 <div class="content">
 <span class="def"> a group of words that is used to talk about or say a particular thing</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>"It'll be alright in the end' -- that was my mother's favourite expression.</span>
+<span class="example"><span class="neutral">· </span>"It'll be alright in the end" -- that was my mother's favourite expression.</span>
 <span class="example"><span class="neutral">· </span>'Shadow-boxing'? I've never heard that expression before!</span><span class="thespropform">use an expression</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I don't normally use that expression myself, but I've heard other people use it sometimes.</span>
 <span class="example"><span class="neutral">· </span>He said he didn't care -- well actually he used a rude expression that I can't repeat!</span></div></span>

@@ -346,7 +346,7 @@ shake
 <span class="secheading">to shake your head as a way of saying no</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">shake your head</span></span>
 <div class="content"> 
-<span class="example"><span class="neutral">· </span>"Shall I give him a message from you?" "Rosalie shook her head. "No, I expect he'll be telephoning me."</span>
+<span class="example"><span class="neutral">· </span>"Shall I give him a message from you?" Rosalie shook her head. "No, I expect he'll be telephoning me."</span>
 <span class="example"><span class="neutral">· </span>Even before I'd finished my sentence, Dad was already shaking his head.</span>
 <span class="example"><span class="neutral">· </span>She shook her head. "I'm afraid I don't agree," she said.</span></div></span></span><span class="section">
 <span class="secheading">to become healthy again after an illness or accident</span>
@@ -708,7 +708,7 @@ shake
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">shake your head</span></span>
 <div class="content">
 <ul class="exas">
-<li>"Shall I give him a message from you?" "Rosalie <span class="nodeword">shook</span> her head. "No, I expect he'll be telephoning me."</li>
+<li>"Shall I give him a message from you?" Rosalie <span class="nodeword">shook</span> her head. "No, I expect he'll be telephoning me."</li>
 <li>Even before I'd finished my sentence, Dad was already <span class="nodeword">shaking</span> his head.</li>
 <li>She <span class="nodeword">shook</span> her head. "I'm afraid I don't agree," she said.</li>
 <li>Ah, good, he has stopped <span class="nodeword">shaking</span> his head.</li>
@@ -6538,7 +6538,7 @@ shambles
 <div class="content">
 <span class="def"> if a product, play, or performance flops or is a flop , it is not successful because people do not like it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The movie flopped and Laughton never got the chance to direct again.</span>
-<span class="example"><span class="neutral">· </span>It was just another so-called "wonder product' that flopped when people failed to buy it.</span>
+<span class="example"><span class="neutral">· </span>It was just another so-called "wonder product" that flopped when people failed to buy it.</span>
 <span class="example"><span class="neutral">· </span>Despite all the publicity, the show was a flop.</span>
 <span class="example"><span class="neutral">· </span>It is the public who decide whether a film will be a hit or a flop.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">bomb</span></span>

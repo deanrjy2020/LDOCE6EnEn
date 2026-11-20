@@ -7228,7 +7228,7 @@ head
 <span class="secheading">to shake your head as a way of saying no</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">shake your head</span></span>
 <div class="content"> 
-<span class="example"><span class="neutral">· </span>"Shall I give him a message from you?" "Rosalie shook her head. "No, I expect he'll be telephoning me."</span>
+<span class="example"><span class="neutral">· </span>"Shall I give him a message from you?" Rosalie shook her head. "No, I expect he'll be telephoning me."</span>
 <span class="example"><span class="neutral">· </span>Even before I'd finished my sentence, Dad was already shaking his head.</span>
 <span class="example"><span class="neutral">· </span>She shook her head. "I'm afraid I don't agree," she said.</span></div></span></span><span class="section">
 <span class="secheading">good at noticing things</span>
@@ -9798,7 +9798,7 @@ head
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">shake your head</span></span>
 <div class="content">
 <ul class="exas">
-<li>"Shall I give him a message from you?" "Rosalie <span class="nodeword">shook</span> her head. "No, I expect he'll be telephoning me."</li>
+<li>"Shall I give him a message from you?" Rosalie <span class="nodeword">shook</span> her head. "No, I expect he'll be telephoning me."</li>
 <li>Even before I'd finished my sentence, Dad was already <span class="nodeword">shaking</span> his head.</li>
 <li>She <span class="nodeword">shook</span> her head. "I'm afraid I don't agree," she said.</li>
 <li>Ah, good, he has stopped <span class="nodeword">shaking</span> his head.</li>
@@ -10906,7 +10906,7 @@ head
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">shake your head</span></span>
 <div class="content">
 <ul class="exas">
-<li>"Shall I give him a message from you?" "Rosalie <span class="nodeword">shook</span> her head. "No, I expect he'll be telephoning me."</li>
+<li>"Shall I give him a message from you?" Rosalie <span class="nodeword">shook</span> her head. "No, I expect he'll be telephoning me."</li>
 <li>Even before I'd finished my sentence, Dad was already <span class="nodeword">shaking</span> his head.</li>
 <li>She <span class="nodeword">shook</span> her head. "I'm afraid I don't agree," she said.</li>
 <li>Ah, good, he has stopped <span class="nodeword">shaking</span> his head.</li>
