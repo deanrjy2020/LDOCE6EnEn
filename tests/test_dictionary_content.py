@@ -1,4 +1,5 @@
 """Content regressions for the editable dictionary source, one class per fixed bug."""
+import functools
 from pathlib import Path
 import re
 import sys
@@ -10,6 +11,30 @@ from dictionary_tools import lookup_records
 from content_test_source import source_for
 
 PROJECT = ROOT / 'dictionary'
+
+
+@functools.lru_cache(maxsize=1)
+def _all_shard_texts(entries_dir_str: str) -> dict:
+    """Read all part-*.txt shards once; cached for the lifetime of the test process."""
+    entries_dir = Path(entries_dir_str)
+    return {
+        s.name: s.read_text(encoding='utf-8', errors='ignore')
+        for s in sorted(entries_dir.glob('part-*.txt'))
+    }
+
+
+@functools.lru_cache(maxsize=1)
+def _all_shard_bytes(entries_dir_str: str) -> dict:
+    """Read all part-*.txt shards as bytes once; cached for the lifetime of the test process."""
+    entries_dir = Path(entries_dir_str)
+    return {
+        s.name: s.read_bytes()
+        for s in sorted(entries_dir.glob('part-*.txt'))
+    }
+
+
+def _entries_dir() -> str:
+    return str(ROOT / 'dictionary' / 'entries')
 
 
 def bodies(key):
@@ -794,13 +819,9 @@ class LexvarLeadingSlashTests(unittest.TestCase):
     """
 
     def test_no_leading_slash_in_lexvar(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
         pattern = re.compile(r'<span class="lexvar">/')
-        offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8')
-            if pattern.search(text):
-                offenders.append(shard.name)
+        shards = _all_shard_texts(_entries_dir())
+        offenders = [name for name, text in shards.items() if pattern.search(text)]
         self.assertEqual(
             offenders,
             [],
@@ -816,12 +837,10 @@ class LittlewordsFormatTests(unittest.TestCase):
         # Use bytes.find + single-char check instead of a leading negated-class
         # regex, which cannot prefix-skip and scans every character (~69 s on
         # 565 shards).  bytes.find uses Boyer-Moore and runs in ~1 s.
-        entries_dir = ROOT / 'dictionary' / 'entries'
         tag = b'<span class="littlewords">'
         tag_len = len(tag)
         offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            raw = shard.read_bytes()
+        for name, raw in _all_shard_bytes(_entries_dir()).items():
             if tag not in raw:
                 continue
             pos = 0
@@ -830,7 +849,7 @@ class LittlewordsFormatTests(unittest.TestCase):
                 if idx == -1:
                     break
                 if idx > 0 and raw[idx - 1:idx] not in (b' ', b'\t', b'\r', b'\n', b'>'):
-                    offenders.append(shard.name)
+                    offenders.append(name)
                     break
                 pos = idx + tag_len
         self.assertEqual(
@@ -846,16 +865,15 @@ class LittlewordsFormatTests(unittest.TestCase):
         self.assertIn('.thespropform .littlewords{font-weight:normal;text-transform:uppercase;font-size:70%}', css_text)
 
     def test_lla_unmatched_parens_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
+        shards = _all_shard_texts(_entries_dir())
         offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
+        for name, text in shards.items():
             if '(=(=decide where a boundary will be' in text:
-                offenders.append((shard.name, '(=(=decide where a boundary will be'))
+                offenders.append((name, '(=(=decide where a boundary will be'))
             if 'more than 9 and less than 100)<span class="neutral">)</span>' in text:
-                offenders.append((shard.name, 'more than 9 and less than 100)'))
+                offenders.append((name, 'more than 9 and less than 100)'))
             if 'more people can read there than anywhere else in the world)<span class="neutral">)</span>' in text:
-                offenders.append((shard.name, 'more people can read...world)'))
+                offenders.append((name, 'more people can read...world)'))
         self.assertEqual(offenders, [], f'Found LLA unmatched parens errata in shards: {offenders}')
 
 
@@ -863,95 +881,73 @@ class LLASpellingErrataTests(unittest.TestCase):
     """Regression test for LLA spelling errata fixes (SP-01, SP-04)."""
 
     def test_sp01_agression_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
-        offenders = []
+        shards = _all_shard_texts(_entries_dir())
         target_shards = [
             'part-009.txt', 'part-013.txt', 'part-023.txt', 'part-025.txt',
             'part-260.txt', 'part-338.txt', 'part-400.txt', 'part-483.txt'
         ]
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            if 'armed/foreign/military etc agression' in text:
-                offenders.append(shard.name)
-            if shard.name in target_shards:
-                self.assertIn('armed/foreign/military etc aggression', text,
-                              f'Corrected aggression missing in {shard.name}')
+        offenders = [name for name, text in shards.items()
+                     if 'armed/foreign/military etc agression' in text]
+        for name in target_shards:
+            self.assertIn('armed/foreign/military etc aggression', shards[name],
+                          f'Corrected aggression missing in {name}')
         self.assertEqual(offenders, [], f'Found uncorrected "agression" in shards: {offenders}')
 
     def test_sp04_defense_laywer_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
-        offenders = []
+        shards = _all_shard_texts(_entries_dir())
         target_shards = [
             'part-004.txt', 'part-108.txt', 'part-124.txt', 'part-266.txt',
             'part-267.txt', 'part-276.txt', 'part-390.txt', 'part-521.txt',
             'part-557.txt'
         ]
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            if 'defense laywer' in text:
-                offenders.append(shard.name)
-            if shard.name in target_shards:
-                self.assertIn('defense lawyer', text,
-                              f'Corrected defense lawyer missing in {shard.name}')
+        offenders = [name for name, text in shards.items() if 'defense laywer' in text]
+        for name in target_shards:
+            self.assertIn('defense lawyer', shards[name],
+                          f'Corrected defense lawyer missing in {name}')
         self.assertEqual(offenders, [], f'Found uncorrected "defense laywer" in shards: {offenders}')
 
     def test_sp02_aquitted_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
-        offenders = []
+        shards = _all_shard_texts(_entries_dir())
         target_shards = ['part-009.txt', 'part-025.txt']
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            if 'were aquitted of all charges' in text:
-                offenders.append(shard.name)
-            if shard.name in target_shards:
-                self.assertIn('were acquitted of all charges', text,
-                              f'Corrected acquitted missing in {shard.name}')
+        offenders = [name for name, text in shards.items()
+                     if 'were aquitted of all charges' in text]
+        for name in target_shards:
+            self.assertIn('were acquitted of all charges', shards[name],
+                          f'Corrected acquitted missing in {name}')
         self.assertEqual(offenders, [], f'Found uncorrected "aquitted" in shards: {offenders}')
 
     def test_sp03_completly_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
-        offenders = []
+        shards = _all_shard_texts(_entries_dir())
         target_shards = ['part-073.txt', 'part-319.txt', 'part-417.txt', 'part-494.txt', 'part-536.txt']
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            if 'completly different' in text:
-                offenders.append(shard.name)
-            if shard.name in target_shards:
-                self.assertIn('completely different', text,
-                              f'Corrected completely missing in {shard.name}')
+        offenders = [name for name, text in shards.items() if 'completly different' in text]
+        for name in target_shards:
+            self.assertIn('completely different', shards[name],
+                          f'Corrected completely missing in {name}')
         self.assertEqual(offenders, [], f'Found uncorrected "completly" in shards: {offenders}')
 
     def test_sp21_somethingor_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
-        offenders = []
+        shards = _all_shard_texts(_entries_dir())
         target_shards = [
             'part-025.txt', 'part-243.txt', 'part-343.txt', 'part-441.txt',
             'part-507.txt', 'part-540.txt', 'part-552.txt'
         ]
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            if 'somethingor' in text:
-                offenders.append(shard.name)
-            if shard.name in target_shards:
-                self.assertIn('think something or someone', text,
-                              f'Corrected "something or" missing in {shard.name}')
+        offenders = [name for name, text in shards.items() if 'somethingor' in text]
+        for name in target_shards:
+            self.assertIn('think something or someone', shards[name],
+                          f'Corrected "something or" missing in {name}')
         self.assertEqual(offenders, [], f'Found uncorrected "somethingor" in shards: {offenders}')
 
     def test_sp22_ofsb_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
-        offenders = []
+        shards = _all_shard_texts(_entries_dir())
         target_shards = ['part-169.txt', 'part-270.txt', 'part-512.txt']
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            if 'ofsb' in text:
-                offenders.append(shard.name)
-            if shard.name in target_shards:
-                self.assertIn('take it out of sb/do somebody in', text,
-                              f'Corrected "of sb" missing in {shard.name}')
+        offenders = [name for name, text in shards.items() if 'ofsb' in text]
+        for name in target_shards:
+            self.assertIn('take it out of sb/do somebody in', shards[name],
+                          f'Corrected "of sb" missing in {name}')
         self.assertEqual(offenders, [], f'Found uncorrected "ofsb" in shards: {offenders}')
 
     def test_rp01_through_rp05_reduplications_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
+        shards = _all_shard_texts(_entries_dir())
         patterns = [
             'however however adj/adv',
             'taste taste adjective',
@@ -959,54 +955,50 @@ class LLASpellingErrataTests(unittest.TestCase):
             'noun thing thing',
             'feel feel adjective',
         ]
-        offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            for pat in patterns:
-                if pat in text:
-                    offenders.append((shard.name, pat))
+        offenders = [
+            (name, pat)
+            for name, text in shards.items()
+            for pat in patterns
+            if pat in text
+        ]
         self.assertEqual(offenders, [], f'Found uncorrected reduplications in shards: {offenders}')
 
     def test_rp06_early_break_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
-        offenders = []
+        shards = _all_shard_texts(_entries_dir())
         target_shards = ['part-080.txt', 'part-152.txt', 'part-357.txt']
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            if 'early-break' in text:
-                offenders.append(shard.name)
-            if shard.name in target_shards:
-                self.assertIn('taking an early break from their', text,
-                              f'Corrected "early break" missing in {shard.name}')
+        offenders = [name for name, text in shards.items() if 'early-break' in text]
+        for name in target_shards:
+            self.assertIn('taking an early break from their', shards[name],
+                          f'Corrected "early break" missing in {name}')
         self.assertEqual(offenders, [], f'Found uncorrected "early-break" in shards: {offenders}')
 
     def test_sp05_through_sp11_spelling_errata_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
+        shards = _all_shard_texts(_entries_dir())
         typos = ['critize', 'widepread', "vistors'", 'informaion', 'poeple', 'managd', 'revisting']
-        offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            for typo in typos:
-                if typo in text:
-                    offenders.append((shard.name, typo))
+        offenders = [
+            (name, typo)
+            for name, text in shards.items()
+            for typo in typos
+            if typo in text
+        ]
         self.assertEqual(offenders, [], f'Found uncorrected typos in shards: {offenders}')
 
     def test_sp12_through_sp20_spelling_errata_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
+        shards = _all_shard_texts(_entries_dir())
         typos = [
             'harrassment', 'compamy', 'braod', 'attourney',
             'scrurrying', 'obained', 'frightrened', 'aggresssion', 'chariman'
         ]
-        offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            for typo in typos:
-                if typo in text:
-                    offenders.append((shard.name, typo))
+        offenders = [
+            (name, typo)
+            for name, text in shards.items()
+            for typo in typos
+            if typo in text
+        ]
         self.assertEqual(offenders, [], f'Found uncorrected typos in shards: {offenders}')
 
     def test_ar01_through_ar05_articles_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
+        shards = _all_shard_texts(_entries_dir())
         patterns = [
             'Even a expert',
             'giving a example',
@@ -1014,44 +1006,46 @@ class LLASpellingErrataTests(unittest.TestCase):
             'has a only a relatively',
             'in an friendly/angry/embarrassed etc tone',
         ]
-        offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            for pat in patterns:
-                if pat in text:
-                    offenders.append((shard.name, pat))
+        offenders = [
+            (name, pat)
+            for name, text in shards.items()
+            for pat in patterns
+            if pat in text
+        ]
         self.assertEqual(offenders, [], f'Found uncorrected article errors in shards: {offenders}')
 
     def test_gr01_gr02_grammar_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
+        shards = _all_shard_texts(_entries_dir())
+        entries_dir = Path(_entries_dir())
         unwanted = [
             'suffering for the effects of too much alcohol',
             'use this at the end of letter to members',
         ]
-        offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            for pat in unwanted:
-                if pat in text:
-                    offenders.append((shard.name, pat))
+        offenders = [
+            (name, pat)
+            for name, text in shards.items()
+            for pat in unwanted
+            if pat in text
+        ]
         self.assertEqual(offenders, [], f'Found uncorrected grammar errors in shards: {offenders}')
         # Verify corrections exist
         self.assertIn('suffering from the effects of too much alcohol', (entries_dir / 'part-121.txt').read_text(encoding='utf-8'))
         self.assertIn('use this at the end of letters to members of your family, close friends etc', (entries_dir / 'part-039.txt').read_text(encoding='utf-8'))
 
     def test_ca01_through_ca03_capitalization_fixed(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
+        shards = _all_shard_texts(_entries_dir())
+        entries_dir = Path(_entries_dir())
         unwanted = [
             'if you had followed my instructions, none of this would have happened.',
             "the president's political enemies were quick to denounce him.",
             "we'll pencil May 15 in as a reserve date.",
         ]
-        offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            text = shard.read_text(encoding='utf-8', errors='ignore')
-            for pat in unwanted:
-                if pat in text:
-                    offenders.append((shard.name, pat))
+        offenders = [
+            (name, pat)
+            for name, text in shards.items()
+            for pat in unwanted
+            if pat in text
+        ]
         self.assertEqual(offenders, [], f'Found uncorrected capitalization errors in shards: {offenders}')
         # Verify corrections exist
         self.assertIn('If you had followed my instructions, none of this would have happened.', (entries_dir / 'part-003.txt').read_text(encoding='utf-8'))
@@ -1063,11 +1057,8 @@ class UnicodeBomTests(unittest.TestCase):
     """Ensure no invisible Unicode BOM characters (U+FEFF) exist in dictionary entry shards."""
 
     def test_no_unicode_bom_in_entry_shards(self):
-        entries_dir = ROOT / 'dictionary' / 'entries'
-        offenders = []
-        for shard in sorted(entries_dir.glob('part-*.txt')):
-            if b'\xef\xbb\xbf' in shard.read_bytes():
-                offenders.append(shard.name)
+        shards = _all_shard_bytes(_entries_dir())
+        offenders = [name for name, raw in shards.items() if b'\xef\xbb\xbf' in raw]
         self.assertEqual(offenders, [], f'Found Unicode BOM (U+FEFF) in shards: {offenders}')
 
     def test_previously_affected_entries_clean(self):
