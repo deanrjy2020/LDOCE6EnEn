@@ -91,6 +91,13 @@ vYYYY.MM.DD (next release)
 - "You ll have to hurry" -> "You'll have to hurry" (dash, hasten, hustle, race, rush, tear, 共 7 处).
 - "harrassed" -> "harassed" (meeting, 1 处).
 
+14, 修复 LLA 例句中的 5 类拼写与所有格错误 (36 个分片, 41 条记录, 共 47 处), 同步 extracted_lla.txt 中的 6 处例句.
+- "childrens'" -> "children's", 包括 facilities, drawings 和 retail 中 toys 的例句.
+- "anyone elses" -> "anyone else's".
+- "protest agains the bombing" -> "protest against the bombing".
+- "motorcross" -> "motocross".
+- "gunmens'" -> "gunmen's".
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
