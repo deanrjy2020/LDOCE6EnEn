@@ -87,6 +87,10 @@ vYYYY.MM.DD (next release)
 12, 修复例句句首大写单词拼写错误 (3 个分片共 5 处):
 - "Harrassment of ethnic or religious minorities" -> "Harassment of ethnic or religious minorities" (part-166.txt, part-311.txt, part-430.txt)
 
+13, 修复例句中的缩写和拼写错误 (7 个分片共 8 处).
+- "You ll have to hurry" -> "You'll have to hurry" (dash, hasten, hustle, race, rush, tear, 共 7 处).
+- "harrassed" -> "harassed" (meeting, 1 处).
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
