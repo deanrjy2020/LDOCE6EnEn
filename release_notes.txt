@@ -104,6 +104,14 @@ vYYYY.MM.DD (next release)
 - 第 3 批: 7 个对话例句的缺失、多余或破损引号, 38 个分片共 67 处.
 - 保留缩写和所有格中的 apostrophe, 14" 的 inch 用法, HTML 标签及所有非引号字符. 各批分片有重叠.
 
+16, 修复 LLA 复审确认的 19 处问题, 同步 105 个分片中 145 条记录的 174 处正文.
+- 拼写与语法: appaling -> appalling, enroled -> enrolled, ovr -> over, a set of question -> a set of questions, but that that is -> but that is.
+- 专名: Candace Gringritch -> Candace Gingrich, Gaugin -> Gauguin, Mitterand -> Mitterrand.
+- 修正 htt// URL 前缀为 http://, 不改变历史域名.
+- 修正 ex- husband, T- shirts, be careful(that), (it's)ten, like'What 的空格.
+- 修正此前保留的 tonight.., grapes.., beaches.., person,. 标点问题 (PU-01 至 PU-04).
+- be pushing 的待核实释义及其他未确认专名保持原状.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

@@ -84,6 +84,9 @@
 ---
 
 ### 2. 标点多余与异常 (原第 8 节, PU 系列)
+
+Update 2026-11-20: The user authorized fixing PU-01 through PU-04. Those four cases are now corrected in the source and LLA export; their entries below are historical. PU-05 through PU-10 remain deferred.
+
 原书排版中的微小标点噪点与空格：
 - **PU-01 ~ PU-03**: 连续句点 `..` (行 1889 `tonight..`, 行 2203 `grapes..`, 行 2304 `beaches..`)
 - **PU-04**: 逗句点连缀 `,.` (行 3960 `person,.`)
