@@ -1576,7 +1576,7 @@ leave
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I must dash/fly</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
 <span class="def"> said when you have to hurry</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>I'll have another coffee,and then I must dash.</span></div></span>
+<span class="example"><span class="neutral">· </span>I'll have another coffee, and then I must dash.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I'd better make tracks</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">I'd better make a move</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> said when you want to start getting ready to leave soon</span><span class="neutral">: </span>
@@ -1792,7 +1792,7 @@ leave
 <span class="example"><span class="neutral">· </span>The arrival of armed police made the students disperse.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">scatter</span></span>
 <div class="content">
-<span class="def"> if a crowd scatters,the people in the crowd leave quickly in different directions, especially because they are frightened</span><span class="neutral">: </span>
+<span class="def"> if a crowd scatters, the people in the crowd leave quickly in different directions, especially because they are frightened</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There was a sudden crack of gunfire, and the crowd scattered.</span>
 <span class="example"><span class="neutral">· </span>The demonstrators suddenly turned and scattered in all directions.</span></div></span></span><span class="section">
 <span class="secheading">to permanently leave the house where you live</span>
@@ -3874,7 +3874,7 @@ leave
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I must dash/fly</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
 <span class="def"> said when you have to hurry</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>I'll have another coffee,and then I must dash.</span></div></span>
+<span class="example"><span class="neutral">· </span>I'll have another coffee, and then I must dash.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I'd better make tracks</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">I'd better make a move</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> said when you want to start getting ready to leave soon</span><span class="neutral">: </span>
@@ -4090,7 +4090,7 @@ leave
 <span class="example"><span class="neutral">· </span>The arrival of armed police made the students disperse.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">scatter</span></span>
 <div class="content">
-<span class="def"> if a crowd scatters,the people in the crowd leave quickly in different directions, especially because they are frightened</span><span class="neutral">: </span>
+<span class="def"> if a crowd scatters, the people in the crowd leave quickly in different directions, especially because they are frightened</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There was a sudden crack of gunfire, and the crowd scattered.</span>
 <span class="example"><span class="neutral">· </span>The demonstrators suddenly turned and scattered in all directions.</span></div></span></span><span class="section">
 <span class="secheading">to permanently leave the house where you live</span>

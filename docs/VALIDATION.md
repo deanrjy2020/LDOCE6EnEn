@@ -441,3 +441,15 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Preserved literal-symbol definitions, the are pronunciation separator and the uncertain doesn't ;like sentence. Exact diff verifies only approved ASCII spaces removed, with unchanged tags, other text and line endings. Manifest, IDs, keys, ordering, version and MD5 remain unchanged. git diff --check passed.
 - Restored the user-renamed WIP test to tests/test_other_punctuation_spacing.py for discovery. Both regression tests failed before the fix (63 subtest failures). Final full unittest run: 216 tests passed. Logs: before.log and after.log in the scope directory.
 - No packaging or reader automation performed; build/read-back and reader checks remain with the user as requested.
+
+## LLA audit, batch 1 (2026-11-21)
+
+- Selected baseline remains the 2024.02.02 MDX, MD5 01f052e6ce6c8a94b47f79550bb2411a.
+- Fixed nine missing spaces after punctuation and the malformed something something adjective pattern, restored to something adjective to match adjacent adjective thing and LLA corpus style.
+- Synchronized 56 source occurrences in 48 records across 39 shards and 10 maintained export fields. Lookup checked every affected key. Manifest, keys, record IDs, ordering, shard boundaries, resources and version.txt are unchanged.
+- Record IDs: r002211, r002232, r002239, r004451, r004751, r005061, r005069, r008911, r009610, r010454, r011209, r012847, r013556, r015985, r015989, r017242, r019956, r024376, r025036, r026025, r027238, r027960, r031559, r031599, r031607, r031793, r031986, r033324, r034300, r034301, r036222, r040568, r043329, r043406, r044603, r044659, r046499, r047020, r047891, r049072, r049410, r049476, r049477, r050028, r050030, r050813, r052199, r052369.
+- tests/test_lla_spacing_and_pattern.py: three tests failed before the fix (67 subtest failures), then passed. Coverage includes the complete reviewed fields, every affected source key and the two examples belonging to something adjective.
+- All 219 unittest tests, smoke and reference suites passed. Fresh build: build/lla-audit-20261121/output/LDOCE6EnEn.mdx. All 52,745 records passed MDX read-back; --update-md5 accepted the reviewed MDX/TXT hashes. Log: build/lla-audit-20261121/build.log.
+- Full export scan covered 4,953 sections and 124,608 tagged fields. No empty/unknown fields or numbering defects were found. All sections match current source extraction; no differing repeated section content was found. These checks do not establish semantic correctness of every sentence.
+- Exact first-batch index content is checked against HEAD plus only the ten reviewed substitutions; second-batch changes remain outside this commit. Reader rendering and TTS listening remain pending user review.
+- git diff --cached --check reports three pre-existing trailing spaces on changed example lines (part-292.txt and part-531.txt); exact comparison confirms those spaces are preserved from HEAD as required, not introduced by this fix.
