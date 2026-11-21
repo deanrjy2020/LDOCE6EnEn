@@ -130,6 +130,9 @@ vYYYY.MM.DD (next release)
 21, 标点前空格第 4 批: 修复 defeat, enlarge, exonerate, perhaps 的 4 个释义, 同步 24 个分片中 30 个词条的 34 处正文及 LLA 导出.
 - 仅删除 beat, blow up, clear, maybe 后句点前的多余空格.
 
+22, 标点前空格第 5 批: 修复 approach, not very organized, be located/situated, unsure/uncertain 的 4 个释义, 同步 19 个分片中 24 个词条的 29 处正文及 LLA 导出.
+- 仅删除 get close, disorganized, be, not certain 后句点前的多余空格.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

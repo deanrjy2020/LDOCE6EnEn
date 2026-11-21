@@ -400,3 +400,9 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Extended tests/test_punctuation_space_batch01.py with complete sentence expectations and affected source keys. Both tests failed before this fix (50 subtest failures), then passed. Logs and scope inventory: build/punctuation-space-batch02/.
 - All 202 unittest tests, smoke and reference suites passed. Fresh output: build/punctuation-space-batch02/output/LDOCE6EnEn.mdx. Read-back verified all 52,745 records. Build exited 1 only at the final MD5 comparison (MDX/TXT changed); md5.txt remains unchanged per user instruction.
 - All 4,953 regenerated LLA topics match after universal-newline reading (generated CRLF, maintained LF). Exact source diff verifies only 49 space deletions, with unchanged tags, neighboring text and line endings. Manifest, keys, IDs, order, boundaries, resources and version remain unchanged. git diff --check passed. Reader/TTS checks remain pending user review; stop after this commit.
+
+## Punctuation spacing, batch 5 (2026-11-20)
+
+- Fixed four reviewed LLA fields and 29 source lines in 19 shards. Lookup checked all affected keys. Scope and before/after logs: build/punctuation-space-batch05/.
+- Existing punctuation regression tests failed before editing (28 subtest failures), then both passed. Exact diff verifies only the intended spaces removed; tags, other text and line endings are unchanged. git diff --check passed.
+- The 22 previously selected LLA fields are now corrected. This does not establish completion of all corpus punctuation-spacing issues. Build, MDX read-back and reader checks are left to the user as explicitly requested; MD5 and version are unchanged.

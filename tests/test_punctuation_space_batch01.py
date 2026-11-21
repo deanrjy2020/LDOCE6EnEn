@@ -133,7 +133,25 @@ CASES = [('Get your receipt, attach it, and send it in .',
    'possible',
    'possibly',
    'who',
-   'you'])]
+   'you']),
+ ('to move gradually closer to a person, place, or thing. Approach is more formal than get near and get '
+  'close .',
+  'to move gradually closer to a person, place, or thing. Approach is more formal than get near and get '
+  'close.',
+  ['approach', 'close', 'closeness', 'draw', 'near', 'nearness']),
+ ('use this to say that someone does not organize their work, life etc very well. Not very organized is '
+  'not as strong as disorganized .',
+  'use this to say that someone does not organize their work, life etc very well. Not very organized is '
+  'not as strong as disorganized.',
+  ['disorganized', 'organize', 'organized', 'together']),
+ ('if a building is located/situated in a particular street, town, or area, it is in that place. Be '
+  'located/situated is more formal than be .',
+  'if a building is located/situated in a particular street, town, or area, it is in that place. Be '
+  'located/situated is more formal than be.',
+  ['based', 'be', 'place', 'situated', 'stand']),
+ ('Unsure and uncertain are more formal than not sure and not certain .',
+  'Unsure and uncertain are more formal than not sure and not certain.',
+  ['certain', 'doubt', 'know', 'sure', 'sureness', 'uncertain', 'uncertainly', 'unsure', 'wonder'])]
 
 
 class PunctuationSpaceBatchOneTests(unittest.TestCase):
