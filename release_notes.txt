@@ -124,6 +124,9 @@ vYYYY.MM.DD (next release)
 19, 标点前空格第 2 批: 修复 5 个例句, 同步 34 个分片中 45 个词条的 49 处正文及 LLA 导出.
 - 删除 from beginning to end, bumped into the door, word perfect, we're prepared, treatment of Aids 后句点前的多余空格.
 
+20, 标点前空格第 3 批: 修复 4 个例句, 同步 15 个分片中 22 个词条的 24 处正文及 LLA 导出.
+- 删除 remove all the impurities, pass the time, December 15, a long, pointed nose 后句点前的多余空格.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
