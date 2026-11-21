@@ -1159,7 +1159,7 @@ solo
 <span class="secheading">when you do something without help from someone else</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">on your own/by yourself</span></span>
 <div class="content">
-<span class="def"> if you do something on your own or by yourself , you do it without anyone helping you</span><span class="neutral">: </span>
+<span class="def"> if you do something on your own or by yourself, you do it without anyone helping you</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I managed to fix the car on my own.</span>
 <span class="example"><span class="neutral">· </span>He's old enough to get dressed by himself, isn't he?</span><span class="thespropform">all on your own/all by yourself</span><span class="gloss"><span class="neutral"> (=</span>use this when it is surprising that someone has done something without anyone's help<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>How did you manage to prepare so much food all by yourself?</span><span class="thespropform">you're on your own</span><span class="gloss"><span class="neutral"> (=</span>use this to tell someone that you will not help them<span class="neutral">)</span></span><span class="neutral"> </span><span class="registerlab">spoken</span><span class="neutral">: </span>
@@ -1171,7 +1171,7 @@ solo
 <span class="example"><span class="neutral">· </span>With no one else in the office I had to deal with the problem unaided.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">single-handedly/single-handed</span></span>
 <div class="content">
-<span class="def"> if you do something very difficult or very impressive single-handedly or single-handed , you succeed in doing it without the help of anyone else</span><span class="neutral">: </span>
+<span class="def"> if you do something very difficult or very impressive single-handedly or single-handed, you succeed in doing it without the help of anyone else</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>In 1992, he rowed across the Atlantic single-handed.</span><span class="thespropform">almost single-handedly/single-handed</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Sanger almost single-handedly founded the birth control movement in the early 1900s.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">solo</span></span>
@@ -2855,7 +2855,7 @@ solubility
 <span class="example"><span class="neutral">· </span>Dissolve the salt in 125 ml of hot water.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">thaw</span></span>
 <div class="content">
-<span class="def"> if ice, snow, or a frozen lake or river thaws , it becomes a liquid because the temperature has become warmer</span><span class="neutral">: </span>
+<span class="def"> if ice, snow, or a frozen lake or river thaws, it becomes a liquid because the temperature has become warmer</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The lake is frozen all winter, but it usually thaws in March.</span>
 <span class="example"><span class="neutral">· </span>The snow had started to thaw, and there was a faint scent of spring in the air.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">melt down</span></span>
@@ -2872,7 +2872,7 @@ solubility
 <span class="example"><span class="neutral">· </span>Castings are made by pouring molten metal into a mould and allowing it to solidify.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">condense</span></span>
 <div class="content">
-<span class="def"> if gas or steam condenses , it becomes liquid by becoming colder</span><span class="neutral">: </span>
+<span class="def"> if gas or steam condenses, it becomes liquid by becoming colder</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Steam from the shower condensed on the cold bathroom mirror.</span>
 <span class="example"><span class="neutral">· </span>During cold nights, air condenses on the grass to form dew.</span><span class="thespropform">condense into</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The gaseous metal is put in a closed container and cooled so that it condenses into liquid zinc.</span></div></span>
@@ -2950,7 +2950,7 @@ soluble
 <span class="example"><span class="neutral">· </span>Dissolve the salt in 125 ml of hot water.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">thaw</span></span>
 <div class="content">
-<span class="def"> if ice, snow, or a frozen lake or river thaws , it becomes a liquid because the temperature has become warmer</span><span class="neutral">: </span>
+<span class="def"> if ice, snow, or a frozen lake or river thaws, it becomes a liquid because the temperature has become warmer</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The lake is frozen all winter, but it usually thaws in March.</span>
 <span class="example"><span class="neutral">· </span>The snow had started to thaw, and there was a faint scent of spring in the air.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">melt down</span></span>
@@ -2967,7 +2967,7 @@ soluble
 <span class="example"><span class="neutral">· </span>Castings are made by pouring molten metal into a mould and allowing it to solidify.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">condense</span></span>
 <div class="content">
-<span class="def"> if gas or steam condenses , it becomes liquid by becoming colder</span><span class="neutral">: </span>
+<span class="def"> if gas or steam condenses, it becomes liquid by becoming colder</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Steam from the shower condensed on the cold bathroom mirror.</span>
 <span class="example"><span class="neutral">· </span>During cold nights, air condenses on the grass to form dew.</span><span class="thespropform">condense into</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The gaseous metal is put in a closed container and cooled so that it condenses into liquid zinc.</span></div></span>
@@ -3882,17 +3882,17 @@ solvable
 <span class="secheading">when a problem or difficult situation is solved by itself</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sort itself out</span></span>
 <div class="content">
-<span class="def"> if a problem or unsatisfactory situation sorts itself out , it either stops happening or is solved without you having to do anything</span><span class="neutral">: </span>
+<span class="def"> if a problem or unsatisfactory situation sorts itself out, it either stops happening or is solved without you having to do anything</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This situation is not going to sort itself out. We have to do something.</span>
 <span class="example"><span class="neutral">· </span>Childhood problems and anxieties have a habit of sorting themselves out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">resolve itself</span></span>
 <div class="content">
-<span class="def"> if a complicated problem resolves itself , it either stops being a problem or is solved without you having to do anything</span><span class="neutral">: </span>
+<span class="def"> if a complicated problem resolves itself, it either stops being a problem or is solved without you having to do anything</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Fortunately, our employee problem resolved itself when two workers moved house and resigned voluntarily.</span>
 <span class="example"><span class="neutral">· </span>If we are patient the whole problem will resolve itself in due course.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">work out</span></span>
 <div class="content">
-<span class="def"> if a problem or bad situation works out or works itself out , it gradually gets solved without you having to do anything</span><span class="neutral">: </span>
+<span class="def"> if a problem or bad situation works out or works itself out, it gradually gets solved without you having to do anything</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Try not to worry. I'm sure everything will work out in the end.</span>
 <span class="example"><span class="neutral">· </span>I've found that major problems tent to either go away or somehow work themselves out.</span></div></span></span><span class="section">
 <span class="secheading">not solved or difficult to solve</span>
@@ -4650,17 +4650,17 @@ solve
 <span class="secheading">when a problem or difficult situation is solved by itself</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sort itself out</span></span>
 <div class="content">
-<span class="def"> if a problem or unsatisfactory situation sorts itself out , it either stops happening or is solved without you having to do anything</span><span class="neutral">: </span>
+<span class="def"> if a problem or unsatisfactory situation sorts itself out, it either stops happening or is solved without you having to do anything</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>This situation is not going to sort itself out. We have to do something.</span>
 <span class="example"><span class="neutral">· </span>Childhood problems and anxieties have a habit of sorting themselves out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">resolve itself</span></span>
 <div class="content">
-<span class="def"> if a complicated problem resolves itself , it either stops being a problem or is solved without you having to do anything</span><span class="neutral">: </span>
+<span class="def"> if a complicated problem resolves itself, it either stops being a problem or is solved without you having to do anything</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Fortunately, our employee problem resolved itself when two workers moved house and resigned voluntarily.</span>
 <span class="example"><span class="neutral">· </span>If we are patient the whole problem will resolve itself in due course.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">work out</span></span>
 <div class="content">
-<span class="def"> if a problem or bad situation works out or works itself out , it gradually gets solved without you having to do anything</span><span class="neutral">: </span>
+<span class="def"> if a problem or bad situation works out or works itself out, it gradually gets solved without you having to do anything</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Try not to worry. I'm sure everything will work out in the end.</span>
 <span class="example"><span class="neutral">· </span>I've found that major problems tent to either go away or somehow work themselves out.</span></div></span></span><span class="section">
 <span class="secheading">not solved or difficult to solve</span>
@@ -5317,7 +5317,7 @@ solvency
 <span class="example"><span class="neutral">· </span>We offer free banking for customers whose accounts remain in credit.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be in the black</span></span>
 <div class="content">
-<span class="def"> if someone is in the black , they have earned more than they owe or have spent</span><span class="neutral">: </span>
+<span class="def"> if someone is in the black, they have earned more than they owe or have spent</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The newly reorganized company is now in the black.</span>
 <span class="example"><span class="neutral">· </span>Our oil and gas operations are comfortably in the black.</span><span class="thespropform">get something into the black</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We have to get our account into the black otherwise the bank will never give us a mortgage.</span></div></span>
@@ -5333,7 +5333,7 @@ solvency
 <span class="example"><span class="neutral">· </span>Companies need to know that those with whom they are trading are solvent and can pay for goods and services supplied to them</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">afloat</span></span>
 <div class="content">
-<span class="def"> if a company or organization stays or remains afloat , it manages to keep operating because its debts are not so bad that it has to close; if you keep a company or organization afloat , you stop it from getting into so much debt that it has to close</span><span class="neutral">: </span>
+<span class="def"> if a company or organization stays or remains afloat, it manages to keep operating because its debts are not so bad that it has to close; if you keep a company or organization afloat, you stop it from getting into so much debt that it has to close</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was the summer of 1991, and I was struggling hard to keep my business afloat.</span>
 <span class="example"><span class="neutral">· </span>David Henry lent the company $1bn out of his own personal fortune in order to help it stay afloat.</span>
 <span class="example"><span class="neutral">· </span>The organization remains afloat by renting out its skilled technicians to other companies.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -5380,7 +5380,7 @@ solvent
 <span class="example"><span class="neutral">· </span>We offer free banking for customers whose accounts remain in credit.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be in the black</span></span>
 <div class="content">
-<span class="def"> if someone is in the black , they have earned more than they owe or have spent</span><span class="neutral">: </span>
+<span class="def"> if someone is in the black, they have earned more than they owe or have spent</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The newly reorganized company is now in the black.</span>
 <span class="example"><span class="neutral">· </span>Our oil and gas operations are comfortably in the black.</span><span class="thespropform">get something into the black</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We have to get our account into the black otherwise the bank will never give us a mortgage.</span></div></span>
@@ -5396,7 +5396,7 @@ solvent
 <span class="example"><span class="neutral">· </span>Companies need to know that those with whom they are trading are solvent and can pay for goods and services supplied to them</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">afloat</span></span>
 <div class="content">
-<span class="def"> if a company or organization stays or remains afloat , it manages to keep operating because its debts are not so bad that it has to close; if you keep a company or organization afloat , you stop it from getting into so much debt that it has to close</span><span class="neutral">: </span>
+<span class="def"> if a company or organization stays or remains afloat, it manages to keep operating because its debts are not so bad that it has to close; if you keep a company or organization afloat, you stop it from getting into so much debt that it has to close</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was the summer of 1991, and I was struggling hard to keep my business afloat.</span>
 <span class="example"><span class="neutral">· </span>David Henry lent the company $1bn out of his own personal fortune in order to help it stay afloat.</span>
 <span class="example"><span class="neutral">· </span>The organization remains afloat by renting out its skilled technicians to other companies.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -7486,7 +7486,7 @@ some
 <span class="secheading">at some time in the future</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in the future</span></span>
 <div class="content">
-<span class="def"> at some time in the future , but you do not know exactly when</span><span class="neutral">: </span>
+<span class="def"> at some time in the future, but you do not know exactly when</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's likely that global warming will become a major problem in the future.</span>
 <span class="example"><span class="neutral">· </span>What do you think life in the future will be like?</span><span class="thespropform">in the near future</span><span class="gloss"><span class="neutral"> (=</span>at a time not long from now<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The new software will be available in the UK in the near future.</span><span class="thespropform">in/for the foreseeable future</span><span class="gloss"><span class="neutral"> (=</span>at a time not long from now<span class="neutral">)</span></span><span class="neutral">: </span>
@@ -9002,7 +9002,7 @@ somehow
 <span class="example"><span class="neutral">· </span>The program works something like this.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">somehow</span></span>
 <div class="content">
-<span class="def"> if you do something somehow , you do it by using any method that is available</span><span class="neutral">: </span>
+<span class="def"> if you do something somehow, you do it by using any method that is available</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There's a bus strike, but I'm sure Ian will get here somehow.</span>
 <span class="example"><span class="neutral">· </span>The newspaper had somehow got hold of some secret government papers.</span><span class="thespropform">somehow or other</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'll find out her address somehow or other.</span></div></span>
@@ -9882,22 +9882,22 @@ something
 <span class="example"><span class="neutral">· </span>Something's gone wrong with my washing machine.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">break down</span></span>
 <div class="content">
-<span class="def"> if a car, bus, train, or large machine breaks down , it stops working completely</span><span class="neutral">: </span>
+<span class="def"> if a car, bus, train, or large machine breaks down, it stops working completely</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was late for the meeting because her car broke down.</span>
 <span class="example"><span class="neutral">· </span>The elevators in this building are always breaking down.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">crash</span></span>
 <div class="content">
-<span class="def"> if a computer crashes , it suddenly stops working, and information is often lost because of this</span><span class="neutral">: </span>
+<span class="def"> if a computer crashes, it suddenly stops working, and information is often lost because of this</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I installed the new program and my computer crashed.</span>
 <span class="example"><span class="neutral">· </span>Hundreds of hospital records were wiped out when the network crashed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cut out</span></span>
 <div class="content">
-<span class="def"> if an engine cuts out , it suddenly stops working</span><span class="neutral">: </span>
+<span class="def"> if an engine cuts out, it suddenly stops working</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Every time Mark slowed down the engine cut out.</span>
 <span class="example"><span class="neutral">· </span>I started to go up the hill and the engine just cut out on me.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fail</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially written</span>
-<span class="def"> if a part of a machine or of a piece of electrical equipment fails , it stops working</span><span class="neutral">: </span>
+<span class="def"> if a part of a machine or of a piece of electrical equipment fails, it stops working</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The driver of the car claims that his brakes failed and he was unable to stop.</span>
 <span class="example"><span class="neutral">· </span>In the last ten minutes of the game, one of the television cameras failed.</span>
 <span class="example"><span class="neutral">· </span>One of the engines failed at 30,000 feet.</span></div></span>
@@ -9908,7 +9908,7 @@ something
 <span class="example"><span class="neutral">· </span>Both satellites entered orbit but quickly malfunctioned.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pack up</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span>
-<span class="def"> if a machine packs up , it stops working, especially because it is old</span><span class="neutral">: </span>
+<span class="def"> if a machine packs up, it stops working, especially because it is old</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When this record player packs up, I'll buy a CD player.</span>
 <span class="example"><span class="neutral">· </span>They won't know what to do if a pipe bursts or if the heater packs up.</span></div></span></span><span class="section">
 <span class="secheading">clothes</span>
@@ -10545,7 +10545,7 @@ sometimes
 <span class="example"><span class="neutral">· </span>Every once in a while he disappears for days on end.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at times</span></span>
 <div class="content">
-<span class="def"> if something happens at times , it happens on particular occasions but it is not normal or typical of what usually happens</span><span class="neutral">: </span>
+<span class="def"> if something happens at times, it happens on particular occasions but it is not normal or typical of what usually happens</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>In a job like this, you're bound to feel a little stressed at times.</span>
 <span class="example"><span class="neutral">· </span>At times even the most talented athletes lose their motivation.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">now and again/now and then</span></span>
@@ -12839,7 +12839,7 @@ song
 <span class="example"><span class="neutral">· </span>She wandered around the tables, while crooning "Embraceable You".</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">on vocals</span></span>
 <div class="content">
-<span class="def"> if a member of a band is on vocals , they are singing the song's words</span><span class="neutral">: </span>
+<span class="def"> if a member of a band is on vocals, they are singing the song's words</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The band was formed in 1999, with Stevie on vocals.</span><span class="thespropform">on backing vocals</span><span class="gloss"><span class="neutral"> (=</span>singing the background tune, not the main one<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We went to see a band who had Julia Fordham on backing vocals.</span></div></span></span></span>
 <span class="entry">
@@ -16660,7 +16660,7 @@ son-in-law
 <span class="example"><span class="neutral">· </span>Alyssa has a half-brother she's never met because her parents don't speak to each other any more.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">by marriage</span></span>
 <div class="content">
-<span class="def"> if you are related to someone by marriage , they are married to someone in your family or you are married to someone in their family</span><span class="neutral">: </span>
+<span class="def"> if you are related to someone by marriage, they are married to someone in your family or you are married to someone in their family</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>John's my cousin by marriage.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in-laws</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
@@ -17630,7 +17630,7 @@ soon
 <span class="example"><span class="neutral">· </span>They started playing together in June 1961, and it wasn't long before they got a recording contract.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">quickly</span></span>
 <div class="content">
-<span class="def"> if you do something quickly , you do it very soon after something else happens</span><span class="neutral">: </span>
+<span class="def"> if you do something quickly, you do it very soon after something else happens</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Alex was knocked to the ground, but he quickly recovered.</span>
 <span class="example"><span class="neutral">· </span>Fortunately, India quickly returned to calm after Mrs Gandhi's death.</span></div></span></span><span class="section">
 <span class="secheading">very soon</span>
@@ -17678,12 +17678,12 @@ soon
 <span class="example"><span class="neutral">· </span>With Christmas coming up, we didn't have much spare money.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be in sight</span></span>
 <div class="content">
-<span class="def"> if something that you are hoping for is in sight , you think it will probably happen soon</span><span class="neutral">: </span>
+<span class="def"> if something that you are hoping for is in sight, you think it will probably happen soon</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A solution to the problem now seems in sight.</span><span class="thespropform">be nowhere in sight</span><span class="gloss"><span class="neutral"> (=</span>not likely to happen soon<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The end of the economic nightmare is still nowhere in sight.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be around the corner</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">be round the corner</span><span class="neutral"> </span><span class="registerlab">British</span></span>
-<span class="def"> if something is around the corner , it might happen very soon but you cannot be completely sure</span><span class="neutral">: </span>
+<span class="def"> if something is around the corner, it might happen very soon but you cannot be completely sure</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>In life, you never quite know what's around the corner.</span>
 <span class="example"><span class="neutral">· </span>He continues to hint that the end of his playing career may be round the corner.</span><span class="thespropform">be just around the corner</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They keep telling us that better economic times are just around the corner.</span></div></span>
@@ -17694,7 +17694,7 @@ soon
 <span class="example"><span class="neutral">· </span>According to the company, these deals had been in the offing for some time.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">imminent</span></span>
 <div class="content">
-<span class="def"> something that is imminent , especially something important, unpleasant, or dangerous, is likely to happen very soon</span><span class="neutral">: </span>
+<span class="def"> something that is imminent, especially something important, unpleasant, or dangerous, is likely to happen very soon</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Soon it became clear to everyone that war was imminent.</span>
 <span class="example"><span class="neutral">· </span>With the election imminent, Churchill returned to London.</span>
 <span class="example"><span class="neutral">· </span>Some of the buildings were in a state of imminent collapse.</span><span class="thespropform">imminent danger</span><span class="neutral">: </span>
@@ -17713,7 +17713,7 @@ soon
 <span class="secheading">when something unpleasant is going to happen soon</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">loom</span></span>
 <div class="content">
-<span class="def"> if a problem or difficulty looms , it is likely to happen soon</span><span class="neutral">: </span>
+<span class="def"> if a problem or difficulty looms, it is likely to happen soon</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>As the day of my interview loomed, I became increasingly nervous.</span>
 <span class="example"><span class="neutral">· </span>With the prospect of bankruptcy looming, life is getting tough for small businesses.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hang over</span></span>
@@ -17723,7 +17723,7 @@ soon
 <span class="example"><span class="neutral">· </span>With the court case hanging over us, we couldn't enjoy our vacation.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be brewing</span></span>
 <div class="content">
-<span class="def"> if problems, difficulties, arguments etc are brewing , they are starting to develop and will probably happen soon</span><span class="neutral">: </span>
+<span class="def"> if problems, difficulties, arguments etc are brewing, they are starting to develop and will probably happen soon</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Union bosses fear that a strike is brewing in the coal industry.</span>
 <span class="example"><span class="neutral">· </span>A major political row over the European question had been brewing for some time.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">impending</span></span>
@@ -17765,7 +17765,7 @@ soon
 <span class="example"><span class="neutral">· </span>Surely it's jumping the gun to buy the ring before you've even asked her to marry you?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">it's early days</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
-<span class="def"> if you say it's early days , you mean that it is still too early in a process or event to know what will happen</span><span class="neutral">: </span>
+<span class="def"> if you say it's early days, you mean that it is still too early in a process or event to know what will happen</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's still early days, but all the signs are that the operation has been a success.</span><span class="thespropform">it's early days yet</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"It looks like Liverpool are going to win the championship." "Oh I don't know. It's early days yet."</span></div></span></span><span class="section">
 <span class="secheading">immediately after something else happens</span>
@@ -17805,7 +17805,7 @@ soon
 <span class="example"><span class="neutral">· </span>It was a head-on crash and both drivers died instantly.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">outright</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">written</span>
-<span class="def"> if someone is killed outright , they die immediately from an attack or an accident</span><span class="neutral">: </span>
+<span class="def"> if someone is killed outright, they die immediately from an attack or an accident</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He was killed outright when his car crashed at high speed.</span></div></span></span><span class="section last">
 <span class="secheading">when something happens before it is too late</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in time</span></span>
@@ -17833,12 +17833,12 @@ soon
 <span class="example"><span class="neutral">· </span>The ambulance finally arrived, not a moment too soon.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at the last minute</span></span>
 <div class="content">
-<span class="def"> if something happens at the last minute , it happens at the latest possible time, just before it is too late</span><span class="neutral">: </span>
+<span class="def"> if something happens at the last minute, it happens at the latest possible time, just before it is too late</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>An American businessman stepped in at the last minute to rescue the company.</span>
 <span class="example"><span class="neutral">· </span>Realizing its error at the last minute, the magazine just managed to correct the offending headline.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at the eleventh hour</span></span>
 <div class="content">
-<span class="def"> if something happens at the eleventh hour , it happens at the latest possible time, just before it is too late - use this when you had almost given up hoping that something would happen</span><span class="neutral">: </span>
+<span class="def"> if something happens at the eleventh hour, it happens at the latest possible time, just before it is too late - use this when you had almost given up hoping that something would happen</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>War was averted at the eleventh hour when both sides agreed to talks.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">catch</span></span>
 <div class="content">
@@ -18704,7 +18704,7 @@ soothe
 <span class="example"><span class="neutral">· </span>I found his words enormously reassuring.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">consoling</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially written</span>
-<span class="def"> something that is consoling , especially something that someone says, makes you feel better when you are unhappy or disappointed</span><span class="neutral">: </span>
+<span class="def"> something that is consoling, especially something that someone says, makes you feel better when you are unhappy or disappointed</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What you said about George was very consoling.</span>
 <span class="example"><span class="neutral">· </span>I didn't find his words very consoling.</span>
 <span class="example"><span class="neutral">· </span>He nodded and put a consoling arm around her shoulders.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -18867,7 +18867,7 @@ soothing
 <span class="example"><span class="neutral">· </span>I found his words enormously reassuring.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">consoling</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially written</span>
-<span class="def"> something that is consoling , especially something that someone says, makes you feel better when you are unhappy or disappointed</span><span class="neutral">: </span>
+<span class="def"> something that is consoling, especially something that someone says, makes you feel better when you are unhappy or disappointed</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What you said about George was very consoling.</span>
 <span class="example"><span class="neutral">· </span>I didn't find his words very consoling.</span>
 <span class="example"><span class="neutral">· </span>He nodded and put a consoling arm around her shoulders.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -19030,7 +19030,7 @@ soothingly
 <span class="example"><span class="neutral">· </span>I found his words enormously reassuring.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">consoling</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially written</span>
-<span class="def"> something that is consoling , especially something that someone says, makes you feel better when you are unhappy or disappointed</span><span class="neutral">: </span>
+<span class="def"> something that is consoling, especially something that someone says, makes you feel better when you are unhappy or disappointed</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What you said about George was very consoling.</span>
 <span class="example"><span class="neutral">· </span>I didn't find his words very consoling.</span>
 <span class="example"><span class="neutral">· </span>He nodded and put a consoling arm around her shoulders.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
@@ -19799,7 +19799,7 @@ sophisticated
 <span class="example"><span class="neutral">· </span>The movie was made with state-of-the-art computer graphics.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be ahead of its time</span></span>
 <div class="content">
-<span class="def"> if something is ahead of its time , it is new and very different from other things of a similar type - use this especially about things that people do not understand or like at first, but later realize how good they are</span><span class="neutral">: </span>
+<span class="def"> if something is ahead of its time, it is new and very different from other things of a similar type - use this especially about things that people do not understand or like at first, but later realize how good they are</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Vortex graphics system was ahead of its time. Few were sold but it strongly influenced later designs.</span>
 <span class="example"><span class="neutral">· </span>Bonner's research in particle physics was ahead of its time and widely misunderstood.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at the leading edge of/cutting edge of</span></span>
@@ -19814,7 +19814,7 @@ sophisticated
 <span class="example"><span class="neutral">· </span>My elder brother was a lot more experienced in these matters than I was.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have been around</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
-<span class="def"> if you say that someone has been around , you mean that they have had experience of many different situations and many different types of people and so they can deal with new situations confidently and easily</span><span class="neutral">: </span>
+<span class="def"> if you say that someone has been around, you mean that they have had experience of many different situations and many different types of people and so they can deal with new situations confidently and easily</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When you've been around as long as I have you realize some things aren't worth getting upset about.</span><span class="thespropform">have been around the block (a few times)</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've been around the block a few times, and I think I know when someone's trying to cheat me.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be a man/woman of the world</span></span>

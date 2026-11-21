@@ -354,7 +354,7 @@ informal
 <span class="example"><span class="neutral">· </span>I was offered the job after an informal interview in the staff canteen.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">off the record</span></span>
 <div class="content">
-<span class="def"> if someone tells you something off the record , they are not giving you the official opinion of their organization and do not want what they say to be made public</span><span class="neutral">: </span>
+<span class="def"> if someone tells you something off the record, they are not giving you the official opinion of their organization and do not want what they say to be made public</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Strictly off the record, my feeling is that we are going to lose the election.</span>
 <span class="example"><span class="neutral">· </span>Off the record, police officers are saying they are more and more unwilling to arrest those found in possession of small amounts of cannabis.</span></div></span></span></span>
 <span class="entry">
@@ -1135,7 +1135,7 @@ informality
 <span class="example"><span class="neutral">· </span>I was offered the job after an informal interview in the staff canteen.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">off the record</span></span>
 <div class="content">
-<span class="def"> if someone tells you something off the record , they are not giving you the official opinion of their organization and do not want what they say to be made public</span><span class="neutral">: </span>
+<span class="def"> if someone tells you something off the record, they are not giving you the official opinion of their organization and do not want what they say to be made public</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Strictly off the record, my feeling is that we are going to lose the election.</span>
 <span class="example"><span class="neutral">· </span>Off the record, police officers are saying they are more and more unwilling to arrest those found in possession of small amounts of cannabis.</span></div></span></span></span>
 <span class="entry">
@@ -1916,7 +1916,7 @@ informally
 <span class="example"><span class="neutral">· </span>I was offered the job after an informal interview in the staff canteen.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">off the record</span></span>
 <div class="content">
-<span class="def"> if someone tells you something off the record , they are not giving you the official opinion of their organization and do not want what they say to be made public</span><span class="neutral">: </span>
+<span class="def"> if someone tells you something off the record, they are not giving you the official opinion of their organization and do not want what they say to be made public</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Strictly off the record, my feeling is that we are going to lose the election.</span>
 <span class="example"><span class="neutral">· </span>Off the record, police officers are saying they are more and more unwilling to arrest those found in possession of small amounts of cannabis.</span></div></span></span></span>
 <span class="entry">
@@ -3030,17 +3030,17 @@ information
 <span class="example"><span class="neutral">· </span>It was well known that Mr. Walters was interested in our mother.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be common knowledge</span></span>
 <div class="content">
-<span class="def"> if information about someone is common knowledge , a lot of people know about it, even when that person would prefer to keep it a secret</span><span class="neutral">: </span>
+<span class="def"> if information about someone is common knowledge, a lot of people know about it, even when that person would prefer to keep it a secret</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's common knowledge here in Miami that this whole operation was paid for with cocaine money.</span><span class="thespropform">be common knowledge that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's already common knowledge that their marriage is breaking up.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be no secret</span></span>
 <div class="content">
-<span class="def"> if an unpleasant fact is no secret , everyone knows about it</span><span class="neutral">: </span>
+<span class="def"> if an unpleasant fact is no secret, everyone knows about it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Everyone knows they hate each other, it's no secret.</span><span class="thespropform">be no secret that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was no secret that Morrison was with the CIA, but nobody knew exactly what he did.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be an open secret</span></span>
 <div class="content">
-<span class="def"> if something is an open secret , it is supposed to be secret but most people know about it</span><span class="neutral">: </span>
+<span class="def"> if something is an open secret, it is supposed to be secret but most people know about it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Her relationship with a French millionaire is pretty much an open secret around here.</span><span class="thespropform">be an open secret that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's an open secret that organized crime has been financing films here for years.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">freedom of information</span></span>
@@ -3936,17 +3936,17 @@ informational
 <span class="example"><span class="neutral">· </span>It was well known that Mr. Walters was interested in our mother.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be common knowledge</span></span>
 <div class="content">
-<span class="def"> if information about someone is common knowledge , a lot of people know about it, even when that person would prefer to keep it a secret</span><span class="neutral">: </span>
+<span class="def"> if information about someone is common knowledge, a lot of people know about it, even when that person would prefer to keep it a secret</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's common knowledge here in Miami that this whole operation was paid for with cocaine money.</span><span class="thespropform">be common knowledge that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's already common knowledge that their marriage is breaking up.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be no secret</span></span>
 <div class="content">
-<span class="def"> if an unpleasant fact is no secret , everyone knows about it</span><span class="neutral">: </span>
+<span class="def"> if an unpleasant fact is no secret, everyone knows about it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Everyone knows they hate each other, it's no secret.</span><span class="thespropform">be no secret that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was no secret that Morrison was with the CIA, but nobody knew exactly what he did.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be an open secret</span></span>
 <div class="content">
-<span class="def"> if something is an open secret , it is supposed to be secret but most people know about it</span><span class="neutral">: </span>
+<span class="def"> if something is an open secret, it is supposed to be secret but most people know about it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Her relationship with a French millionaire is pretty much an open secret around here.</span><span class="thespropform">be an open secret that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's an open secret that organized crime has been financing films here for years.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">freedom of information</span></span>
@@ -9401,7 +9401,7 @@ infuriate
 <span class="example"><span class="neutral">· </span>You know what bugs me? Getting a call from a telephone salesman right when I sit down to dinner. </span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get on somebody's nerves</span></span>
 <div class="content">
-<span class="def"> if someone or something gets on your nerves , they annoy you, especially by continually saying or doing something that you do not like</span><span class="neutral">: </span>
+<span class="def"> if someone or something gets on your nerves, they annoy you, especially by continually saying or doing something that you do not like</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The noise from the apartment upstairs was beginning to get on my nerves.</span>
 <span class="example"><span class="neutral">· </span>I hope Emma isn't going to be there - she really gets on my nerves.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">it makes me sick</span></span>
@@ -9410,7 +9410,7 @@ infuriate
 <span class="example"><span class="neutral">· </span>It makes me sick, the way they treat old people here.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be like a red rag to a bull</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">be like waving a red rag in front of a bull</span><span class="neutral"> </span><span class="registerlab">American</span></span>
-<span class="def"> if something is like a red rag to a bull , it will always make a particular person angry</span><span class="neutral">: </span>
+<span class="def"> if something is like a red rag to a bull, it will always make a particular person angry</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Whatever you do, don't mention his ex-wife. It's like a red rag to a bull.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
 <span class="entry">
@@ -19492,7 +19492,7 @@ inhuman
 <span class="example"><span class="neutral">· </span>The entire nation has been shocked by the cold-blooded murder of the two girls.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in cold blood</span></span>
 <div class="content">
-<span class="def"> if you kill someone in cold blood , you kill them in a cruel and deliberate way without showing any emotion</span><span class="neutral">: </span>
+<span class="def"> if you kill someone in cold blood, you kill them in a cruel and deliberate way without showing any emotion</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The killers hunted Pedro down like an animal and murdered him in cold blood.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word family</span>
 <div class="at-link">
 <span class="entry">
@@ -19589,7 +19589,7 @@ inhumane
 <span class="example"><span class="neutral">· </span>The entire nation has been shocked by the cold-blooded murder of the two girls.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in cold blood</span></span>
 <div class="content">
-<span class="def"> if you kill someone in cold blood , you kill them in a cruel and deliberate way without showing any emotion</span><span class="neutral">: </span>
+<span class="def"> if you kill someone in cold blood, you kill them in a cruel and deliberate way without showing any emotion</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The killers hunted Pedro down like an animal and murdered him in cold blood.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
 <span class="entry">
@@ -19690,7 +19690,7 @@ inhumanely
 <span class="example"><span class="neutral">· </span>The entire nation has been shocked by the cold-blooded murder of the two girls.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in cold blood</span></span>
 <div class="content">
-<span class="def"> if you kill someone in cold blood , you kill them in a cruel and deliberate way without showing any emotion</span><span class="neutral">: </span>
+<span class="def"> if you kill someone in cold blood, you kill them in a cruel and deliberate way without showing any emotion</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The killers hunted Pedro down like an animal and murdered him in cold blood.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
 <span class="entry">
@@ -19810,7 +19810,7 @@ inhumanly
 <span class="example"><span class="neutral">· </span>The entire nation has been shocked by the cold-blooded murder of the two girls.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in cold blood</span></span>
 <div class="content">
-<span class="def"> if you kill someone in cold blood , you kill them in a cruel and deliberate way without showing any emotion</span><span class="neutral">: </span>
+<span class="def"> if you kill someone in cold blood, you kill them in a cruel and deliberate way without showing any emotion</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The killers hunted Pedro down like an animal and murdered him in cold blood.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Word family</span>
 <div class="at-link">
 <span class="entry">

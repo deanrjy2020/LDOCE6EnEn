@@ -103,7 +103,7 @@ sail
 <span class="example"><span class="neutral">· </span>We didn't have much time, so we decided to go by plane.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">on foot</span></span>
 <div class="content">
-<span class="def"> if you go somewhere on foot , you walk there</span><span class="neutral">: </span>
+<span class="def"> if you go somewhere on foot, you walk there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The two men had attempted to cross the mountains on foot.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take</span></span>
 <div class="content">
@@ -112,7 +112,7 @@ sail
 <span class="example"><span class="neutral">· </span>Take the subway to Montgomery Station and walk from there.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">by air/by sea/by land</span></span>
 <div class="content">
-<span class="def"> if you travel by air , by sea , or by land you travel by plane, in a boat, or on land</span><span class="neutral">: </span>
+<span class="def"> if you travel by air, by sea, or by land you travel by plane, in a boat, or on land</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's much quicker if you go by air, but it's also more expensive.</span>
 <span class="example"><span class="neutral">· </span>Troops entered the region by land and sea.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">overland</span></span>
@@ -687,7 +687,7 @@ sail
 <span class="example"><span class="neutral">· </span>The train departs Waterloo at 09:00 hours on Saturday.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take off</span></span>
 <div class="content">
-<span class="def"> if a plane takes off , it leaves the ground at the beginning of a flight</span><span class="neutral">: </span>
+<span class="def"> if a plane takes off, it leaves the ground at the beginning of a flight</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Children spent hours watching the planes take off and land.</span>
 <span class="example"><span class="neutral">· </span>This is your Captain speaking. We are due to take off in five minutes.</span><span class="thespropform">take off from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Planes were unable to take off from Gatwick owing to high winds.</span></div></span>
@@ -699,7 +699,7 @@ sail
 <span class="example"><span class="neutral">· </span>Adrian just had time to see his father jump into the truck and drive off in a cloud of dust.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pull out</span></span>
 <div class="content">
-<span class="def"> if a train pulls out , it slowly gains speed as it leaves the station at the start of a journey</span><span class="neutral">: </span>
+<span class="def"> if a train pulls out, it slowly gains speed as it leaves the station at the start of a journey</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We got there just as the train was pulling out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">(set) sail</span></span>
 <div class="content">
@@ -10875,7 +10875,7 @@ sale
 <span class="example"><span class="neutral">· </span>Fruit is fairly inexpensive in Japan because they buy cut-price oranges and apples from South Africa.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be going cheap</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">spoken</span>
-<span class="def"> if something is going cheap , it is being sold more cheaply than usual</span><span class="neutral">: </span>
+<span class="def"> if something is going cheap, it is being sold more cheaply than usual</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If they have any bicycle lamps going cheap, can you get me one?</span>
 <span class="example"><span class="neutral">· </span>Have a look in the travel agent's and see if there are any flights to Toronto going cheap.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">special</span></span>
@@ -10886,18 +10886,18 @@ sale
 <span class="secheading">available for people to buy</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">for sale</span></span>
 <div class="content">
-<span class="def"> if something is for sale , the person who owns it wants to sell it</span><span class="neutral">: </span>
+<span class="def"> if something is for sale, the person who owns it wants to sell it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There are several houses for sale in our street.</span>
 <span class="example"><span class="neutral">· </span>There was "for sale" notice in the car's window.</span>
 <span class="example"><span class="neutral">· </span>The festival will have food and crafts for sale, games for children, and music.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be up for sale</span></span>
 <div class="content">
-<span class="def"> if something such as a house, a shop, or a piece of land is up for sale , it has been publicly announced that it is available for people to buy</span><span class="neutral">: </span>
+<span class="def"> if something such as a house, a shop, or a piece of land is up for sale, it has been publicly announced that it is available for people to buy</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The house has been up for sale for months.</span>
 <span class="example"><span class="neutral">· </span>Several subsidiary businesses are up for sale.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be on sale</span></span>
 <div class="content">
-<span class="def"> if a product is on sale , you can buy it in the shops</span><span class="neutral">: </span>
+<span class="def"> if a product is on sale, you can buy it in the shops</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>These cameras are on sale in most electrical stores.</span><span class="thespropform">go on sale</span><span class="gloss"><span class="neutral"> (=</span>begin to be available<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The new model Toyota goes on sale next month.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">on the market</span></span>

@@ -1576,7 +1576,7 @@ leave
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I must dash/fly</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
 <span class="def"> said when you have to hurry</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>I'll have another coffee ,and then I must dash.</span></div></span>
+<span class="example"><span class="neutral">· </span>I'll have another coffee,and then I must dash.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I'd better make tracks</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">I'd better make a move</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> said when you want to start getting ready to leave soon</span><span class="neutral">: </span>
@@ -1641,7 +1641,7 @@ leave
 <span class="example"><span class="neutral">· </span>The train departs Waterloo at 09:00 hours on Saturday.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take off</span></span>
 <div class="content">
-<span class="def"> if a plane takes off , it leaves the ground at the beginning of a flight</span><span class="neutral">: </span>
+<span class="def"> if a plane takes off, it leaves the ground at the beginning of a flight</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Children spent hours watching the planes take off and land.</span>
 <span class="example"><span class="neutral">· </span>This is your Captain speaking. We are due to take off in five minutes.</span><span class="thespropform">take off from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Planes were unable to take off from Gatwick owing to high winds.</span></div></span>
@@ -1653,7 +1653,7 @@ leave
 <span class="example"><span class="neutral">· </span>Adrian just had time to see his father jump into the truck and drive off in a cloud of dust.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pull out</span></span>
 <div class="content">
-<span class="def"> if a train pulls out , it slowly gains speed as it leaves the station at the start of a journey</span><span class="neutral">: </span>
+<span class="def"> if a train pulls out, it slowly gains speed as it leaves the station at the start of a journey</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We got there just as the train was pulling out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">(set) sail</span></span>
 <div class="content">
@@ -1681,7 +1681,7 @@ leave
 <span class="example"><span class="neutral">· </span>I've really got to shoot off - I said I'd be home ten minutes ago.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not see somebody for dust</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span>
-<span class="def"> if you do not see someone for dust , they leave somewhere very quickly in order to avoid something, especially something that they should stay for</span><span class="neutral">: </span>
+<span class="def"> if you do not see someone for dust, they leave somewhere very quickly in order to avoid something, especially something that they should stay for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If you tell him it's his turn to buy the drinks, you won't see him for dust!</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">make yourself scarce</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
@@ -1772,7 +1772,7 @@ leave
 <span class="secheading">when an army leaves a place, for example after a battle</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">retreat</span></span>
 <div class="content">
-<span class="def"> if an army or group of soldiers retreats , it leaves an area because it is being defeated</span><span class="neutral">: </span>
+<span class="def"> if an army or group of soldiers retreats, it leaves an area because it is being defeated</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Lieutenant Peterson shouted the order to retreat.</span>
 <span class="example"><span class="neutral">· </span>In 1443, the Hungarian army advanced into Serbia, and the Turks were forced to retreat.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">withdraw</span></span>
@@ -1781,18 +1781,18 @@ leave
 <span class="example"><span class="neutral">· </span>As a result of the Paris peace negotiations, most American forces withdrew from Vietnam in 1973.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pull out</span></span>
 <div class="content">
-<span class="def"> if an army or group of soldiers pulls out , it leaves a place, especially because it might be defeated</span><span class="thespropform"><span class="neutral">: </span>pull out of</span><span class="neutral">: </span>
+<span class="def"> if an army or group of soldiers pulls out, it leaves a place, especially because it might be defeated</span><span class="thespropform"><span class="neutral">: </span>pull out of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Troops began pulling out of the region as soon as the order was given.</span></div></span></span><span class="section">
 <span class="secheading">when a crowd of people leave a place</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disperse</span></span>
 <div class="content">
-<span class="def"> if police or soldiers disperse a crowd, or if a crowd disperses , all the people in the crowd leave in different directions</span><span class="neutral">: </span>
+<span class="def"> if police or soldiers disperse a crowd, or if a crowd disperses, all the people in the crowd leave in different directions</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Twenty five officers were injured when police moved in to disperse a crowd of 200-300 youths.</span>
 <span class="example"><span class="neutral">· </span>The crowd began dispersing as soon as the ambulance had driven away.</span>
 <span class="example"><span class="neutral">· </span>The arrival of armed police made the students disperse.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">scatter</span></span>
 <div class="content">
-<span class="def"> if a crowd scatters ,the people in the crowd leave quickly in different directions, especially because they are frightened</span><span class="neutral">: </span>
+<span class="def"> if a crowd scatters,the people in the crowd leave quickly in different directions, especially because they are frightened</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There was a sudden crack of gunfire, and the crowd scattered.</span>
 <span class="example"><span class="neutral">· </span>The demonstrators suddenly turned and scattered in all directions.</span></div></span></span><span class="section">
 <span class="secheading">to permanently leave the house where you live</span>
@@ -1810,13 +1810,13 @@ leave
 <span class="example"><span class="neutral">· </span>Tom moved out of his apartment in Toronto last month.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">leave home</span></span>
 <div class="content">
-<span class="def"> if a young person leaves home , they leave their parents' house because they think they are old enough to live on their own</span><span class="neutral">: </span>
+<span class="def"> if a young person leaves home, they leave their parents' house because they think they are old enough to live on their own</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Gwen had left home at 18 to find a job in New York.</span>
 <span class="example"><span class="neutral">· </span>The house is getting too big for us now that both the children have left home.</span>
 <span class="example"><span class="neutral">· </span>Jane was sure that her decision to leave home and marry Joe was the right one.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">run away</span></span>
 <div class="content">
-<span class="def"> if a young person runs away , they secretly leave their parents' home or the place where they are living because they are very unhappy there</span><span class="neutral">: </span>
+<span class="def"> if a young person runs away, they secretly leave their parents' home or the place where they are living because they are very unhappy there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I ran away at the age of twelve, but my Dad came and found me at the bus station before I could leave town.</span><span class="thespropform">run away to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>At the age of fifteen, Malcolm ran away to California.</span><span class="thespropform">run away from home</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Thousands of children run away from home each year.</span></div></span>
@@ -1862,7 +1862,7 @@ leave
 <span class="example"><span class="neutral">· </span>My parents emigrated from Britain to New Zealand just before I was born.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">migrate</span></span>
 <div class="content">
-<span class="def"> if people, birds, or animals migrate , they leave their country or area in large numbers, but usually only for a limited period, in order to find food, warmer weather etc</span><span class="neutral">: </span>
+<span class="def"> if people, birds, or animals migrate, they leave their country or area in large numbers, but usually only for a limited period, in order to find food, warmer weather etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>How do birds know when to migrate, and how do they find their way back home?</span><span class="thespropform">migrate to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Where there are areas of high unemployment, workers tend to migrate to other, wealthier parts of the country.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">exodus</span></span>
@@ -2033,7 +2033,7 @@ leave
 <span class="example"><span class="neutral">· </span>In the course of restructuring, over half the workforce were given their notice.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">relieve somebody of their duties/post</span></span>
 <div class="content">
-<span class="def"> if someone with an important official job is relieved of their duties or post , their job is taken away from them, especially for a short time because people think they have done something very bad and this is being checked</span><span class="neutral">: </span>
+<span class="def"> if someone with an important official job is relieved of their duties or post, their job is taken away from them, especially for a short time because people think they have done something very bad and this is being checked</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Chief Inspector has been relieved of his duties pending another investigation by fellow officers.</span>
 <span class="example"><span class="neutral">· </span>The authorities have decided to relieve the professor of his post at the university until further notice, after complaints were made by one of his female students.</span></div></span></span><span class="section">
 <span class="secheading">to make someone leave a political party etc</span>
@@ -2125,7 +2125,7 @@ leave
 <span class="example"><span class="neutral">· </span>Eclipsed by the US champion at last year's Olympic Games, Schofield has decided to retire.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be in a different league</span></span>
 <div class="content">
-<span class="def"> if someone is in a different league , they are so much better and more skilful than someone who does similar work that it would be stupid even to compare them</span><span class="neutral">: </span>
+<span class="def"> if someone is in a different league, they are so much better and more skilful than someone who does similar work that it would be stupid even to compare them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You can't possibly compare Thomas Hardy and Wilkie Collins - Hardy is in a different league.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">put somebody/something to shame</span></span>
 <div class="content">
@@ -2211,13 +2211,13 @@ leave
 <span class="secheading">when there is nothing left</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be (all) gone</span></span>
 <div class="content">
-<span class="def"> if something is all gone , there is none of it left because it has all been used, eaten, or drunk</span><span class="neutral">: </span>
+<span class="def"> if something is all gone, there is none of it left because it has all been used, eaten, or drunk</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>"Are there any cookies left?" "No, they're all gone."</span>
 <span class="example"><span class="neutral">· </span>Then Cal lost his job and soon our savings were gone.</span>
 <span class="example"><span class="neutral">· </span>I used to feel sorry for her, but my sympathy's all gone now.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be finished</span></span>
 <div class="content">
-<span class="def"> if a supply of something important is finished , it has all been used and there is none left</span><span class="neutral">: </span>
+<span class="def"> if a supply of something important is finished, it has all been used and there is none left</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>In this area, emergency food aid is likely to be finished within days.</span>
 <span class="example"><span class="neutral">· </span>When that can's finished, there won't be any fuel left.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">no more/not any more</span></span>
@@ -2234,12 +2234,12 @@ leave
 <span class="example"><span class="neutral">· </span>There's no coffee left. Shall I make some more?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">run out</span></span>
 <div class="content">
-<span class="def"> if something that you need runs out , there is none of it left because it has all been used</span><span class="neutral">: </span>
+<span class="def"> if something that you need runs out, there is none of it left because it has all been used</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Our supplies had run out and all we could do was wait.</span>
 <span class="example"><span class="neutral">· </span>I was in a phone box and my money ran out before I'd finished.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">exhausted</span></span>
 <div class="content">
-<span class="def"> if a supply of something is exhausted , there is none of it left; if something that produces a supply is exhausted , there is nothing left in it</span><span class="neutral">: </span>
+<span class="def"> if a supply of something is exhausted, there is none of it left; if something that produces a supply is exhausted, there is nothing left in it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The oxygen supply would soon become exhausted.</span>
 <span class="example"><span class="neutral">· </span>All that's left are some barren hillsides and a couple of exhausted mines.</span></div></span></span><span class="section">
 <span class="secheading">to forget to bring something</span>
@@ -2379,7 +2379,7 @@ leave
 <span class="example"><span class="neutral">· </span>People must realize that we can't afford to be apathetic about environmental issues any longer.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">leave somebody cold</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
-<span class="def"> if something leaves you cold , you do not feel at all interested in it, even though many other people are</span><span class="neutral">: </span>
+<span class="def"> if something leaves you cold, you do not feel at all interested in it, even though many other people are</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Why are people so crazy about opera? It leaves me completely cold.</span>
 <span class="example"><span class="neutral">· </span>All this talk about counselling and therapy left me cold.</span></div></span></span><span class="section">
 <span class="secheading">to not interfere</span>
@@ -2670,18 +2670,18 @@ leave
 <span class="example"><span class="neutral">· </span>The plane had barely left the ground when it began to experience engine trouble.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take off</span></span>
 <div class="content">
-<span class="def"> if a plane or a bird takes off , it leaves the ground and start flying</span><span class="neutral">: </span>
+<span class="def"> if a plane or a bird takes off, it leaves the ground and start flying</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Some ducks took off and flew along the river.</span>
 <span class="example"><span class="neutral">· </span>We had to wait on the runway for a half an hour before we finally took off.</span><span class="thespropform">take off from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The president's plane took off from Andrews Air Force Base at 9:45 am.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lift off</span></span>
 <div class="content">
-<span class="def"> if a space ship lifts off , it leaves the ground and starts its journey into space</span><span class="neutral">: </span>
+<span class="def"> if a space ship lifts off, it leaves the ground and starts its journey into space</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There was a burst of flame as the rocket lifted off into the sky.</span>
 <span class="example"><span class="neutral">· </span>Thousands of people had gathered at Cape Canaveral to watch the rocket lift off.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">blast off</span></span>
 <div class="content">
-<span class="def"> if a space ship blasts off , it leaves the ground with an explosion of fire and starts its journey into space</span><span class="neutral">: </span>
+<span class="def"> if a space ship blasts off, it leaves the ground with an explosion of fire and starts its journey into space</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The space shuttle is set to blast off on a nine-day mission tomorrow at 4:18 a.m.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">launch</span></span>
 <div class="content">
@@ -3874,7 +3874,7 @@ leave
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I must dash/fly</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
 <span class="def"> said when you have to hurry</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>I'll have another coffee ,and then I must dash.</span></div></span>
+<span class="example"><span class="neutral">· </span>I'll have another coffee,and then I must dash.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">I'd better make tracks</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">I'd better make a move</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> said when you want to start getting ready to leave soon</span><span class="neutral">: </span>
@@ -3939,7 +3939,7 @@ leave
 <span class="example"><span class="neutral">· </span>The train departs Waterloo at 09:00 hours on Saturday.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take off</span></span>
 <div class="content">
-<span class="def"> if a plane takes off , it leaves the ground at the beginning of a flight</span><span class="neutral">: </span>
+<span class="def"> if a plane takes off, it leaves the ground at the beginning of a flight</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Children spent hours watching the planes take off and land.</span>
 <span class="example"><span class="neutral">· </span>This is your Captain speaking. We are due to take off in five minutes.</span><span class="thespropform">take off from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Planes were unable to take off from Gatwick owing to high winds.</span></div></span>
@@ -3951,7 +3951,7 @@ leave
 <span class="example"><span class="neutral">· </span>Adrian just had time to see his father jump into the truck and drive off in a cloud of dust.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pull out</span></span>
 <div class="content">
-<span class="def"> if a train pulls out , it slowly gains speed as it leaves the station at the start of a journey</span><span class="neutral">: </span>
+<span class="def"> if a train pulls out, it slowly gains speed as it leaves the station at the start of a journey</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We got there just as the train was pulling out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">(set) sail</span></span>
 <div class="content">
@@ -3979,7 +3979,7 @@ leave
 <span class="example"><span class="neutral">· </span>I've really got to shoot off - I said I'd be home ten minutes ago.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not see somebody for dust</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span>
-<span class="def"> if you do not see someone for dust , they leave somewhere very quickly in order to avoid something, especially something that they should stay for</span><span class="neutral">: </span>
+<span class="def"> if you do not see someone for dust, they leave somewhere very quickly in order to avoid something, especially something that they should stay for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If you tell him it's his turn to buy the drinks, you won't see him for dust!</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">make yourself scarce</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
@@ -4070,7 +4070,7 @@ leave
 <span class="secheading">when an army leaves a place, for example after a battle</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">retreat</span></span>
 <div class="content">
-<span class="def"> if an army or group of soldiers retreats , it leaves an area because it is being defeated</span><span class="neutral">: </span>
+<span class="def"> if an army or group of soldiers retreats, it leaves an area because it is being defeated</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Lieutenant Peterson shouted the order to retreat.</span>
 <span class="example"><span class="neutral">· </span>In 1443, the Hungarian army advanced into Serbia, and the Turks were forced to retreat.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">withdraw</span></span>
@@ -4079,18 +4079,18 @@ leave
 <span class="example"><span class="neutral">· </span>As a result of the Paris peace negotiations, most American forces withdrew from Vietnam in 1973.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pull out</span></span>
 <div class="content">
-<span class="def"> if an army or group of soldiers pulls out , it leaves a place, especially because it might be defeated</span><span class="thespropform"><span class="neutral">: </span>pull out of</span><span class="neutral">: </span>
+<span class="def"> if an army or group of soldiers pulls out, it leaves a place, especially because it might be defeated</span><span class="thespropform"><span class="neutral">: </span>pull out of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Troops began pulling out of the region as soon as the order was given.</span></div></span></span><span class="section">
 <span class="secheading">when a crowd of people leave a place</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disperse</span></span>
 <div class="content">
-<span class="def"> if police or soldiers disperse a crowd, or if a crowd disperses , all the people in the crowd leave in different directions</span><span class="neutral">: </span>
+<span class="def"> if police or soldiers disperse a crowd, or if a crowd disperses, all the people in the crowd leave in different directions</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Twenty five officers were injured when police moved in to disperse a crowd of 200-300 youths.</span>
 <span class="example"><span class="neutral">· </span>The crowd began dispersing as soon as the ambulance had driven away.</span>
 <span class="example"><span class="neutral">· </span>The arrival of armed police made the students disperse.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">scatter</span></span>
 <div class="content">
-<span class="def"> if a crowd scatters ,the people in the crowd leave quickly in different directions, especially because they are frightened</span><span class="neutral">: </span>
+<span class="def"> if a crowd scatters,the people in the crowd leave quickly in different directions, especially because they are frightened</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There was a sudden crack of gunfire, and the crowd scattered.</span>
 <span class="example"><span class="neutral">· </span>The demonstrators suddenly turned and scattered in all directions.</span></div></span></span><span class="section">
 <span class="secheading">to permanently leave the house where you live</span>
@@ -4108,13 +4108,13 @@ leave
 <span class="example"><span class="neutral">· </span>Tom moved out of his apartment in Toronto last month.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">leave home</span></span>
 <div class="content">
-<span class="def"> if a young person leaves home , they leave their parents' house because they think they are old enough to live on their own</span><span class="neutral">: </span>
+<span class="def"> if a young person leaves home, they leave their parents' house because they think they are old enough to live on their own</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Gwen had left home at 18 to find a job in New York.</span>
 <span class="example"><span class="neutral">· </span>The house is getting too big for us now that both the children have left home.</span>
 <span class="example"><span class="neutral">· </span>Jane was sure that her decision to leave home and marry Joe was the right one.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">run away</span></span>
 <div class="content">
-<span class="def"> if a young person runs away , they secretly leave their parents' home or the place where they are living because they are very unhappy there</span><span class="neutral">: </span>
+<span class="def"> if a young person runs away, they secretly leave their parents' home or the place where they are living because they are very unhappy there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I ran away at the age of twelve, but my Dad came and found me at the bus station before I could leave town.</span><span class="thespropform">run away to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>At the age of fifteen, Malcolm ran away to California.</span><span class="thespropform">run away from home</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Thousands of children run away from home each year.</span></div></span>
@@ -4160,7 +4160,7 @@ leave
 <span class="example"><span class="neutral">· </span>My parents emigrated from Britain to New Zealand just before I was born.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">migrate</span></span>
 <div class="content">
-<span class="def"> if people, birds, or animals migrate , they leave their country or area in large numbers, but usually only for a limited period, in order to find food, warmer weather etc</span><span class="neutral">: </span>
+<span class="def"> if people, birds, or animals migrate, they leave their country or area in large numbers, but usually only for a limited period, in order to find food, warmer weather etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>How do birds know when to migrate, and how do they find their way back home?</span><span class="thespropform">migrate to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Where there are areas of high unemployment, workers tend to migrate to other, wealthier parts of the country.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">exodus</span></span>
@@ -4331,7 +4331,7 @@ leave
 <span class="example"><span class="neutral">· </span>In the course of restructuring, over half the workforce were given their notice.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">relieve somebody of their duties/post</span></span>
 <div class="content">
-<span class="def"> if someone with an important official job is relieved of their duties or post , their job is taken away from them, especially for a short time because people think they have done something very bad and this is being checked</span><span class="neutral">: </span>
+<span class="def"> if someone with an important official job is relieved of their duties or post, their job is taken away from them, especially for a short time because people think they have done something very bad and this is being checked</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Chief Inspector has been relieved of his duties pending another investigation by fellow officers.</span>
 <span class="example"><span class="neutral">· </span>The authorities have decided to relieve the professor of his post at the university until further notice, after complaints were made by one of his female students.</span></div></span></span><span class="section">
 <span class="secheading">to make someone leave a political party etc</span>
@@ -11203,13 +11203,13 @@ left
 <span class="example"><span class="neutral">· </span>If Tracey leaves, I'll be the only girl left in the class.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be left over</span></span>
 <div class="content">
-<span class="def"> something that is left over , especially money or food, is still there after you have used everything that you need</span><span class="neutral">: </span>
+<span class="def"> something that is left over, especially money or food, is still there after you have used everything that you need</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I pay all the bills and save any money that is left over.</span><span class="thespropform">be left over from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Was there any food left over from the party?</span>
 <span class="example"><span class="neutral">· </span>Toy bears left over from an ad campaign will be donated to the children's hospital.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">remain</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> if something remains , it still exists or is still available after everything else has gone, been used, or been dealt with</span><span class="neutral">: </span>
+<span class="def"> if something remains, it still exists or is still available after everything else has gone, been used, or been dealt with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We have dealt with most things, but a few small problems remain.</span>
 <span class="example"><span class="neutral">· </span>Some elements of the old class system still remain.</span><span class="thespropform">remain of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Not much remained of the house after the fire.</span><span class="thespropform">remain to be done</span><span class="neutral">: </span>
@@ -11229,13 +11229,13 @@ left
 <span class="example"><span class="neutral">· </span>The old barracks are still standing on the north side of the island.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">to spare</span></span>
 <div class="content">
-<span class="def"> if you have something such as money, time, or material to spare , there is some left after you have used as much as you need</span><span class="neutral">: </span>
+<span class="def"> if you have something such as money, time, or material to spare, there is some left after you have used as much as you need</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If you have time to spare, consider volunteering at your local school.</span><span class="thespropform">with something to spare</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We arrived at the station with only a few seconds to spare before the train left.</span>
 <span class="example"><span class="neutral">· </span>Russia is large enough that you could fit the United States inside it with room to spare.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">to go</span></span>
 <div class="content">
-<span class="def"> if you still have four miles, six hours, two years etc to go , you have that distance or length of time left before a journey or period of time is over</span><span class="neutral">: </span>
+<span class="def"> if you still have four miles, six hours, two years etc to go, you have that distance or length of time left before a journey or period of time is over</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Only another mile to go!</span>
 <span class="example"><span class="neutral">· </span>We've got another couple of hours to go before finishing.</span><span class="thespropform">with something to go</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Evans scored with only two minutes to go in the game.</span></div></span></span><span class="section last">
@@ -14930,7 +14930,7 @@ leg
 <span class="secheading">extremely expensive</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cost a fortune</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially spoken, informal</span>
-<span class="def"> if something costs a fortune , it is very expensive</span><span class="neutral">: </span>
+<span class="def"> if something costs a fortune, it is very expensive</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>What a beautiful car - it must have cost a fortune.</span><span class="thespropform">cost somebody a fortune</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We had to eat out every night - it ended up costing us a fortune.</span><span class="thespropform">cost a fortune to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It'll cost a fortune to get that old car of his repaired.</span><span class="thespropform">cost an absolute fortune</span><span class="neutral">: </span>
@@ -16312,13 +16312,13 @@ legal
 <span class="example"><span class="neutral">· </span>The court will rule on whether the prisoner's constitutional rights were violated.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">according to the law</span></span>
 <div class="content">
-<span class="def"> if something is done according to the law , it is done as the law says it should be</span><span class="neutral">: </span>
+<span class="def"> if something is done according to the law, it is done as the law says it should be</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The police must ensure that all interviews and interrogations are carried out according to the law.</span>
 <span class="example"><span class="neutral">· </span>Islamic court officials said the men would be tried according to Sharia Muslim law.</span>
 <span class="example"><span class="neutral">· </span>According to Singapore law, the immigration officers were within their rights to refuse me admission.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">by law</span></span>
 <div class="content">
-<span class="def"> if something must be done by law , it must legally be done</span><span class="neutral">: </span>
+<span class="def"> if something must be done by law, it must legally be done</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>By law, the purchase must be completed within a month after the contracts are signed.</span><span class="thespropform">be required/allowed by law</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The wearing of seat belts in cars is required by law.</span>
 <span class="example"><span class="neutral">· </span>Donations must not exceed the limits that are allowed by law. </span>

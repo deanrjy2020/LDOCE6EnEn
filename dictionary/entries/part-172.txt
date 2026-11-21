@@ -4621,7 +4621,7 @@ extensive
 <span class="secheading">when there is a lot of something in many areas</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">common</span></span>
 <div class="content">
-<span class="def"> if an object, animal, disease etc is common , there is a very large number or amount of objects, animals etc of this type in many different places</span><span class="neutral">: </span>
+<span class="def"> if an object, animal, disease etc is common, there is a very large number or amount of objects, animals etc of this type in many different places</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Jones is a very common name in Britain.</span>
 <span class="example"><span class="neutral">· </span>Flatheads are a common type of fish and good to eat.</span>
 <span class="example"><span class="neutral">· </span>Malaria is particularly common near swamps where mosquitoes can breed.</span></div></span>
@@ -4931,7 +4931,7 @@ extensively
 <span class="secheading">when there is a lot of something in many areas</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">common</span></span>
 <div class="content">
-<span class="def"> if an object, animal, disease etc is common , there is a very large number or amount of objects, animals etc of this type in many different places</span><span class="neutral">: </span>
+<span class="def"> if an object, animal, disease etc is common, there is a very large number or amount of objects, animals etc of this type in many different places</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Jones is a very common name in Britain.</span>
 <span class="example"><span class="neutral">· </span>Flatheads are a common type of fish and good to eat.</span>
 <span class="example"><span class="neutral">· </span>Malaria is particularly common near swamps where mosquitoes can breed.</span></div></span>
@@ -7508,7 +7508,7 @@ extinct
 <span class="secheading">to stop existing</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if something disappears , it stops existing, and cannot be seen any more</span><span class="neutral">: </span>
+<span class="def"> if something disappears, it stops existing, and cannot be seen any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Thousands of square miles of rainforest are disappearing each year.</span>
 <span class="example"><span class="neutral">· </span>The dolphin has just about disappeared from the coasts of Britain.</span>
 <span class="example"><span class="neutral">· </span>Once you start drinking too heavily, the beneficial effects of alcohol disappear.</span></div></span>
@@ -7520,7 +7520,7 @@ extinct
 <span class="example"><span class="neutral">· </span>Like so many dance crazes, the "moonwalk" was popular for a while in the clubs, then vanished without a trace.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">become extinct</span></span>
 <div class="content">
-<span class="def"> if a type of animal or plant becomes extinct , all the animals or plants of that type die, so that the type does not exist any more</span><span class="neutral">: </span>
+<span class="def"> if a type of animal or plant becomes extinct, all the animals or plants of that type die, so that the type does not exist any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Dinosaurs became extinct millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>If nothing is done to save the whales now, the species will soon become extinct.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">extinction</span></span>
@@ -7549,18 +7549,18 @@ extinct
 <span class="example"><span class="neutral">· </span>The ideal is to build a society in which racism no longer exists.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">extinct</span></span>
 <div class="content">
-<span class="def"> if a type of animal is extinct , none of them are alive anymore</span><span class="neutral">: </span>
+<span class="def"> if a type of animal is extinct, none of them are alive anymore</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The white rhino is now almost extinct.</span>
 <span class="example"><span class="neutral">· </span>There are several theories as to why the dinosaurs became extinct.</span>
 <span class="example"><span class="neutral">· </span>The valley contains fossils of many extinct species.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">die out</span></span>
 <div class="content">
-<span class="def"> if something such as a type of plant or animal dies out , there are fewer and fewer of them until finally there are none left</span><span class="neutral">: </span>
+<span class="def"> if something such as a type of plant or animal dies out, there are fewer and fewer of them until finally there are none left</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many of the old village traditions are dying out.</span>
 <span class="example"><span class="neutral">· </span>Unless we do something now, hundreds of plant and animal species will die out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if something disappears , it stops existing and can no longer be seen or felt</span><span class="neutral">: </span>
+<span class="def"> if something disappears, it stops existing and can no longer be seen or felt</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Thousands of miles of rainforest are disappearing every year.</span>
 <span class="example"><span class="neutral">· </span>As the economy improves, workers' fears of being laid off have disappeared.</span></div></span></span></span>
 <span class="entry">
@@ -7706,7 +7706,7 @@ extinction
 <span class="secheading">to stop existing</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if something disappears , it stops existing, and cannot be seen any more</span><span class="neutral">: </span>
+<span class="def"> if something disappears, it stops existing, and cannot be seen any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Thousands of square miles of rainforest are disappearing each year.</span>
 <span class="example"><span class="neutral">· </span>The dolphin has just about disappeared from the coasts of Britain.</span>
 <span class="example"><span class="neutral">· </span>Once you start drinking too heavily, the beneficial effects of alcohol disappear.</span></div></span>
@@ -7718,7 +7718,7 @@ extinction
 <span class="example"><span class="neutral">· </span>Like so many dance crazes, the "moonwalk" was popular for a while in the clubs, then vanished without a trace.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">become extinct</span></span>
 <div class="content">
-<span class="def"> if a type of animal or plant becomes extinct , all the animals or plants of that type die, so that the type does not exist any more</span><span class="neutral">: </span>
+<span class="def"> if a type of animal or plant becomes extinct, all the animals or plants of that type die, so that the type does not exist any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Dinosaurs became extinct millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>If nothing is done to save the whales now, the species will soon become extinct.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">extinction</span></span>
@@ -9144,7 +9144,7 @@ extortionate
 <span class="example"><span class="neutral">· </span>Hiring a lawyer would be expensive, and she just couldn't afford it.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">exorbitant/extortionate</span></span>
 <div class="content">
-<span class="def"> prices, charges, rents etc that are exorbitant or extortionate , are very much higher than they should be, and you think they are unfair</span><span class="neutral">: </span>
+<span class="def"> prices, charges, rents etc that are exorbitant or extortionate, are very much higher than they should be, and you think they are unfair</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The restaurant charges exorbitant prices for very ordinary food.</span>
 <span class="example"><span class="neutral">· </span>Interest rates for some of the credit cards are extortionate.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be a rip-off</span></span>
@@ -9219,7 +9219,7 @@ extortionately
 <span class="example"><span class="neutral">· </span>Hiring a lawyer would be expensive, and she just couldn't afford it.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">exorbitant/extortionate</span></span>
 <div class="content">
-<span class="def"> prices, charges, rents etc that are exorbitant or extortionate , are very much higher than they should be, and you think they are unfair</span><span class="neutral">: </span>
+<span class="def"> prices, charges, rents etc that are exorbitant or extortionate, are very much higher than they should be, and you think they are unfair</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The restaurant charges exorbitant prices for very ordinary food.</span>
 <span class="example"><span class="neutral">· </span>Interest rates for some of the credit cards are extortionate.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be a rip-off</span></span>
@@ -10597,7 +10597,7 @@ extract
 <span class="example"><span class="neutral">· </span>She took a few coins out of her purse.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">remove</span></span>
 <div class="content">
-<span class="def"> to take something from inside something. Remove is more formal than take out , and is used especially in writing</span><span class="neutral">: </span>
+<span class="def"> to take something from inside something. Remove is more formal than take out, and is used especially in writing</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Cut the fruit in half and remove the seeds.</span>
 <span class="example"><span class="neutral">· </span>He opened the torch and removed the bulb.</span><span class="thespropform">remove from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Someone had removed some papers from the file.</span></div></span>
@@ -17484,7 +17484,7 @@ extreme
 <span class="example"><span class="neutral">· </span>You don't have to go to extremes to become healthier - a little exercise and slight changes to your diet can work wonders.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">to excess</span></span>
 <div class="content">
-<span class="def"> if you do something to excess , you do it so much that it is wrong or harmful</span><span class="neutral">: </span>
+<span class="def"> if you do something to excess, you do it so much that it is wrong or harmful</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The government enthusiastically supports US foreign policy, sometimes to excess.</span>
 <span class="example"><span class="neutral">· </span>He drank to excess, occasionally causing scenes in front of CIA officials. </span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">over the top</span></span>

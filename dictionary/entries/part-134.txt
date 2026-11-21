@@ -187,7 +187,7 @@ direct
 <span class="example"><span class="neutral">· </span>Keep going straight on through the town and when you come to the school, turn left.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in a straight line</span></span>
 <div class="content">
-<span class="def"> if something moves in a straight line , it does not turn to the left or to the right</span><span class="neutral">: </span>
+<span class="def"> if something moves in a straight line, it does not turn to the left or to the right</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Light always travels in a straight line.</span>
 <span class="example"><span class="neutral">· </span>It's difficult to walk in a straight line with your eyes closed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">direct</span></span>
@@ -202,7 +202,7 @@ direct
 <span class="secheading">when you travel somewhere without stopping</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">non-stop</span></span>
 <div class="content">
-<span class="def"> if you travel somewhere non-stop , especially on a plane, you do not stop until you get there</span><span class="neutral">: </span>
+<span class="def"> if you travel somewhere non-stop, especially on a plane, you do not stop until you get there</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You can fly non-stop to Hong Kong, but it's more expensive.</span><span class="thespropform">non-stop flight/trip/voyage etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Is there a non-stop flight to Delhi?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">direct</span></span>
@@ -1049,14 +1049,14 @@ direct
 <span class="example"><span class="neutral">· </span>She took the tablets three times every day, as instructed by her doctor.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">give orders/instructions</span></span>
 <div class="content">
-<span class="def"> if someone such as a leader or officer gives orders or gives instructions , they tell other people exactly what they must do</span><span class="thespropform"><span class="neutral">: </span>give orders/instructions to do something</span><span class="neutral">: </span>
+<span class="def"> if someone such as a leader or officer gives orders or gives instructions, they tell other people exactly what they must do</span><span class="thespropform"><span class="neutral">: </span>give orders/instructions to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was the police chief who had given orders to shoot.</span><span class="thespropform">give orders/instructions that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The doctor left after giving instructions that she should rest as much as possible.</span><span class="thespropform">give somebody orders/instructions</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The General has given them orders to bomb the city.</span><span class="thespropform">give (somebody) strict instructions</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We were given strict instructions that nobody should be allowed in the building without a security card.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">issue orders/instructions</span></span>
 <div class="content">
-<span class="def"> if someone such as a leader or officer issues orders or issues instructions , they tell people exactly what they should do, especially by sending a written statement</span><span class="neutral">: </span>
+<span class="def"> if someone such as a leader or officer issues orders or issues instructions, they tell people exactly what they should do, especially by sending a written statement</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The EC plans to issue orders banning the sale of the drug.</span><span class="thespropform">issue orders/instructions that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Department of Defense has issued instructions that no one should enter the area without permission.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">decree</span></span>
@@ -3568,7 +3568,7 @@ direction
 <span class="example"><span class="neutral">· </span>Several companies dismissed the ruling as "meaningless," saying it would have no effect on their operations.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lack direction</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">lack of direction</span></span>
-<span class="def"> if something lacks direction or has a lack of direction , it does not have a clear purpose and is not well organized</span><span class="neutral">: </span>
+<span class="def"> if something lacks direction or has a lack of direction, it does not have a clear purpose and is not well organized</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It could have been a good film, but I felt it lacked direction.</span>
 <span class="example"><span class="neutral">· </span>He quit over the company's lack of direction.</span></div></span></span><span class="section">
 <span class="secheading">towards</span>
@@ -3625,17 +3625,17 @@ direction
 <span class="example"><span class="neutral">· </span>Changing direction on skis isn't difficult once you've learned the technique.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">change course</span></span>
 <div class="content">
-<span class="def"> if a vehicle, ship, or aircraft changes course , it changes the direction in which it is travelling</span><span class="neutral">: </span>
+<span class="def"> if a vehicle, ship, or aircraft changes course, it changes the direction in which it is travelling</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The yacht changed course and approached the island.</span>
 <span class="example"><span class="neutral">· </span>The plane must change course to avoid flying through the storm. </span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">veer</span></span>
 <div class="content">
-<span class="def"> if a vehicle or moving object veers , it suddenly and unexpectedly changes direction</span><span class="thespropform"><span class="neutral">: </span>veer off/away/across etc</span><span class="neutral">: </span>
+<span class="def"> if a vehicle or moving object veers, it suddenly and unexpectedly changes direction</span><span class="thespropform"><span class="neutral">: </span>veer off/away/across etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The car suddenly veered across the road into oncoming traffic.</span>
 <span class="example"><span class="neutral">· </span>The boat was heading for the rocks but at the last minute veered off in another direction.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">swerve</span></span>
 <div class="content">
-<span class="def"> if a vehicle or moving object swerves , it suddenly changes direction, especially in order to avoid hitting something</span><span class="neutral">: </span>
+<span class="def"> if a vehicle or moving object swerves, it suddenly changes direction, especially in order to avoid hitting something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The driver swerved to avoid a child, and crashed into a signpost.</span><span class="thespropform">swerve across/into/towards etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Dozens were injured when a passenger bus swerved into the wrong lane and slammed into another bus.</span></div></span></span></span>
 <span class="entry">
@@ -9629,7 +9629,7 @@ dirt
 <span class="example"><span class="neutral">· </span>The new computer package is a snip at only £599 plus tax.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at rockbottom prices</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">at giveaway prices</span></span><span class="neutral"> </span><span class="registerlab">British</span>
-<span class="def"> if a shop is selling goods at rockbottom prices or at giveaway prices , it is selling them at extremely low prices -- used especially in advertisements</span><span class="neutral">: </span>
+<span class="def"> if a shop is selling goods at rockbottom prices or at giveaway prices, it is selling them at extremely low prices -- used especially in advertisements</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Fox Hi-Fi specialize in selling top quality CD players at rockbottom prices.</span>
 <span class="example"><span class="neutral">· </span>In our summer sale, we have clothes from top designers at giveaway prices.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">for very little money</span></span>
@@ -9678,7 +9678,7 @@ dirt
 <span class="example"><span class="neutral">· </span>Older members of staff often pick on an apprentice and make his life a misery.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">victimize</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">victimise</span><span class="neutral"> </span><span class="registerlab">British</span></span>
-<span class="def"> if a person or group is victimized , they are treated unfairly, for example because of their beliefs, their race, or because they are weak</span><span class="neutral">: </span>
+<span class="def"> if a person or group is victimized, they are treated unfairly, for example because of their beliefs, their race, or because they are weak</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He wasn't happy at the school and said he was victimized because of his colour.</span>
 <span class="example"><span class="neutral">· </span>The company says she was not dismissed because of her political activities but she claims she was victimized.</span></div></span></span><span class="section">
 <span class="secheading">something that makes things dirty</span>
@@ -10915,7 +10915,7 @@ dirtily
 <span class="example"><span class="neutral">· </span>I don't want to get my new shoes dirty.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dirty</span></span>
 <div class="content">
-<span class="def"> to make something dirty , especially clothes</span><span class="neutral">: </span>
+<span class="def"> to make something dirty, especially clothes</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You can borrow my gloves, but please try not to dirty them.</span>
 <span class="example"><span class="neutral">· </span>As he stood on the pavement, muddy water splashed up and dirtied his trousers.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">soil</span></span>
@@ -12145,7 +12145,7 @@ dirty
 <span class="example"><span class="neutral">· </span>I don't want to get my new shoes dirty.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dirty</span></span>
 <div class="content">
-<span class="def"> to make something dirty , especially clothes</span><span class="neutral">: </span>
+<span class="def"> to make something dirty, especially clothes</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You can borrow my gloves, but please try not to dirty them.</span>
 <span class="example"><span class="neutral">· </span>As he stood on the pavement, muddy water splashed up and dirtied his trousers.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">soil</span></span>
@@ -12648,7 +12648,7 @@ dirty
 <span class="example"><span class="neutral">· </span>I don't want to get my new shoes dirty.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dirty</span></span>
 <div class="content">
-<span class="def"> to make something dirty , especially clothes</span><span class="neutral">: </span>
+<span class="def"> to make something dirty, especially clothes</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You can borrow my gloves, but please try not to dirty them.</span>
 <span class="example"><span class="neutral">· </span>As he stood on the pavement, muddy water splashed up and dirtied his trousers.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">soil</span></span>
@@ -17544,7 +17544,7 @@ disadvantage
 <span class="example"><span class="neutral">· </span>The test put candidates whose first language was not English at a disadvantage.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disadvantaged</span></span>
 <div class="content">
-<span class="def"> if someone is disadvantaged , they are suffering social or economic disadvantages such as lack of money or bad education, so that they have less chance of being successful than other people</span><span class="neutral">: </span>
+<span class="def"> if someone is disadvantaged, they are suffering social or economic disadvantages such as lack of money or bad education, so that they have less chance of being successful than other people</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The club runs programs for disadvantaged children in the inner city areas.</span><span class="thespropform">the disadvantaged</span><span class="gloss"><span class="neutral"> (=</span>disadvantaged people<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Booth invented schemes to help the disadvantaged in the community.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be handicapped</span></span>
@@ -17986,7 +17986,7 @@ disadvantaged
 <span class="example"><span class="neutral">· </span>The test put candidates whose first language was not English at a disadvantage.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disadvantaged</span></span>
 <div class="content">
-<span class="def"> if someone is disadvantaged , they are suffering social or economic disadvantages such as lack of money or bad education, so that they have less chance of being successful than other people</span><span class="neutral">: </span>
+<span class="def"> if someone is disadvantaged, they are suffering social or economic disadvantages such as lack of money or bad education, so that they have less chance of being successful than other people</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The club runs programs for disadvantaged children in the inner city areas.</span><span class="thespropform">the disadvantaged</span><span class="gloss"><span class="neutral"> (=</span>disadvantaged people<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Booth invented schemes to help the disadvantaged in the community.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be handicapped</span></span>
@@ -18308,7 +18308,7 @@ disagree
 <span class="example"><span class="neutral">· </span>The doctor did not agree that the only solution was to operate.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not see eye to eye</span></span>
 <div class="content">
-<span class="def"> if two people do not see eye to eye , they have very different opinions and ideas, so that it is difficult for them to be friends or to work together</span><span class="thespropform"><span class="neutral">: </span>not see eye to eye on/about</span><span class="neutral">: </span>
+<span class="def"> if two people do not see eye to eye, they have very different opinions and ideas, so that it is difficult for them to be friends or to work together</span><span class="thespropform"><span class="neutral">: </span>not see eye to eye on/about</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Unfortunately, Julie and I don't see eye to eye on money matters.</span><span class="thespropform">not see eye to eye with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Donato doesn't see eye to eye with several of the other committee members.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take issue with</span></span>
@@ -18335,7 +18335,7 @@ disagree
 <span class="secheading">to disagree strongly with someone</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be at loggerheads</span></span>
 <div class="content">
-<span class="def"> if two people or groups are at loggerheads , they strongly disagree with each other and argue, usually about how to deal with a problem or decision</span><span class="neutral">: </span>
+<span class="def"> if two people or groups are at loggerheads, they strongly disagree with each other and argue, usually about how to deal with a problem or decision</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>As a result of the strike, neighbours and even families were soon at loggerheads.</span><span class="thespropform">be at loggerheads over/about</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Congress and the President are still at loggerheads over how to balance the federal budget.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be at odds</span></span>
@@ -19729,20 +19729,20 @@ disappear
 <span class="secheading">to become impossible to find</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if someone or something disappears , you do not know where they are and cannot find them</span><span class="neutral">: </span>
+<span class="def"> if someone or something disappears, you do not know where they are and cannot find them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Where are my keys? They seem to have disappeared.</span>
 <span class="example"><span class="neutral">· </span>By the time of the trial, the tape had mysteriously disappeared.</span><span class="thespropform">disappear from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Thirteen-year-old Nicola disappeared from her home on Saturday night.</span><span class="thespropform">disappear with something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When I turned round, I discovered the man had disappeared with my bag.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">vanish</span></span>
 <div class="content">
-<span class="def"> if someone or something vanishes , they disappear and you cannot understand what has happened to them</span><span class="neutral">: </span>
+<span class="def"> if someone or something vanishes, they disappear and you cannot understand what has happened to them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When she returned, her car had vanished.</span><span class="thespropform">vanish from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Smith vanished from Heathrow Airport in 1969 and is believed to be living in Florida.</span><span class="thespropform">vanish into thin air</span><span class="gloss"><span class="neutral"> (=</span>vanish quickly, leaving no sign<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The company that supplied the missing cargo seems to have vanished into thin air.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go missing</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
-<span class="def"> if an object goes missing , it is no longer in the place where it should be and may have been stolen; if a person goes missing , they cannot be found, and may be in danger</span><span class="neutral">: </span>
+<span class="def"> if an object goes missing, it is no longer in the place where it should be and may have been stolen; if a person goes missing, they cannot be found, and may be in danger</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Security was tightened up at the embassy after a number of important files went missing.</span>
 <span class="example"><span class="neutral">· </span>He's a strange man -- sometimes he goes missing for days and doesn't tell a soul.</span><span class="thespropform">go missing from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Stock has been going missing from the stock room, and we're trying to find out who is responsible.</span></div></span>
@@ -19754,25 +19754,25 @@ disappear
 <span class="secheading">to become impossible to see</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if someone or something disappears , you cannot see them any more</span><span class="thespropform"><span class="neutral">: </span>disappear behind/under/into/over etc</span><span class="neutral">: </span>
+<span class="def"> if someone or something disappears, you cannot see them any more</span><span class="thespropform"><span class="neutral">: </span>disappear behind/under/into/over etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The sun disappeared behind a cloud.</span>
 <span class="example"><span class="neutral">· </span>She watched the boat sail out to sea until it disappeared over the horizon.</span><span class="thespropform">disappear from view/sight</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Sheila's car turned the corner and disappeared from view.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">vanish</span></span>
 <div class="content">
-<span class="def"> if someone or something vanishes , you suddenly cannot see them any more - used especially when this is unexpected or strange</span><span class="neutral">: </span>
+<span class="def"> if someone or something vanishes, you suddenly cannot see them any more - used especially when this is unexpected or strange</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The snowflakes vanished as they touched the ground.</span><span class="thespropform">vanish into/behind/under etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The last of the police cars sped past and vanished into the storm.</span><span class="thespropform">vanish from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The plane vanished from radar screens soon after taking off.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">out of sight</span></span>
 <div class="content">
-<span class="def"> if something or someone goes out of sight , they gradually move away from you until you cannot see them any more</span><span class="neutral">: </span>
+<span class="def"> if something or someone goes out of sight, they gradually move away from you until you cannot see them any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Just as she went out of sight, he remembered he hadn't given her his number.</span>
 <span class="example"><span class="neutral">· </span>The yacht sailed away into the distance and out of sight.</span>
 <span class="example"><span class="neutral">· </span>We watched his car as it rounded the bend and sped off out of sight.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fade away</span></span>
 <div class="content">
-<span class="def"> if a mark or light fades away , it slowly becomes less clear or less bright until you cannot see it any more</span><span class="neutral">: </span>
+<span class="def"> if a mark or light fades away, it slowly becomes less clear or less bright until you cannot see it any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The light faded away and the tunnel became completely black.</span>
 <span class="example"><span class="neutral">· </span>The bruises will fade away over time.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">blend into/blend in with</span></span>
@@ -19783,35 +19783,35 @@ disappear
 <span class="secheading">to stop being heard, felt etc</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if a feeling disappears , you stop feeling it</span><span class="neutral">: </span>
+<span class="def"> if a feeling disappears, you stop feeling it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Drugs won't make the pain disappear altogether, but they will help.</span>
 <span class="example"><span class="neutral">· </span>Your grief won't disappear overnight. It takes time to get over the death of someone close to you.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fade away</span></span>
 <div class="content">
-<span class="def"> if a sound, a feeling, or a memory fades away , it gradually becomes less loud, less strong, or less clear, until you cannot hear, feel, or remember it any longer</span><span class="neutral">: </span>
+<span class="def"> if a sound, a feeling, or a memory fades away, it gradually becomes less loud, less strong, or less clear, until you cannot hear, feel, or remember it any longer</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>As the last notes of the song faded away, the audience began to applaud.</span>
 <span class="example"><span class="neutral">· </span>For the first two years after the divorce, he was permanently angry, but then the anger faded away.</span>
 <span class="example"><span class="neutral">· </span>The memory of the attack will fade away in time.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">wear off</span></span>
 <div class="content">
-<span class="def"> if something, especially the effect of something, wears off , it gradually disappears</span><span class="neutral">: </span>
+<span class="def"> if something, especially the effect of something, wears off, it gradually disappears</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The pain got worse as the anaesthetic wore off.</span>
 <span class="example"><span class="neutral">· </span>The effects of child abuse never wear off.</span>
 <span class="example"><span class="neutral">· </span>Once the initial shock has worn off you'll realize that things aren't as bad as you first thought.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go away</span></span>
 <div class="content">
-<span class="def"> if an unpleasant feeling, situation etc goes away , it disappears, especially when you have been trying to get rid of it for a long time</span><span class="neutral">: </span>
+<span class="def"> if an unpleasant feeling, situation etc goes away, it disappears, especially when you have been trying to get rid of it for a long time</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I wish I could make this headache go away.</span>
 <span class="example"><span class="neutral">· </span>His shyness soon went away when he started school.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">die away</span></span>
 <div class="content">
-<span class="def"> if a sound dies away , it gradually becomes less loud and less clear until you cannot hear it any longer</span><span class="neutral">: </span>
+<span class="def"> if a sound dies away, it gradually becomes less loud and less clear until you cannot hear it any longer</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The sound of his footsteps grew fainter and eventually died away.</span>
 <span class="example"><span class="neutral">· </span>As the rhythm of the music died away, screams could be heard in the distance.</span></div></span></span><span class="section">
 <span class="secheading">to stop existing</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if something disappears , it stops existing, and cannot be seen any more</span><span class="neutral">: </span>
+<span class="def"> if something disappears, it stops existing, and cannot be seen any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Thousands of square miles of rainforest are disappearing each year.</span>
 <span class="example"><span class="neutral">· </span>The dolphin has just about disappeared from the coasts of Britain.</span>
 <span class="example"><span class="neutral">· </span>Once you start drinking too heavily, the beneficial effects of alcohol disappear.</span></div></span>
@@ -19823,7 +19823,7 @@ disappear
 <span class="example"><span class="neutral">· </span>Like so many dance crazes, the "moonwalk" was popular for a while in the clubs, then vanished without a trace.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">become extinct</span></span>
 <div class="content">
-<span class="def"> if a type of animal or plant becomes extinct , all the animals or plants of that type die, so that the type does not exist any more</span><span class="neutral">: </span>
+<span class="def"> if a type of animal or plant becomes extinct, all the animals or plants of that type die, so that the type does not exist any more</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Dinosaurs became extinct millions of years ago.</span>
 <span class="example"><span class="neutral">· </span>If nothing is done to save the whales now, the species will soon become extinct.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">extinction</span></span>
@@ -19852,18 +19852,18 @@ disappear
 <span class="example"><span class="neutral">· </span>The ideal is to build a society in which racism no longer exists.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">extinct</span></span>
 <div class="content">
-<span class="def"> if a type of animal is extinct , none of them are alive anymore</span><span class="neutral">: </span>
+<span class="def"> if a type of animal is extinct, none of them are alive anymore</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The white rhino is now almost extinct.</span>
 <span class="example"><span class="neutral">· </span>There are several theories as to why the dinosaurs became extinct.</span>
 <span class="example"><span class="neutral">· </span>The valley contains fossils of many extinct species.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">die out</span></span>
 <div class="content">
-<span class="def"> if something such as a type of plant or animal dies out , there are fewer and fewer of them until finally there are none left</span><span class="neutral">: </span>
+<span class="def"> if something such as a type of plant or animal dies out, there are fewer and fewer of them until finally there are none left</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many of the old village traditions are dying out.</span>
 <span class="example"><span class="neutral">· </span>Unless we do something now, hundreds of plant and animal species will die out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if something disappears , it stops existing and can no longer be seen or felt</span><span class="neutral">: </span>
+<span class="def"> if something disappears, it stops existing and can no longer be seen or felt</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Thousands of miles of rainforest are disappearing every year.</span>
 <span class="example"><span class="neutral">· </span>As the economy improves, workers' fears of being laid off have disappeared.</span></div></span></span><span class="section last">
 <span class="secheading">someone or something that you cannot find</span>
@@ -19878,19 +19878,19 @@ disappear
 <span class="example"><span class="neutral">· </span>The man had reported his girlfriend missing three days after she disappeared.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lost</span></span>
 <div class="content">
-<span class="def"> if something is lost , no-one knows where it is</span><span class="neutral">: </span>
+<span class="def"> if something is lost, no-one knows where it is</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've looked everywhere for the car keys. I think they must be lost.</span>
 <span class="example"><span class="neutral">· </span>Divers are searching for the plane's lost flight recorder.</span><span class="thespropform">get lost</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You haven't gotten my letter yet? It must have gotten lost in the mail.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">disappear</span></span>
 <div class="content">
-<span class="def"> if something or someone disappears , they cannot be found and you think they may have been stolen or may be in danger</span><span class="neutral">: </span>
+<span class="def"> if something or someone disappears, they cannot be found and you think they may have been stolen or may be in danger</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I thought I had a copy of the notes, but they seem to have disappeared somewhere.</span>
 <span class="example"><span class="neutral">· </span>The parents of an art student who disappeared in the middle of his exams have made an emotional plea for him to come home.</span><span class="thespropform">disappear from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The letter had mysteriously disappeared from the file overnight.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be nowhere to be seen/found</span></span>
 <div class="content">
-<span class="def"> if someone or something is nowhere to be seen or nowhere to be found , you have looked everywhere for them but still cannot find them</span><span class="neutral">: </span>
+<span class="def"> if someone or something is nowhere to be seen or nowhere to be found, you have looked everywhere for them but still cannot find them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Our tour guide was nowhere to be seen, so we set off to explore the city alone.</span>
 <span class="example"><span class="neutral">· </span>She'd looked everywhere for her glasses, but they were nowhere to be found.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">

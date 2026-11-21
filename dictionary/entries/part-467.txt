@@ -180,12 +180,12 @@ space
 <span class="example"><span class="neutral">· </span>Put the spare bed in here - it will be a tight squeeze but it's only temporary.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">tight</span></span>
 <div class="content">
-<span class="def"> if space is tight , there is not a lot of it</span><span class="neutral">: </span>
+<span class="def"> if space is tight, there is not a lot of it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We sell furniture specially designed for homes where space is tight.</span>
 <span class="example"><span class="neutral">· </span>I've never been very good at reversing into tight parking spaces.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cramped</span></span>
 <div class="content">
-<span class="def"> if a room or building is cramped , there is not enough space to be able to move around it comfortably</span><span class="neutral">: </span>
+<span class="def"> if a room or building is cramped, there is not enough space to be able to move around it comfortably</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Conditions on board ship were extremely cramped and uncomfortable.</span>
 <span class="example"><span class="neutral">· </span>I couldn't wait to move out of my cramped apartment.</span></div></span></span><span class="section">
 <span class="secheading">a space between two things</span>
@@ -5476,7 +5476,7 @@ spam
 <span class="example"><span class="neutral">· </span>I was getting so much spam mail that I changed my email address.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">bounce</span></span>
 <div class="content">
-<span class="def"> if an email message that you send bounces or is bounced , it is automatically returned to you because of a technical problem</span><span class="neutral">: </span>
+<span class="def"> if an email message that you send bounces or is bounced, it is automatically returned to you because of a technical problem</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She tried to mail him several times but the message always bounced.</span></div></span></span></span>
 <span class="entry">
 <span class="popheader popthes">WORD SETS</span>
@@ -9892,7 +9892,7 @@ spare
 <span class="secheading">available for someone to have or use</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">available</span></span>
 <div class="content">
-<span class="def"> if something is available , you can get it, buy it, or use it</span><span class="neutral">: </span>
+<span class="def"> if something is available, you can get it, buy it, or use it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There's no room for more books - we've used up all the available space.</span><span class="thespropform">available to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Grants are available to students who have high grades.</span><span class="thespropform">available from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The publication is available from the U.S. Department of Agriculture.</span><span class="thespropform">available at/in</span><span class="neutral">: </span>
@@ -9932,17 +9932,17 @@ spare
 <span class="example"><span class="neutral">· </span>She knew of a place where designer clothes were to be had at bargain prices.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be going</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span>
-<span class="def"> if something is going , it is available for anyone who wants it</span><span class="neutral">: </span>
+<span class="def"> if something is going, it is available for anyone who wants it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Is there any more wine going?</span>
 <span class="example"><span class="neutral">· </span>There aren't many jobs going in this part of the country.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at your disposal</span></span>
 <div class="content">
-<span class="def"> if something is at your disposal , someone has provided it for you to use whenever you want or in any way that you want</span><span class="neutral">: </span>
+<span class="def"> if something is at your disposal, someone has provided it for you to use whenever you want or in any way that you want</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We have ample money at our disposal to do this job right.</span>
 <span class="example"><span class="neutral">· </span>A limousine and driver were put at her disposal for the entire week.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be on tap</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
-<span class="def"> if something that you like or enjoy is on tap , it is available to you all the time so that you can have it whenever you want it</span><span class="neutral">: </span>
+<span class="def"> if something that you like or enjoy is on tap, it is available to you all the time so that you can have it whenever you want it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's a great place for a rest: food, music, alcohol - everything's on tap.</span>
 <span class="example"><span class="neutral">· </span>Some three hundred free outdoor shows are on tap during the weekend festival.</span></div></span></span><span class="section">
 <span class="secheading">time when you can do what you want</span>
@@ -10424,7 +10424,7 @@ spare
 <span class="secheading">before the usual or expected time</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">early</span></span>
 <div class="content">
-<span class="def"> if something happens early , it happens before the usual time or the most suitable time; if someone is early , they arrive before the time they are expected to</span><span class="neutral">: </span>
+<span class="def"> if something happens early, it happens before the usual time or the most suitable time; if someone is early, they arrive before the time they are expected to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I finished work early today.</span>
 <span class="example"><span class="neutral">· </span>If you plant the seeds too early they won't grow.</span>
 <span class="example"><span class="neutral">· </span>After an early lunch, we started the meeting at one o'clock.</span>
@@ -10450,7 +10450,7 @@ spare
 <span class="example"><span class="neutral">· </span>It is important to arrive in good time for your interview.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">with time to spare</span></span>
 <div class="content">
-<span class="def"> if you arrive somewhere or finish something with time to spare , you arrive or finish before the time when you have to arrive or finish</span><span class="neutral">: </span>
+<span class="def"> if you arrive somewhere or finish something with time to spare, you arrive or finish before the time when you have to arrive or finish</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>In spite of the bad traffic, we reached London with plenty of time to spare.</span><span class="thespropform">with ten minutes/half an hour etc to spare</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I finished the test with just two minutes to spare<span class="gloss"><span class="neutral"> (=</span>two minutes before the end<span class="neutral">)</span></span>.</span></div></span></span><span class="section">
 <span class="secheading">to have enough of something</span>
@@ -10548,13 +10548,13 @@ spare
 <span class="example"><span class="neutral">· </span>If Tracey leaves, I'll be the only girl left in the class.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be left over</span></span>
 <div class="content">
-<span class="def"> something that is left over , especially money or food, is still there after you have used everything that you need</span><span class="neutral">: </span>
+<span class="def"> something that is left over, especially money or food, is still there after you have used everything that you need</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I pay all the bills and save any money that is left over.</span><span class="thespropform">be left over from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Was there any food left over from the party?</span>
 <span class="example"><span class="neutral">· </span>Toy bears left over from an ad campaign will be donated to the children's hospital.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">remain</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> if something remains , it still exists or is still available after everything else has gone, been used, or been dealt with</span><span class="neutral">: </span>
+<span class="def"> if something remains, it still exists or is still available after everything else has gone, been used, or been dealt with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We have dealt with most things, but a few small problems remain.</span>
 <span class="example"><span class="neutral">· </span>Some elements of the old class system still remain.</span><span class="thespropform">remain of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Not much remained of the house after the fire.</span><span class="thespropform">remain to be done</span><span class="neutral">: </span>
@@ -10574,13 +10574,13 @@ spare
 <span class="example"><span class="neutral">· </span>The old barracks are still standing on the north side of the island.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">to spare</span></span>
 <div class="content">
-<span class="def"> if you have something such as money, time, or material to spare , there is some left after you have used as much as you need</span><span class="neutral">: </span>
+<span class="def"> if you have something such as money, time, or material to spare, there is some left after you have used as much as you need</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If you have time to spare, consider volunteering at your local school.</span><span class="thespropform">with something to spare</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We arrived at the station with only a few seconds to spare before the train left.</span>
 <span class="example"><span class="neutral">· </span>Russia is large enough that you could fit the United States inside it with room to spare.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">to go</span></span>
 <div class="content">
-<span class="def"> if you still have four miles, six hours, two years etc to go , you have that distance or length of time left before a journey or period of time is over</span><span class="neutral">: </span>
+<span class="def"> if you still have four miles, six hours, two years etc to go, you have that distance or length of time left before a journey or period of time is over</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Only another mile to go!</span>
 <span class="example"><span class="neutral">· </span>We've got another couple of hours to go before finishing.</span><span class="thespropform">with something to go</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Evans scored with only two minutes to go in the game.</span></div></span></span><span class="section last">
@@ -13751,18 +13751,18 @@ sparkle
 <span class="secheading">to shine with small bright points of light</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sparkle</span></span>
 <div class="content">
-<span class="def"> if something such as a jewel, water, or ice sparkles , it shines with many small, bright points of light, especially under the light</span><span class="neutral">: </span>
+<span class="def"> if something such as a jewel, water, or ice sparkles, it shines with many small, bright points of light, especially under the light</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She wore a diamond necklace, which sparkled in the light of the fire.</span>
 <span class="example"><span class="neutral">· </span>Dwayne's eyes sparkled as he laughed.</span>
 <span class="example"><span class="neutral">· </span>When the sun came up, the snow sparkled as if it were studded with millions of diamonds.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">twinkle</span></span>
 <div class="content">
-<span class="def"> if something such as a light, or a star twinkles , it shines in the dark or under the light with small points of light</span><span class="neutral">: </span>
+<span class="def"> if something such as a light, or a star twinkles, it shines in the dark or under the light with small points of light</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The lights of the town twinkled faintly in the distance.</span>
 <span class="example"><span class="neutral">· </span>Over her shoulder, the stars twinkled in the black sky. </span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">glitter</span></span>
 <div class="content">
-<span class="def"> if something such as a jewel, a star, or ice glitters , it shines attractively, especially under the light, with very bright, small points of light</span><span class="neutral">: </span>
+<span class="def"> if something such as a jewel, a star, or ice glitters, it shines attractively, especially under the light, with very bright, small points of light</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The frost glittered on the ground.</span>
 <span class="example"><span class="neutral">· </span>Jewels glittered in the dim light of the cave.</span>
 <span class="example"><span class="neutral">· </span>The chandelier glittered, its crystal teardrops like small golden suns.</span></div></span>
@@ -13773,7 +13773,7 @@ sparkle
 <span class="example"><span class="neutral">· </span>The lake shimmered in the moonlight.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">glisten</span></span>
 <div class="content">
-<span class="def"> if something glistens , it shines because it is wet or oily and shines the light back from its surface</span><span class="neutral">: </span>
+<span class="def"> if something glistens, it shines because it is wet or oily and shines the light back from its surface</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The grey roofs glistened after the rain.</span><span class="thespropform">glisten with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When we finished the set, Katie's face was red and glistening with sweat.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
@@ -13929,7 +13929,7 @@ sparkling
 <span class="example"><span class="neutral">· </span>Would you like that still or sparkling, madam?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flat</span></span>
 <div class="content">
-<span class="def"> if a drink that should contain gas is flat , there is no gas left in and it is not pleasant to drink</span><span class="neutral">: </span>
+<span class="def"> if a drink that should contain gas is flat, there is no gas left in and it is not pleasant to drink</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I don't know why some English people prefer flat beer.</span><span class="thespropform">go flat</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>That champagne must have gone flat by now.</span></div></span></span></span>
 <span class="entry">
@@ -15122,7 +15122,7 @@ sparse
 <span class="example"><span class="neutral">· </span>Every year more than three hundred students enter this program but only a small minority will go on to become lawyers.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sparse</span></span>
 <div class="content">
-<span class="def"> if something is sparse , there are only very small amounts of it, especially spread over a large area</span><span class="neutral">: </span>
+<span class="def"> if something is sparse, there are only very small amounts of it, especially spread over a large area</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>sparse traffic</span>
 <span class="example"><span class="neutral">· </span>Trees are sparse in this part of the world because of the continuous wind that blows across the plains.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
@@ -15233,7 +15233,7 @@ sparsely
 <span class="example"><span class="neutral">· </span>Every year more than three hundred students enter this program but only a small minority will go on to become lawyers.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sparse</span></span>
 <div class="content">
-<span class="def"> if something is sparse , there are only very small amounts of it, especially spread over a large area</span><span class="neutral">: </span>
+<span class="def"> if something is sparse, there are only very small amounts of it, especially spread over a large area</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>sparse traffic</span>
 <span class="example"><span class="neutral">· </span>Trees are sparse in this part of the world because of the continuous wind that blows across the plains.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
@@ -15344,7 +15344,7 @@ sparseness
 <span class="example"><span class="neutral">· </span>Every year more than three hundred students enter this program but only a small minority will go on to become lawyers.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sparse</span></span>
 <div class="content">
-<span class="def"> if something is sparse , there are only very small amounts of it, especially spread over a large area</span><span class="neutral">: </span>
+<span class="def"> if something is sparse, there are only very small amounts of it, especially spread over a large area</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>sparse traffic</span>
 <span class="example"><span class="neutral">· </span>Trees are sparse in this part of the world because of the continuous wind that blows across the plains.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
@@ -20284,7 +20284,7 @@ speak
 <span class="example"><span class="neutral">· </span>Federal authorities gave Alascom verbal approval to begin the project.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">by word of mouth</span></span>
 <div class="content">
-<span class="def"> if you find something out by word of mouth , you find it out because someone tells you, not because you have seen it advertised, read about it in a newspaper etc</span><span class="neutral">: </span>
+<span class="def"> if you find something out by word of mouth, you find it out because someone tells you, not because you have seen it advertised, read about it in a newspaper etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He learned about the job by word of mouth.</span>
 <span class="example"><span class="neutral">· </span>The tribe's history was passed on by word of mouth.</span></div></span></span><span class="section">
 <span class="secheading">the ability to speak</span>
@@ -20384,7 +20384,7 @@ speak
 <span class="example"><span class="neutral">· </span>By the time the dentist had finished almost none of the existing tooth remained.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">no ... to speak of</span></span>
 <div class="content">
-<span class="def"> if there is no rain, food, oil, etc to speak of , there is almost none and not enough to have any effect</span><span class="neutral">: </span>
+<span class="def"> if there is no rain, food, oil, etc to speak of, there is almost none and not enough to have any effect</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There had been no rain to speak of for ten weeks and the garden was dying.</span><span class="thespropform">none to speak of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There's no fuel oil left - none to speak of, anyway.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">trace</span></span>
@@ -20405,7 +20405,7 @@ speak
 <span class="example"><span class="neutral">· </span>a blindingly obvious mistake</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">speaks for itself</span></span>
 <div class="content">
-<span class="def"> if you say that a fact speaks for itself , you mean it shows that something is so obviously good or obviously bad that you do not need to tell people how good or bad it is</span><span class="neutral">: </span>
+<span class="def"> if you say that a fact speaks for itself, you mean it shows that something is so obviously good or obviously bad that you do not need to tell people how good or bad it is</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The quality of our products speaks for itself.</span>
 <span class="example"><span class="neutral">· </span>The fact that so many parents refuse to send their children to the school speaks for itself.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">self-evident</span></span>
@@ -20439,7 +20439,7 @@ speak
 <span class="example"><span class="neutral">· </span>Their house is on the left. It has a pink door. You can't miss it.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be staring somebody in the face</span></span>
 <div class="content">
-<span class="def"> if something such as a solution to a problem is staring you in the face , it is very obvious - use this especially when someone does not notice or realize something even though it is very obvious</span><span class="neutral">: </span>
+<span class="def"> if something such as a solution to a problem is staring you in the face, it is very obvious - use this especially when someone does not notice or realize something even though it is very obvious</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The solution was staring me in the face.</span>
 <span class="example"><span class="neutral">· </span>The answer had been staring him in the face for months.</span></div></span></span><span class="section">
 <span class="secheading">to praise someone or something</span>
@@ -20672,12 +20672,12 @@ speak
 <span class="example"><span class="neutral">· </span>When Claire and Andy aren't speaking, she usually calls me up to complain.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not be on speaking terms</span></span>
 <div class="content">
-<span class="def"> if two people are not on speaking terms , their relationship has become so unfriendly that they refuse to talk to each other</span><span class="neutral">: </span>
+<span class="def"> if two people are not on speaking terms, their relationship has become so unfriendly that they refuse to talk to each other</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She wasn't on speaking terms with Rachel for several weeks afterwards.</span>
 <span class="example"><span class="neutral">· </span>By the end of the year, the two old friends were no longer on speaking terms.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">send somebody to Coventry</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
-<span class="def"> if a group of people send someone to Coventry , they refuse to talk to that person as a way of punishing them for something</span><span class="neutral">: </span>
+<span class="def"> if a group of people send someone to Coventry, they refuse to talk to that person as a way of punishing them for something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I don't know why they won't talk to me. I didn't know I'd been sent to Coventry.</span>
 <span class="example"><span class="neutral">· </span>When he refused to join the strike, Joe's mates sent him to Coventry for three weeks.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">the silent treatment</span></span>
@@ -20738,7 +20738,7 @@ speak
 <span class="example"><span class="neutral">· </span>If you think your boss doesn't like you, have a heart-to-heart talk with her.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">talk shop</span></span>
 <div class="content">
-<span class="def"> if two or more people who do the same work talk shop , they have a conversation about their work on a social occasion</span><span class="neutral">: </span>
+<span class="def"> if two or more people who do the same work talk shop, they have a conversation about their work on a social occasion</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I don't want to go out to dinner with him and his lawyer friends - all they ever do is talk shop.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">talk turkey</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">American informal</span>

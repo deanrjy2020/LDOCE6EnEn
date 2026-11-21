@@ -124,7 +124,7 @@ class LlaYourNewsTests(unittest.TestCase):
         expected = (
             '<span class="exp display">come at the right time/come at a good time</span></span>\n'
             '<div class="content">\n'
-            '<span class="def"> if something comes at the right time or comes at a good time , it happens when you need or want it to happen</span><span class="neutral">: </span>\n'
+            '<span class="def"> if something comes at the right time or comes at a good time, it happens when you need or want it to happen</span><span class="neutral">: </span>\n'
             '<span class="example"><span class="neutral">\u00b7 </span>'
             'I lost my job last month, so this offer has come at just the right time.</span>\n'
             '<span class="example"><span class="neutral">\u00b7 </span>'

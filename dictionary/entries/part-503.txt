@@ -179,12 +179,12 @@ tender
 <span class="example"><span class="neutral">· </span>Now I'm going to press down on several places around your knee, and you tell me when it feels tender.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hurt</span></span>
 <div class="content">
-<span class="def"> if a part of your body hurts , you feel pain in it, for example because you have hit it or cut it, or because you are ill</span><span class="neutral">: </span>
+<span class="def"> if a part of your body hurts, you feel pain in it, for example because you have hit it or cut it, or because you are ill</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My neck felt stiff and my shoulder hurt.</span>
 <span class="example"><span class="neutral">· </span>I fell and banged my knee, and it really hurts.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">ache</span></span>
 <div class="content">
-<span class="def"> if a part of your body aches , you feel a pain in it that is continuous but not very strong - use this about pains in your arms, legs, or back, or in your head or stomach</span><span class="neutral">: </span>
+<span class="def"> if a part of your body aches, you feel a pain in it that is continuous but not very strong - use this about pains in your arms, legs, or back, or in your head or stomach</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My arms ached from carrying all the groceries.</span>
 <span class="example"><span class="neutral">· </span>She felt hot and her head was beginning to ache.</span>
 <span class="example"><span class="neutral">· </span>I went to dance class last week, and I've been aching ever since.</span></div></span>
@@ -2388,12 +2388,12 @@ tenderly
 <span class="example"><span class="neutral">· </span>Now I'm going to press down on several places around your knee, and you tell me when it feels tender.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hurt</span></span>
 <div class="content">
-<span class="def"> if a part of your body hurts , you feel pain in it, for example because you have hit it or cut it, or because you are ill</span><span class="neutral">: </span>
+<span class="def"> if a part of your body hurts, you feel pain in it, for example because you have hit it or cut it, or because you are ill</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My neck felt stiff and my shoulder hurt.</span>
 <span class="example"><span class="neutral">· </span>I fell and banged my knee, and it really hurts.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">ache</span></span>
 <div class="content">
-<span class="def"> if a part of your body aches , you feel a pain in it that is continuous but not very strong - use this about pains in your arms, legs, or back, or in your head or stomach</span><span class="neutral">: </span>
+<span class="def"> if a part of your body aches, you feel a pain in it that is continuous but not very strong - use this about pains in your arms, legs, or back, or in your head or stomach</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My arms ached from carrying all the groceries.</span>
 <span class="example"><span class="neutral">· </span>She felt hot and her head was beginning to ache.</span>
 <span class="example"><span class="neutral">· </span>I went to dance class last week, and I've been aching ever since.</span></div></span>
@@ -3460,12 +3460,12 @@ tenderness
 <span class="example"><span class="neutral">· </span>Now I'm going to press down on several places around your knee, and you tell me when it feels tender.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hurt</span></span>
 <div class="content">
-<span class="def"> if a part of your body hurts , you feel pain in it, for example because you have hit it or cut it, or because you are ill</span><span class="neutral">: </span>
+<span class="def"> if a part of your body hurts, you feel pain in it, for example because you have hit it or cut it, or because you are ill</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My neck felt stiff and my shoulder hurt.</span>
 <span class="example"><span class="neutral">· </span>I fell and banged my knee, and it really hurts.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">ache</span></span>
 <div class="content">
-<span class="def"> if a part of your body aches , you feel a pain in it that is continuous but not very strong - use this about pains in your arms, legs, or back, or in your head or stomach</span><span class="neutral">: </span>
+<span class="def"> if a part of your body aches, you feel a pain in it that is continuous but not very strong - use this about pains in your arms, legs, or back, or in your head or stomach</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My arms ached from carrying all the groceries.</span>
 <span class="example"><span class="neutral">· </span>She felt hot and her head was beginning to ache.</span>
 <span class="example"><span class="neutral">· </span>I went to dance class last week, and I've been aching ever since.</span></div></span>
@@ -9267,7 +9267,7 @@ tense
 <span class="example"><span class="neutral">· </span>Investors are jittery due to uncertainty about interest rates.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">on edge</span></span>
 <div class="content">
-<span class="def"> if someone is on edge or if their nerves are on edge , they are nervous and likely to become angry or upset very easily</span><span class="neutral">: </span>
+<span class="def"> if someone is on edge or if their nerves are on edge, they are nervous and likely to become angry or upset very easily</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Jerry had had a hard day and his nerves were on edge.</span>
 <span class="example"><span class="neutral">· </span>As reports of robberies continued to appear in the press, the whole community was increasingly on edge.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">uneasy</span></span>
@@ -9875,7 +9875,7 @@ tensely
 <span class="example"><span class="neutral">· </span>Investors are jittery due to uncertainty about interest rates.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">on edge</span></span>
 <div class="content">
-<span class="def"> if someone is on edge or if their nerves are on edge , they are nervous and likely to become angry or upset very easily</span><span class="neutral">: </span>
+<span class="def"> if someone is on edge or if their nerves are on edge, they are nervous and likely to become angry or upset very easily</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Jerry had had a hard day and his nerves were on edge.</span>
 <span class="example"><span class="neutral">· </span>As reports of robberies continued to appear in the press, the whole community was increasingly on edge.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">uneasy</span></span>
@@ -10151,7 +10151,7 @@ tenseness
 <span class="example"><span class="neutral">· </span>Investors are jittery due to uncertainty about interest rates.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">on edge</span></span>
 <div class="content">
-<span class="def"> if someone is on edge or if their nerves are on edge , they are nervous and likely to become angry or upset very easily</span><span class="neutral">: </span>
+<span class="def"> if someone is on edge or if their nerves are on edge, they are nervous and likely to become angry or upset very easily</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Jerry had had a hard day and his nerves were on edge.</span>
 <span class="example"><span class="neutral">· </span>As reports of robberies continued to appear in the press, the whole community was increasingly on edge.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">uneasy</span></span>
@@ -12485,7 +12485,7 @@ tenterhooks
 <span class="example"><span class="neutral">· </span>I can't wait for the football season to start.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">thrilled</span></span>
 <div class="content">
-<span class="def"> very excited , happy, and pleased</span><span class="thespropform"><span class="neutral">: </span>thrilled to do something</span><span class="neutral">: </span>
+<span class="def"> very excited, happy, and pleased</span><span class="thespropform"><span class="neutral">: </span>thrilled to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'm thrilled to be here tonight.</span><span class="thespropform">thrilled with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Chester's absolutely thrilled with his baby daughter.</span><span class="thespropform">thrilled at/by</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was thrilled at the idea of flying to Europe.</span><span class="thespropform">thrilled to bits<span class="registerlab">British spoken</span> thrilled to death/pieces<span class="neutral"> </span><span class="registerlab">American spoken</span></span><span class="gloss"><span class="neutral"> (=</span>very thrilled<span class="neutral">)</span></span><span class="neutral">: </span>
@@ -12502,7 +12502,7 @@ tenterhooks
 <span class="example"><span class="neutral">· </span>Nothing gets the crowd or the players pumped up more than a good slam dunk.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be buzzing (with excitement)</span></span>
 <div class="content">
-<span class="def"> if a place is buzzing with excitement , people are very excited, especially because something is about to happen</span><span class="neutral">: </span>
+<span class="def"> if a place is buzzing with excitement, people are very excited, especially because something is about to happen</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The crowd was buzzing as everyone waited for the band to come on stage.</span>
 <span class="example"><span class="neutral">· </span>The new stadium has sports fans buzzing with excitement.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be on the edge of your seat</span></span>
@@ -12517,7 +12517,7 @@ tenterhooks
 <span class="example"><span class="neutral">· </span>Agatha Christie keeps the reader on tenterhooks until the final pages of the story.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be at/reach fever pitch</span></span>
 <div class="content">
-<span class="def"> if the feeling among a large group of people is at or reaches fever pitch , they are all extremely excited</span><span class="neutral">: </span>
+<span class="def"> if the feeling among a large group of people is at or reaches fever pitch, they are all extremely excited</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The anticipation surrounding the band's arrival is now at fever pitch.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Phrases</span>
 <div class="at-link">
 <span class="entry">
@@ -18781,7 +18781,7 @@ terminate
 <span class="example"><span class="neutral">· </span>Libby had still not recovered from the shock of giving birth to a stillborn child.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be born dead</span></span>
 <div class="content">
-<span class="def"> if a baby is born dead , it is not alive when it is born</span><span class="neutral">: </span>
+<span class="def"> if a baby is born dead, it is not alive when it is born</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The doctor told them that there was a danger their baby would be born dead or brain damaged.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">abortion</span></span>
 <div class="content">

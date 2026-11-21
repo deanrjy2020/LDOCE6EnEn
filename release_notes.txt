@@ -136,6 +136,9 @@ vYYYY.MM.DD (next release)
 23, 标点前空格第 6 批: 修复 in the right ballpark, say yes, be carried, by mistake 的 4 个释义, 同步 21 个分片中 26 个词条的 28 处正文及 LLA 导出.
 - 仅删除所选短语后逗号前的多余空格, 保留标签及其他文本.
 
+24, 统一修复剩余词后逗号前的 ASCII 空格: 562 个分片共 13,316 处, 涉及 4,239 个词头; 同步 LLA 导出.
+- 保留所有 HTML 标签、属性、其他字符及行尾; 不修改脚本或样式内容. 同一 commit 提交全部确认范围.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

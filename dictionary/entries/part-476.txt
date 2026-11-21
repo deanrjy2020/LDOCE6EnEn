@@ -98,7 +98,7 @@ starve
 <span class="example"><span class="neutral">· </span>Unless these people get food in the next two weeks they will starve to death.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hungry</span></span>
 <div class="content">
-<span class="def"> if people are hungry , they need food but do not have enough food to eat over a long period of time</span><span class="neutral">: </span>
+<span class="def"> if people are hungry, they need food but do not have enough food to eat over a long period of time</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My children are hungry, I need a job.</span>
 <span class="example"><span class="neutral">· </span>Hungry people crowded around the relief wagon for food. </span><span class="thespropform">go hungry</span><span class="gloss"><span class="neutral"> (=</span>not get food to eat<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If the crops fail again this year thousands of people will go hungry.</span></div></span>
@@ -1348,7 +1348,7 @@ state
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">vary</span></span>
 <div class="content">
 <span class="def"> to change often</span>
-<span class="def"> if something varies , it changes according to what the situation is</span><span class="neutral">: </span>
+<span class="def"> if something varies, it changes according to what the situation is</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Ticket prices to New York vary, depending on the time of year.</span><span class="thespropform">vary from....to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Driving regulations vary from state to state.</span><span class="thespropform">vary considerably/enormously/greatly</span><span class="gloss"><span class="neutral"> (=</span>change a lot<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Her income varies considerably from one month to the next.</span><span class="thespropform">vary in price/quality/size etc</span><span class="neutral">: </span>
@@ -1357,13 +1357,13 @@ state
 <span class="example"><span class="neutral">· </span>It hadn't been established where we'd all sleep - the location seemed to vary from night to night.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fluctuate</span></span>
 <div class="content">
-<span class="def"> if something such as a price or amount fluctuates , it changes very often from a high level to a low one and back again</span><span class="neutral">: </span>
+<span class="def"> if something such as a price or amount fluctuates, it changes very often from a high level to a low one and back again</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The car industry's annual production fluctuates between 5.1 million and 9.2 million vehicles.</span>
 <span class="example"><span class="neutral">· </span>Cholesterol levels in the blood fluctuate in the course of a day.</span><span class="thespropform">fluctuate wildly</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Share prices on the New York Stock Exchange often fluctuate wildly.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be in flux/be in a state of flux</span></span>
 <div class="content">
-<span class="def"> if something such as a system or a set of ideas is in flux or in a state of flux , it is changing a lot all the time, especially in a confusing way, so that you do not know what it will finally be like</span><span class="neutral">: </span>
+<span class="def"> if something such as a system or a set of ideas is in flux or in a state of flux, it is changing a lot all the time, especially in a confusing way, so that you do not know what it will finally be like</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The computer industry is in constant flux, responding all the time to changes in technology.</span>
 <span class="example"><span class="neutral">· </span>Our education programme is in a state of flux, as new approaches are being developed.</span></div></span></span><span class="section">
 <span class="secheading">the condition of something</span>
@@ -2696,7 +2696,7 @@ state
 <span class="example"><span class="neutral">· </span>public sector employees</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">state</span></span>
 <div class="content">
-<span class="def"> owned, controlled, or paid for by the government. In the US state usually refers to the government of a particular state , not the national government</span><span class="neutral">: </span>
+<span class="def"> owned, controlled, or paid for by the government. In the US state usually refers to the government of a particular state, not the national government</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The government has promised increased spending on the state education system.</span>
 <span class="example"><span class="neutral">· </span>China's state radio station</span>
 <span class="example"><span class="neutral">· </span>Britain's state aid for industry generally falls far short of the sums seen in other countries.</span></div></span>
@@ -7329,7 +7329,7 @@ state-of-the-art
 <span class="example"><span class="neutral">· </span>The movie was made with state-of-the-art computer graphics.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be ahead of its time</span></span>
 <div class="content">
-<span class="def"> if something is ahead of its time , it is new and very different from other things of a similar type - use this especially about things that people do not understand or like at first, but later realize how good they are</span><span class="neutral">: </span>
+<span class="def"> if something is ahead of its time, it is new and very different from other things of a similar type - use this especially about things that people do not understand or like at first, but later realize how good they are</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Vortex graphics system was ahead of its time. Few were sold but it strongly influenced later designs.</span>
 <span class="example"><span class="neutral">· </span>Bonner's research in particle physics was ahead of its time and widely misunderstood.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at the leading edge of/cutting edge of</span></span>
@@ -15646,12 +15646,12 @@ statute book
 <span class="secheading">ways of saying that a law is officially accepted</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">become law</span></span>
 <div class="content">
-<span class="def"> if a new or suggested law becomes law , it is officially accepted and starts to exist</span><span class="neutral">: </span>
+<span class="def"> if a new or suggested law becomes law, it is officially accepted and starts to exist</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Education Bill finally became law last month.</span>
 <span class="example"><span class="neutral">· </span>Until the Food Protection Bill became law, the ministry had no power to ban dangerous pesticides.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get onto/reach the statute book</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">be on the books</span><span class="neutral"> </span><span class="registerlab">American</span></span>
-<span class="def"> if a law gets onto the statute book , it officially becomes a law</span><span class="neutral">: </span>
+<span class="def"> if a law gets onto the statute book, it officially becomes a law</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Employment Bill was passed in 1982 but did not reach the statute book until 1984.</span>
 <span class="example"><span class="neutral">· </span>The laws have been on the books for decades, but city officials failed to enforce them.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Phrases</span>
 <div class="at-link">
@@ -17004,13 +17004,13 @@ statutorily
 <span class="example"><span class="neutral">· </span>The court will rule on whether the prisoner's constitutional rights were violated.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">according to the law</span></span>
 <div class="content">
-<span class="def"> if something is done according to the law , it is done as the law says it should be</span><span class="neutral">: </span>
+<span class="def"> if something is done according to the law, it is done as the law says it should be</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The police must ensure that all interviews and interrogations are carried out according to the law.</span>
 <span class="example"><span class="neutral">· </span>Islamic court officials said the men would be tried according to Sharia Muslim law.</span>
 <span class="example"><span class="neutral">· </span>According to Singapore law, the immigration officers were within their rights to refuse me admission.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">by law</span></span>
 <div class="content">
-<span class="def"> if something must be done by law , it must legally be done</span><span class="neutral">: </span>
+<span class="def"> if something must be done by law, it must legally be done</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>By law, the purchase must be completed within a month after the contracts are signed.</span><span class="thespropform">be required/allowed by law</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The wearing of seat belts in cars is required by law.</span>
 <span class="example"><span class="neutral">· </span>Donations must not exceed the limits that are allowed by law. </span>
@@ -17970,13 +17970,13 @@ statutory
 <span class="example"><span class="neutral">· </span>The court will rule on whether the prisoner's constitutional rights were violated.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">according to the law</span></span>
 <div class="content">
-<span class="def"> if something is done according to the law , it is done as the law says it should be</span><span class="neutral">: </span>
+<span class="def"> if something is done according to the law, it is done as the law says it should be</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The police must ensure that all interviews and interrogations are carried out according to the law.</span>
 <span class="example"><span class="neutral">· </span>Islamic court officials said the men would be tried according to Sharia Muslim law.</span>
 <span class="example"><span class="neutral">· </span>According to Singapore law, the immigration officers were within their rights to refuse me admission.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">by law</span></span>
 <div class="content">
-<span class="def"> if something must be done by law , it must legally be done</span><span class="neutral">: </span>
+<span class="def"> if something must be done by law, it must legally be done</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>By law, the purchase must be completed within a month after the contracts are signed.</span><span class="thespropform">be required/allowed by law</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The wearing of seat belts in cars is required by law.</span>
 <span class="example"><span class="neutral">· </span>Donations must not exceed the limits that are allowed by law. </span>

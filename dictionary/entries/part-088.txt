@@ -90,33 +90,33 @@ collapse
 <span class="example"><span class="neutral">· </span>I can't find my passport - it must have fallen out of my pocket.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fall over</span></span>
 <div class="content">
-<span class="def"> if a tall object falls over , it falls onto its side from an upright position</span><span class="neutral">: </span>
+<span class="def"> if a tall object falls over, it falls onto its side from an upright position</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>That bookcase looks as if it's about to fall over.</span>
 <span class="example"><span class="neutral">· </span>There was no wind; the tree just fell over.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fall down</span></span>
 <div class="content">
-<span class="def"> if a building, wall, or fence falls down , part or all of it falls to the ground, because it is in bad condition or because it has been damaged</span><span class="neutral">: </span>
+<span class="def"> if a building, wall, or fence falls down, part or all of it falls to the ground, because it is in bad condition or because it has been damaged</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A boy was injured yesterday when part of a wall fell down near to where he was playing.</span>
 <span class="example"><span class="neutral">· </span>A large tree fell down during a windstorm and damaged our car.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">collapse</span></span>
 <div class="content">
-<span class="def"> if a building, wall etc collapses , it suddenly falls down, especially because of a sudden pressure</span><span class="neutral">: </span>
+<span class="def"> if a building, wall etc collapses, it suddenly falls down, especially because of a sudden pressure</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Our tent collapsed in the middle of the night.</span>
 <span class="example"><span class="neutral">· </span>The building was badly damaged in the explosion, and rescue workers are worried that it may collapse.</span>
 <span class="example"><span class="neutral">· </span>Minutes later the second tower collapsed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fall in</span></span>
 <div class="content">
-<span class="def"> if a roof falls in , it falls to the ground inside the building</span><span class="neutral">: </span>
+<span class="def"> if a roof falls in, it falls to the ground inside the building</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>During the hurricane the roof fell in.</span><span class="thespropform">fall in on</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We need to fix the ceiling before it falls in on us.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cave in</span></span>
 <div class="content">
-<span class="def"> if a roof, wall etc caves in , it suddenly and heavily falls inwards especially because it is weak and in bad condition</span><span class="neutral">: </span>
+<span class="def"> if a roof, wall etc caves in, it suddenly and heavily falls inwards especially because it is weak and in bad condition</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The roof has caved in, so the whole building has been declared unsafe.</span><span class="thespropform">cave in on</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Wooden beams support the roof, preventing it from caving in on the miners.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">topple over</span></span>
 <div class="content">
-<span class="def"> if something topples over , it moves unsteadily backwards and forwards then falls to the ground</span><span class="neutral">: </span>
+<span class="def"> if something topples over, it moves unsteadily backwards and forwards then falls to the ground</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The little boy put one more brick on the tower and it toppled over.</span>
 <span class="example"><span class="neutral">· </span>That plant's going to topple over if you don't put it in a bigger pot.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">tip over</span></span>
@@ -139,7 +139,7 @@ collapse
 <span class="example"><span class="neutral">· </span>The pavement was slippery and it was easy to fall over.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have a fall</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
-<span class="def"> if someone, especially an old person, has a fall , they fall and hurt themselves</span><span class="neutral">: </span>
+<span class="def"> if someone, especially an old person, has a fall, they fall and hurt themselves</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My neighbour has had a fall and broken a rib.</span>
 <span class="example"><span class="neutral">· </span>Grandma had a bad fall in the snow that winter.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">tumble</span></span>
@@ -3713,13 +3713,13 @@ collect
 <span class="secheading">when people come together to make a crowd</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">gather</span></span>
 <div class="content">
-<span class="def"> if people gather , they meet or come together and form a crowd</span><span class="neutral">: </span>
+<span class="def"> if people gather, they meet or come together and form a crowd</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>By the time the president arrived, a large crowd had gathered.</span><span class="thespropform">gather around/at/in etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Angry workers were gathering on the steps of City Hall.</span>
 <span class="example"><span class="neutral">· </span>A crowd gathered around to watch the fight.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">form</span></span>
 <div class="content">
-<span class="def"> if a crowd forms , more and more people join a group of people who are already watching or listening to something</span><span class="neutral">: </span>
+<span class="def"> if a crowd forms, more and more people join a group of people who are already watching or listening to something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A crowd was beginning to form at the scene of the accident.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">congregate</span></span>
 <div class="content">
@@ -3733,7 +3733,7 @@ collect
 <span class="example"><span class="neutral">· </span>About 20,000 motorcyclists will converge on Milwaukee this weekend, to celebrate the 90th birthday of the Harley Davidson bike company.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">collect</span></span>
 <div class="content">
-<span class="def"> if a crowd collects , people gradually come together so that there is a crowd, usually because they stop to watch or listen to something</span><span class="neutral">: </span>
+<span class="def"> if a crowd collects, people gradually come together so that there is a crowd, usually because they stop to watch or listen to something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>An hour or so before the press conference, a crowd began to collect outside the building.</span>
 <span class="example"><span class="neutral">· </span>A crowd was starting to collect outside the theatre to await the arrival of the prime minister.</span></div></span></span><span class="section">
 <span class="secheading">to get a large number of things from several different places or people</span>
@@ -3769,12 +3769,12 @@ collect
 <span class="example"><span class="neutral">· </span> Fertilizers can contain salts that build up in the soil.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pile up</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
-<span class="def"> if something such as work or debt piles up , it increases as more is added to it until there is a large quantity of it</span><span class="neutral">: </span>
+<span class="def"> if something such as work or debt piles up, it increases as more is added to it until there is a large quantity of it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The work just keeps on piling up and makes me want to scream.</span>
 <span class="example"><span class="neutral">· </span>As her debts piled up, she came close to a nervous breakdown.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mount up</span></span>
 <div class="content">
-<span class="def"> if prices, costs, debts etc mount up , they increase as more is added over a period of time, and cause more and more problems</span><span class="neutral">: </span>
+<span class="def"> if prices, costs, debts etc mount up, they increase as more is added over a period of time, and cause more and more problems</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She finally had to go back to work to pay the bills that were mounting up.</span>
 <span class="example"><span class="neutral">· </span>The national debt has mounted up, growing to $1 trillion since Clinton took office.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">collect</span></span>
@@ -4945,7 +4945,7 @@ collection
 <span class="example"><span class="neutral">· </span>Although students receive government grants, parents are still expected to pay towards living costs.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have a whip-round</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span>
-<span class="def"> if a group of people have a whip-round , everyone in the group immediately gives some money in order to buy something with the total amount that is collected</span><span class="neutral">: </span>
+<span class="def"> if a group of people have a whip-round, everyone in the group immediately gives some money in order to buy something with the total amount that is collected</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's Sally's birthday tomorrow. We'd better have a whip-round so we can get her a present.</span></div></span></span><span class="section">
 <span class="secheading">a number of things thought of as a group</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">group</span></span>
@@ -5810,7 +5810,7 @@ collective
 <span class="example"><span class="neutral">· </span>It is not easy to write a song that has universal appeal.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">unanimous</span></span>
 <div class="content">
-<span class="def"> if a group of people or a decision they make is unanimous , all the members of the group agree about something</span><span class="neutral">: </span>
+<span class="def"> if a group of people or a decision they make is unanimous, all the members of the group agree about something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Many party members agreed with their leader, but they certainly weren't unanimous.</span><span class="thespropform">somebody is unanimous that</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Medical opinion is unanimous that John's condition is unlikely to improve.</span><span class="thespropform">somebody is unanimous in (doing) something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The meeting was unanimous in adopting the proposals.</span><span class="thespropform">unanimous decision/agreement/verdict etc</span><span class="gloss"><span class="neutral"> (=</span>a decision that everyone in a group agrees on<span class="neutral">)</span></span><span class="neutral">: </span>
@@ -6499,12 +6499,12 @@ collectively
 <span class="example"><span class="neutral">· </span>The police and army worked together to track down the terrorists.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">side by side</span></span>
 <div class="content">
-<span class="def"> if two groups work or fight side by side , they work closely together to achieve something, even though there may be big differences between them</span><span class="neutral">: </span>
+<span class="def"> if two groups work or fight side by side, they work closely together to achieve something, even though there may be big differences between them</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was a strange situation with Washington, Pretoria and Peking fighting side by side.</span><span class="thespropform">side by side with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Soldiers worked side by side with civilians to rebuild the city.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">collectively</span></span>
 <div class="content">
-<span class="def"> if people do something collectively , they do it by working together as equal members of an organized group</span><span class="neutral">: </span>
+<span class="def"> if people do something collectively, they do it by working together as equal members of an organized group</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The team collectively must decide what resources they need and how they are to be used.</span>
 <span class="example"><span class="neutral">· </span>Individually, people have little power, but collectively they can be more influential.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">jointly</span></span>
@@ -8543,7 +8543,7 @@ collide
 <span class="example"><span class="neutral">· </span>Kids raced around the playground, banging into each other, screaming, and letting off steam.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">collide</span></span>
 <div class="content">
-<span class="def"> if two people or things collide , they accidentally hit each other when they are moving in different directions</span><span class="neutral">: </span>
+<span class="def"> if two people or things collide, they accidentally hit each other when they are moving in different directions</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Barker and Mason collided while going for the ball.</span>
 <span class="example"><span class="neutral">· </span>When the plates of land that form the earth collide or slide past each other, earthquakes result.</span><span class="thespropform">collide with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I backed out of the door and promptly collided with someone. 'I'm sorry,' I said.</span></div></span>
@@ -8589,7 +8589,7 @@ collide
 <span class="example"><span class="neutral">· </span>When the driver fell asleep, the bus ploughed into a line of traffic.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">collide</span></span>
 <div class="content">
-<span class="def"> if two vehicles collide , they hit each other when they are moving in opposite directions</span><span class="neutral">: </span>
+<span class="def"> if two vehicles collide, they hit each other when they are moving in opposite directions</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Four or five cars had collided in the fog.</span><span class="thespropform">collide with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The transport helicopter he was in collided with another and crashed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">ram</span></span>
@@ -11986,7 +11986,7 @@ colon
 <span class="def"> the sign ; that is used to separate words in a list, or different parts of a sentence that can be understood separately</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">comma</span></span>
 <div class="content">
-<span class="def"> the sign , that is used to separate things in a list, or between two clauses in a sentence</span></div></span>
+<span class="def"> the sign, that is used to separate things in a list, or between two clauses in a sentence</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hyphen</span></span>
 <div class="content">
 <span class="def"> the sign – that is used to join words or syllables</span></div></span>
@@ -17143,7 +17143,7 @@ colour
 <span class="example"><span class="neutral">· </span>Mrs Singh preferred saris in pastel colours, such as salmon pink.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">faded</span></span>
 <div class="content">
-<span class="def"> if something is faded , it is a lighter colour than it was originally because of being affected by the sun, washing, or age</span><span class="neutral">: </span>
+<span class="def"> if something is faded, it is a lighter colour than it was originally because of being affected by the sun, washing, or age</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The woman wore a faded blue dress and old brown sandals.</span>
 <span class="example"><span class="neutral">· </span>Joe dropped a faded newspaper picture on Woodward's desk.</span></div></span></span><span class="section">
 <span class="secheading">dark colours</span>
@@ -17210,12 +17210,12 @@ colour
 <span class="secheading">to lose colour</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fade</span></span>
 <div class="content">
-<span class="def"> if a colour or coloured material fades , its colour becomes paler, for example because it has been in sunlight for a long time</span><span class="neutral">: </span>
+<span class="def"> if a colour or coloured material fades, its colour becomes paler, for example because it has been in sunlight for a long time</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Over the years the green paint had faded.</span>
 <span class="example"><span class="neutral">· </span>Your natural hair colour begins to fade as you grow older, and eventually you go grey.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lose its colour</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">lose its color</span><span class="neutral"> </span><span class="registerlab">American</span></span>
-<span class="def"> if a material or object loses its colour , the colour comes out of it, especially because of the effects of washing or sunlight</span><span class="neutral">: </span>
+<span class="def"> if a material or object loses its colour, the colour comes out of it, especially because of the effects of washing or sunlight</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Will this shirt lose its colour if you wash it?</span>
 <span class="example"><span class="neutral">· </span>Red onions lose their color when cooked.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">run</span></span>
@@ -18467,7 +18467,7 @@ colour
 <span class="example"><span class="neutral">· </span>Mrs Singh preferred saris in pastel colours, such as salmon pink.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">faded</span></span>
 <div class="content">
-<span class="def"> if something is faded , it is a lighter colour than it was originally because of being affected by the sun, washing, or age</span><span class="neutral">: </span>
+<span class="def"> if something is faded, it is a lighter colour than it was originally because of being affected by the sun, washing, or age</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The woman wore a faded blue dress and old brown sandals.</span>
 <span class="example"><span class="neutral">· </span>Joe dropped a faded newspaper picture on Woodward's desk.</span></div></span></span><span class="section">
 <span class="secheading">dark colours</span>
@@ -18534,12 +18534,12 @@ colour
 <span class="secheading">to lose colour</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fade</span></span>
 <div class="content">
-<span class="def"> if a colour or coloured material fades , its colour becomes paler, for example because it has been in sunlight for a long time</span><span class="neutral">: </span>
+<span class="def"> if a colour or coloured material fades, its colour becomes paler, for example because it has been in sunlight for a long time</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Over the years the green paint had faded.</span>
 <span class="example"><span class="neutral">· </span>Your natural hair colour begins to fade as you grow older, and eventually you go grey.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lose its colour</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">lose its color</span><span class="neutral"> </span><span class="registerlab">American</span></span>
-<span class="def"> if a material or object loses its colour , the colour comes out of it, especially because of the effects of washing or sunlight</span><span class="neutral">: </span>
+<span class="def"> if a material or object loses its colour, the colour comes out of it, especially because of the effects of washing or sunlight</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Will this shirt lose its colour if you wash it?</span>
 <span class="example"><span class="neutral">· </span>Red onions lose their color when cooked.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">run</span></span>
@@ -18853,7 +18853,7 @@ colour
 <span class="example"><span class="neutral">· </span>Mrs Singh preferred saris in pastel colours, such as salmon pink.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">faded</span></span>
 <div class="content">
-<span class="def"> if something is faded , it is a lighter colour than it was originally because of being affected by the sun, washing, or age</span><span class="neutral">: </span>
+<span class="def"> if something is faded, it is a lighter colour than it was originally because of being affected by the sun, washing, or age</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The woman wore a faded blue dress and old brown sandals.</span>
 <span class="example"><span class="neutral">· </span>Joe dropped a faded newspaper picture on Woodward's desk.</span></div></span></span><span class="section">
 <span class="secheading">dark colours</span>
@@ -18920,12 +18920,12 @@ colour
 <span class="secheading">to lose colour</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fade</span></span>
 <div class="content">
-<span class="def"> if a colour or coloured material fades , its colour becomes paler, for example because it has been in sunlight for a long time</span><span class="neutral">: </span>
+<span class="def"> if a colour or coloured material fades, its colour becomes paler, for example because it has been in sunlight for a long time</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Over the years the green paint had faded.</span>
 <span class="example"><span class="neutral">· </span>Your natural hair colour begins to fade as you grow older, and eventually you go grey.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lose its colour</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">lose its color</span><span class="neutral"> </span><span class="registerlab">American</span></span>
-<span class="def"> if a material or object loses its colour , the colour comes out of it, especially because of the effects of washing or sunlight</span><span class="neutral">: </span>
+<span class="def"> if a material or object loses its colour, the colour comes out of it, especially because of the effects of washing or sunlight</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Will this shirt lose its colour if you wash it?</span>
 <span class="example"><span class="neutral">· </span>Red onions lose their color when cooked.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">run</span></span>

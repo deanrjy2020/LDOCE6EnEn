@@ -79,7 +79,7 @@ dry
 <span class="secheading">when there is not much rain</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry</span></span>
 <div class="content">
-<span class="def"> if the weather is dry , there is not much rain</span><span class="neutral">: </span>
+<span class="def"> if the weather is dry, there is not much rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was a very dry summer.</span>
 <span class="example"><span class="neutral">· </span>The weather tomorrow will be sunny and dry.</span>
 <span class="example"><span class="neutral">· </span>Tunisia has a hot, dry climate.</span>
@@ -120,7 +120,7 @@ dry
 <span class="example"><span class="neutral">· </span>Farmers will have to wait for fields to dry out before they can harvest their soybeans.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry up</span></span>
 <div class="content">
-<span class="def"> if a river or lake etc dries up , it becomes completely dry because there has not been any rain</span><span class="neutral">: </span>
+<span class="def"> if a river or lake etc dries up, it becomes completely dry because there has not been any rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Last summer the river dried up and you could walk right across it.</span>
 <span class="example"><span class="neutral">· </span>The town's reservoir has nearly dried up and many homes are without water.</span>
 <span class="example"><span class="neutral">· </span>Lake Elizabeth will not dry up, but its water level could drop.</span></div></span>
@@ -194,7 +194,7 @@ dry
 <span class="example"><span class="neutral">· </span>I'm dying for a drink. Want to go for a pint?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry</span></span>
 <div class="content">
-<span class="def"> when your throat or mouth is dry , it has very little liquid in it, so that you feel that you want a drink</span><span class="neutral">: </span>
+<span class="def"> when your throat or mouth is dry, it has very little liquid in it, so that you feel that you want a drink</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My throat was so dry I could hardly speak.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">parched</span></span>
 <div class="content">
@@ -204,7 +204,7 @@ dry
 <span class="example"><span class="neutral">· </span>They were dirty and parched, but in remarkably good condition after the rescue.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dehydrated</span></span>
 <div class="content">
-<span class="def"> someone who is dehydrated , does not have enough liquid in their body and feels weak and ill</span><span class="neutral">: </span>
+<span class="def"> someone who is dehydrated, does not have enough liquid in their body and feels weak and ill</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When exercising, especially in the heat, drink often or you will become dehydrated.</span><span class="thespropform">severely dehydrated</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Children who have diarrhoea can quickly become severely dehydrated.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">thirst</span></span>
@@ -235,19 +235,19 @@ dry
 <span class="example"><span class="neutral">· </span>It's a lovely day - why don't we go for a walk?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fine</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span>
-<span class="def"> if the weather is fine , it is not raining and the sky is clear</span><span class="neutral">: </span>
+<span class="def"> if the weather is fine, it is not raining and the sky is clear</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Next week will be fine but a little cooler.</span>
 <span class="example"><span class="neutral">· </span>a fine spring evening</span>
 <span class="example"><span class="neutral">· </span>It can take several days of fine weather for the grass to dry out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry</span></span>
 <div class="content">
-<span class="def"> if the weather is dry , it does not rain</span><span class="neutral">: </span>
+<span class="def"> if the weather is dry, it does not rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The dry weather will continue for several days</span>
 <span class="example"><span class="neutral">· </span>Southern areas should stay dry until the early evening.</span><span class="thespropform">the dry season</span><span class="gloss"><span class="neutral"> (=</span>the time of year when there is little or no rain<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>During the dry season, many of the swamps turn to hard-baked mud.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sunny</span></span>
 <div class="content">
-<span class="def"> if the weather is sunny , the sun is shining</span><span class="neutral">: </span>
+<span class="def"> if the weather is sunny, the sun is shining</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>a lovely sunny afternoon</span>
 <span class="example"><span class="neutral">· </span>It's going to be sunny all day.</span><span class="thespropform">sunny spells/intervals</span><span class="neutral"> </span><span class="registerlab">especially British</span><span class="gloss"><span class="neutral"> (=</span>short periods of sunny weather<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The weather will remain dry with sunny spells.</span></div></span>
@@ -1166,7 +1166,7 @@ dry
 <span class="secheading">when there is not much rain</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry</span></span>
 <div class="content">
-<span class="def"> if the weather is dry , there is not much rain</span><span class="neutral">: </span>
+<span class="def"> if the weather is dry, there is not much rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was a very dry summer.</span>
 <span class="example"><span class="neutral">· </span>The weather tomorrow will be sunny and dry.</span>
 <span class="example"><span class="neutral">· </span>Tunisia has a hot, dry climate.</span>
@@ -1207,7 +1207,7 @@ dry
 <span class="example"><span class="neutral">· </span>Farmers will have to wait for fields to dry out before they can harvest their soybeans.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry up</span></span>
 <div class="content">
-<span class="def"> if a river or lake etc dries up , it becomes completely dry because there has not been any rain</span><span class="neutral">: </span>
+<span class="def"> if a river or lake etc dries up, it becomes completely dry because there has not been any rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Last summer the river dried up and you could walk right across it.</span>
 <span class="example"><span class="neutral">· </span>The town's reservoir has nearly dried up and many homes are without water.</span>
 <span class="example"><span class="neutral">· </span>Lake Elizabeth will not dry up, but its water level could drop.</span></div></span>
@@ -1285,7 +1285,7 @@ dry
 <span class="example"><span class="neutral">· </span>There was one worrying moment where one of the actors seemed to dry up for a few seconds.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go in one ear and out the other</span></span>
 <div class="content">
-<span class="def"> if details, a piece of information etc go in one ear and out the other , you forget them very quickly because you are not interested or not listening properly</span><span class="neutral">: </span>
+<span class="def"> if details, a piece of information etc go in one ear and out the other, you forget them very quickly because you are not interested or not listening properly</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She understands nothing about football so it all goes in one ear and out the other.</span>
 <span class="example"><span class="neutral">· </span>He was trying to explain the assignment to me but it just went in one ear and out the other.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
@@ -5029,7 +5029,7 @@ dryness
 <span class="secheading">when there is not much rain</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry</span></span>
 <div class="content">
-<span class="def"> if the weather is dry , there is not much rain</span><span class="neutral">: </span>
+<span class="def"> if the weather is dry, there is not much rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was a very dry summer.</span>
 <span class="example"><span class="neutral">· </span>The weather tomorrow will be sunny and dry.</span>
 <span class="example"><span class="neutral">· </span>Tunisia has a hot, dry climate.</span>
@@ -5070,7 +5070,7 @@ dryness
 <span class="example"><span class="neutral">· </span>Farmers will have to wait for fields to dry out before they can harvest their soybeans.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry up</span></span>
 <div class="content">
-<span class="def"> if a river or lake etc dries up , it becomes completely dry because there has not been any rain</span><span class="neutral">: </span>
+<span class="def"> if a river or lake etc dries up, it becomes completely dry because there has not been any rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Last summer the river dried up and you could walk right across it.</span>
 <span class="example"><span class="neutral">· </span>The town's reservoir has nearly dried up and many homes are without water.</span>
 <span class="example"><span class="neutral">· </span>Lake Elizabeth will not dry up, but its water level could drop.</span></div></span>
@@ -5144,7 +5144,7 @@ dryness
 <span class="example"><span class="neutral">· </span>I'm dying for a drink. Want to go for a pint?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry</span></span>
 <div class="content">
-<span class="def"> when your throat or mouth is dry , it has very little liquid in it, so that you feel that you want a drink</span><span class="neutral">: </span>
+<span class="def"> when your throat or mouth is dry, it has very little liquid in it, so that you feel that you want a drink</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My throat was so dry I could hardly speak.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">parched</span></span>
 <div class="content">
@@ -5154,7 +5154,7 @@ dryness
 <span class="example"><span class="neutral">· </span>They were dirty and parched, but in remarkably good condition after the rescue.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dehydrated</span></span>
 <div class="content">
-<span class="def"> someone who is dehydrated , does not have enough liquid in their body and feels weak and ill</span><span class="neutral">: </span>
+<span class="def"> someone who is dehydrated, does not have enough liquid in their body and feels weak and ill</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When exercising, especially in the heat, drink often or you will become dehydrated.</span><span class="thespropform">severely dehydrated</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Children who have diarrhoea can quickly become severely dehydrated.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">thirst</span></span>
@@ -5185,19 +5185,19 @@ dryness
 <span class="example"><span class="neutral">· </span>It's a lovely day - why don't we go for a walk?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fine</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially British</span>
-<span class="def"> if the weather is fine , it is not raining and the sky is clear</span><span class="neutral">: </span>
+<span class="def"> if the weather is fine, it is not raining and the sky is clear</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Next week will be fine but a little cooler.</span>
 <span class="example"><span class="neutral">· </span>a fine spring evening</span>
 <span class="example"><span class="neutral">· </span>It can take several days of fine weather for the grass to dry out.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dry</span></span>
 <div class="content">
-<span class="def"> if the weather is dry , it does not rain</span><span class="neutral">: </span>
+<span class="def"> if the weather is dry, it does not rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The dry weather will continue for several days</span>
 <span class="example"><span class="neutral">· </span>Southern areas should stay dry until the early evening.</span><span class="thespropform">the dry season</span><span class="gloss"><span class="neutral"> (=</span>the time of year when there is little or no rain<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>During the dry season, many of the swamps turn to hard-baked mud.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sunny</span></span>
 <div class="content">
-<span class="def"> if the weather is sunny , the sun is shining</span><span class="neutral">: </span>
+<span class="def"> if the weather is sunny, the sun is shining</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>a lovely sunny afternoon</span>
 <span class="example"><span class="neutral">· </span>It's going to be sunny all day.</span><span class="thespropform">sunny spells/intervals</span><span class="neutral"> </span><span class="registerlab">especially British</span><span class="gloss"><span class="neutral"> (=</span>short periods of sunny weather<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The weather will remain dry with sunny spells.</span></div></span>
@@ -8348,7 +8348,7 @@ dual
 <span class="example"><span class="neutral">· </span>He has dual nationality because his father was born in Pakistan and his mother is British.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">twofold</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> if the reasons, aims, or effects etc, of something are twofold , there are two reasons, aims, or effects</span><span class="neutral">: </span>
+<span class="def"> if the reasons, aims, or effects etc, of something are twofold, there are two reasons, aims, or effects</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My reasons for leaving are twofold.</span>
 <span class="example"><span class="neutral">· </span>This new legislation will have a twofold effect on businesses.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
@@ -8854,7 +8854,7 @@ duality
 <span class="example"><span class="neutral">· </span>He has dual nationality because his father was born in Pakistan and his mother is British.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">twofold</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> if the reasons, aims, or effects etc, of something are twofold , there are two reasons, aims, or effects</span><span class="neutral">: </span>
+<span class="def"> if the reasons, aims, or effects etc, of something are twofold, there are two reasons, aims, or effects</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My reasons for leaving are twofold.</span>
 <span class="example"><span class="neutral">· </span>This new legislation will have a twofold effect on businesses.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
@@ -18833,7 +18833,7 @@ DUI
 <span class="example"><span class="neutral">· </span>In a large proportion of fatal accidents it is found that one driver is over the limit.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">under the influence</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> if someone drives under the influence , they drive when they are drunk - used especially by the police and in news reports</span><span class="neutral">: </span>
+<span class="def"> if someone drives under the influence, they drive when they are drunk - used especially by the police and in news reports</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Driving under the influence is a very serious offense.</span>
 <span class="example"><span class="neutral">· </span>Witnesses claimed that Jones was under the influence of alcohol at the time of the accident.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">DUI/DWI</span></span>
@@ -20361,7 +20361,7 @@ dull
 <span class="example"><span class="neutral">· </span>Doing all those calculations without a computer would be extremely tedious.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">banal</span></span>
 <div class="content">
-<span class="def"> stories, books, remarks etc that are banal , are ordinary and uninteresting, especially because they do not contain anything new, exciting, or original</span><span class="neutral">: </span>
+<span class="def"> stories, books, remarks etc that are banal, are ordinary and uninteresting, especially because they do not contain anything new, exciting, or original</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was just another banal newspaper story.</span>
 <span class="example"><span class="neutral">· </span>I was expecting an interesting interview but he only asked a few banal questions about the weather.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mundane</span></span>
@@ -20371,7 +20371,7 @@ dull
 <span class="example"><span class="neutral">· </span>My initial job was pretty mundane, but later I was given more responsibility.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">repetitive</span></span>
 <div class="content">
-<span class="def"> if something such as a job, speech, or a piece of writing or music is repetitive , it is boring because parts of it keep repeating again and again</span><span class="neutral">: </span>
+<span class="def"> if something such as a job, speech, or a piece of writing or music is repetitive, it is boring because parts of it keep repeating again and again</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>As children we suffered through schoolwork that was dull and repetitive.</span>
 <span class="example"><span class="neutral">· </span>He has some good ideas, but his lectures can get a little repetitive.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">uninspiring</span></span>
@@ -20391,7 +20391,7 @@ dull
 <span class="example"><span class="neutral">· </span>Going to the unemployment office and having to wait there for hours is a soul-destroying experience.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">send you to sleep</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">put you to sleep</span></span><span class="neutral"> </span><span class="registerlab">American informal</span>
-<span class="def"> if a speech, performance etc sends or puts you to sleep , it is extremely boring so you completely stop paying attention to it and want to sleep</span><span class="neutral">: </span>
+<span class="def"> if a speech, performance etc sends or puts you to sleep, it is extremely boring so you completely stop paying attention to it and want to sleep</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All his talk about his financial problems just sends me to sleep.</span>
 <span class="example"><span class="neutral">· </span>Isn't there anything else to watch? This movie's putting me to sleep.</span></div></span></span><span class="section">
 <span class="secheading">person</span>
@@ -20429,11 +20429,11 @@ dull
 <span class="secheading">cloudy</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cloudy</span></span>
 <div class="content">
-<span class="def"> if the weather is cloudy , there are a lot of clouds in the sky</span><span class="neutral">: </span>
+<span class="def"> if the weather is cloudy, there are a lot of clouds in the sky</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You can still get sunburnt on a cloudy day.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dull</span></span>
 <div class="content">
-<span class="def"> if the weather is dull , it is cloudy and there is no sunshine</span><span class="neutral">: </span>
+<span class="def"> if the weather is dull, it is cloudy and there is no sunshine</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It will be dry but dull this morning, with the possibility of showers later in the day.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">grey</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">gray</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">especially written</span>
@@ -20441,7 +20441,7 @@ dull
 <span class="example"><span class="neutral">· </span>It was a grey winter morning.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">overcast</span></span>
 <div class="content">
-<span class="def"> if the sky is overcast , it is very cloudy and dark, and there will probably be rain</span><span class="neutral">: </span>
+<span class="def"> if the sky is overcast, it is very cloudy and dark, and there will probably be rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The sky was overcast, and a light rain began to fall.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cloud</span></span>
 <div class="content">
@@ -21188,7 +21188,7 @@ dullness
 <span class="example"><span class="neutral">· </span>Doing all those calculations without a computer would be extremely tedious.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">banal</span></span>
 <div class="content">
-<span class="def"> stories, books, remarks etc that are banal , are ordinary and uninteresting, especially because they do not contain anything new, exciting, or original</span><span class="neutral">: </span>
+<span class="def"> stories, books, remarks etc that are banal, are ordinary and uninteresting, especially because they do not contain anything new, exciting, or original</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was just another banal newspaper story.</span>
 <span class="example"><span class="neutral">· </span>I was expecting an interesting interview but he only asked a few banal questions about the weather.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mundane</span></span>
@@ -21198,7 +21198,7 @@ dullness
 <span class="example"><span class="neutral">· </span>My initial job was pretty mundane, but later I was given more responsibility.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">repetitive</span></span>
 <div class="content">
-<span class="def"> if something such as a job, speech, or a piece of writing or music is repetitive , it is boring because parts of it keep repeating again and again</span><span class="neutral">: </span>
+<span class="def"> if something such as a job, speech, or a piece of writing or music is repetitive, it is boring because parts of it keep repeating again and again</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>As children we suffered through schoolwork that was dull and repetitive.</span>
 <span class="example"><span class="neutral">· </span>He has some good ideas, but his lectures can get a little repetitive.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">uninspiring</span></span>
@@ -21218,7 +21218,7 @@ dullness
 <span class="example"><span class="neutral">· </span>Going to the unemployment office and having to wait there for hours is a soul-destroying experience.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">send you to sleep</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">put you to sleep</span></span><span class="neutral"> </span><span class="registerlab">American informal</span>
-<span class="def"> if a speech, performance etc sends or puts you to sleep , it is extremely boring so you completely stop paying attention to it and want to sleep</span><span class="neutral">: </span>
+<span class="def"> if a speech, performance etc sends or puts you to sleep, it is extremely boring so you completely stop paying attention to it and want to sleep</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All his talk about his financial problems just sends me to sleep.</span>
 <span class="example"><span class="neutral">· </span>Isn't there anything else to watch? This movie's putting me to sleep.</span></div></span></span><span class="section">
 <span class="secheading">person</span>
@@ -21256,11 +21256,11 @@ dullness
 <span class="secheading">cloudy</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cloudy</span></span>
 <div class="content">
-<span class="def"> if the weather is cloudy , there are a lot of clouds in the sky</span><span class="neutral">: </span>
+<span class="def"> if the weather is cloudy, there are a lot of clouds in the sky</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You can still get sunburnt on a cloudy day.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dull</span></span>
 <div class="content">
-<span class="def"> if the weather is dull , it is cloudy and there is no sunshine</span><span class="neutral">: </span>
+<span class="def"> if the weather is dull, it is cloudy and there is no sunshine</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It will be dry but dull this morning, with the possibility of showers later in the day.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">grey</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">gray</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">especially written</span>
@@ -21268,7 +21268,7 @@ dullness
 <span class="example"><span class="neutral">· </span>It was a grey winter morning.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">overcast</span></span>
 <div class="content">
-<span class="def"> if the sky is overcast , it is very cloudy and dark, and there will probably be rain</span><span class="neutral">: </span>
+<span class="def"> if the sky is overcast, it is very cloudy and dark, and there will probably be rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The sky was overcast, and a light rain began to fall.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cloud</span></span>
 <div class="content">
@@ -21846,7 +21846,7 @@ dully
 <span class="example"><span class="neutral">· </span>Doing all those calculations without a computer would be extremely tedious.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">banal</span></span>
 <div class="content">
-<span class="def"> stories, books, remarks etc that are banal , are ordinary and uninteresting, especially because they do not contain anything new, exciting, or original</span><span class="neutral">: </span>
+<span class="def"> stories, books, remarks etc that are banal, are ordinary and uninteresting, especially because they do not contain anything new, exciting, or original</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It was just another banal newspaper story.</span>
 <span class="example"><span class="neutral">· </span>I was expecting an interesting interview but he only asked a few banal questions about the weather.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">mundane</span></span>
@@ -21856,7 +21856,7 @@ dully
 <span class="example"><span class="neutral">· </span>My initial job was pretty mundane, but later I was given more responsibility.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">repetitive</span></span>
 <div class="content">
-<span class="def"> if something such as a job, speech, or a piece of writing or music is repetitive , it is boring because parts of it keep repeating again and again</span><span class="neutral">: </span>
+<span class="def"> if something such as a job, speech, or a piece of writing or music is repetitive, it is boring because parts of it keep repeating again and again</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>As children we suffered through schoolwork that was dull and repetitive.</span>
 <span class="example"><span class="neutral">· </span>He has some good ideas, but his lectures can get a little repetitive.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">uninspiring</span></span>
@@ -21876,7 +21876,7 @@ dully
 <span class="example"><span class="neutral">· </span>Going to the unemployment office and having to wait there for hours is a soul-destroying experience.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">send you to sleep</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British informal</span><span class="variant"> <span class="lexvar">put you to sleep</span></span><span class="neutral"> </span><span class="registerlab">American informal</span>
-<span class="def"> if a speech, performance etc sends or puts you to sleep , it is extremely boring so you completely stop paying attention to it and want to sleep</span><span class="neutral">: </span>
+<span class="def"> if a speech, performance etc sends or puts you to sleep, it is extremely boring so you completely stop paying attention to it and want to sleep</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>All his talk about his financial problems just sends me to sleep.</span>
 <span class="example"><span class="neutral">· </span>Isn't there anything else to watch? This movie's putting me to sleep.</span></div></span></span><span class="section">
 <span class="secheading">person</span>
@@ -21914,11 +21914,11 @@ dully
 <span class="secheading">cloudy</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cloudy</span></span>
 <div class="content">
-<span class="def"> if the weather is cloudy , there are a lot of clouds in the sky</span><span class="neutral">: </span>
+<span class="def"> if the weather is cloudy, there are a lot of clouds in the sky</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>You can still get sunburnt on a cloudy day.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">dull</span></span>
 <div class="content">
-<span class="def"> if the weather is dull , it is cloudy and there is no sunshine</span><span class="neutral">: </span>
+<span class="def"> if the weather is dull, it is cloudy and there is no sunshine</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It will be dry but dull this morning, with the possibility of showers later in the day.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">grey</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">gray</span><span class="neutral"> </span><span class="registerlab">American</span></span><span class="neutral"> </span><span class="registerlab">especially written</span>
@@ -21926,7 +21926,7 @@ dully
 <span class="example"><span class="neutral">· </span>It was a grey winter morning.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">overcast</span></span>
 <div class="content">
-<span class="def"> if the sky is overcast , it is very cloudy and dark, and there will probably be rain</span><span class="neutral">: </span>
+<span class="def"> if the sky is overcast, it is very cloudy and dark, and there will probably be rain</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The sky was overcast, and a light rain began to fall.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">cloud</span></span>
 <div class="content">

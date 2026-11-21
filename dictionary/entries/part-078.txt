@@ -5019,7 +5019,7 @@ chock-a-block
 <span class="secheading">full</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">full</span></span>
 <div class="content">
-<span class="def"> if a container, room, or space is full , nothing more can go into it</span><span class="neutral">: </span>
+<span class="def"> if a container, room, or space is full, nothing more can go into it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>a full bottle of milk</span>
 <span class="example"><span class="neutral">· </span>All the parking spaces were full.</span>
 <span class="example"><span class="neutral">· </span>The lecture hall was full for MacGowan's talk.</span><span class="thespropform">full of</span><span class="neutral">: </span>
@@ -5050,7 +5050,7 @@ chock-a-block
 <span class="example"><span class="neutral">· </span>The files are bulging with letters, mailing lists, and information on the subject.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be full to the brim</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">be filled to the brim</span><span class="neutral"> </span><span class="registerlab">American</span></span>
-<span class="def"> if a container is full to the brim , it is full right to the very top, especially with liquid</span><span class="neutral">: </span>
+<span class="def"> if a container is full to the brim, it is full right to the very top, especially with liquid</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The reservoirs are filled to the brim after the spring floods.</span><span class="thespropform">be full to the brim with</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The sink was full to the brim with dirty water and dishes.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be chock-a-block</span></span>
@@ -7075,7 +7075,7 @@ choice
 <span class="example"><span class="neutral">· </span>The restaurant offers a wide selection of local dishes.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">to choose from</span></span>
 <div class="content">
-<span class="def"> if there is a particular range of things or people to choose from , you can choose what you want from that range</span><span class="neutral">: </span>
+<span class="def"> if there is a particular range of things or people to choose from, you can choose what you want from that range</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There are a lot of good restaurants downtown to choose from.</span>
 <span class="example"><span class="neutral">· </span>Portland has so many theaters to choose from.</span></div></span></span><span class="section">
 <span class="secheading">to decide which one you want</span>
@@ -7112,7 +7112,7 @@ choice
 <span class="example"><span class="neutral">· </span>Sean's decided to study law - I hope he's made the right choice.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take your pick</span></span>
 <div class="content">
-<span class="def"> if someone can take their pick , they can choose exactly the thing that they want without anything limiting their choice</span><span class="neutral">: </span>
+<span class="def"> if someone can take their pick, they can choose exactly the thing that they want without anything limiting their choice</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She showed me the box of kittens and told me I could take my pick.</span>
 <span class="example"><span class="neutral">· </span>With so many houses for sale, buyers with cash can take their pick.</span><span class="thespropform">take your pick of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The program's top graduate took her pick of five job offers.</span></div></span></span><span class="section">
@@ -12352,7 +12352,7 @@ choose
 <span class="example"><span class="neutral">· </span>Sean's decided to study law - I hope he's made the right choice.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take your pick</span></span>
 <div class="content">
-<span class="def"> if someone can take their pick , they can choose exactly the thing that they want without anything limiting their choice</span><span class="neutral">: </span>
+<span class="def"> if someone can take their pick, they can choose exactly the thing that they want without anything limiting their choice</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She showed me the box of kittens and told me I could take my pick.</span>
 <span class="example"><span class="neutral">· </span>With so many houses for sale, buyers with cash can take their pick.</span><span class="thespropform">take your pick of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The program's top graduate took her pick of five job offers.</span></div></span></span><span class="section">
@@ -12512,7 +12512,7 @@ choose
 <span class="example"><span class="neutral">· </span>The restaurant offers a wide selection of local dishes.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">to choose from</span></span>
 <div class="content">
-<span class="def"> if there is a particular range of things or people to choose from , you can choose what you want from that range</span><span class="neutral">: </span>
+<span class="def"> if there is a particular range of things or people to choose from, you can choose what you want from that range</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>There are a lot of good restaurants downtown to choose from.</span>
 <span class="example"><span class="neutral">· </span>Portland has so many theaters to choose from.</span></div></span></span><span class="section">
 <span class="secheading">when you are very careful about choosing things</span>
@@ -12592,7 +12592,7 @@ choose
 <span class="example"><span class="neutral">· </span>The Senate came down in favor of the appointment of Judge Thomas to the US Supreme Court.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take it into your head to do something</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">spoken</span>
-<span class="def"> if someone takes it into their head to do something , they suddenly decide to do something that you think is stupid or strange</span><span class="neutral">: </span>
+<span class="def"> if someone takes it into their head to do something, they suddenly decide to do something that you think is stupid or strange</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He took it into his head to borrow his Dad's car without asking.</span>
 <span class="example"><span class="neutral">· </span>For some reason they took it into their heads to go swimming at midnight.</span></div></span></span><span class="section">
 <span class="secheading">equal in quality, standard, or ability</span>
@@ -13054,7 +13054,7 @@ chop
 <span class="example"><span class="neutral">· </span>If you're bored with the trip to work, try varying your route.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">rotate</span></span>
 <div class="content">
-<span class="def"> if people rotate , they each do something such as a piece of work once, then another person does it, then another, and then the first person again</span><span class="neutral">: </span>
+<span class="def"> if people rotate, they each do something such as a piece of work once, then another person does it, then another, and then the first person again</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We rotate -- I teach French grammar one week, and she teaches it the next.</span><span class="thespropform">rotate a job/task etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We usually rotate the worst jobs so that no one gets stuck with them.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">chop and change</span></span>
@@ -19490,7 +19490,7 @@ chow
 <span class="example"><span class="neutral">· </span>"This is delicious!" he said, tucking into his steak and kidney pudding.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">feed</span></span>
 <div class="content">
-<span class="def"> if animals or babies feed , they eat or drink</span><span class="neutral">: </span>
+<span class="def"> if animals or babies feed, they eat or drink</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Most new babies will want to feed every few hours.</span>
 <span class="example"><span class="neutral">· </span>The pigs were feeding from a trough in the middle of the yard.</span><span class="thespropform">feed on</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The larvae feed on the young shoots of water-lilies.</span></div></span>

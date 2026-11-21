@@ -346,7 +346,7 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
 - 历史扫描规模 (不是当前剩余数): 词典正文共 14,354 处出现, 分布于 4,666 个词条 (1,924 组 distinct contexts); 语料库例句列表 (`<ul class="exas">`) 共 32 处.
   - 标点分布: `,` (13,318 处), `:` (877 处), `.` (110 处), `;` (25 处), `!` (13 处), `?` (11 处).
 - 现状与成因: 空格多跟在原印刷版中加粗词条/短语之后（如 `quarrel , they argue`、`quiet , there is` 等）, 且在 HTML 中常跨节点分布（如 `</span> ,` 或 `quiet </span>,`）. 此外 `:` 等冒号排版包含 Thesaurus 既有结构体例, 语料库例句属原始引文数据.
-- 处理规则: 每批逐句核对并同步所有源副本, 保留标签与其他空格, 不执行全库通用替换. 进度见 release_notes.txt 和 docs/VALIDATION.md.
+- 进度: 用户随后授权将剩余词后逗号空格合并到一个 commit. 已核对并删除 13,316 处源正文 ASCII 空格, 同步 LLA 的 1,673 处. 保留标签、属性及其他字符; 其他标点仍待分类处理. 详见 release_notes.txt 和 docs/VALIDATION.md.
 
 ## Version date
 

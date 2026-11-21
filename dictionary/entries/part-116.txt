@@ -102,14 +102,14 @@ cure
 <span class="secheading">medicine/treatment</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">effective</span></span>
 <div class="content">
-<span class="def"> if a medicine, treatment etc is effective , it achieves the result that you want</span><span class="neutral">: </span>
+<span class="def"> if a medicine, treatment etc is effective, it achieves the result that you want</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Antibiotics are only effective if you finish the whole course of treatment.</span><span class="thespropform">effective in doing something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Doctors soon realized that this drug was also effective in relieving the symptoms of arthritis.</span><span class="thespropform">effective against</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Penicillin can be taken in various forms and is effective against a wide range of infections.</span><span class="thespropform">highly effective</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Malarone is a new drug that has already proved highly effective.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">work</span></span>
 <div class="content">
-<span class="def"> if a medicine, treatment etc works , it has the effect that you want it to have</span><span class="neutral">: </span>
+<span class="def"> if a medicine, treatment etc works, it has the effect that you want it to have</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I've tried several different diets, but none of them seem to work.</span>
 <span class="example"><span class="neutral">· </span>It's too late for surgery, but chemotherapy might just work.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">powerful/potent</span></span>
@@ -757,7 +757,7 @@ cure
 <span class="example"><span class="neutral">· </span>I hope Robert's better by Saturday, because we need him for the team.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be well</span></span>
 <div class="content">
-<span class="def"> if someone is well , they are healthy again, and they no longer have an illness or injury</span><span class="neutral">: </span>
+<span class="def"> if someone is well, they are healthy again, and they no longer have an illness or injury</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>As soon as you're well we'll go to Florida and have a few weeks in the sun.</span>
 <span class="example"><span class="neutral">· </span>They couldn't really make any firm plans until Luis was well again.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be fully recovered</span></span>
@@ -767,7 +767,7 @@ cure
 <span class="example"><span class="neutral">· </span>Keep the patient still and quiet until he is fully recovered from the attack.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be cured</span></span>
 <div class="content">
-<span class="def"> if someone is cured , they are completely better because their illness has been treated successfully</span><span class="neutral">: </span>
+<span class="def"> if someone is cured, they are completely better because their illness has been treated successfully</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She's still rather weak, but her bronchitis seems to be cured.</span><span class="thespropform">be cured of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It is only after two or three years that the doctors can say you are definitely cured of cancer.</span><span class="thespropform">be completely cured</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He was always confident that he would be completely cured.</span></div></span>
@@ -2426,7 +2426,7 @@ curious
 <span class="example"><span class="neutral">· </span>I always find wildlife programmes interesting to watch.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">with interest</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially written</span>
-<span class="def"> if you do something with interest , you do it in a way that shows you are interested</span><span class="neutral">: </span>
+<span class="def"> if you do something with interest, you do it in a way that shows you are interested</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Richard listened with interest to the conversation at the next table.</span><span class="thespropform">with great interest</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I read with great interest your article concerning the history of the university.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">interest in something</span></span>
@@ -2759,17 +2759,17 @@ curl
 <span class="example"><span class="neutral">· </span>I tried opening it with the knife but the blade bent.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">curl</span></span>
 <div class="content">
-<span class="def"> if a leaf or piece of cloth curls , it gradually bends, starting at its edges, especially as a result of heat or dryness</span><span class="neutral">: </span>
+<span class="def"> if a leaf or piece of cloth curls, it gradually bends, starting at its edges, especially as a result of heat or dryness</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I threw the letter into the fire. It curled, darkened, and then burst into flames.</span><span class="thespropform">curl inward</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The document was yellow and its edges had curled inward.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">buckle</span></span>
 <div class="content">
-<span class="def"> if something strong and hard buckles , it bends in the middle, usually because of very strong pressure or great heat</span><span class="neutral">: </span>
+<span class="def"> if something strong and hard buckles, it bends in the middle, usually because of very strong pressure or great heat</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The aluminium chair buckled under Charles's weight.</span>
 <span class="example"><span class="neutral">· </span>Windows shattered with the heat from the blaze and metal doors buckled like cardboard.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">warp</span></span>
 <div class="content">
-<span class="def"> if something made of wood warps , it bends and twists slightly as a result of too much heat, dryness, age etc, so that it is no longer flat or straight</span><span class="neutral">: </span>
+<span class="def"> if something made of wood warps, it bends and twists slightly as a result of too much heat, dryness, age etc, so that it is no longer flat or straight</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The wooden fence had warped in the hot sun.</span>
 <span class="example"><span class="neutral">· </span>To prevent the violin body from warping, there is a strong wooden brace along its whole length.</span></div></span></span><span class="section last">
 <span class="secheading">to bend your body or part of your body</span>
@@ -5580,7 +5580,7 @@ current
 <span class="example"><span class="neutral">· </span>The program has some nice features that make it more usable than most.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">valid</span></span>
 <div class="content">
-<span class="def"> if a ticket, passport etc is valid , you can legally use it and it will be officially accepted.</span><span class="neutral">: </span>
+<span class="def"> if a ticket, passport etc is valid, you can legally use it and it will be officially accepted.</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Do you have a valid driver's license?</span><span class="thespropform">valid for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Your ticket is valid for travel at any time of the day.</span><span class="thespropform">valid for 10 years/two months/one week etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My passport is valid for 10 years.</span></div></span>
@@ -6473,7 +6473,7 @@ currently
 <span class="example"><span class="neutral">· </span>The official currency is the crown, presently about 30 to the dollar.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at present/at the present time</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> if something is true at present or at the present time , it is true now but you do not expect it to be permanent</span><span class="neutral">: </span>
+<span class="def"> if something is true at present or at the present time, it is true now but you do not expect it to be permanent</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The money available for public libraries will be less in future than at present.</span>
 <span class="example"><span class="neutral">· </span>We do not envisage any changes in the tax structure at the present time.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">right now</span></span>
@@ -11919,7 +11919,7 @@ curve
 <span class="example"><span class="neutral">· </span>We were supposed to take Highway 12, but I think we missed the turn.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">wind</span></span>
 <div class="content">
-<span class="def"> if a road, path, or river winds , it frequently turns and changes direction, in smooth curves</span><span class="thespropform"><span class="neutral">: </span>wind between/through/up etc</span><span class="neutral">: </span>
+<span class="def"> if a road, path, or river winds, it frequently turns and changes direction, in smooth curves</span><span class="thespropform"><span class="neutral">: </span>wind between/through/up etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A narrow road wound up the hillside towards the little house.</span>
 <span class="example"><span class="neutral">· </span>The path wound through the orchard and between small beds of flowers.</span><span class="thespropform">wind its way</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The staircase appears almost to be floating on air, as it winds its way up three stories.</span></div></span>
@@ -12437,12 +12437,12 @@ curve
 <span class="example"><span class="neutral">· </span>At the top of the hill, the path bends sharply left and enters a small woodland.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">curve</span></span>
 <div class="content">
-<span class="def"> if a road, track, coast etc curves , it has a long smooth bend in it</span><span class="thespropform"><span class="neutral">: </span>curve away/round/towards etc</span><span class="neutral">: </span>
+<span class="def"> if a road, track, coast etc curves, it has a long smooth bend in it</span><span class="thespropform"><span class="neutral">: </span>curve away/round/towards etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The dusty white road curved away towards the mountains.</span>
 <span class="example"><span class="neutral">· </span>a sandy beach curving gently around the bay</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">wind</span></span>
 <div class="content">
-<span class="def"> if a road, track, or river winds , it has many smooth bends and is usually very long</span><span class="thespropform"><span class="neutral">: </span>wind through/along/around etc</span><span class="neutral">: </span>
+<span class="def"> if a road, track, or river winds, it has many smooth bends and is usually very long</span><span class="thespropform"><span class="neutral">: </span>wind through/along/around etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The trail winds through the hills and then down towards Ironhorse Falls.</span>
 <span class="example"><span class="neutral">· </span>Route 101 winds along the coastline for several hundred miles.</span><span class="thespropform">wind its way</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We decided to take the Blueridge Parkway, which winds its way through the Smoky Mountains.</span></div></span>
@@ -15916,19 +15916,19 @@ custody
 <span class="example"><span class="neutral">· </span>Myers was nailed for selling marijuana.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">take somebody into custody</span></span>
 <div class="content">
-<span class="def"> if the police take someone into custody , they take that person and put them in prison until they appear in court, because they think the person is guilty of a crime</span><span class="neutral">: </span>
+<span class="def"> if the police take someone into custody, they take that person and put them in prison until they appear in court, because they think the person is guilty of a crime</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Officers took three suspects into custody Friday morning.</span>
 <span class="example"><span class="neutral">· </span>As soon as the plane landed, the men were taken into custody by waiting FBI agents.</span></div></span></span><span class="section">
 <span class="secheading">when you are forced to stay somewhere</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be in custody</span></span>
 <div class="content">
-<span class="def"> if someone who the police think is guilty of a crime is in custody , they are kept in prison until it is time for them to be judged in a court</span><span class="neutral">: </span>
+<span class="def"> if someone who the police think is guilty of a crime is in custody, they are kept in prison until it is time for them to be judged in a court</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Parry was in custody for a month before being released.</span><span class="thespropform">be in police custody</span><span class="gloss"><span class="neutral"> (=</span>in a police station<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The activist died under suspicious circumstances while he was in police custody.</span><span class="thespropform">be remanded in custody</span><span class="gloss"><span class="neutral"> (=</span>be sent back to prison from a court until your trial<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Three men and a woman have been remanded in custody on fraud charges.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be under arrest</span></span>
 <div class="content">
-<span class="def"> if someone is under arrest , the police are keeping them guarded because they think they are guilty of a crime</span><span class="neutral">: </span>
+<span class="def"> if someone is under arrest, the police are keeping them guarded because they think they are guilty of a crime</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He's under arrest and may only be seen by his lawyer.</span><span class="thespropform">be under house arrest</span><span class="gloss"><span class="neutral"> (=</span>not be allowed to leave your home<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The opposition leader has been under house arrest for the past few months.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">captivity</span></span>
@@ -16032,14 +16032,14 @@ custody
 <span class="secheading">to be kept in a place by the police</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be in custody</span></span>
 <div class="content">
-<span class="def"> if someone who the police think is guilty of a crime is in custody , they are kept in prison until it is time for them to be judged in a law court</span><span class="neutral">: </span>
+<span class="def"> if someone who the police think is guilty of a crime is in custody, they are kept in prison until it is time for them to be judged in a law court</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The twenty-seven militants now in custody were arrested in raids last month.</span><span class="thespropform">be in police custody</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>An inquiry has been launched following the death of a man in police custody.</span><span class="thespropform">be held in custody</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A woman is being held in custody in connection with the murder.</span><span class="thespropform">be remanded in custody</span><span class="neutral"> </span><span class="registerlab">British</span><span class="gloss"><span class="neutral"> (=</span>be sent back to prison from a court until your trial<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Naylor was remanded in custody by Huyton magistrates until June 17th.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be under arrest</span></span>
 <div class="content">
-<span class="def"> if someone is under arrest , the police are keeping them guarded because they think they are guilty of a crime</span><span class="neutral">: </span>
+<span class="def"> if someone is under arrest, the police are keeping them guarded because they think they are guilty of a crime</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Police confirmed last night that Mr Joshi is under arrest.</span><span class="thespropform">be under arrest for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'm afraid your son is under arrest for theft.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be detained</span></span>

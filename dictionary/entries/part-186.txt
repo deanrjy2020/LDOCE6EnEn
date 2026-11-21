@@ -38,7 +38,7 @@ flame
 <span class="example"><span class="neutral">· </span>The candle flickered briefly, then burned with a steady flame.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be on fire</span></span>
 <div class="content">
-<span class="def"> if a building, vehicle, or piece of clothing is on fire , it is burning</span><span class="neutral">: </span>
+<span class="def"> if a building, vehicle, or piece of clothing is on fire, it is burning</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Large areas of the forest are reported to be on fire.</span>
 <span class="example"><span class="neutral">· </span>Before long the neighboring houses were on fire too.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">be in flames</span></span>
@@ -59,7 +59,7 @@ flame
 <span class="example"><span class="neutral">· </span>a pile of smoldering leaves</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flicker</span></span>
 <div class="content">
-<span class="def"> if a fire or flame flickers , it burns unsteadily</span><span class="neutral">: </span>
+<span class="def"> if a fire or flame flickers, it burns unsteadily</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A welcoming fire flickered in the grate.</span>
 <span class="example"><span class="neutral">· </span>Inside the shrine candles flicker next to statues of saints.</span></div></span></span><span class="section">
 <span class="secheading">when something starts burning</span>
@@ -76,13 +76,13 @@ flame
 <span class="example"><span class="neutral">· </span>Without warning the toaster burst into flames.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go up (in flames)</span></span>
 <div class="content">
-<span class="def"> if a building or vehicle goes up or goes up in flames , it starts burning very quickly and usually is destroyed by fire</span><span class="neutral">: </span>
+<span class="def"> if a building or vehicle goes up or goes up in flames, it starts burning very quickly and usually is destroyed by fire</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Be careful with those matches, or the whole place will go up in flames!</span>
 <span class="example"><span class="neutral">· </span>The fire spread slowly until it reached the gas cylinders, then the factory went up in flames.</span>
 <span class="example"><span class="neutral">· </span>If the oil tanker goes up, it could burn for weeks.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">break out</span></span>
 <div class="content">
-<span class="def"> if a fire breaks out , it starts burning accidentally and spreads very quickly</span><span class="neutral">: </span>
+<span class="def"> if a fire breaks out, it starts burning accidentally and spreads very quickly</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Over £20,000 worth of damage was caused when a fire broke out in the cellar.</span>
 <span class="example"><span class="neutral">· </span>Would you know what to do if a fire broke out in your school?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flare up</span></span>
@@ -574,7 +574,7 @@ flame
 <span class="example"><span class="neutral">· </span>I was getting so much spam mail that I changed my email address.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">bounce</span></span>
 <div class="content">
-<span class="def"> if an email message that you send bounces or is bounced , it is automatically returned to you because of a technical problem</span><span class="neutral">: </span>
+<span class="def"> if an email message that you send bounces or is bounced, it is automatically returned to you because of a technical problem</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She tried to mail him several times but the message always bounced.</span></div></span></span></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">Collocations</span>
 <div class="at-link">
 <span class="entry">
@@ -4144,13 +4144,13 @@ flare
 <span class="example"><span class="neutral">· </span>Without warning the toaster burst into flames.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go up (in flames)</span></span>
 <div class="content">
-<span class="def"> if a building or vehicle goes up or goes up in flames , it starts burning very quickly and usually is destroyed by fire</span><span class="neutral">: </span>
+<span class="def"> if a building or vehicle goes up or goes up in flames, it starts burning very quickly and usually is destroyed by fire</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Be careful with those matches, or the whole place will go up in flames!</span>
 <span class="example"><span class="neutral">· </span>The fire spread slowly until it reached the gas cylinders, then the factory went up in flames.</span>
 <span class="example"><span class="neutral">· </span>If the oil tanker goes up, it could burn for weeks.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">break out</span></span>
 <div class="content">
-<span class="def"> if a fire breaks out , it starts burning accidentally and spreads very quickly</span><span class="neutral">: </span>
+<span class="def"> if a fire breaks out, it starts burning accidentally and spreads very quickly</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Over £20,000 worth of damage was caused when a fire broke out in the cellar.</span>
 <span class="example"><span class="neutral">· </span>Would you know what to do if a fire broke out in your school?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flare up</span></span>
@@ -4656,13 +4656,13 @@ flared
 <span class="example"><span class="neutral">· </span>Without warning the toaster burst into flames.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">go up (in flames)</span></span>
 <div class="content">
-<span class="def"> if a building or vehicle goes up or goes up in flames , it starts burning very quickly and usually is destroyed by fire</span><span class="neutral">: </span>
+<span class="def"> if a building or vehicle goes up or goes up in flames, it starts burning very quickly and usually is destroyed by fire</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Be careful with those matches, or the whole place will go up in flames!</span>
 <span class="example"><span class="neutral">· </span>The fire spread slowly until it reached the gas cylinders, then the factory went up in flames.</span>
 <span class="example"><span class="neutral">· </span>If the oil tanker goes up, it could burn for weeks.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">break out</span></span>
 <div class="content">
-<span class="def"> if a fire breaks out , it starts burning accidentally and spreads very quickly</span><span class="neutral">: </span>
+<span class="def"> if a fire breaks out, it starts burning accidentally and spreads very quickly</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Over £20,000 worth of damage was caused when a fire broke out in the cellar.</span>
 <span class="example"><span class="neutral">· </span>Would you know what to do if a fire broke out in your school?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flare up</span></span>
@@ -4873,7 +4873,7 @@ flash
 <span class="secheading">when light comes from the sun, a lamp, a surface etc</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">shine</span></span>
 <div class="content">
-<span class="def"> if the sun, a lamp etc shines , it sends out bright light</span><span class="neutral">: </span>
+<span class="def"> if the sun, a lamp etc shines, it sends out bright light</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It wasn't very warm, but at least the sun was shining.</span>
 <span class="example"><span class="neutral">· </span>She could see the lights of Hong Kong shining in the distance.</span>
 <span class="example"><span class="neutral">· </span>A light shone in a window of one of the houses.</span><span class="thespropform">shine in/on</span><span class="neutral">: </span>
@@ -4911,7 +4911,7 @@ flash
 <span class="example"><span class="neutral">· </span>The lights flickered; I wondered if we were about to lose our power.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">blink</span></span>
 <div class="content">
-<span class="def"> if a light on a machine blinks , it goes on and off, especially in order to make you notice something</span><span class="neutral">: </span>
+<span class="def"> if a light on a machine blinks, it goes on and off, especially in order to make you notice something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>When I got in, the message light on my answering machine was blinking.</span>
 <span class="example"><span class="neutral">· </span>The neon lights on the theater blinked red and blue.</span></div></span></span><span class="section last">
 <span class="secheading">to let someone see something</span>
@@ -5395,7 +5395,7 @@ flash
 <span class="secheading">doing things quickly or happening quickly</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">quickly</span></span>
 <div class="content">
-<span class="def"> doing things quickly or happening quickly , without taking much time</span><span class="neutral">: </span>
+<span class="def"> doing things quickly or happening quickly, without taking much time</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She undressed quickly and got into bed.</span>
 <span class="example"><span class="neutral">· </span>It's important to realize how quickly this disease can spread.</span>
 <span class="example"><span class="neutral">· </span>Quickly fry the onions, then add the meat.</span></div></span>
@@ -5408,7 +5408,7 @@ flash
 <span class="example"><span class="neutral">· </span>You'll have to be quick - we don't have much time.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fast</span></span>
 <div class="content">
-<span class="def"> if you work, talk, or write fast , you do it quickly</span><span class="neutral">: </span>
+<span class="def"> if you work, talk, or write fast, you do it quickly</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Don't talk so fast - I can't understand what you're saying.</span>
 <span class="example"><span class="neutral">· </span>We're working as fast as we can.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">rapid</span></span>
@@ -5438,7 +5438,7 @@ flash
 <span class="example"><span class="neutral">· </span>The film tells the story of Lee's meteoric rise from North Dakota radio singer to jazz legend.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at an alarming rate</span></span>
 <div class="content">
-<span class="def"> if something happens at an alarming rate , it happens so quickly that it makes people very worried</span><span class="neutral">: </span>
+<span class="def"> if something happens at an alarming rate, it happens so quickly that it makes people very worried</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The Amazonian rainforest is disappearing at an alarming rate.</span>
 <span class="example"><span class="neutral">· </span>The number of people dying from lung cancer has increased at an alarming rate.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">in a flash</span></span>
@@ -10865,7 +10865,7 @@ flat
 <span class="example"><span class="neutral">· </span>A gently sloping bank led down to the stream.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">slope</span></span>
 <div class="content">
-<span class="def"> if the ground or a surface slopes , it is not level but goes gradually upwards or downwards</span><span class="thespropform"><span class="neutral">: </span>slope downwards/upwards/away/into etc</span><span class="neutral">: </span>
+<span class="def"> if the ground or a surface slopes, it is not level but goes gradually upwards or downwards</span><span class="thespropform"><span class="neutral">: </span>slope downwards/upwards/away/into etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden sloped down gradually towards the sea.</span>
 <span class="example"><span class="neutral">· </span>Tilt the board so that it is sloping upwards away from you.</span></div></span></span><span class="section">
 <span class="secheading">with lots of hills or mountains</span>
@@ -10902,7 +10902,7 @@ flat
 <span class="example"><span class="neutral">· </span>Would you like that still or sparkling, madam?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flat</span></span>
 <div class="content">
-<span class="def"> if a drink that should contain gas is flat , there is no gas left in and it is not pleasant to drink</span><span class="neutral">: </span>
+<span class="def"> if a drink that should contain gas is flat, there is no gas left in and it is not pleasant to drink</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I don't know why some English people prefer flat beer.</span><span class="thespropform">go flat</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>That champagne must have gone flat by now.</span></div></span></span><span class="section last">
 <span class="secheading">what you say when you refuse to do something</span>
@@ -11502,7 +11502,7 @@ flat
 <span class="example"><span class="neutral">· </span>A gently sloping bank led down to the stream.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">slope</span></span>
 <div class="content">
-<span class="def"> if the ground or a surface slopes , it is not level but goes gradually upwards or downwards</span><span class="thespropform"><span class="neutral">: </span>slope downwards/upwards/away/into etc</span><span class="neutral">: </span>
+<span class="def"> if the ground or a surface slopes, it is not level but goes gradually upwards or downwards</span><span class="thespropform"><span class="neutral">: </span>slope downwards/upwards/away/into etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden sloped down gradually towards the sea.</span>
 <span class="example"><span class="neutral">· </span>Tilt the board so that it is sloping upwards away from you.</span></div></span></span><span class="section">
 <span class="secheading">with lots of hills or mountains</span>
@@ -12487,7 +12487,7 @@ flat
 <span class="example"><span class="neutral">· </span>A gently sloping bank led down to the stream.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">slope</span></span>
 <div class="content">
-<span class="def"> if the ground or a surface slopes , it is not level but goes gradually upwards or downwards</span><span class="thespropform"><span class="neutral">: </span>slope downwards/upwards/away/into etc</span><span class="neutral">: </span>
+<span class="def"> if the ground or a surface slopes, it is not level but goes gradually upwards or downwards</span><span class="thespropform"><span class="neutral">: </span>slope downwards/upwards/away/into etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden sloped down gradually towards the sea.</span>
 <span class="example"><span class="neutral">· </span>Tilt the board so that it is sloping upwards away from you.</span></div></span></span><span class="section">
 <span class="secheading">with lots of hills or mountains</span>
@@ -12521,7 +12521,7 @@ flat
 <span class="example"><span class="neutral">· </span>The pavement was slippery and it was easy to fall over.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have a fall</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
-<span class="def"> if someone, especially an old person, has a fall , they fall and hurt themselves</span><span class="neutral">: </span>
+<span class="def"> if someone, especially an old person, has a fall, they fall and hurt themselves</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>My neighbour has had a fall and broken a rib.</span>
 <span class="example"><span class="neutral">· </span>Grandma had a bad fall in the snow that winter.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">tumble</span></span>
@@ -12574,7 +12574,7 @@ flat
 <span class="example"><span class="neutral">· </span>a metal disk revolving at high speed</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at top speed</span></span>
 <div class="content">
-<span class="def"> if a vehicle moves at top speed , it moves as fast as it can go - use this especially when a situation is urgent and someone has to get somewhere very fast</span><span class="neutral">: </span>
+<span class="def"> if a vehicle moves at top speed, it moves as fast as it can go - use this especially when a situation is urgent and someone has to get somewhere very fast</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They headed east at top speed in pursuit of the enemy ship.</span>
 <span class="example"><span class="neutral">· </span>At top speed, the Pave Hawk helicopter can travel 221 miles per hour.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at breakneck speed</span></span>
@@ -12594,7 +12594,7 @@ flat
 <span class="example"><span class="neutral">· </span>Her foot slipped on the smooth tiles but Mitch moved like lightning and caught her before she fell.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">at speed</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> if a car or train is travelling at speed , it is travelling fast</span><span class="neutral">: </span>
+<span class="def"> if a car or train is travelling at speed, it is travelling fast</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The train was already travelling at speed when she tried to open the carriage door.</span></div></span></span></span>
 <span class="entry">
 <span class="popheader popthes">WORD SETS</span>
@@ -16805,7 +16805,7 @@ flatness
 <span class="example"><span class="neutral">· </span>A gently sloping bank led down to the stream.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">slope</span></span>
 <div class="content">
-<span class="def"> if the ground or a surface slopes , it is not level but goes gradually upwards or downwards</span><span class="thespropform"><span class="neutral">: </span>slope downwards/upwards/away/into etc</span><span class="neutral">: </span>
+<span class="def"> if the ground or a surface slopes, it is not level but goes gradually upwards or downwards</span><span class="thespropform"><span class="neutral">: </span>slope downwards/upwards/away/into etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The garden sloped down gradually towards the sea.</span>
 <span class="example"><span class="neutral">· </span>Tilt the board so that it is sloping upwards away from you.</span></div></span></span><span class="section">
 <span class="secheading">with lots of hills or mountains</span>
@@ -16842,7 +16842,7 @@ flatness
 <span class="example"><span class="neutral">· </span>Would you like that still or sparkling, madam?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flat</span></span>
 <div class="content">
-<span class="def"> if a drink that should contain gas is flat , there is no gas left in and it is not pleasant to drink</span><span class="neutral">: </span>
+<span class="def"> if a drink that should contain gas is flat, there is no gas left in and it is not pleasant to drink</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I don't know why some English people prefer flat beer.</span><span class="thespropform">go flat</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>That champagne must have gone flat by now.</span></div></span></span><span class="section last">
 <span class="secheading">what you say when you refuse to do something</span>
@@ -22426,7 +22426,7 @@ flawed
 <span class="example"><span class="neutral">· </span>She has anxieties and fears, like anyone else in this imperfect world.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">flawed</span></span>
 <div class="content">
-<span class="def"> something such as a plan, idea, or system that is flawed , has a fault which prevents it from working as well as it should do</span><span class="neutral">: </span>
+<span class="def"> something such as a plan, idea, or system that is flawed, has a fault which prevents it from working as well as it should do</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Each party rejected the other's approach, saying it was flawed.</span>
 <span class="example"><span class="neutral">· </span>flawed logic</span>
 <span class="example"><span class="neutral">· </span>The results are based on flawed interpretations of the data.</span><span class="thespropform">deeply/seriously etc flawed</span><span class="neutral">: </span>
@@ -22517,7 +22517,7 @@ flawless
 <span class="example"><span class="neutral">· </span>Chris always got to work early and left late - the model employee.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">impeccable</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> behaviour that is impeccable , is so good that it is impossible to find anything wrong with it</span><span class="thespropform"><span class="neutral">: </span>impeccable manners/behaviour/taste etc</span><span class="neutral">: </span>
+<span class="def"> behaviour that is impeccable, is so good that it is impossible to find anything wrong with it</span><span class="thespropform"><span class="neutral">: </span>impeccable manners/behaviour/taste etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Macdonald was an aristocratic character with impeccable manners.</span>
 <span class="example"><span class="neutral">· </span>As I expected, her house was decorated with impeccable taste.</span><span class="thespropform">impeccable qualifications/credentials</span><span class="gloss"><span class="neutral"> (=</span>documents that show that your experience or skills are perfect for a particular job or situation<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>On paper, her qualifications seemed to be impeccable.</span></div></span>
@@ -22617,7 +22617,7 @@ flawlessly
 <span class="example"><span class="neutral">· </span>Chris always got to work early and left late - the model employee.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">impeccable</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>
-<span class="def"> behaviour that is impeccable , is so good that it is impossible to find anything wrong with it</span><span class="thespropform"><span class="neutral">: </span>impeccable manners/behaviour/taste etc</span><span class="neutral">: </span>
+<span class="def"> behaviour that is impeccable, is so good that it is impossible to find anything wrong with it</span><span class="thespropform"><span class="neutral">: </span>impeccable manners/behaviour/taste etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Macdonald was an aristocratic character with impeccable manners.</span>
 <span class="example"><span class="neutral">· </span>As I expected, her house was decorated with impeccable taste.</span><span class="thespropform">impeccable qualifications/credentials</span><span class="gloss"><span class="neutral"> (=</span>documents that show that your experience or skills are perfect for a particular job or situation<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>On paper, her qualifications seemed to be impeccable.</span></div></span>
