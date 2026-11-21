@@ -9186,7 +9186,7 @@ numerator
 <span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
 <ul class="exas">
 <li>AD534 used as a divider, providing differential operation on both <span class="nodeword">numerator</span> and denominator Fig. 6.</li>
-<li>If the value of the whole expression,, is to remain constant then the value of the <span class="nodeword">numerator</span> must also fall.</li>
+<li>If the value of the whole expression, is to remain constant then the value of the <span class="nodeword">numerator</span> must also fall.</li>
 <li>Such splitting is feasible if the polynomial on the <span class="nodeword">numerator</span> is of lower degree than that on the denominator.</li>
 <li>The <span class="nodeword">numerator</span> of this expression, M is the magnet flux linked with the phase winding.</li>
 <li>Thus if where the quantities a i and b i are constant coefficients then or where the <span class="nodeword">numerators</span> A i are constants.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>

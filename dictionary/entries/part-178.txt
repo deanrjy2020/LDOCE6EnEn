@@ -5610,7 +5610,7 @@ feature
 <div class="content"><span class="registerlab"> formal</span>
 <span class="def"> a good or useful characteristic</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I suspected I probably did not quite possess all the attributes required to succeed at the highest level.</span>
-<span class="example"><span class="neutral">· </span>All living things are able to reproduce their kind, an attribute which no machine possesses..</span></div></span>
+<span class="example"><span class="neutral">· </span>All living things are able to reproduce their kind, an attribute which no machine possesses.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">good/bad points</span></span>
 <div class="content">
 <span class="def"> good or bad characteristics – used when someone or something has both good and bad characteristics</span><span class="neutral">: </span>
@@ -14718,7 +14718,7 @@ feel
 <li>Even as she felt <span class="nodeword">bound</span> to her family, she felt a childish need to rebel.</li>
 <li>If you were married to me I wouldn't expect you to be <span class="nodeword">bound</span> to the house all day, every day.</li>
 <li>It had been a solemn and impressive ceremony and, whatever my uncertainties, I felt <span class="nodeword">bound</span> to respond.</li>
-<li>Just as, in writing, I think little men should be <span class="nodeword">bound</span> to mere journeyman work..</li>
+<li>Just as, in writing, I think little men should be <span class="nodeword">bound</span> to mere journeyman work.</li>
 <li>She seemed unwilling to acknowledge that this might not be wise and would be <span class="nodeword">bound</span> to cause her parents concern.</li>
 <li>Some human would be <span class="nodeword">bound</span> to see you.</li>
 <li>They would be <span class="nodeword">bound</span> to see such a use as virtual expropriation, without compensation.</li></ul></div></span>
@@ -15810,7 +15810,7 @@ feel
 <li>Even as she felt <span class="nodeword">bound</span> to her family, she felt a childish need to rebel.</li>
 <li>If you were married to me I wouldn't expect you to be <span class="nodeword">bound</span> to the house all day, every day.</li>
 <li>It had been a solemn and impressive ceremony and, whatever my uncertainties, I felt <span class="nodeword">bound</span> to respond.</li>
-<li>Just as, in writing, I think little men should be <span class="nodeword">bound</span> to mere journeyman work..</li>
+<li>Just as, in writing, I think little men should be <span class="nodeword">bound</span> to mere journeyman work.</li>
 <li>She seemed unwilling to acknowledge that this might not be wise and would be <span class="nodeword">bound</span> to cause her parents concern.</li>
 <li>Some human would be <span class="nodeword">bound</span> to see you.</li>
 <li>They would be <span class="nodeword">bound</span> to see such a use as virtual expropriation, without compensation.</li></ul></div></span>

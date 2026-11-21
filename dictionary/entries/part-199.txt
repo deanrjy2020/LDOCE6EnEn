@@ -1342,7 +1342,7 @@ function
 <span class="example"><span class="neutral">· </span>Class origins are less important than the <span class="colloinexa">objective function</span> of serving the interests of the ruling class.</span>
 <span class="example"><span class="neutral">· </span>We first observe that T1 is uniquely optimal for the <span class="colloinexa">objective function</span> because we would have.</span>
 <span class="example"><span class="neutral">· </span>Similarly, there is an <span class="colloinexa">objective function</span> which has T2 as its optimal tableau.</span>
-<span class="example"><span class="neutral">· </span>In general, we will examine problems having p linear <span class="colloinexa">objective functions</span>,, which we wish to maximise subject to linear constraints.</span>
+<span class="example"><span class="neutral">· </span>In general, we will examine problems having p linear <span class="colloinexa">objective functions</span>, which we wish to maximise subject to linear constraints.</span>
 <span class="example"><span class="neutral">· </span>However, the <span class="colloinexa">objective function</span> increases if we increase any variable.</span>
 <span class="example"><span class="neutral">· </span>To accommodate multiple <span class="colloinexa">objectives</span>, we will extend the simplex tableau by including an additional objective row for each objective <span class="colloinexa">function</span>.</span>
 <span class="example"><span class="neutral">· </span>This involves specifying a goal or target value for the <span class="colloinexa">objective function</span>.</span>

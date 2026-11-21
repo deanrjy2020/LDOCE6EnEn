@@ -479,3 +479,8 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - tests/test_batch_fixes_20261121.py: regression tests cover all 5 edited defect categories across source copies and export fields.
 - All 222 unittest tests, smoke and reference suites passed. Fresh build: build/batch-fixes-20261121/output/LDOCE6EnEn.mdx. All 52,745 records passed MDX read-back; --update-md5 accepted the reviewed MDX/TXT hashes.
 - Reader rendering and TTS listening remain pending user review.
+
+## 2026-11-21 Corpus Double Punctuation Errata (Double Commas and Double Periods)
+- Scope: Corrected 73 occurrences of double commas (`,,` -> `,`, and trailing `,,.` -> `.`) and 403 occurrences of double periods (`..</li>` -> `.</li>`, `..</span>` -> `.</span>`, and intra-example sentence breaks `.. ` -> `. `) across 253 entry shards.
+- Pronunciation transcriptions and ellipses (`...`) were strictly preserved.
+- tests/test_double_punctuation_errata.py: regression tests verify absence of `,,` and tag-trailing `..` across all 564 entry shards, and test representative contexts.

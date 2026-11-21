@@ -2513,7 +2513,7 @@ voltmeter
 <li>Calibration Select one amplifier for calibration and connect a <span class="nodeword">voltmeter</span> to the test point at the first stage output.</li>
 <li>Ideally, any alternating <span class="nodeword">voltmeter</span> should possess infinite impedance and any a.c. meter negligible impedance.</li>
 <li>Strictly speaking, the <span class="nodeword">voltmeter</span> should give true r.m.s. measurement.</li>
-<li>The r.m.s. current,, may be found by measuring the r.m.s. potential difference with a suitable <span class="nodeword">voltmeter</span> from which.</li>
+<li>The r.m.s. current, may be found by measuring the r.m.s. potential difference with a suitable <span class="nodeword">voltmeter</span> from which.</li>
 <li>This will change the voltage at any porthole whose current line is affected, and the appropriate <span class="nodeword">voltmeter</span> will register the fact.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
 <div class="at-link">
 <span class="entry">
@@ -15552,7 +15552,7 @@ vowel
 <span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
 <ul class="exas">
 <li>And all his fans can rest assured that even a <span class="nodeword">vowel</span> change won't fool us.</li>
-<li>Diphthongs are made from a simple <span class="nodeword">vowel</span> phoneme followed by one of,,.</li>
+<li>Diphthongs are made from a simple <span class="nodeword">vowel</span> phoneme followed by one of.</li>
 <li>In some accents - particularly London ones - we often find a close back rounded <span class="nodeword">vowel</span> instead.</li>
 <li>Much of the easy flow of speech depends on the neutral <span class="nodeword">vowel</span>.</li>
 <li>Some phonologists maintain that a syllabic consonant is really a case of a <span class="nodeword">vowel</span> and a consonant that have become combined.</li>
@@ -15769,7 +15769,7 @@ vowel
 <span class="secheading">NOUN</span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">phoneme</span></span>
 <div class="content">
-<span class="example"><span class="neutral">· </span>Diphthongs are made from a simple <span class="colloinexa">vowel phoneme</span> followed by one of,,.</span></div></span>
+<span class="example"><span class="neutral">· </span>Diphthongs are made from a simple <span class="colloinexa">vowel phoneme</span> followed by one of.</span></div></span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">sound</span></span>
 <div class="content">
 <span class="example"><span class="neutral">· </span>These often involve <span class="colloinexa">vowel sounds</span> having their Creole rather than their expected London pronunciations.</span>
