@@ -127,6 +127,9 @@ vYYYY.MM.DD (next release)
 20, 标点前空格第 3 批: 修复 4 个例句, 同步 15 个分片中 22 个词条的 24 处正文及 LLA 导出.
 - 删除 remove all the impurities, pass the time, December 15, a long, pointed nose 后句点前的多余空格.
 
+21, 标点前空格第 4 批: 修复 defeat, enlarge, exonerate, perhaps 的 4 个释义, 同步 24 个分片中 30 个词条的 34 处正文及 LLA 导出.
+- 仅删除 beat, blow up, clear, maybe 后句点前的多余空格.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

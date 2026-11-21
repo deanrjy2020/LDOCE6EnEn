@@ -100,7 +100,40 @@ CASES = [('Get your receipt, attach it, and send it in .',
    'repulsiveness',
    'ugliness',
    'ugly',
-   'unsightly'])]
+   'unsightly']),
+ ('to get more points, votes etc than an opposing team, person, or political party. Defeat is more '
+  'formal than beat .',
+  'to get more points, votes etc than an opposing team, person, or political party. Defeat is more '
+  'formal than beat.',
+  ['beat', 'better', 'defeat', 'match']),
+ ('to make something bigger, for example a photograph or an image on a computer. Enlarge is more formal '
+  'than blow up .',
+  'to make something bigger, for example a photograph or an image on a computer. Enlarge is more formal '
+  'than blow up.',
+  ['big', 'blow', 'enlarge', 'expand', 'extend', 'grow', 'magnify', 'stretch']),
+ ('to officially show that someone who has been blamed for something is not in fact responsible for it. '
+  'Exonerate is more formal than clear .',
+  'to officially show that someone who has been blamed for something is not in fact responsible for it. '
+  'Exonerate is more formal than clear.',
+  ['blame', 'clear', 'exonerate', 'exoneration']),
+ ('use this when you think that something may happen or may be true, but you are not sure. Perhaps is '
+  'more formal than maybe .',
+  'use this when you think that something may happen or may be true, but you are not sure. Perhaps is '
+  'more formal than maybe.',
+  ['chance',
+   'conceivable',
+   'conceivably',
+   'could',
+   'know',
+   'may',
+   'maybe',
+   'might',
+   'never',
+   'perhaps',
+   'possible',
+   'possibly',
+   'who',
+   'you'])]
 
 
 class PunctuationSpaceBatchOneTests(unittest.TestCase):
