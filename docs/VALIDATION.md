@@ -406,3 +406,9 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Fixed four reviewed LLA fields and 29 source lines in 19 shards. Lookup checked all affected keys. Scope and before/after logs: build/punctuation-space-batch05/.
 - Existing punctuation regression tests failed before editing (28 subtest failures), then both passed. Exact diff verifies only the intended spaces removed; tags, other text and line endings are unchanged. git diff --check passed.
 - The 22 previously selected LLA fields are now corrected. This does not establish completion of all corpus punctuation-spacing issues. Build, MDX read-back and reader checks are left to the user as explicitly requested; MD5 and version are unchanged.
+
+## Punctuation spacing, batch 6 (2026-11-20)
+
+- Removed comma-preceding spaces in four reviewed definitions (in the right ballpark, say yes, be carried, by mistake), synchronizing 28 source lines in 21 shards and four LLA fields. All affected keys checked with lookup; scope inventory: build/punctuation-space-batch06/scope.json.
+- Reused punctuation regression tests: 31 subtest failures before editing, both tests pass afterward. Simplified the existing old-text exclusion assertion for both periods and commas. Exact diff preserves tags, other text and line endings; git diff --check passed.
+- Build/read-back and reader verification remain with the user per explicit instruction. MD5, version and manifest unchanged.

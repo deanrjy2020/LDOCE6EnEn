@@ -133,6 +133,9 @@ vYYYY.MM.DD (next release)
 22, 标点前空格第 5 批: 修复 approach, not very organized, be located/situated, unsure/uncertain 的 4 个释义, 同步 19 个分片中 24 个词条的 29 处正文及 LLA 导出.
 - 仅删除 get close, disorganized, be, not certain 后句点前的多余空格.
 
+23, 标点前空格第 6 批: 修复 in the right ballpark, say yes, be carried, by mistake 的 4 个释义, 同步 21 个分片中 26 个词条的 28 处正文及 LLA 导出.
+- 仅删除所选短语后逗号前的多余空格, 保留标签及其他文本.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

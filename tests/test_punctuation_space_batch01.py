@@ -1,4 +1,4 @@
-"""Reviewed sentence-final punctuation spacing batches."""
+"""Reviewed punctuation spacing batches."""
 from pathlib import Path
 import re
 import sys
@@ -151,7 +151,33 @@ CASES = [('Get your receipt, attach it, and send it in .',
   ['based', 'be', 'place', 'situated', 'stand']),
  ('Unsure and uncertain are more formal than not sure and not certain .',
   'Unsure and uncertain are more formal than not sure and not certain.',
-  ['certain', 'doubt', 'know', 'sure', 'sureness', 'uncertain', 'uncertainly', 'unsure', 'wonder'])]
+  ['certain', 'doubt', 'know', 'sure', 'sureness', 'uncertain', 'uncertainly', 'unsure', 'wonder']),
+ ('if you are in the right ballpark , what you have guessed is not exactly correct, but is close to '
+  'being correct',
+  'if you are in the right ballpark, what you have guessed is not exactly correct, but is close to '
+  'being correct',
+  ['about', 'kind', 'less', 'more', 'roughly']),
+ ('if someone says yes , they agree to do what you have asked or invited them to do',
+  'if someone says yes, they agree to do what you have asked or invited them to do',
+  ['accept', 'agree', 'offer', 'say', 'take', 'yes']),
+ ('if a suggestion, proposal etc is carried , most of the people at an official meeting vote in favour '
+  'of it and it is accepted',
+  'if a suggestion, proposal etc is carried, most of the people at an official meeting vote in favour '
+  'of it and it is accepted',
+  ['accept',
+   'approve',
+   'carry',
+   'pass',
+   'ratification',
+   'ratify',
+   'rubber-stamp',
+   'uphold',
+   'upholder']),
+ ('if you do something by mistake , you intend to do one thing, but you accidentally do something else '
+  'instead',
+  'if you do something by mistake, you intend to do one thing, but you accidentally do something else '
+  'instead',
+  ['accident', 'accidental', 'mistake', 'mistaken', 'mistakenly', 'unintentional', 'unintentionally'])]
 
 
 class PunctuationSpaceBatchOneTests(unittest.TestCase):
@@ -163,12 +189,7 @@ class PunctuationSpaceBatchOneTests(unittest.TestCase):
                     bodies = [re.sub(r'<[^>]*>', '', b.replace('\n', '')) for b in source.bodies(key)]
                     self.assertTrue(any(expected in b for b in bodies))
                     for body in bodies:
-                        # Missing punctuation is a prefix of the corrected sentence.
-                        if old.endswith(' .'):
-                            self.assertNotIn(old, body)
-                        else:
-                            for match in re.finditer(re.escape(old), body):
-                                self.assertEqual(body[match.end():match.end()+1], '.')
+                        self.assertNotIn(old, body)
 
     def test_export_complete_example_fields(self):
         fields = (ROOT / 'dictionary/lla/extracted_lla.txt').read_text(encoding='utf-8').replace('\n', '@@').split('@@')
