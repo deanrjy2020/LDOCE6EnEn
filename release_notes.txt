@@ -112,6 +112,11 @@ vYYYY.MM.DD (next release)
 - 修正此前保留的 tonight.., grapes.., beaches.., person,. 标点问题 (PU-01 至 PU-04).
 - be pushing 的待核实释义及其他未确认专名保持原状.
 
+17, 修复 LLA 的 PU-05 至 PU-10, 同步 29 个分片中 39 个词条的 46 处正文.
+- 为 "Marris told the police the killing was an accident" 补上句末句点.
+- 删除指定例句中 Mozart, earlier, in film, intact, in pencil 后句点前的多余空格.
+- 更新 LLA 导出, 并移除已完成的 Won't Fix 条目.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
