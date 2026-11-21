@@ -158,6 +158,13 @@ vYYYY.MM.DD (next release)
 - 修复 11 处句尾逗号为句点、1 处尾随斜杠为句点、2 处疑问句漏问号.
 - 修复 Ramses II 年代错误 ("13,000 BC" -> "the 13th century BC").
 
+30, 修复 LLA 句型重复、标点残留及百科年份后空格 (共 100 处正文, 涉及 80 个分片 93 处记录及 1 处 LLA 导出).
+- 修复 possessive 例句异常分号 ("doesn't ;like" -> "doesn't like", 3 处).
+- 修复 LLA 句型重复 ("strike somebody as strike adjective" -> "strike somebody as adjective", 9 处正文 + 1 处导出).
+- 修复 accident 例句双句点 ("accident.." -> "accident.", 5 处).
+- 修复百科年份括号后的多余空格 ("(date) </span>[,.;]" -> "(date)</span>[,.;]", 82 处).
+- 修复 telephone 例句所有格漏撇号 ("childrens play area" -> "children's play area", 1 处).
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

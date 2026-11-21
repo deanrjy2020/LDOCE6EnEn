@@ -463,3 +463,19 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - tests/test_lla_sentence_endings.py: regression tests cover all 15 reviewed cases across source copies and export fields.
 - All 221 unittest tests, smoke and reference suites passed. Fresh build: build/lla-endings-20261121/output/LDOCE6EnEn.mdx. All 52,745 records passed MDX read-back; --update-md5 accepted the reviewed MDX/TXT hashes.
 - Reader rendering and TTS listening remain pending user review.
+
+## LLA and corpus review batch (2026-11-21)
+
+- Selected baseline remains the 2024.02.02 MDX, MD5 01f052e6ce6c8a94b47f79550bb2411a.
+- Fixed 5 reviewed defect categories across 100 source occurrences in 93 records and 80 shards (plus 1 LLA export field):
+  1. Spurious semicolon in possessive example ("doesn't ;like" -> "doesn't like", 3 occurrences in part-378).
+  2. Duplicated headword pattern in LLA ("strike somebody as strike adjective" -> "strike somebody as adjective", 9 occurrences across 8 shards and extracted_lla.txt).
+  3. Double period in accident example ("accident.." -> "accident.", 5 occurrences across part-003 and part-248).
+  4. Spaces before punctuation following date tags in encyclopedic entries ("(date) </span>[,.;]" -> "(date)</span>[,.;]", 82 occurrences: 62 comma, 18 period, 2 semicolon across 69 shards).
+  5. Missing apostrophe in children's play area ("childrens play area" -> "children's play area", 1 occurrence in part-501).
+- Note on previously resolved items: comma-space fixes (bug 4) were verified and included in batch 1 (a5542b4); "Bye love ! Take care." (bug 6) and "write eg;" (bug 7) were verified and included in 5de413f. The "write eg;" form without period is linguistically correct British English style contrasting with American "e.g.".
+- Synchronized 93 records across 80 shards. Lookup checked every affected key. Manifest, keys, record IDs, ordering, shard boundaries, resources and version.txt are unchanged.
+- Record IDs: r000299, r001069, r001899, r003818, r006016, r009816, r010000, r010564, r012243, r012491, r013840, r014504, r014546, r014940, r016449, r017314, r017760, r017771, r018939, r018965, r019865, r020176, r020374, r020515, r021037, r022448, r022603, r022915, r022916, r022917, r024733, r024737, r024782, r025225, r025885, r025988, r026272, r027061, r027369, r028126, r028153, r028223, r028745, r028808, r029163, r029200, r029856, r029881, r029891, r030157, r030631, r030884, r031270, r031492, r031493, r031911, r032445, r033035, r033095, r033834, r034470, r035478, r035729, r035730, r035731, r035890, r036612, r037078, r037791, r037868, r037956, r038746, r039452, r039961, r040037, r040144, r040662, r041141, r041299, r043472, r044091, r044904, r045036, r046619, r047023, r047096, r047763, r048641, r050983, r051836, r051845, r052170, r052340.
+- tests/test_batch_fixes_20261121.py: regression tests cover all 5 edited defect categories across source copies and export fields.
+- All 222 unittest tests, smoke and reference suites passed. Fresh build: build/batch-fixes-20261121/output/LDOCE6EnEn.mdx. All 52,745 records passed MDX read-back; --update-md5 accepted the reviewed MDX/TXT hashes.
+- Reader rendering and TTS listening remain pending user review.
