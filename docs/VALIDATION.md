@@ -427,3 +427,10 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Corrected corpus example errors outside LLA: 3 single "X' mismatches, 9 missing open quotes, 26 LaTeX `` quotes, 2 German/Swedish encoding errors (Dörrie, Björn Borg), and 11 possessive/contraction errors (women's, men's, children's ward, its modern, who's, didn't).
 - Reused and extended tests/test_lla_quotations.py for the 6 LLA sentences; added CorpusPunctuationTypoTests to tests/test_dictionary_content.py covering all new fixes. All 210 unit tests, smoke tests and reference tests passed.
 - Built fresh output at build/fix-quotes/LDOCE6EnEn.mdx, verified 52,745 records on read-back, and updated md5.txt. Reader verification remains pending user review.
+
+## Period spacing fixes (2026-11-21)
+
+- Fixed 11 'word .' (space-before-period) patterns in definitions and examples: in fact, back of his head, by telephone, other liquids, messy divorce, world development, protective headgear, perfectly possible, this scene was cut, "RoboCop", conductor (Maxwell Davies biography HTML span).
+- Applied 72 replacements across 37 shards and 4 replacements in dictionary/lla/extracted_lla.txt (76 total). Post-fix grep confirms all old strings absent; new strings present in every expected location.
+- Added tests/test_punctuation_space_batch02.py with 4 tests (old absent / new present, shards and LLA). All 4 tests pass. Full suite: 214 tests OK.
+- Built fresh output at build/fix-dotspace/LDOCE6EnEn.mdx, updated md5.txt with --update-md5. Reader verification remains pending user review.

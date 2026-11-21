@@ -144,6 +144,10 @@ vYYYY.MM.DD (next release)
 - 补全 part-102.txt 中遗漏的 spend 为 spent.
 - 修复例句语料中单处 "X'、缺少开引号、LaTeX 风格 `` 引号、Dörrie/Björn 编码及 womens'/mens' 等所有格.
 
+26, 修复释义与例句中词后句点前的多余空格 (11 个短语, 37 个分片共 72 处正文及 4 处 LLA 导出).
+- in fact, back of his head, by telephone, other liquids, messy divorce, world development,
+  protective headgear, perfectly possible, this scene was cut, "RoboCop", conductor(Maxwell Davies 传记).
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
