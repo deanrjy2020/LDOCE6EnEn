@@ -87,83 +87,33 @@ Source: [forum bug list and discussion](https://forum.freemdict.com/t/topic/2470
 
 For each accepted fix, use `lookup` for every affected key, check repeated content across records, apply the risk-based test policy above, and complete the workflow in [MAINTENANCE.md](docs/MAINTENANCE.md). Preserve surrounding examples, attributes, anchors, whitespace, entities, and unrelated content. Update version.txt only when the user explicitly requests a version bump. Use a fresh build output with --update-md5 only for the reviewed change. Leave reader checks for layout, navigation, or audio changes to the user; do not automate Eudic unless explicitly requested.
 
-- [x] 1. Complete the truncated word in the LLA advice example.
-  - Confirmed: `Here's a good ti if` should read `Here's a good tip: if`. The rest of the carpet/red-wine example remains unchanged.
-  - Current scope: six occurrences in six records: r000657 advice and r000662 advise in part-007.txt; r010091 counselling in part-107.txt; r020065 guidance in part-219.txt; r038114 recommendation in part-406.txt; r047425 tip in part-512.txt. Shard paths are relative to dictionary/entries/.
-  - Test the complete example under the intended LLA exponent and preserve the neighboring `tip on` material. Do not replace arbitrary occurrences of `ti`.
-
-- [x] 2. Restore the missing symbol in the backslash definition.
-  - Confirmed: r002946 backslash, part-029.txt, contains `a line () used in writing to separate words, numbers, or letters`. The parentheses should contain a literal backslash: `(\)`.
-  - Fixed eight occurrences in six records: the main backslash definition plus seven Thesaurus copies in r001420 ampersand (part-014.txt), r001556 angle brackets (part-015.txt), r002434 asterisk (part-024.txt), r002946 backslash (part-029.txt), r037133 punctuation mark (two copies, part-394.txt), and r042674 slash (part-456.txt). This is a local source finding; no specific forum report was verified.
-  - Test the literal symbol in the intended definition, including preservation through TXT/MDX packing. Check reader rendering; avoid escaping it into a different displayed sequence.
-
-- [x] 3. Correct `you're news comes` in the repeated LLA example.
-  - Additional local finding, confirmed: use possessive `your` in `your news comes`; leave the remaining sentence unchanged.
-  - Current scope: eight occurrences in seven records: r029675 moment in part-314.txt; r032447 opportune and r032448 opportunely in part-343.txt; r047324 time (two occurrences), r047345 timely, and r047384 timing in part-511.txt; r051412 well-timed in part-551.txt.
-  - Check both copies in time and assert the example belongs to the intended timing expression. Do not globally replace `you're`.
-
-- [x] 4. Correct the Etonian derivative and investigate its lookup key.
-  - Corrected: r015321 Eton in part-166.txt and r022361 Etonian in part-243.txt displayed the derivative as `ian`. Both are now corrected to `—Etonian`.
-  - Corrected key and anchor: r022361 key corrected from `ian` to `Etonian`, and anchor corrected from `LDOCE6_ian_1` to `LDOCE6_Etonian_1`. Shard position and record ID preserved.
-  - Regression test: `EtonianDerivativeH01Tests` in `tests/test_dictionary_content.py`.
-
-- [x] 5. Correct Pennsylvania Dutch and remove its misspelled duplicate.
-  - Corrected the adjective in r034060 Pennsylvania Dutch, part-361.txt.
-  - At the user's explicit request, deleted r034068 Pennysylvania Dutch from the source and active manifest records. The two bodies were identical after spelling correction. No incoming references to the erroneous key were found.
-  - The manifest retains the removed record's original metadata under removed_records. Other IDs, order, shard assignments and imported source metadata are unchanged. Active count is now 52,745.
-  - Tests cover correct lookup, the adjective, preserved definition/audio/anchor, and absence of the erroneous key. Reader verification remains separate.
-
 - [ ] 6. Investigate missing spelling-variant lookup paths.
   - Confirmed manifest results: no keys for judgement, judgemental, judgementally, judgmentally, or theater. Keys exist for judgment (r024840, part-266.txt), judgmental (r024841, part-266.txt), and theatre (r046914, part-505.txt).
   - A missing key is not proof that every reader fails to find the word. Inspect variant/run-on content and test each spelling in the actual reader first.
   - Identify the correct target record or sense for each missing lookup. Inventory further variants only after these reported cases are understood; do not import an external variant list blindly.
   - Any new aliases or keys need a separate design consistent with the fixed-manifest contract. Test target accuracy, duplicate preservation, and existing lookup behavior.
 
-- [x] 8. Remove the extra separator in the disaster collocation.
-  - Fixed: r012605 disaster, part-135.txt, now reads `something is a complete/total disaster`. A full-corpus scan found one occurrence of the erroneous phrase.
-  - Preserved the slash between the alternative adjectives and the neighboring parade example. This simple punctuation correction uses context review and exact-change checks under the risk-based test policy, without a new permanent test.
-
 - [ ] 9. Investigate afternoon collocation-label capitalization.
   - Forum candidate: the label should distinguish the headword from the uppercase grammatical category, `afternoon + NOUN`.
   - UNVERIFIED: current markup and the total number of similar cases have not been checked. Compare the screenshot, source classes, and reader output before choosing a text or CSS fix.
   - Keep any initial fix local. Do not normalize capitalization throughout the corpus.
-
-- [x] 11. 派生词条重复内容已分类处理.
-  - 已修正 41 条完全重复的记录: 每条保留一份完整 parent 正文, 删除重复副本及外层派生词跳转入口. 保留全部词性, 释义, 例句和资源路径, 不修改 manifest. 详见 release_notes.txt 和 docs/VALIDATION.md.
-  - 其余 37 个候选经重新核对, 没有上述精确重复区块, 已归入 [Won't fix 第 4 项](#4-派生词及相关词条的组合展示), 保留现状. 本项完成的是分类与自动化修改; 修正后的 Eudic 显示仍待用户检查.
 
 - [ ] 12. Investigate unwanted blank lines and thesaurus line breaks.
   - Forum candidates: action for unwanted blank lines; Billboard, ad, and hurricane for thesaurus material that does not start on the intended line. Historical references: posts 11 and 262; the blank-line report cites 155 cases.
   - UNVERIFIED: current counts and rendering causes are not established. Reproduce representative cases before collecting a corpus-wide candidate list.
   - Source body LFs are formatting only and disappear during merge. Adding or removing them is not a reader-layout fix. Inspect HTML/CSS and preserve meaningful spaces.
 
-- [x] 13a. 修正 age collocation 例句的重复词.
-  - 2026-11-12 修正 `living to to the age of 80` 为 `living to the age of 80`. 涉及 5 条记录共 10 处: r000794 age (2), r018888 get (1), r026719 live (3), r033596 particular (2), r037927 reach (2). 保留同一 collocation 下的相邻例句和其他内容.
-  - [论坛 83 楼](https://forum.freemdict.com/t/topic/24705/83)所述是重复词错误, 不是 age 排版问题. 历史 300 多处是重复词候选数量, 未验证为当前错误总数, 不能全局删除相邻重复词.
-
-  - Reviewed repeated-text corrections are complete. Deferred cases and valid repetitions are retained in [REPEATED_TEXT_REVIEW.md](docs/REPEATED_TEXT_REVIEW.md).
-
 - [ ] 13b. entry-navigation 空标签暂缓处理.
   - [论坛 5 楼](https://forum.freemdict.com/t/topic/24705/5)的 A 导航第二项确实没有文字, 对应 amp/amps 缩写区块. 问题来自 source 中的空链接标签, 不是 CSS 隐藏词头. 本次不修改导航标签, 不给正文臆造词性.
   - UNVERIFIED: Eudic 显示由用户检查. has/stuck 与 gone/saw 的词性显示差异另行保留, 不自动补标签.
-
-- [ ] 14. Rule 69: investigate the leading slash immediately after `<span class="lexvar">`.
-  - Historical local changelog: 3,358 replacements, not included in the 2024.02.02 release. Recount against the current corpus before applying.
-  - Example: `<span class="lexvar">/center on</span>` becomes `<span class="lexvar">center on</span>`.
-  - Deferred punctuation cleanup. Check surrounding separators and reader rendering before bulk repair; do not remove slashes elsewhere.
 
 - [ ] 15. Investigate trailing space in `class="verb_form "`.
   - Examples: r000078 abase and r000079 abate. Most tense rows have the trailing space, while Future Simple uses `class="verb_form"`.
   - Defer this formatting-only cleanup. First count affected templates and determine whether the space causes any actual CSS/reader problem.
   - Any bulk repair needs a focused exact-change review and CSS impact checks. Do not normalize other attributes or body whitespace.
 
-- [ ] 16. Resolve disputed content reports before proposing edits.
-  - crumble: current text contains the one-quarter quantity in the goat's-cheese example. The forum reports a different quantity in audio; audio was not checked locally. Consult reliable text/audio evidence before deciding which is wrong. Do not change a valid quantity merely because audio is harder to edit.
-  - fulfil: the forum questions `prophesy` in a noun position. Verify the exact current phrase and publisher evidence before accepting a correction.
-  - Hegira calendar: the reported pronunciation/display issue requires comparison with the cited sources and screenshot. Do not guess a replacement transcription.
-  - These items remain evidence-gathering tasks, not approved replacements.
-
 - [ ] 17. Keep audio/MDD issues in a separate deferred backlog.
+  - crumble: the goat's-cheese quantity reportedly differs between text and audio; verify both before changing either.
   - Forum examples include accurate, act, alacrity, administration, keep, and win, plus a historical list of missing-audio occurrences. Counts and recordings have not been rechecked against the selected MDD.
   - Distinguish a missing file, an incorrect sound reference, a recording error, and a text/audio disagreement. A body reference fix and an MDD replacement have different scopes.
   - Preserve the current MDD and its recorded hashes. Investigate provenance and verify playback before proposing resource changes; do not rewrite correct definitions or examples to match a faulty recording.
@@ -389,14 +339,14 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
 - 现状: 原词头为 `Zuni, Zuñi`, 去重音折叠后变为 `Zuni, Zuni`. 词典中已存在 `Zuni` (r052740, `part-565.txt:10567`), 且两记录正文内容一致.
 - 不修复原因: 依据词典维护规范, 保持原始 manifest, keys, record IDs 不变. 修改 key 属于 KEY CHANGE, 破坏 baseline key 契约. 决定保留现状, 不作修改.
 
-### 21. 词典正文与例句中标点符号前的空格 (Space before punctuation)
+### 21. 词典正文与例句中标点符号前的空格 (分批处理中)
 
-来源: report.md 第 5 项与第 6 项. 决定不批量修改, 保留原状.
+来源: report.md 第 5 项与第 6 项. 用户于 2026-11-20 授权按明确上下文分批修复, 每个 commit 后停下 review.
 
-- 规模: 词典正文共 14,354 处出现, 分布于 4,666 个词条 (1,924 组 distinct contexts); 语料库例句列表 (`<ul class="exas">`) 共 32 处.
+- 历史扫描规模 (不是当前剩余数): 词典正文共 14,354 处出现, 分布于 4,666 个词条 (1,924 组 distinct contexts); 语料库例句列表 (`<ul class="exas">`) 共 32 处.
   - 标点分布: `,` (13,318 处), `:` (877 处), `.` (110 处), `;` (25 处), `!` (13 处), `?` (11 处).
 - 现状与成因: 空格多跟在原印刷版中加粗词条/短语之后（如 `quarrel , they argue`、`quiet , there is` 等）, 且在 HTML 中常跨节点分布（如 `</span> ,` 或 `quiet </span>,`）. 此外 `:` 等冒号排版包含 Thesaurus 既有结构体例, 语料库例句属原始引文数据.
-- 不修复原因: 涉及超万处跨 HTML 标签节点的大规模文本修改, 风险极高且易误伤周围标签和既有排版结构. 决定保留原状 (Won't fix).
+- 处理规则: 每批逐句核对并同步所有源副本, 保留标签与其他空格, 不执行全库通用替换. 进度见 release_notes.txt 和 docs/VALIDATION.md.
 
 ## Version date
 

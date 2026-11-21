@@ -117,6 +117,10 @@ vYYYY.MM.DD (next release)
 - 删除指定例句中 Mozart, earlier, in film, intact, in pencil 后句点前的多余空格.
 - 更新 LLA 导出, 并移除已完成的 Won't Fix 条目.
 
+18, 标点前空格第 1 批: 修复 5 个例句, 同步 31 个分片中 44 个词条的 46 处正文及 LLA 导出.
+- 删除 send it in, incessant questions, cloth together, sense of direction, dining and dancing 后句点前的多余空格.
+- 清理 README 中已完成的 TODO, 标点空格改为逐批核对处理.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
