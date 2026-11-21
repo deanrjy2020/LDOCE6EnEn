@@ -1079,5 +1079,68 @@ class UnicodeBomTests(unittest.TestCase):
                       (entries_dir / 'part-522.txt').read_text(encoding='utf-8'))
 
 
+class CorpusPunctuationTypoTests(unittest.TestCase):
+    """Punctuation, quotes, encoding, and possessive corrections across corpus examples."""
+
+    def test_single_quote_mismatches_fixed(self):
+        shards = _all_shard_texts(_entries_dir())
+        unwanted = ['"Paris, Texas\'', '"empire\'']
+        offenders = [(name, pat) for name, text in shards.items() for pat in unwanted if pat in text]
+        self.assertEqual(offenders, [], f'Found uncorrected quote mismatches: {offenders}')
+        self.assertIn('Movies like "Paris, Texas" have become modern', shards['part-081.txt'])
+        self.assertIn('The term "empire" is often <span class="nodeword">loosely</span> applied', shards['part-289.txt'])
+
+    def test_missing_open_quote_fixed(self):
+        shards = _all_shard_texts(_entries_dir())
+        unwanted = ['"I\'m off to work." Alright,']
+        offenders = [(name, pat) for name, text in shards.items() for pat in unwanted if pat in text]
+        self.assertEqual(offenders, [], f'Found uncorrected missing open quotes: {offenders}')
+        for part in ('part-212.txt', 'part-227.txt', 'part-341.txt'):
+            self.assertIn('"I\'m off to work." "Alright, have a <span class="nodeword">good</span> one."', shards[part])
+
+    def test_latex_style_quotes_fixed(self):
+        shards = _all_shard_texts(_entries_dir())
+        offenders = [name for name, text in shards.items() if '``' in text]
+        self.assertEqual(offenders, [], f'Found uncorrected LaTeX `` quotes in shards: {offenders}')
+
+    def test_encoding_errors_fixed(self):
+        shards = _all_shard_texts(_entries_dir())
+        unwanted = ['D"rrie', 'Bj"rn']
+        offenders = [(name, pat) for name, text in shards.items() for pat in unwanted if pat in text]
+        self.assertEqual(offenders, [], f'Found uncorrected encoding errors: {offenders}')
+        self.assertIn('Dörrie is an important director in German', shards['part-079.txt'])
+        self.assertIn('Former tennis <span class="nodeword">star</span> Björn Borg also attended', shards['part-475.txt'])
+
+    def test_possessives_fixed(self):
+        shards = _all_shard_texts(_entries_dir())
+        unwanted = [
+            "womens' clothes",
+            "womens' <span class=\"colloinexa\">basketball team</span>",
+            "his mens' <span class=\"nodeword\">adulation</span>",
+            "his mens' adulation",
+            "to the mens' identity",
+            "along with the childrens ward,",
+            "birth of its' modern",
+            "whos suffered head injuries",
+            "he didnt chuck them in",
+        ]
+        offenders = [(name, pat) for name, text in shards.items() for pat in unwanted if pat in text]
+        self.assertEqual(offenders, [], f'Found uncorrected possessive errors: {offenders}')
+        self.assertIn("in women's clothes.", shards['part-176.txt'])
+        self.assertIn("women's <span class=\"colloinexa\">basketball team</span>", shards['part-500.txt'])
+        self.assertIn("reaction to his men's <span class=\"nodeword\">adulation</span>", shards['part-007.txt'])
+        self.assertIn("reaction</span> to his men's adulation.", shards['part-403.txt'])
+        self.assertIn("to the men's identity", shards['part-085.txt'])
+        self.assertIn("along with the children's ward,", shards['part-301.txt'])
+        self.assertIn("birth of its modern", shards['part-375.txt'])
+        self.assertIn("Watson, 27, who's suffered head injuries", shards['part-388.txt'])
+        self.assertIn("he didn't chuck them in and hope for the best.", shards['part-045.txt'])
+
+    def test_part102_spend_to_spent(self):
+        shards = _all_shard_texts(_entries_dir())
+        self.assertNotIn("she wanted the money to be spend on local children's facilities.", shards['part-102.txt'])
+        self.assertIn("she wanted the money to be spent on local children's facilities.", shards['part-102.txt'])
+
+
 if __name__ == '__main__':
     unittest.main()

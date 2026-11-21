@@ -139,6 +139,11 @@ vYYYY.MM.DD (next release)
 24, 统一修复剩余词后逗号前的 ASCII 空格: 562 个分片共 13,316 处, 涉及 4,239 个词头; 同步 LLA 导出.
 - 保留所有 HTML 标签、属性、其他字符及行尾; 不修改脚本或样式内容. 同一 commit 提交全部确认范围.
 
+25, 修复 LLA 双引号不配对遗漏、part-102 spend 及例句语料引号/编码/所有格错误.
+- 修复 6 组例句中两处 "X' 并存的引号闭合问题, 同步 entries 分片与 extracted_lla.txt.
+- 补全 part-102.txt 中遗漏的 spend 为 spent.
+- 修复例句语料中单处 "X'、缺少开引号、LaTeX 风格 `` 引号、Dörrie/Björn 编码及 womens'/mens' 等所有格.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

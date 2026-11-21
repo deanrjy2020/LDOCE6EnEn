@@ -662,7 +662,7 @@ one
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">have a good one</span></span>
 <div class="content">
 <ul class="exas">
-<li>"I'm off to work." Alright, have a <span class="nodeword">good</span> one."</li>
+<li>"I'm off to work." "Alright, have a <span class="nodeword">good</span> one."</li>
 <li>And you have a <span class="nodeword">good</span> one.</li></ul></div></span>
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">that's a good one</span></span>
 <div class="content">
@@ -1924,7 +1924,7 @@ one
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">have a good one</span></span>
 <div class="content">
 <ul class="exas">
-<li>"I'm off to work." Alright, have a <span class="nodeword">good</span> one."</li>
+<li>"I'm off to work." "Alright, have a <span class="nodeword">good</span> one."</li>
 <li>And you have a <span class="nodeword">good</span> one.</li></ul></div></span>
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">that's a good one</span></span>
 <div class="content">
@@ -3221,7 +3221,7 @@ one
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">have a good one</span></span>
 <div class="content">
 <ul class="exas">
-<li>"I'm off to work." Alright, have a <span class="nodeword">good</span> one."</li>
+<li>"I'm off to work." "Alright, have a <span class="nodeword">good</span> one."</li>
 <li>And you have a <span class="nodeword">good</span> one.</li></ul></div></span>
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">that's a good one</span></span>
 <div class="content">
@@ -4078,7 +4078,7 @@ one
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">have a good one</span></span>
 <div class="content">
 <ul class="exas">
-<li>"I'm off to work." Alright, have a <span class="nodeword">good</span> one."</li>
+<li>"I'm off to work." "Alright, have a <span class="nodeword">good</span> one."</li>
 <li>And you have a <span class="nodeword">good</span> one.</li></ul></div></span>
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">that's a good one</span></span>
 <div class="content">
@@ -4960,7 +4960,7 @@ one
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">have a good one</span></span>
 <div class="content">
 <ul class="exas">
-<li>"I'm off to work." Alright, have a <span class="nodeword">good</span> one."</li>
+<li>"I'm off to work." "Alright, have a <span class="nodeword">good</span> one."</li>
 <li>And you have a <span class="nodeword">good</span> one.</li></ul></div></span>
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">that's a good one</span></span>
 <div class="content">

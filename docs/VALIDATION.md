@@ -419,3 +419,11 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Changed visible word-following spaces before commas only; skipped script/style/comment lines. Reviewed definition, example, usage-label and display-heading contexts. Kept all HTML tags/attributes, entities, other spaces, line endings, keys, IDs, ordering and boundaries. Exact Git removed-line inventory matches the reviewed scope, every rewritten file matches its expected bytes, and export bytes match the specified transformation. git diff --check passed.
 - New representative regression tests cover complete contexts and all their repeated copies plus export fields: 85 subtest failures before editing, then pass. Twelve related tests passed. Full unittest initially exposed one old expected comma space in LlaYourNewsTests (seven subtest failures); changed only that expected space while retaining every assertion. Final full run: all 204 tests passed. Logs: build/comma-spacing/before.log, after.log, all-tests.log and all-tests-final.log.
 - MD5, version and manifest unchanged. No build, read-back or reader automation performed; packaging and reader verification remain with the user per explicit instruction. Other punctuation and unmatched spacing patterns are not claimed complete.
+
+## LLA paired quote omissions, part-102 spend, and corpus quotation/encoding/possessive fixes (2026-11-20)
+
+- Fixed 6 LLA sentences with paired "X' mismatches across 54 entries and synchronized extracted_lla.txt (6 fields).
+- Corrected spend to spent in part-102.txt:7031 to align with other copies.
+- Corrected corpus example errors outside LLA: 3 single "X' mismatches, 9 missing open quotes, 26 LaTeX `` quotes, 2 German/Swedish encoding errors (Dörrie, Björn Borg), and 11 possessive/contraction errors (women's, men's, children's ward, its modern, who's, didn't).
+- Reused and extended tests/test_lla_quotations.py for the 6 LLA sentences; added CorpusPunctuationTypoTests to tests/test_dictionary_content.py covering all new fixes. All 210 unit tests, smoke tests and reference tests passed.
+- Built fresh output at build/fix-quotes/LDOCE6EnEn.mdx, verified 52,745 records on read-back, and updated md5.txt. Reader verification remains pending user review.

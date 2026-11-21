@@ -7566,7 +7566,7 @@ no
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">no reason</span></span>
 <div class="content">
 <ul class="exas">
-<li>``Why do you want to go that way?" ``Oh, no <span class="nodeword">reason</span>."</li>
+<li>"Why do you want to go that way?" "Oh, no <span class="nodeword">reason</span>."</li>
 <li>But there was no <span class="nodeword">reason</span> why she shouldn't enjoy a bit of company for the rest of the journey.</li>
 <li>I see no <span class="nodeword">reason</span> why they should not be.</li>
 <li>I wake up during the night for no <span class="nodeword">reason</span>. 7.</li>
@@ -9623,7 +9623,7 @@ no
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">no reason</span></span>
 <div class="content">
 <ul class="exas">
-<li>``Why do you want to go that way?" ``Oh, no <span class="nodeword">reason</span>."</li>
+<li>"Why do you want to go that way?" "Oh, no <span class="nodeword">reason</span>."</li>
 <li>But there was no <span class="nodeword">reason</span> why she shouldn't enjoy a bit of company for the rest of the journey.</li>
 <li>I see no <span class="nodeword">reason</span> why they should not be.</li>
 <li>I wake up during the night for no <span class="nodeword">reason</span>. 7.</li>
@@ -11429,7 +11429,7 @@ no
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">no reason</span></span>
 <div class="content">
 <ul class="exas">
-<li>``Why do you want to go that way?" ``Oh, no <span class="nodeword">reason</span>."</li>
+<li>"Why do you want to go that way?" "Oh, no <span class="nodeword">reason</span>."</li>
 <li>But there was no <span class="nodeword">reason</span> why she shouldn't enjoy a bit of company for the rest of the journey.</li>
 <li>I see no <span class="nodeword">reason</span> why they should not be.</li>
 <li>I wake up during the night for no <span class="nodeword">reason</span>. 7.</li>

@@ -8450,7 +8450,7 @@ day
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">that'll be the day</span></span>
 <div class="content">
 <ul class="exas">
-<li>``Bill says he'll wash the dishes tonight." ``That'll be the <span class="nodeword">day</span>!"</li>
+<li>"Bill says he'll wash the dishes tonight." "That'll be the <span class="nodeword">day</span>!"</li>
 <li>The <span class="nodeword">day</span> I call you Chief Rabbit, Hazel, that'll be the day, that will!</li></ul></div></span>
 <span class="phrase"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="phrasetext">I/we don't have all day</span></span>
 <div class="content">
