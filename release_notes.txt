@@ -148,6 +148,9 @@ vYYYY.MM.DD (next release)
 - in fact, back of his head, by telephone, other liquids, messy divorce, world development,
   protective headgear, perfectly possible, this scene was cut, "RoboCop", conductor(Maxwell Davies 传记).
 
+27, 修复分号、感叹号、问号前多余空格共 68 处 (18/13/37), 涉及 43 个分片; 同步 LLA 的 5 处.
+- 保留符号释义及音标分隔空格; doesn't ;like 的异常分号未改.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

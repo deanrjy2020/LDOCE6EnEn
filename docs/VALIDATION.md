@@ -434,3 +434,10 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Applied 72 replacements across 37 shards and 4 replacements in dictionary/lla/extracted_lla.txt (76 total). Post-fix grep confirms all old strings absent; new strings present in every expected location.
 - Added tests/test_punctuation_space_batch02.py with 4 tests (old absent / new present, shards and LLA). All 4 tests pass. Full suite: 214 tests OK.
 - Built fresh output at build/fix-dotspace/LDOCE6EnEn.mdx, updated md5.txt with --update-md5. Reader verification remains pending user review.
+
+## Semicolon, exclamation and question spacing (2026-11-21)
+
+- Removed 68 reviewed source spaces (18 before semicolons, 13 before exclamation marks, 37 before question marks) across 43 shards; synchronized five LLA fields. Current counts supersede the historical estimates. Lookup checked all affected keys. Scope and preserved exceptions: build/punctuation-three-20261121/.
+- Preserved literal-symbol definitions, the are pronunciation separator and the uncertain doesn't ;like sentence. Exact diff verifies only approved ASCII spaces removed, with unchanged tags, other text and line endings. Manifest, IDs, keys, ordering, version and MD5 remain unchanged. git diff --check passed.
+- Restored the user-renamed WIP test to tests/test_other_punctuation_spacing.py for discovery. Both regression tests failed before the fix (63 subtest failures). Final full unittest run: 216 tests passed. Logs: before.log and after.log in the scope directory.
+- No packaging or reader automation performed; build/read-back and reader checks remain with the user as requested.
