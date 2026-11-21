@@ -152,7 +152,11 @@ vYYYY.MM.DD (next release)
 - 保留符号释义及音标分隔空格; doesn't ;like 的异常分号未改.
 
 28, 修复重复
-- "something something adjective" -> "something adjectiv"
+- "something something adjective" -> "something adjective"
+
+29, 修复 LLA 例句句尾标点及 Ramses II 年代错误 (共 15 处短语, 涉及 66 个分片 92 处记录及 15 处 LLA 导出).
+- 修复 11 处句尾逗号为句点、1 处尾随斜杠为句点、2 处疑问句漏问号.
+- 修复 Ramses II 年代错误 ("13,000 BC" -> "the 13th century BC").
 
 v2026.11.16
 

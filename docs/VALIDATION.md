@@ -453,3 +453,13 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Full export scan covered 4,953 sections and 124,608 tagged fields. No empty/unknown fields or numbering defects were found. All sections match current source extraction; no differing repeated section content was found. These checks do not establish semantic correctness of every sentence.
 - Exact first-batch index content is checked against HEAD plus only the ten reviewed substitutions; second-batch changes remain outside this commit. Reader rendering and TTS listening remain pending user review.
 - git diff --cached --check reports three pre-existing trailing spaces on changed example lines (part-292.txt and part-531.txt); exact comparison confirms those spaces are preserved from HEAD as required, not introduced by this fix.
+
+## LLA audit, batch 2 (2026-11-21)
+
+- Selected baseline remains the 2024.02.02 MDX, MD5 01f052e6ce6c8a94b47f79550bb2411a.
+- Fixed 14 malformed sentence endings (11 trailing commas to period, 1 trailing slash to period, 2 missing question marks) and 1 historical chronology error (Ramses II 13,000 BC to the 13th century BC, verified with UCL Petrie Museum chronology).
+- Synchronized 104 source occurrences in 92 records across 66 shards and 15 maintained export fields. Lookup checked every affected key. Manifest, keys, record IDs, ordering, shard boundaries, resources and version.txt are unchanged.
+- Record IDs: r001304, r001305, r002172, r005374, r005407, r006919, r007345, r008674, r008701, r008828, r009365, r011568, r012033, r012502, r012503, r012504, r014067, r014605, r015178, r015179, r016624, r017811, r017848, r019213, r019971, r020723, r020726, r020818, r020857, r020910, r021499, r022457, r022458, r022943, r022944, r022945, r023084, r023085, r023086, r024746, r024750, r025245, r025958, r025962, r025965, r026324, r026987, r027148, r027184, r027271, r027774, r030101, r032971, r033608, r033670, r033783, r033803, r033933, r034172, r034405, r036215, r036364, r037412, r038133, r038467, r038468, r038666, r038679, r038711, r038836, r038837, r038866, r039172, r039336, r039882, r039910, r040482, r041105, r042046, r042121, r042126, r042127, r042197, r042881, r042891, r045660, r047020, r047549, r050546, r050628, r052007, r052369.
+- tests/test_lla_sentence_endings.py: regression tests cover all 15 reviewed cases across source copies and export fields.
+- All 221 unittest tests, smoke and reference suites passed. Fresh build: build/lla-endings-20261121/output/LDOCE6EnEn.mdx. All 52,745 records passed MDX read-back; --update-md5 accepted the reviewed MDX/TXT hashes.
+- Reader rendering and TTS listening remain pending user review.
