@@ -1,4 +1,4 @@
-"""Sentence-final punctuation spacing, batch one."""
+"""Reviewed sentence-final punctuation spacing batches."""
 from pathlib import Path
 import re
 import sys
@@ -47,7 +47,38 @@ CASES = [('Get your receipt, attach it, and send it in .',
    'ship']),
  ("The hotel's main dining room has ample room for both dining and dancing .",
   "The hotel's main dining room has ample room for both dining and dancing.",
-  ['ample', 'amply', 'enough', 'more', 'plenty'])]
+  ['ample', 'amply', 'enough', 'more', 'plenty']),
+ ('There were about 100 people there and it was a laugh from beginning to end .',
+  'There were about 100 people there and it was a laugh from beginning to end.',
+  ['amusing',
+   'amusingly',
+   'comical',
+   'comically',
+   'funny',
+   'hilarious',
+   'hilariously',
+   'hoot',
+   'humorous',
+   'humorously',
+   'laugh',
+   'light-hearted',
+   'light-heartedly',
+   'light-heartedness',
+   'wittily',
+   'wittiness',
+   'witty']),
+ ('The room was dark, and I bumped into the door .',
+  'The room was dark, and I bumped into the door.',
+  ['-basher', 'bang', 'bash', 'bump', 'collide', 'crack', 'crash', 'hit', 'knock', 'strike']),
+ ('Each Monday the teacher made us recite a poem which had to be word perfect .',
+  'Each Monday the teacher made us recite a poem which had to be word perfect.',
+  ['heart', 'know', 'pat', 'word-perfect']),
+ ("The children were seasick last time, so this time we're prepared .",
+  "The children were seasick last time, so this time we're prepared.",
+  ['brace', 'gear', 'prepare', 'prepared', 'psych', 'ready', 'steel', 'work']),
+ ('Rapid progress has been made on the development of drugs for the treatment of Aids .',
+  'Rapid progress has been made on the development of drugs for the treatment of Aids.',
+  ['advance', 'come', 'go', 'headway', 'move', 'progress'])]
 
 
 class PunctuationSpaceBatchOneTests(unittest.TestCase):

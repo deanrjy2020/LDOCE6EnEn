@@ -121,6 +121,9 @@ vYYYY.MM.DD (next release)
 - 删除 send it in, incessant questions, cloth together, sense of direction, dining and dancing 后句点前的多余空格.
 - 清理 README 中已完成的 TODO, 标点空格改为逐批核对处理.
 
+19, 标点前空格第 2 批: 修复 5 个例句, 同步 34 个分片中 45 个词条的 49 处正文及 LLA 导出.
+- 删除 from beginning to end, bumped into the door, word perfect, we're prepared, treatment of Aids 后句点前的多余空格.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
