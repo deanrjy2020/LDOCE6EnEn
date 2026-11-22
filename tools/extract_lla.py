@@ -20,6 +20,7 @@ _RE_AM_SPOKEN = re.compile(r'\s+(?:especially\s+)?American(?:\s+spoken)?$')
 _RE_BR_SPOKEN = re.compile(r'\s+(?:British|spoken)$')
 _RE_BR_NOSLASH = re.compile(r'^(.*?)\s+(?:especially\s+)?British(?:\s+spoken)?\s+(.*?)(?:\s+(?:especially\s+)?American(?:\s+spoken)?)?$')
 _RE_BR_PAREN = re.compile(r'^(.*?)\s*\((?:American|British)\)\s*/\s*(.*?)\s*\((?:American|British)\)$')
+_RE_GLOSS_SPACE_RPAREN = re.compile(r'\(=([^)]+?)\s+\)')
 
 # Regex-based fast HTML scanner: matches opening/closing tags (capturing class attr) or text chunks.
 _TAG_OR_TEXT_RE = re.compile(r'<(/?)(\w+)(?:[^>]*?class="([^">]+)")?[^>]*>|([^<]+)')
@@ -49,6 +50,7 @@ def _parse_lla_block(block: str) -> list:
         if '&' in raw:
             raw = _html_module.unescape(raw)
         text = ' '.join(raw.split()).strip()
+        text = _RE_GLOSS_SPACE_RPAREN.sub(r'(=\1)', text)
 
         if capture_type == 'heading' and current_section:
             if not current_section['topic']:
@@ -238,6 +240,7 @@ class SequentialLLAParser(HTMLParser):
     def _flush_current_capture(self):
         if self._capture_type is not None:
             text = " ".join("".join(self._buf).split()).strip()
+            text = _RE_GLOSS_SPACE_RPAREN.sub(r'(=\1)', text)
 
             if self._capture_type == "heading" and self.current_section:
                 if not self.current_section["topic"]:

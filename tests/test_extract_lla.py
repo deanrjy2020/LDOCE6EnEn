@@ -11,7 +11,7 @@ from unittest.mock import patch
 WORKSPACE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WORKSPACE / "tools"))
 
-from extract_lla import format_statistics, run_extract
+from extract_lla import format_statistics, run_extract, _parse_lla_block
 
 
 class ExtractLLATests(unittest.TestCase):
@@ -141,6 +141,23 @@ class ExtractLLATests(unittest.TestCase):
             self.assertIn("Total phrases               : 1", stdout_val)
             self.assertNotIn("Book-Order Reference Coverage", stdout_val)
             self.assertIn("Done: 1 unique topics extracted and ordered in", stdout_val)
+
+    def test_nested_gloss_closing_paren_spacing(self):
+        sample = (
+            '<span class="popheader popthes">Longman Language Activator</span>'
+            '<span class="section"><span class="secheading">test heading</span>'
+            '<span class="exponent"><span class="exp">test phrase</span>'
+            '<span class="example"><span class="neutral">· </span>test sentence'
+            '<span class="gloss"><span class="neutral"> (=</span>clarification note'
+            '<span class="neutral">)</span></span>.</span>'
+            '</span></span>'
+        )
+        sections = _parse_lla_block(sample)
+        self.assertEqual(len(sections), 1)
+        examples = [val for kind, val in sections[0]['phrases'][0]['items'] if kind == 'example']
+        self.assertEqual(len(examples), 1)
+        self.assertEqual(examples[0], 'test sentence (=clarification note).')
+        self.assertNotIn('(=clarification note )', examples[0])
 
 
 if __name__ == "__main__":

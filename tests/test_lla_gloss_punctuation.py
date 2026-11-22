@@ -33,9 +33,8 @@ SOURCE_CASES = [('bit', '· Can you turn that off a minute (=for a minute)?in a 
 
 EXPORT_CASES = [('someone or something that is completely different from someone or something else',
   'EXAMPLE0',
-  "Whenever I'm at home, my husband seems to be out, and vice versa (=when I am out, he's at home "
-  ')!'),
- ('a short time', 'EXAMPLE2', 'Can you turn that off a minute (=for a minute )?')]
+  "Whenever I'm at home, my husband seems to be out, and vice versa (=when I am out, he's at home)!"),
+ ('a short time', 'EXAMPLE2', 'Can you turn that off a minute (=for a minute)?')]
 
 class LLAGlossPunctuationTests(unittest.TestCase):
     def test_reviewed_source_fields(self):
@@ -57,3 +56,8 @@ class LLAGlossPunctuationTests(unittest.TestCase):
         for expected in EXPORT_CASES:
             with self.subTest(expected=expected):
                 self.assertTrue(expected in fields, expected)
+
+    def test_no_space_before_closing_paren_in_exported_glosses(self):
+        text = (ROOT / 'dictionary/lla/extracted_lla.txt').read_text(encoding='utf8')
+        matches = re.findall(r'\(=[^)]+?\s+\)', text)
+        self.assertEqual(matches, [], f"Found spurious spaces before closing paren in gloss: {matches[:5]}")
