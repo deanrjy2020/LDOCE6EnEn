@@ -138,6 +138,8 @@ def main():
                 parser.error('Header config missing: config/mdx-header.xml. Restore it or explicitly use --no-reference.')
         if not (ROOT / 'dictionary/resources').is_dir():
             parser.error('Resource directory missing: dictionary/resources')
+        if not (ROOT / 'release_notes.txt').is_file():
+            parser.error('Release notes missing: release_notes.txt')
         target = (args.output or get_default_build_output()).resolve()
         if target.exists():
             parser.error(f'Refusing to overwrite: {target}. Specify a new --output.')
@@ -150,7 +152,8 @@ def main():
             return result
         command = [str(get_venv_python()), str(ROOT / 'tools/build_dictionary.py'),
                    '--project', str(ROOT / 'dictionary'), '--output', str(target),
-                   '--resources', str(ROOT / 'dictionary/resources')]
+                   '--resources', str(ROOT / 'dictionary/resources'),
+                   '--release-notes', str(ROOT / 'release_notes.txt')]
         if reference is not None:
             command.extend(['--reference', str(reference)])
         if args.update_md5:

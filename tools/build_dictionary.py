@@ -51,7 +51,7 @@ def plan_resources(resources, target):
     return plan
 
 def build_dictionary(project, target, reference, pack_runner=None, resources=None,
-                     md5_file=None, update_md5=False):
+                     md5_file=None, update_md5=False, release_notes_file=None):
     project, target = Path(project), Path(target)
     if target.exists():
         raise ValueError(f'Refusing to overwrite: {target}')
@@ -86,6 +86,11 @@ def build_dictionary(project, target, reference, pack_runner=None, resources=Non
     checksums = print_md5s(target.parent)
     if md5_file is not None:
         verify_md5(checksums, md5_file, update=update_md5)
+        shutil.copyfile(md5_file, target.parent / md5_file.name)
+        print(f'Copied: {target.parent / md5_file.name}', flush=True)
+        if release_notes_file is not None:
+            shutil.copyfile(release_notes_file, target.parent / release_notes_file.name)
+            print(f'Copied: {target.parent / release_notes_file.name}', flush=True)
 
 if __name__ == '__main__':
     import argparse
@@ -95,10 +100,12 @@ if __name__ == '__main__':
     parser.add_argument('--reference', type=Path)
     parser.add_argument('--resources', type=Path, help='directory whose files are copied next to the MDX')
     parser.add_argument('--md5-file', type=Path, default=ROOT / 'md5.txt')
+    parser.add_argument('--release-notes', type=Path, default=ROOT / 'release_notes.txt')
     parser.add_argument('--update-md5', action='store_true')
     args = parser.parse_args()
     try:
         build_dictionary(args.project, args.output, args.reference, resources=args.resources,
-                         md5_file=args.md5_file, update_md5=args.update_md5)
+                         md5_file=args.md5_file, update_md5=args.update_md5,
+                         release_notes_file=args.release_notes)
     except (ValueError, OSError, subprocess.CalledProcessError) as exc:
         sys.exit(f'ERROR: {exc}')
