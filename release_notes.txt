@@ -181,6 +181,13 @@ vYYYY.MM.DD (next release)
 - 保留所有格和斜杠结构, 如 "sb's" -> "somebody's", "sb/sth" -> "somebody/something"; 同步 lla_plus_headings.txt 中 "take it out of somebody/do somebody in" 的排序索引.
 - 新增 regression tests, 并更新原有拼写修复 test 的完整写法预期. 本次按用户要求未运行 tests 或 build, md5.txt 由用户处理.
 
+34, 修复 LLA 复审确认的反引号、连字符空格、括号空格及物主代词错误 (共 22 项, 涉及 96 个分片 170 处正文及 extracted_lla.txt 中的 22 个字段).
+- 修复 LaTeX 反引号 (Backtick): 将 `a product...` (9 处), She's `Mrs' now (5 处), `I hear... (7 处) 中的开反引号替换为标准单引号 `'`.
+- 修复比分及连字符后多余空格 (17 处短语, 137 处正文): "2- 0 defeat" -> "2-0 defeat" (15 处), "12 -2." -> "12-2." (7 处), "sixteen-year- old" -> "sixteen-year-old" (17 处), "rock- hard" -> "rock-hard" (15 处), "dimly- lit" -> "dimly-lit" (13 处), "drought- stricken" -> "drought-stricken" (11 处), "smashed- up" -> "smashed-up" (10 处), 以及 pick-up, brightly-coloured, self-defeating, fair-minded, anti-nuclear, well-informed, second-in-command, old-fashioned, first-hand, full-flavoured.
+- 修复括号内部多余空格: "the man ( fiancé ) or woman ( fiancée )" -> "the man (fiancé) or woman (fiancée)" (3 个分片 4 处正文).
+- 修复物主代词误用缩写: "since it's release last August" -> "since its release last August" (5 个分片 7 处正文).
+- 新增回归测试 tests/test_lla_bugfixes_20261121.py.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

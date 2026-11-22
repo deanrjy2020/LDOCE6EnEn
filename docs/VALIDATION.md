@@ -503,3 +503,13 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Added tests/test_lla_abbreviations.py covering all 86 expanded fields, affected source copies, absence of abbreviated placeholders, and the full phrase ordering key. Updated the existing SP-04 regression expectation in tests/test_dictionary_content.py from of sb to of somebody.
 - Exact diff review covered 688 changed dictionary lines and confirmed only the placeholder expansions. Existing trailing whitespace on 69 changed lines was preserved byte-for-byte; git diff --check reports these inherited spaces, which the body-preservation contract forbids trimming.
 - Per explicit user instruction, no regression tests, fail-before/pass-after runs, build, or MDX read-back were executed for this change. Tests are added but unverified. MD5 acceptance is left to the user; reader/TTS verification is pending user review.
+
+## LLA backticks, hyphen spaces, parenthesis spaces, and pronoun correction (2026-11-21)
+
+- Fixed 22 reviewed LLA items across 96 shards (170 source replacements) and 21 lines (22 replacements) in extracted_lla.txt:
+  - 3 LaTeX backtick opening quotes: `a product...`, She's `Mrs' now, and `I hear...
+  - 17 hyphen-spacing and score-spacing OCR line-wrap errors: 2- 0 defeat -> 2-0 defeat, 12 -2. -> 12-2., sixteen-year- old -> sixteen-year-old, rock- hard -> rock-hard, dimly- lit -> dimly-lit, drought- stricken -> drought-stricken, smashed- up -> smashed-up, pick-up, brightly-coloured, self-defeating, fair-minded, anti-nuclear, well-informed, second-in-command, old-fashioned, first-hand, and full-flavoured.
+  - 1 parenthesis spacing issue: the man ( fiancé ) or woman ( fiancée ) -> the man (fiancé) or woman (fiancée).
+  - 1 possessive pronoun error: Hobson's novel ... since it's release -> since its release.
+- Added tests/test_lla_bugfixes_20261121.py confirming fail-before (3 failures) and pass-after (3 passing tests).
+- All 12 LLA tests pass. Manifest, dictionary keys, record IDs/order, source formatting, HTML attributes, and resources are unchanged.
