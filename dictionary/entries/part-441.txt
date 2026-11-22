@@ -433,7 +433,7 @@ send
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">get something off</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to send something by mail, especially when it is urgent</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>She managed to get all the letters off before five o'clock.</span><span class="thespropform">get sth off to</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>She managed to get all the letters off before five o'clock.</span><span class="thespropform">get something off to</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I'll get this off to you first thing in the morning.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">put something in the post</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
@@ -725,7 +725,7 @@ send
 <span class="secheading">ways to ask someone to say hello to someone else for you</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">say hello/say hi (for somebody)</span></span>
 <div class="content"> 
-<span class="example"><span class="neutral">· </span>By the way, Dad says hi!</span><span class="thespropform">say hello/say hi (for sb) to</span> 
+<span class="example"><span class="neutral">· </span>By the way, Dad says hi!</span><span class="thespropform">say hello/say hi (for somebody) to</span> 
 <span class="example"><span class="neutral">· </span>I'd better go now. Say hello to Shelley for me, will you?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">send your love</span></span>
 <div class="content">
@@ -796,7 +796,7 @@ send
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pull somebody's leg</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to make fun of someone in a friendly way by telling something that is not true</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Did Ronnie really call or are you just pulling my leg?</span><span class="thespropform">pull sb's leg about</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Did Ronnie really call or are you just pulling my leg?</span><span class="thespropform">pull somebody's leg about</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Don't worry. I was just pulling your leg about moving - I'm not going anywhere.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">taunt</span></span>
 <div class="content">
@@ -18355,7 +18355,7 @@ sentence
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">give somebody 6 years/10 months etc</span></span>
 <div class="content">
 <span class="def"> to send someone to prison for a particular period of time</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Because of the serious nature of the crime, the judge gave him 20 years.</span><span class="thespropform">give sb 6 years/10 months etc for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Because of the serious nature of the crime, the judge gave him 20 years.</span><span class="thespropform">give somebody 6 years/10 months etc for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>After a long trial she was given a life sentence for the bombings.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sentence</span></span>
 <div class="content">
@@ -18372,7 +18372,7 @@ sentence
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">make somebody pay</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to do something unpleasant to someone as a way of punishing them for something bad they have done to you or someone you know</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>If I ever find out who did this, I'll make them pay!</span><span class="thespropform">make sb pay for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>If I ever find out who did this, I'll make them pay!</span><span class="thespropform">make somebody pay for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I wanted to make my father pay for his betrayal.</span>
 <span class="example"><span class="neutral">· </span>The prosecution asked jurors to make Mr. Sanderson pay for what he did.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">penalize</span></span>

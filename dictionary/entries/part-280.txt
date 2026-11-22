@@ -2866,7 +2866,7 @@ lesson
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">give somebody 6 years/10 months etc</span></span>
 <div class="content">
 <span class="def"> to send someone to prison for a particular period of time</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Because of the serious nature of the crime, the judge gave him 20 years.</span><span class="thespropform">give sb 6 years/10 months etc for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Because of the serious nature of the crime, the judge gave him 20 years.</span><span class="thespropform">give somebody 6 years/10 months etc for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>After a long trial she was given a life sentence for the bombings.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">sentence</span></span>
 <div class="content">
@@ -2883,7 +2883,7 @@ lesson
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">make somebody pay</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to do something unpleasant to someone as a way of punishing them for something bad they have done to you or someone you know</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>If I ever find out who did this, I'll make them pay!</span><span class="thespropform">make sb pay for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>If I ever find out who did this, I'll make them pay!</span><span class="thespropform">make somebody pay for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I wanted to make my father pay for his betrayal.</span>
 <span class="example"><span class="neutral">· </span>The prosecution asked jurors to make Mr. Sanderson pay for what he did.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">penalize</span></span>
@@ -4904,7 +4904,7 @@ let
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">let somebody out</span></span>
 <div class="content">
 <span class="def"> to let someone leave a place where they are being kept, especially a prison</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Lusani hopes to be let out early.</span><span class="thespropform">let sb out of</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Lusani hopes to be let out early.</span><span class="thespropform">let somebody out of</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She was let out of prison to attend her daughter's funeral.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">let somebody go</span></span>
 <div class="content">
@@ -5326,7 +5326,7 @@ let
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">let somebody take a look</span></span>
 <div class="content"><span class="variant"> <span class="varitype">also</span><span class="neutral"> </span><span class="lexvar">let somebody have a look</span><span class="neutral"> </span><span class="registerlab">British</span></span>
 <span class="def"> to show something to someone, especially so that they can look at it closely, for example in order to fix it</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>At least let Mike take a look -- he might be able to help.</span><span class="thespropform">let sb take a look at</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>At least let Mike take a look -- he might be able to help.</span><span class="thespropform">let somebody take a look at</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Let me have a look at your necklace. Perhaps I can fix it.</span>
 <span class="example"><span class="neutral">· </span>Take your shirt off, and let me take a look at that cut on your shoulder.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">present</span></span>
@@ -5497,10 +5497,10 @@ let
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially spoken</span>
 <span class="def"> to tell someone something important that they need to know or want to know</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If you need any help, just let me know.</span>
-<span class="example"><span class="neutral">· </span>You mean she just left without letting anyone know?</span><span class="thespropform">let sb know about</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>You mean she just left without letting anyone know?</span><span class="thespropform">let somebody know about</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They said they'd let her know about the job by the end of the week.</span><span class="thespropform">let somebody know something</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>I'll let you know our new address as soon as I have it.</span><span class="thespropform">let sb know (that)</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>When you get there, will you phone and let me know you arrived safely?</span><span class="thespropform">let sb know what/where/how etc</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>I'll let you know our new address as soon as I have it.</span><span class="thespropform">let somebody know (that)</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>When you get there, will you phone and let me know you arrived safely?</span><span class="thespropform">let somebody know what/where/how etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Jean tried to get in touch with her husband to let him know what had happened.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">inform</span></span>
 <div class="content">

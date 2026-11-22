@@ -176,6 +176,11 @@ vYYYY.MM.DD (next release)
 - 删除内嵌 gloss 后的标点前空格: vice versa 例句中的 ") !" -> ")!" (7 处), a minute 例句中的 ") ?" -> ")?" (8 处).
 - 验证范围及未解决项见 docs/LLA_REVIEW_20261121.md 和 docs/VALIDATION.md. Eudic 显示及 TTS 试听待用户确认.
 
+33, 统一 LLA 句型中的占位词写法, 将独立的 "sb" 和 "sth" 展开为 "somebody" 和 "something".
+- extracted_lla.txt 共展开 92 处缩写 (sb 80 处, sth 12 处), 涉及 86 个字段; 同步 213 个分片中 381 条记录的 647 处正文缩写 (sb 547 处, sth 100 处).
+- 保留所有格和斜杠结构, 如 "sb's" -> "somebody's", "sb/sth" -> "somebody/something"; 同步 lla_plus_headings.txt 中 "take it out of somebody/do somebody in" 的排序索引.
+- 新增 regression tests, 并更新原有拼写修复 test 的完整写法预期. 本次按用户要求未运行 tests 或 build, md5.txt 由用户处理.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.

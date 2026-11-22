@@ -2270,7 +2270,7 @@ report
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">keep somebody informed</span></span>
 <div class="content">
 <span class="def"> to give someone regular information about decisions, events etc, so that they know exactly what is happening</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>I want to know what you decide, so keep me informed.</span><span class="thespropform">keep sb informed of/about</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>I want to know what you decide, so keep me informed.</span><span class="thespropform">keep somebody informed of/about</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>We'll be keeping you informed of any new developments.</span>
 <span class="example"><span class="neutral">· </span>The doctor should be kept informed about any changes in your child's condition.</span><span class="thespropform">keep somebody fully/well informed</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>During the strike, the media kept the public fully informed about the situation.</span>
@@ -2278,13 +2278,13 @@ report
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">keep somebody up to date</span></span>
 <div class="content">
 <span class="def"> to give someone regular information about what has been happening most recently</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>We publish a weekly newsletter to keep everyone up to date.</span><span class="thespropform">keep sb up to date with/on</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>We publish a weekly newsletter to keep everyone up to date.</span><span class="thespropform">keep somebody up to date with/on</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She reads the newspaper every day to keep herself up to date with financial affairs.</span>
 <span class="example"><span class="neutral">· </span>the magazine that keeps you up to date on all the latest in rock and pop</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">fill somebody in</span></span>
 <div class="content">
 <span class="def"> to tell someone about things that have happened recently, which they do not know about because they have not talked to you for quite a long time or they have been somewhere else</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>You didn't miss much - I'll fill you in later</span><span class="thespropform">fill sb in on</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>You didn't miss much - I'll fill you in later</span><span class="thespropform">fill somebody in on</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Marjorie filled us in on all the latest gossip.</span>
 <span class="example"><span class="neutral">· </span>Please can someone fill me in on anything I've missed?</span><span class="thespropform">fill somebody in on what/where/when etc</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Bob filled me in on what he had been doing since we last met.</span></div></span>
@@ -2299,7 +2299,7 @@ report
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">give somebody the low-down</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">informal</span>
 <span class="def"> to tell someone all the information they need to know about a situation</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>"Have you heard about the deal with IBM?" "Yes, John's just been giving me the low-down."</span><span class="thespropform">give sb the low-down on</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>"Have you heard about the deal with IBM?" "Yes, John's just been giving me the low-down."</span><span class="thespropform">give somebody the low-down on</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The travel reporter was giving the low-down on the evening's traffic chaos.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">give somebody an update on</span></span>
 <div class="content">
@@ -7928,8 +7928,8 @@ reprimand
 <span class="secheading">to tell someone off</span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">tell somebody off</span></span>
 <div class="content"> 
-<span class="example"><span class="neutral">· </span>She's always telling her kids off and shouting at them.</span><span class="thespropform">tell sb off for</span> 
-<span class="example"><span class="neutral">· </span>Did your Dad tell you off for getting home late?</span><span class="thespropform">tell sb off about</span> 
+<span class="example"><span class="neutral">· </span>She's always telling her kids off and shouting at them.</span><span class="thespropform">tell somebody off for</span> 
+<span class="example"><span class="neutral">· </span>Did your Dad tell you off for getting home late?</span><span class="thespropform">tell somebody off about</span> 
 <span class="example"><span class="neutral">· </span>The manager said my work wasn't good enough. He really told me off about it.</span><span class="thespropform">get told off</span> 
 <span class="example"><span class="neutral">· </span>I was always getting told off for things I hadn't done when I was a kid.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">give somebody a talking-to</span></span>
@@ -7964,8 +7964,8 @@ reprimand
 <span class="example"><span class="neutral">· </span>The foreman reprimanded the workers severely for not following safety procedures.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">pull somebody up</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span>
-<span class="def"> to tell someone off for doing something that you do not approve of but that is not very bad</span><span class="thespropform"><span class="neutral">: </span>pull sb up for</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Our teachers are always pulling us up for wearing the wrong uniform.</span><span class="thespropform">pull sb up on</span><span class="neutral">: </span>
+<span class="def"> to tell someone off for doing something that you do not approve of but that is not very bad</span><span class="thespropform"><span class="neutral">: </span>pull somebody up for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Our teachers are always pulling us up for wearing the wrong uniform.</span><span class="thespropform">pull somebody up on</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>I felt I had to pull her up on her lateness.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">have a bone to pick with</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">spoken</span>
@@ -8824,7 +8824,7 @@ reproach
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">say it's somebody's fault</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">especially spoken</span>
 <span class="def"> to say that someone is responsible for something bad that has happened</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Everyone is saying it's my fault, but I didn't have anything to do with it.</span><span class="thespropform">say it's sb's fault (that)</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Everyone is saying it's my fault, but I didn't have anything to do with it.</span><span class="thespropform">say it's somebody's fault (that)</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>How can you say it's my fault that you lost your job?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">put/lay/place the blame on</span></span>
 <div class="content">
@@ -8846,7 +8846,7 @@ reproach
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hold somebody responsible</span></span>
 <div class="content">
 <span class="def"> to say that it is someone's fault that something bad has happened because you think it was their duty to prevent this from happening</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>It's your decision - you can't hold me responsible if it goes wrong.</span><span class="thespropform">hold sb responsible for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>It's your decision - you can't hold me responsible if it goes wrong.</span><span class="thespropform">hold somebody responsible for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Alex still holds his mother responsible for the divorce.</span><span class="thespropform">hold somebody partly/largely/entirely responsible</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The shipment never arrived, and we are holding the freight company entirely responsible.</span><span class="thespropform">hold somebody personally responsible</span><span class="gloss"><span class="neutral"> (=</span>blame one person only<span class="neutral">)</span></span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>If anything happens to Donny, I'll hold you personally responsible.</span></div></span>

@@ -3691,8 +3691,8 @@ enrol
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">put somebody's name down/put somebody down</span></span>
 <div class="content">
 <span class="def"> to arrange for someone to take part in an organized activity by writing their name on a list</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>If you think Stan would be willing to look after the kids, put his name down.</span><span class="thespropform">put sb's name down/put sb down for</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Put Nancy and her husband down for the banquet - I know they're planning to come.</span><span class="thespropform">put sb's name down/put sb down to do something</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>If you think Stan would be willing to look after the kids, put his name down.</span><span class="thespropform">put somebody's name down/put somebody down for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Put Nancy and her husband down for the banquet - I know they're planning to come.</span><span class="thespropform">put somebody's name down/put somebody down to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Can we put you down to help with refreshments, Carol?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">enrol</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">enroll</span><span class="neutral"> </span><span class="registerlab">American</span></span>
@@ -5929,7 +5929,7 @@ enter
 <div class="content">
 <span class="def"> to ask someone if they want to come into your home</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Stella didn't know whether to ask him in or not.</span>
-<span class="example"><span class="neutral">· </span>A salesman came around this morning and I made the mistake of inviting him in.</span><span class="thespropform">ask sb in/invite sb in for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>A salesman came around this morning and I made the mistake of inviting him in.</span><span class="thespropform">ask somebody in/invite somebody in for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>She seemed so upset, I felt I had to ask her in for a cup of tea.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">come on in</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">spoken</span>
@@ -6287,8 +6287,8 @@ enter
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">put somebody's name down/put somebody down</span></span>
 <div class="content">
 <span class="def"> to arrange for someone to take part in an organized activity by writing their name on a list</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>If you think Stan would be willing to look after the kids, put his name down.</span><span class="thespropform">put sb's name down/put sb down for</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Put Nancy and her husband down for the banquet - I know they're planning to come.</span><span class="thespropform">put sb's name down/put sb down to do something</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>If you think Stan would be willing to look after the kids, put his name down.</span><span class="thespropform">put somebody's name down/put somebody down for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Put Nancy and her husband down for the banquet - I know they're planning to come.</span><span class="thespropform">put somebody's name down/put somebody down to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Can we put you down to help with refreshments, Carol?</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">enrol</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">British</span><span class="variant"> <span class="lexvar">enroll</span><span class="neutral"> </span><span class="registerlab">American</span></span>
@@ -13402,8 +13402,8 @@ entitle
 <span class="example"><span class="neutral">· </span>Your landlord is not entitled to charge you for the remainder of the month's rent.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">give somebody the right</span></span>
 <div class="content">
-<span class="def"> to legally or officially allow someone to do or have something</span><span class="thespropform"><span class="neutral">: </span>give sb the right to</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>This government programme gives families on low incomes the right to extra financial help.</span><span class="thespropform">give sb the right to do something</span><span class="neutral">: </span>
+<span class="def"> to legally or officially allow someone to do or have something</span><span class="thespropform"><span class="neutral">: </span>give somebody the right to</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>This government programme gives families on low incomes the right to extra financial help.</span><span class="thespropform">give somebody the right to do something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The new regulations give dissatisfied customers the right to receive a full refund.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">entitle</span></span>
 <div class="content"><span class="neutral"> </span><span class="registerlab">formal</span>

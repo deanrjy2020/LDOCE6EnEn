@@ -942,8 +942,8 @@ class LLASpellingErrataTests(unittest.TestCase):
         target_shards = ['part-169.txt', 'part-270.txt', 'part-512.txt']
         offenders = [name for name, text in shards.items() if 'ofsb' in text]
         for name in target_shards:
-            self.assertIn('take it out of sb/do somebody in', shards[name],
-                          f'Corrected "of sb" missing in {name}')
+            self.assertIn('take it out of somebody/do somebody in', shards[name],
+                          f'Corrected "of somebody" missing in {name}')
         self.assertEqual(offenders, [], f'Found uncorrected "ofsb" in shards: {offenders}')
 
     def test_rp01_through_rp05_reduplications_fixed(self):

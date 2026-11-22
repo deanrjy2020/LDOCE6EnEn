@@ -276,7 +276,7 @@ keep
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hold somebody prisoner/captive/hostage</span></span>
 <div class="content">
 <span class="def"> to illegally keep someone in a place where they do not want to be, especially as a way of forcing someone to give you money or do what you want</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Police raided the building where rebels were holding 73 government employees captive.</span><span class="thespropform">hold sb prisoner/captive/hostage in/at etc something</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Police raided the building where rebels were holding 73 government employees captive.</span><span class="thespropform">hold somebody prisoner/captive/hostage in/at etc something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Four other US citizens are being held hostage by guerrillas in Colombia.</span>
 <span class="example"><span class="neutral">· </span>The woman had been held prisoner in Larkin's basement for 3 months.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lock somebody up/away</span></span>
@@ -570,7 +570,7 @@ keep
 <span class="example"><span class="neutral">· </span>There was an accident on the freeway and we got delayed.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">make somebody late</span></span>
 <div class="content">
-<span class="def"> to delay someone or something so that they arrive somewhere late</span><span class="thespropform"><span class="neutral">: </span>make sb late for</span><span class="neutral">: </span>
+<span class="def"> to delay someone or something so that they arrive somewhere late</span><span class="thespropform"><span class="neutral">: </span>make somebody late for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>The accident made us late for work.</span>
 <span class="example"><span class="neutral">· </span>I'll let you go - I don't want to make you late for your appointment.</span><span class="thespropform">make somebody late doing something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Catching a later train made Frank late getting to the office.</span></div></span>
@@ -1158,7 +1158,7 @@ keep
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">keep something in reserve</span></span>
 <div class="content">
 <span class="def"> to save part of something, so that if the part that you are using is not good enough, large enough etc, you will have more to use</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Luckily I had kept some wine in reserve, in case the rest got finished quickly.</span><span class="thespropform">keep sth in reserve for</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Luckily I had kept some wine in reserve, in case the rest got finished quickly.</span><span class="thespropform">keep something in reserve for</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>It's a good idea to keep a little money in reserve for those unexpected emergencies.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">keep back</span></span>
 <div class="content">
@@ -1188,7 +1188,7 @@ keep
 <span class="def"> to not tell other people something, because you want it to remain secret</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>They wanted to keep their relationship secret for as long as possible.</span>
 <span class="example"><span class="neutral">· </span>The graves were covered up in a deliberate attempt to keep the killings secret.</span>
-<span class="example"><span class="neutral">· </span>So you've been keeping it secret all this time?</span><span class="thespropform">keep sth secret from</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>So you've been keeping it secret all this time?</span><span class="thespropform">keep something secret from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Mary kept her illness secret, even from family members.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">can keep a secret</span></span>
 <div class="content">
@@ -1343,7 +1343,7 @@ keep
 <div class="content">
 <span class="def"> to not tell other people about something or not let them find out about it</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>He said it was vital to keep Operation Beehive secret.</span>
-<span class="example"><span class="neutral">· </span>It was impossible for the affair to be kept secret.</span><span class="thespropform">keep sth (a) secret from</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>It was impossible for the affair to be kept secret.</span><span class="thespropform">keep something (a) secret from</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>At first I tried to keep my illness a secret from my wife.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">not breathe a word/not tell a soul</span></span>
 <div class="content">
@@ -3527,7 +3527,7 @@ keep
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">hold somebody prisoner/captive/hostage</span></span>
 <div class="content">
 <span class="def"> to illegally keep someone in a place where they do not want to be, especially as a way of forcing someone to give you money or do what you want</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span>Police raided the building where rebels were holding 73 government employees captive.</span><span class="thespropform">hold sb prisoner/captive/hostage in/at etc something</span><span class="neutral">: </span>
+<span class="example"><span class="neutral">· </span>Police raided the building where rebels were holding 73 government employees captive.</span><span class="thespropform">hold somebody prisoner/captive/hostage in/at etc something</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Four other US citizens are being held hostage by guerrillas in Colombia.</span>
 <span class="example"><span class="neutral">· </span>The woman had been held prisoner in Larkin's basement for 3 months.</span></div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">lock somebody up/away</span></span>
