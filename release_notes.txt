@@ -170,6 +170,12 @@ vYYYY.MM.DD (next release)
 - 修复例句标签末尾的双句点 ("..</li>" -> ".</li>", "..</span>" -> ".</span>", 共 320 处).
 - 修复例句句子间双句点 (如 "William Yes.. He" -> "William Yes. He", 共 83 处).
 
+32, 修复 LLA 复审确认的 7 处问题, 同步 37 个分片中 47 条记录的 56 处正文及 extracted_lla.txt 中的 7 个字段.
+- 修正专名拼写: "Kadparov" -> "Kasparov" (6 处), "Schwazenneger" -> "Schwarzenegger" (5 处), "Ceaucescu" -> "Ceausescu" (14 处), 足球例句中的 "Middlesborough" -> "Middlesbrough" (10 处). 原始 key "Ceaucescu, Nicolae" 保持不变.
+- 修正 form 释义的主谓一致: "physical qualities that gives ... makes ..." -> "physical qualities that give ... make ..." (6 处).
+- 删除内嵌 gloss 后的标点前空格: vice versa 例句中的 ") !" -> ")!" (7 处), a minute 例句中的 ") ?" -> ")?" (8 处).
+- 验证范围及未解决项见 docs/LLA_REVIEW_20261121.md 和 docs/VALIDATION.md. Eudic 显示及 TTS 试听待用户确认.
+
 v2026.11.16
 
 1, 修复 fulfil 词条.
