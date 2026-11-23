@@ -1183,6 +1183,162 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
         for name in ['part-092.txt', 'part-095.txt', 'part-182.txt', 'part-183.txt']:
             self.assertIn('so that it is all finished', shards[name], f'Missing in {name}')
 
+    def test_content_bug_fixes_20261123_batch2(self):
+        """Regression test for comparative, pronoun/preposition drop, and typo fixes."""
+        entries_dir = Path("dictionary/entries")
+        shards = {}
+        for shard_path in sorted(entries_dir.glob("part-*.txt")):
+            shards[shard_path.name] = shard_path.read_text(encoding="utf-8")
+
+        # 1. worse that someone hoped -> worse than someone hoped
+        self.assertEqual(
+            [name for name, text in shards.items() if 'worse that someone hoped or expected' in text],
+            []
+        )
+        for name in ['part-038.txt', 'part-170.txt', 'part-175.txt', 'part-449.txt']:
+            self.assertIn('worse than someone hoped or expected', shards[name], f'Missing in {name}')
+
+        # 2. In less that 12 weeks -> In less than 12 weeks
+        self.assertEqual(
+            [name for name, text in shards.items() if 'In less that 12 weeks' in text],
+            []
+        )
+        self.assertIn('In less than 12 weeks', shards['part-130.txt'])
+
+        # 3. nothing less that a massive defeat -> nothing less than a massive defeat
+        self.assertEqual(
+            [name for name, text in shards.items() if 'nothing less that a massive defeat' in text],
+            []
+        )
+        self.assertIn('nothing less than a massive defeat', shards['part-469.txt'])
+
+        # 4. greater that those available -> greater than those available
+        self.assertEqual(
+            [name for name, text in shards.items() if 'greater that those' in text],
+            []
+        )
+        for name in ['part-234.txt', 'part-235.txt']:
+            self.assertIn('greater than those', shards[name], f'Missing in {name}')
+
+        # 5. worse that ever -> worse than ever
+        self.assertEqual(
+            [name for name, text in shards.items() if 'worse that ever, with' in text],
+            []
+        )
+        for name in ['part-257.txt', 'part-430.txt']:
+            self.assertIn('worse than ever, with', shards[name], f'Missing in {name}')
+
+        # 6. less that those of membrane proteins -> less than those of membrane proteins
+        self.assertEqual(
+            [name for name, text in shards.items() if 'are less that those of' in text],
+            []
+        )
+        self.assertIn('are less than those of', shards['part-305.txt'])
+
+        # 7. no more that a bargaining chip -> no more than a bargaining chip
+        self.assertEqual(
+            [name for name, text in shards.items() if 'no more that a' in text and 'bargaining' in text],
+            []
+        )
+        for name in ['part-033.txt', 'part-345.txt']:
+            self.assertIn('no more than a', shards[name], f'Missing in {name}')
+
+        # 8. travelled more that 8,000 miles -> travelled more than 8,000 miles
+        self.assertEqual(
+            [name for name, text in shards.items() if 'more that 8,000' in text],
+            []
+        )
+        for name in ['part-309.txt', 'part-520.txt']:
+            self.assertIn('more than 8,000', shards[name], f'Missing in {name}')
+
+        # 9. matters less that it did in the NixonAgnew era -> matters less than it did
+        self.assertEqual(
+            [name for name, text in shards.items() if 'matters less</span> that it did in the NixonAgnew era' in text],
+            []
+        )
+        self.assertIn('matters less</span> than it did in the NixonAgnew era', shards['part-302.txt'])
+
+        # 10. somebody to to the rescue -> somebody to come to the rescue
+        self.assertEqual(
+            [name for name, text in shards.items() if 'somebody to to the rescue' in text],
+            []
+        )
+        self.assertIn('somebody to come to the rescue', shards['part-386.txt'])
+
+        # 11. Go to Lutece in in expert drag -> Go to Lutece in expert drag
+        self.assertEqual(
+            [name for name, text in shards.items() if 'Go to Lutece in in expert drag' in text],
+            []
+        )
+        for name in ['part-141.txt', 'part-326.txt']:
+            self.assertIn('Go to Lutece in expert drag', shards[name], f'Missing in {name}')
+
+        # 12. involved in in collision -> involved in a collision
+        self.assertEqual(
+            [name for name, text in shards.items() if 'involved in</span> in collision' in text],
+            []
+        )
+        self.assertIn('involved in</span> a collision with an articulated lorry', shards['part-261.txt'])
+
+        # 13. Duplicate the before The in bookfilm tag
+        self.assertNotIn('the <span class="bookfilm">The Times</span>', shards['part-118.txt'])
+        self.assertNotIn('for the <span class="bookfilm">The Daily Planet</span>', shards['part-269.txt'])
+        self.assertNotIn('another name for the <span class="bookfilm">The Daily Mirror</span>', shards['part-311.txt'])
+
+        # 14. Four seperate police forces -> Four separate police forces
+        self.assertEqual(
+            [name for name, text in shards.items() if 'Four seperate' in text],
+            []
+        )
+        for name in ['part-107.txt', 'part-374.txt']:
+            self.assertIn('Four separate', shards[name], f'Missing in {name}')
+
+        # 15. incident occured -> incident occurred
+        self.assertEqual(
+            [name for name, text in shards.items() if 'incident occured when it was dark' in text],
+            []
+        )
+        for name in ['part-230.txt', 'part-400.txt']:
+            self.assertIn('incident occurred when it was dark', shards[name], f'Missing in {name}')
+
+        # 16. damage occured yesterday -> damage occurred yesterday
+        self.assertNotIn('damage occured yesterday', shards['part-256.txt'])
+        self.assertIn('damage occurred yesterday', shards['part-256.txt'])
+
+        # 17. Joint Liason Group -> Joint Liaison Group
+        self.assertEqual(
+            [name for name, text in shards.items() if 'Joint Liason Group' in text],
+            []
+        )
+        for name in ['part-304.txt', 'part-533.txt']:
+            self.assertIn('Joint Liaison Group', shards[name], f'Missing in {name}')
+
+        # 18. liason committee -> liaison committee
+        self.assertNotIn('with a liason committee', shards['part-315.txt'])
+        self.assertIn('with a liaison committee', shards['part-315.txt'])
+
+        # 19. independant -> independent
+        self.assertEqual(
+            [name for name, text in shards.items() if 'independant loci' in text or 'independant <span' in text],
+            []
+        )
+        for name in ['part-079.txt', 'part-287.txt']:
+            self.assertIn('independent', shards[name], f'Missing in {name}')
+        for name in ['part-099.txt', 'part-392.txt']:
+            self.assertIn('independent <span class="colloinexa">consultant psychiatrist</span>', shards[name], f'Missing in {name}')
+
+        # 20. maintainance -> maintenance
+        self.assertNotIn('maintainance', shards['part-003.txt'])
+        self.assertIn('path building and maintenance', shards['part-003.txt'])
+
+        # 21. miserable existance -> miserable existence
+        self.assertNotIn('miserable existance', shards['part-382.txt'])
+        self.assertIn('miserable existence', shards['part-382.txt'])
+
+        # 22. embarassment -> embarrassment
+        self.assertNotIn('embarassment of forgetting', shards['part-368.txt'])
+        self.assertIn('embarrassment of forgetting', shards['part-368.txt'])
+
 
 if __name__ == '__main__':
     unittest.main()

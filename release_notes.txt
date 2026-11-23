@@ -37,6 +37,34 @@ vYYYY.MM.DD (next release)
 - neither one thing nor the other 释义缺失代词: "so that is not satisfactory or definite in either way" -> "so that it is not satisfactory or definite in either way" (涉及 3 个分片 4 处正文及 extracted_lla.txt 第 2860 行, 核对原书第 831 页)
 - tie up the loose ends 释义缺失代词: "to finish dealing with the final details of something, so that is all finished" -> "so that it is all finished" (涉及 4 个分片 6 处正文)
 
+5, 修复词典释义、短语搭配与语料库例句中的比较级误用、词汇脱落及排版拼写错误:
+- 比较级 that 误作 than (共 25 处):
+  - fall below/fall short of expectations 释义胶囊: "be worse that someone hoped or expected" -> "be worse than someone hoped or expected" (4 个分片共 10 处)
+  - develop 例句: "In less that 12 weeks" -> "In less than 12 weeks" (part-130.txt)
+  - spin 例句: "nothing less that a massive defeat" -> "nothing less than a massive defeat" (part-469.txt)
+  - hire purchase 例句: "is greater that those available" -> "is greater than those available" (2 个分片共 3 处)
+  - embassy 例句: "worse that ever" -> "worse than ever" (2 个分片共 3 处)
+  - bilayer 例句: "are less that those of membrane proteins" -> "are less than those of membrane proteins" (part-305.txt 2 处)
+  - bargaining chip 例句: "no more that a bargaining chip" -> "no more than a bargaining chip" (2 个分片共 2 处)
+  - travel 例句: "travelled more that 8,000 miles" -> "travelled more than 8,000 miles" (2 个分片共 2 处)
+  - media bias 例句: "matters less that it did" -> "matters less than it did" (part-302.txt)
+- 词汇脱落与介词重打/误打 (核对在线朗文官方库与平行例句):
+  - private parts 例句动词脱落: "somebody to to the rescue" -> "somebody to come to the rescue" (part-386.txt, 核对 ldoceonline)
+  - drag 例句重复介词: "Go to Lutece in in expert drag" -> "Go to Lutece in expert drag" (2 个分片共 5 处, 核对 ldoceonline)
+  - collision 例句误打: "involved in in collision" -> "involved in a collision" (part-261.txt)
+- 书刊报纸名标签前的重复定冠词 (the The):
+  - "the <span class=\"bookfilm\">The Times</span>" -> "<span class=\"bookfilm\">The Times</span>" (part-118.txt)
+  - "the <span class=\"bookfilm\">The Daily Planet</span>" -> "<span class=\"bookfilm\">The Daily Planet</span>" (part-269.txt)
+  - "the <span class=\"bookfilm\">The Daily Mirror</span>" -> "<span class=\"bookfilm\">The Daily Mirror</span>" (part-311.txt)
+- 单词拼写错误 (Typo):
+  - seperate -> separate: "Four seperate police forces" (2 个分片共 3 处)
+  - occured -> occurred: "incident occured" (2 个分片共 2 处), "damage occured" (part-256.txt)
+  - Liason / liason -> Liaison / liaison: "Joint Liason Group" (2 个分片共 2 处), "liason committee" (part-315.txt)
+  - independant -> independent: "independant loci" (2 个分片共 2 处), "independant consultant" (2 个分片共 2 处)
+  - maintainance -> maintenance: "path building and maintainance" (part-003.txt)
+  - existance -> existence: "miserable existance" (part-382.txt)
+  - embarassment -> embarrassment: "embarassment of forgetting" (part-368.txt)
+
 v2026.11.21
 
 1, 修复全词典中撇号前多余空格的排版错误 (AP-02, 59 个分片共 287 处):
