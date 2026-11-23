@@ -8,6 +8,23 @@ vYYYY.MM.DD (next release)
 1, 修复 LLA 完整例句末尾缺失句号的错误 (核对原书第 589 页):
 - "Smoking is a major cause of heart disease" -> "Smoking is a major cause of heart disease." (涉及 9 个分片 10 处正文及 extracted_lla.txt 第 2074 行).
 
+2, 修复 LLA 释义、注释与例句中的语法及印刷笔误 (核对原书 PDF):
+- essence 释义主谓单数一致: "quality of something that make it different" -> "quality of something that makes it different" (核对原书第 193 页)
+- bewildering 注释缺失代词: "so many things that is difficult for you to choose" -> "so many things that it is difficult for you to choose" (核对原书第 240 页)
+- 3 处 it become 第三人称单数遗漏:
+  - "If an economy takes a nosedive it become worse very quickly" -> "it becomes worse very quickly" (核对原书第 686 页)
+  - "so that it become liquid itself" -> "so that it becomes liquid itself" (核对原书第 705 页)
+  - "so that it become part of it" -> "so that it becomes part of it" (核对原书第 705 页)
+- trite 释义笔误: "that is seems boring or not sincere" -> "that it seems boring or not sincere" (核对原书第 1346 页)
+- traditional 释义主谓单数一致: "a way that have existed for a long time" -> "a way that has existed for a long time" (核对原书第 255 页)
+- 6 处比较结构中的 that/than 混淆:
+  - "In less that 12 weeks the chicks will develop" -> "In less than 12 weeks the chicks will develop" (核对原书第 524 页)
+  - "spent more money that you had in your bank account" -> "spent more money than you had in your bank account" (核对原书第 865 页)
+  - "sell something for more that it cost you" -> "sell something for more than it cost you" (核对原书第 937 页)
+  - "a much smaller punishment that you deserve" -> "a much smaller punishment than you deserve" (核对原书第 954 页)
+  - "much more exciting that just watching them on television" -> "much more exciting than just watching them on television" (核对原书第 974 页)
+  - "do is more informal that take" -> "do is more informal than take" (核对原书第 1253 页)
+
 v2026.11.21
 
 1, 修复全词典中撇号前多余空格的排版错误 (AP-02, 59 个分片共 287 处):
