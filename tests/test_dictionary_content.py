@@ -1141,6 +1141,48 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
         self.assertNotIn("she wanted the money to be spend on local children's facilities.", shards['part-102.txt'])
         self.assertIn("she wanted the money to be spent on local children's facilities.", shards['part-102.txt'])
 
+    def test_grammar_and_typo_fixes_20261123(self):
+        shards = _all_shard_texts(_entries_dir())
+        lla_text = (ROOT / 'dictionary' / 'lla' / 'extracted_lla.txt').read_text(encoding='utf-8')
+
+        # 1. These decision -> These decisions
+        self.assertEqual(
+            [name for name, text in shards.items() if 'These decision now seem misguided' in text],
+            []
+        )
+        for name in ['part-164.txt', 'part-175.txt', 'part-312.txt', 'part-313.txt', 'part-561.txt', 'part-562.txt']:
+            self.assertIn('These decisions now seem misguided', shards[name], f'Missing in {name}')
+        self.assertNotIn('These decision now seem misguided', lla_text)
+        self.assertIn('These decisions now seem misguided', lla_text)
+
+        # 2. something it not likely -> something is not likely
+        self.assertEqual(
+            [name for name, text in shards.items() if 'something it not likely to be successful' in text],
+            []
+        )
+        for name in ['part-030.txt', 'part-212.txt', 'part-245.txt', 'part-254.txt', 'part-314.txt', 'part-511.txt']:
+            self.assertIn('something is not likely to be successful', shards[name], f'Missing in {name}')
+        self.assertNotIn('something it not likely to be successful', lla_text)
+        self.assertIn('something is not likely to be successful', lla_text)
+
+        # 3. so that is not satisfactory -> so that it is not satisfactory
+        self.assertEqual(
+            [name for name, text in shards.items() if 'so that is not satisfactory or definite in either way' in text],
+            []
+        )
+        for name in ['part-327.txt', 'part-331.txt', 'part-332.txt']:
+            self.assertIn('so that it is not satisfactory or definite in either way', shards[name], f'Missing in {name}')
+        self.assertNotIn('so that is not satisfactory or definite in either way', lla_text)
+        self.assertIn('so that it is not satisfactory or definite in either way', lla_text)
+
+        # 4. so that is all finished -> so that it is all finished
+        self.assertEqual(
+            [name for name, text in shards.items() if 'so that is all finished' in text],
+            []
+        )
+        for name in ['part-092.txt', 'part-095.txt', 'part-182.txt', 'part-183.txt']:
+            self.assertIn('so that it is all finished', shards[name], f'Missing in {name}')
+
 
 if __name__ == '__main__':
     unittest.main()
