@@ -25,6 +25,12 @@ vYYYY.MM.DD (next release)
   - "much more exciting that just watching them on television" -> "much more exciting than just watching them on television" (核对原书第 974 页)
   - "do is more informal that take" -> "do is more informal than take" (核对原书第 1253 页)
 
+3, 修复 LLA 释义、例句与章节标题中的语法笔误 (核对原书 PDF):
+- expert 释义主谓单数一致: "someone who know a lot about a subject" -> "someone who knows a lot about a subject" (核对原书第 655 页)
+- racial profiling 例句从句缺失主语代词: "Local police deny that have used racial profiling" -> "Local police deny that they have used racial profiling" (核对原书第 963 页)
+- human nature 释义倒装笔误: "use this to say that is it normal for people to want" -> "use this to say that it is normal for people to want" (核对原书第 830 页)
+- Section header 章节标题主谓一致: "when things happens in the way you expected" -> "when things happen in the way you expected" (核对原书第 409 页)
+
 v2026.11.21
 
 1, 修复全词典中撇号前多余空格的排版错误 (AP-02, 59 个分片共 287 处):
