@@ -784,7 +784,7 @@ neat
 <ul class="exas">
 <li>"Why don't we go to the beach!" "Yeah that sounds really <span class="nodeword">neat</span>."</li>
 <li>a <span class="nodeword">neat</span> software package</li>
-<li>An man in a <span class="nodeword">neat</span> gray suit sat on the other side of the bar.</li>
+<li>A man in a <span class="nodeword">neat</span> gray suit sat on the other side of the bar.</li>
 <li>Billy's cottage was set back off the road, behind a <span class="nodeword">neat</span> little hedge.</li>
 <li>Chris looked <span class="nodeword">neat</span> and well shaven.</li>
 <li>Douglas drinks his scotch <span class="nodeword">neat</span>.</li>
@@ -1661,7 +1661,7 @@ neatly
 <ul class="exas">
 <li>"Why don't we go to the beach!" "Yeah that sounds really <span class="nodeword">neat</span>."</li>
 <li>a <span class="nodeword">neat</span> software package</li>
-<li>An man in a <span class="nodeword">neat</span> gray suit sat on the other side of the bar.</li>
+<li>A man in a <span class="nodeword">neat</span> gray suit sat on the other side of the bar.</li>
 <li>Billy's cottage was set back off the road, behind a <span class="nodeword">neat</span> little hedge.</li>
 <li>Chris looked <span class="nodeword">neat</span> and well shaven.</li>
 <li>Douglas drinks his scotch <span class="nodeword">neat</span>.</li>
@@ -2509,7 +2509,7 @@ neatness
 <ul class="exas">
 <li>"Why don't we go to the beach!" "Yeah that sounds really <span class="nodeword">neat</span>."</li>
 <li>a <span class="nodeword">neat</span> software package</li>
-<li>An man in a <span class="nodeword">neat</span> gray suit sat on the other side of the bar.</li>
+<li>A man in a <span class="nodeword">neat</span> gray suit sat on the other side of the bar.</li>
 <li>Billy's cottage was set back off the road, behind a <span class="nodeword">neat</span> little hedge.</li>
 <li>Chris looked <span class="nodeword">neat</span> and well shaven.</li>
 <li>Douglas drinks his scotch <span class="nodeword">neat</span>.</li>

@@ -1422,6 +1422,162 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
         self.assertNotIn('Sunday trading,for example', shards['part-486.txt'])
         self.assertIn('Sunday trading, for example', shards['part-486.txt'])
 
+    def test_content_bug_fixes_20261123_batch4(self):
+        """Regression test for infinitive confusion, typos, dropped/transposed words, and a/an errors."""
+        entries_dir = Path("dictionary/entries")
+        shards = {}
+        for shard_path in sorted(entries_dir.glob("part-*.txt")):
+            shards[shard_path.name] = shard_path.read_text(encoding="utf-8")
+
+        # 1. not to fed -> not to feel
+        self.assertEqual(
+            [name for name, text in shards.items() if 'not to fed the usual pang' in text],
+            []
+        )
+        self.assertIn('not to feel the usual pang of nostalgia', shards['part-145.txt'])
+        self.assertIn('not to feel the usual pang of nostalgia', shards['part-208.txt'])
+
+        # 2. give rise Co -> give rise to
+        self.assertNotIn('give rise Co', shards['part-383.txt'])
+        self.assertIn('give rise to <span class="colloinexa">greater pressures</span>', shards['part-383.txt'])
+
+        # 3. Add these to to pigeon -> to the pigeon
+        self.assertNotIn('to to pigeon', shards['part-479.txt'])
+        self.assertIn('Add these to the pigeon, with white wine', shards['part-479.txt'])
+
+        # 4. allow hot a engine -> allow a hot engine
+        self.assertNotIn('hot a engine', shards['part-230.txt'])
+        self.assertNotIn('hot a engine', shards['part-447.txt'])
+        self.assertIn('allow a hot engine and pipes to be covered immediately', shards['part-230.txt'])
+        self.assertIn('allow a hot engine and pipes to be covered immediately', shards['part-447.txt'])
+
+        # 5. A Ant nests -> Ant nests
+        self.assertNotIn('<li>A Ant nests', shards['part-188.txt'])
+        self.assertIn('<li>Ant nests are commonly found', shards['part-188.txt'])
+
+        # 6. works for the<span class="bookfilm"> The Daily Planet</span> -> works for <span class="bookfilm">The Daily Planet</span>
+        self.assertNotIn('works for the<span class="bookfilm"> The Daily Planet</span>', shards['part-274.txt'])
+        self.assertIn('works for <span class="bookfilm">The Daily Planet</span>', shards['part-274.txt'])
+
+        # 7. Lionel Weston is an former Englad scrum-half -> a former England
+        self.assertNotIn('an former Englad', shards['part-240.txt'])
+        self.assertIn('Lionel Weston is a former England scrum-half', shards['part-240.txt'])
+
+        # 8. This is a easy but impressive dish -> an easy
+        self.assertNotIn('<li>This is a easy but impressive', shards['part-162.txt'])
+        self.assertIn('<li>This is an easy but impressive dish if you are <span class="nodeword">entertaining</span>', shards['part-162.txt'])
+
+        # 9. if a event, activity, or story ends -> if an event
+        self.assertEqual(
+            [name for name, text in shards.items() if 'if a event, activity, or story ends' in text],
+            []
+        )
+        self.assertIn('if an event, activity, or story ends', shards['part-160.txt'])
+        self.assertIn('if an event, activity, or story ends', shards['part-171.txt'])
+
+        # 10. A opportunity arose -> An opportunity arose
+        self.assertNotIn('A opportunity arose from a primary study', shards['part-202.txt'])
+        self.assertIn('An opportunity arose from a primary study', shards['part-202.txt'])
+        self.assertNotIn('A <span class="colloinexa">opportunity arose</span>', shards['part-343.txt'])
+        self.assertIn('An <span class="colloinexa">opportunity arose</span>', shards['part-343.txt'])
+
+        # 11. Stevens had a unhappy childhood -> Stevens had an unhappy childhood
+        self.assertEqual(
+            [name for name, text in shards.items() if 'had a unhappy childhood' in text],
+            []
+        )
+        self.assertIn('Stevens had an unhappy childhood in Manchester', shards['part-077.txt'])
+        self.assertIn('Stevens had an unhappy childhood in Manchester', shards['part-530.txt'])
+
+        # 12. a extreme measure -> an extreme measure
+        self.assertNotIn('<span class="colloc collo">a extreme measure</span>', shards['part-172.txt'])
+        self.assertNotIn('<span class="colloc collo">a extreme measure</span>', shards['part-303.txt'])
+        self.assertIn('<span class="colloc collo">an extreme measure</span>', shards['part-172.txt'])
+        self.assertIn('<span class="colloc collo">an extreme measure</span>', shards['part-303.txt'])
+
+        # 13. limitations as a actor -> limitations as an actor
+        self.assertEqual(
+            [name for name, text in shards.items() if 'limitations as a actor' in text],
+            []
+        )
+        for name in ['part-171.txt', 'part-283.txt', 'part-417.txt', 'part-450.txt']:
+            self.assertIn('limitations as an actor', shards[name], f'Missing in {name}')
+
+        # 14. centres on a examination -> on an examination
+        self.assertNotIn('centres on a examination', shards['part-380.txt'])
+        self.assertNotIn('centres on a examination', shards['part-484.txt'])
+        self.assertIn('centres on an examination of how crime', shards['part-380.txt'])
+        self.assertIn('centres on an examination of how crime', shards['part-484.txt'])
+
+        # 15. by which a individual -> by which an individual
+        self.assertNotIn('by which a individual', shards['part-375.txt'])
+        self.assertIn('by which an individual <span class="colloinexa">becomes', shards['part-375.txt'])
+
+        # 16. where a open-air -> where an open-air
+        self.assertNotIn('where a open-air', shards['part-408.txt'])
+        self.assertNotIn('where a open-air', shards['part-562.txt'])
+        self.assertIn('where an open-air <span class="nodeword">reggae</span> festival', shards['part-408.txt'])
+        self.assertIn('where an open-air reggae festival continued', shards['part-562.txt'])
+
+        # 17. Public accountability is a essential component -> is an essential component
+        self.assertEqual(
+            [name for name, text in shards.items() if 'accountability is a <span class="colloinexa">essential' in text or 'accountability is a essential' in text],
+            []
+        )
+        self.assertIn('accountability is an <span class="colloinexa">essential component</span>', shards['part-093.txt'])
+        self.assertIn('accountability is an <span class="colloinexa">essential component</span>', shards['part-165.txt'])
+        self.assertIn('accountability is an essential component', shards['part-495.txt'])
+
+        # 18. a old tyre which is given -> an old tyre which is given
+        self.assertNotIn('<span class="def">a old tyre which is given', shards['part-416.txt'])
+        self.assertIn('<span class="def">an old tyre which is given a new rubber surface</span>', shards['part-416.txt'])
+
+        # 19. a old-fashioned type of jacket -> an old-fashioned type of jacket
+        self.assertNotIn('<span class="def">a old-fashioned type of <span class="nondv"><span class="refhwd">jacket', shards['part-331.txt'])
+        self.assertIn('<span class="def">an old-fashioned type of <span class="nondv"><span class="refhwd">jacket', shards['part-331.txt'])
+
+        # 20. at an slight angle -> at a slight angle
+        self.assertNotIn('at an slight <span class="nodeword">angle</span>', shards['part-015.txt'])
+        self.assertIn('at a slight <span class="nodeword">angle</span>', shards['part-015.txt'])
+
+        # 21. An man in a neat gray suit -> A man in a neat gray suit
+        self.assertNotIn('<li>An man in a <span class="nodeword">neat</span>', shards['part-326.txt'])
+        self.assertIn('<li>A man in a <span class="nodeword">neat</span> gray suit sat on the other side of the bar.</li>', shards['part-326.txt'])
+
+        # 22. An new investigation -> A new investigation
+        self.assertNotIn('An new investigation led to Ferrier', shards['part-074.txt'])
+        self.assertIn('A new investigation led to Ferrier\'s being', shards['part-074.txt'])
+
+        # 23. an round grey stone -> a round grey stone
+        self.assertEqual(
+            [name for name, text in shards.items() if 'an round <span class="colloinexa">grey stone' in text or 'an round grey stone' in text],
+            []
+        )
+        self.assertIn('a round <span class="colloinexa">grey stone</span>', shards['part-216.txt'])
+        self.assertIn('a round <span class="colloinexa">grey stone</span>', shards['part-480.txt'])
+        self.assertIn('a round grey stone, striped with white', shards['part-514.txt'])
+
+        # 24. Strikes An national -> A national and indefinite strike (removed stray 'Strikes', fixed collocation)
+        self.assertNotIn('Strikes An national', shards['part-249.txt'])
+        self.assertNotIn('Strikes A national', shards['part-249.txt'])
+        self.assertNotIn('Strikes</span> An national', shards['part-250.txt'])
+        self.assertNotIn('Strikes</span> A national', shards['part-250.txt'])
+        self.assertIn('A national and indefinite strike of bank workers began', shards['part-249.txt'])
+        self.assertIn('A national and <span class="colloinexa">indefinite strike</span> of bank workers began', shards['part-250.txt'])
+
+        # 25. An full inquest -> A full inquest
+        self.assertNotIn('An full inquest will be held', shards['part-408.txt'])
+        self.assertIn('A full inquest will be held later this year', shards['part-408.txt'])
+
+        # 26. An black man -> A black man
+        self.assertNotIn('An black man, his <span class="colloinexa">face streaming', shards['part-482.txt'])
+        self.assertIn('A black man, his <span class="colloinexa">face streaming</span> with blood', shards['part-482.txt'])
+
+        # 27. sleepless an night -> sleepless all night
+        self.assertNotIn('sleepless an night', shards['part-509.txt'])
+        self.assertIn('had kept her sleepless all night.', shards['part-509.txt'])
+
+
 
 if __name__ == '__main__':
     unittest.main()

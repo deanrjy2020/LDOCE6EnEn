@@ -83,6 +83,40 @@ vYYYY.MM.DD (next release)
   - "Samuel Butler,published" -> "Samuel Butler, published" (part-164.txt)
   - "Sunday trading,for example" -> "Sunday trading, for example" (part-486.txt)
 
+7, 修复释义及例句中的动词原形混淆、冠词误用、词序倒置与拼写笔误:
+- 动词原形混淆与残缺句:
+  - nostalgia/pang 例句: "not to fed the usual pang of nostalgia" -> "not to feel the usual pang of nostalgia" (part-145.txt, part-208.txt)
+  - scarce/pressure 例句 OCR 错误: "give rise Co greater pressures" -> "give rise to greater pressures" (part-383.txt)
+  - chicken stock 例句漏词/敲击错漏: "Add these to to pigeon, with white wine and chicken stock." -> "Add these to the pigeon, with white wine and chicken stock." (part-479.txt)
+- 词序倒置、冗余字母与拼写错误:
+  - heat shield 例句词序倒置: "allow hot a engine and pipes to be covered immediately." -> "allow a hot engine and pipes to be covered immediately." (part-230.txt, part-447.txt)
+  - flowerbed 例句复数前多余冠词: "A Ant nests are commonly found" -> "Ant nests are commonly found" (part-188.txt)
+  - Lane, Lois 词条标签缺失空格与重复冠词: "for the<span class=\"bookfilm\"> The Daily Planet</span>" -> "for <span class=\"bookfilm\">The Daily Planet</span>" (part-274.txt)
+  - scrum-half 例句双重拼写/冠词错误: "Lionel Weston is an former Englad scrum-half." -> "Lionel Weston is a former England scrum-half." (part-240.txt)
+  - thunderstorm 例句输入形近笔误: "had kept her sleepless an night." -> "had kept her sleepless all night." (part-509.txt)
+- 不定冠词 a/an 错用 (元音前误作 a):
+  - entertaining 例句: "This is a easy but impressive dish" -> "This is an easy but impressive dish" (part-162.txt)
+  - end 释义: "if a event, activity, or story ends" -> "if an event, activity, or story ends" (part-160.txt, part-171.txt)
+  - opportunity 例句: "A opportunity arose from a primary study" -> "An opportunity arose from a primary study" (part-202.txt, part-343.txt)
+  - childhood 例句: "Stevens had a unhappy childhood in Manchester." -> "Stevens had an unhappy childhood in Manchester." (part-077.txt, part-530.txt)
+  - measure 搭配条目: "a extreme measure" -> "an extreme measure" (part-172.txt, part-303.txt)
+  - limitation 例句: "The film shows his limitations as a actor." -> "The film shows his limitations as an actor." (4 个分片共 7 处)
+  - penal system 例句: "centres on a examination of how crime" -> "centres on an examination of how crime" (part-380.txt, part-484.txt)
+  - socialized 例句: "by which a individual becomes" -> "by which an individual becomes" (part-375.txt)
+  - reggae 例句: "where a open-air reggae festival" -> "where an open-air reggae festival" (part-408.txt, part-562.txt)
+  - legal system 例句: "Public accountability is a essential component" -> "Public accountability is an essential component" (part-093.txt, part-165.txt, part-495.txt)
+  - retread 释义: "a old tyre which is given a new rubber surface" -> "an old tyre which is given a new rubber surface" (part-416.txt)
+  - Norfolk jacket 释义: "a old-fashioned type of jacket" -> "an old-fashioned type of jacket" (part-331.txt)
+- 不定冠词 a/an 错用 (辅音前误作 an):
+  - angle 例句: "at an slight angle" -> "at a slight angle" (part-015.txt)
+  - neat 例句: "An man in a neat gray suit" -> "A man in a neat gray suit" (part-326.txt)
+  - assault 例句: "An new investigation led to Ferrier" -> "A new investigation led to Ferrier" (part-074.txt)
+  - stone 例句: "I found an round grey stone" -> "I found a round grey stone" (part-216.txt, part-480.txt, part-514.txt)
+  - strike 例句: "Strikes An national and indefinite strike" -> "A national and indefinite strike" (去除句首多余新闻标题单词 "Strikes", 并修正 part-250.txt 的搭配高亮 "indefinite strike") (part-249.txt, part-250.txt)
+  - inquest 例句: "An full inquest will be held later this year" -> "A full inquest will be held later this year" (part-408.txt)
+  - stream 例句: "An black man, his face streaming with blood" -> "A black man, his face streaming with blood" (part-482.txt)
+
+
 v2026.11.21
 
 1, 修复全词典中撇号前多余空格的排版错误 (AP-02, 59 个分片共 287 处):
