@@ -1339,6 +1339,89 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
         self.assertNotIn('embarassment of forgetting', shards['part-368.txt'])
         self.assertIn('embarrassment of forgetting', shards['part-368.txt'])
 
+    def test_content_bug_fixes_20261123_batch3(self):
+        """Regression test for infinitive tense, dropped auxiliaries, and comma spacing fixes."""
+        entries_dir = Path("dictionary/entries")
+        shards = {}
+        for shard_path in sorted(entries_dir.glob("part-*.txt")):
+            shards[shard_path.name] = shard_path.read_text(encoding="utf-8")
+
+        lla_text = Path("dictionary/lla/extracted_lla.txt").read_text(encoding="utf-8")
+
+        # 1. to suddenly became -> to suddenly become
+        self.assertEqual(
+            [name for name, text in shards.items() if 'to suddenly became very angry' in text],
+            []
+        )
+        for name in ['part-015.txt', 'part-016.txt', 'part-168.txt', 'part-197.txt', 'part-262.txt', 'part-347.txt', 'part-400.txt', 'part-414.txt', 'part-502.txt']:
+            self.assertIn('to suddenly become very angry', shards[name], f'Missing in {name}')
+        self.assertNotIn('to suddenly became very angry', lla_text)
+        self.assertIn('to suddenly become very angry', lla_text)
+
+        # 2. to chose -> to choose
+        self.assertEqual(
+            [name for name, text in shards.items() if 'to chose' in text],
+            []
+        )
+        self.assertIn('to choose its foreman', shards['part-137.txt'])
+        self.assertIn('to choose between competing cosmological', shards['part-169.txt'])
+
+        # 3. to held -> to hold
+        self.assertEqual(
+            [name for name, text in shards.items() if 'to held around twenty' in text],
+            []
+        )
+        for name in ['part-128.txt', 'part-345.txt']:
+            self.assertIn('to hold around twenty inmates', shards[name], f'Missing in {name}')
+
+        # 4. to had -> to have
+        self.assertEqual(
+            [name for name, text in shards.items() if 'to had a monopoly' in text],
+            []
+        )
+        for name in ['part-490.txt', 'part-505.txt']:
+            self.assertIn('to have a monopoly', shards[name], f'Missing in {name}')
+
+        # 5. Little more need to said -> Little more need be said
+        self.assertNotIn('Little more need to said', shards['part-516.txt'])
+        self.assertIn('Little more need be said', shards['part-516.txt'])
+
+        # 6. savings have to made -> savings have to be made
+        self.assertNotIn('savings have to made-but', shards['part-214.txt'])
+        self.assertIn('savings have to be made-but', shards['part-214.txt'])
+
+        # 7. information to held -> information to be held
+        self.assertNotIn('information to held in the database', shards['part-030.txt'])
+        self.assertIn('information to be held in the database', shards['part-030.txt'])
+
+        # 8. Comma spacing fixes
+        self.assertEqual(
+            [name for name, text in shards.items() if 'plastic,such as' in text],
+            []
+        )
+        for name in ['part-041.txt', 'part-284.txt', 'part-512.txt', 'part-513.txt']:
+            self.assertIn('plastic, such as', shards[name], f'Missing in {name}')
+
+        self.assertEqual(
+            [name for name, text in shards.items() if 'enterprises,for example' in text],
+            []
+        )
+        for name in ['part-069.txt', 'part-516.txt']:
+            self.assertIn('enterprises, for example', shards[name], f'Missing in {name}')
+
+        self.assertEqual(
+            [name for name, text in shards.items() if 'smoothly,even when' in text],
+            []
+        )
+        for name in ['part-129.txt', 'part-311.txt']:
+            self.assertIn('smoothly, even when', shards[name], f'Missing in {name}')
+
+        self.assertNotIn('Samuel Butler,published in 1872', shards['part-164.txt'])
+        self.assertIn('Samuel Butler, published in 1872', shards['part-164.txt'])
+
+        self.assertNotIn('Sunday trading,for example', shards['part-486.txt'])
+        self.assertIn('Sunday trading, for example', shards['part-486.txt'])
+
 
 if __name__ == '__main__':
     unittest.main()

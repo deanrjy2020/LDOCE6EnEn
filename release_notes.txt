@@ -65,6 +65,24 @@ vYYYY.MM.DD (next release)
   - existance -> existence: "miserable existance" (part-382.txt)
   - embarassment -> embarrassment: "embarassment of forgetting" (part-368.txt)
 
+6, 修复释义及例句中的动词不定式时态混淆、被动语态漏词及标点黏连:
+- 动词不定式误用过去式:
+  - fly into a rage 释义胶囊: "to suddenly became very angry" -> "to suddenly become very angry" (涉及 9 个分片 11 处正文及 extracted_lla.txt 第 162 行)
+  - dispute 例句: "He asked the panel to chose its foreman" -> "to choose its foreman" (part-137.txt)
+  - knowledge 例句: "allow astronomers to begin to chose between" -> "to choose between" (part-169.txt)
+  - inmate/originally 例句: "originally designed to held around twenty inmates" -> "originally designed to hold around twenty inmates" (2 个分片共 2 处)
+  - supposed 例句: "Orientals are supposed to had a monopoly" -> "supposed to have a monopoly" (2 个分片共 4 处)
+- 被动语态漏词与情态动词腐化:
+  - tourism 例句: "Little more need to said about" -> "Little more need be said about" (part-516.txt)
+  - grain 例句: "savings have to made-but" -> "savings have to be made-but" (part-214.txt)
+  - balance 例句: "information to held in the database" -> "information to be held in the database" (part-030.txt)
+- 正文例句中逗号后缺失空格:
+  - "plastic,such as" -> "plastic, such as" (4 个分片共 4 处)
+  - "enterprises,for example" -> "enterprises, for example" (2 个分片共 2 处)
+  - "smoothly,even when" -> "smoothly, even when" (2 个分片共 3 处)
+  - "Samuel Butler,published" -> "Samuel Butler, published" (part-164.txt)
+  - "Sunday trading,for example" -> "Sunday trading, for example" (part-486.txt)
+
 v2026.11.21
 
 1, 修复全词典中撇号前多余空格的排版错误 (AP-02, 59 个分片共 287 处):
