@@ -5,6 +5,8 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
+v2026.11.23
+
 1, 修复 LLA 完整例句末尾缺失句号的错误 (核对原书第 589 页):
 - "Smoking is a major cause of heart disease" -> "Smoking is a major cause of heart disease." (涉及 9 个分片 10 处正文及 extracted_lla.txt 第 2074 行).
 
