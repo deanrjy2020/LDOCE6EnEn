@@ -116,6 +116,22 @@ vYYYY.MM.DD (next release)
   - inquest 例句: "An full inquest will be held later this year" -> "A full inquest will be held later this year" (part-408.txt)
   - stream 例句: "An black man, his face streaming with blood" -> "A black man, his face streaming with blood" (part-482.txt)
 
+8, 补充修复早期提交中遗漏的同义/例句多副本及释义括号空格 (共 5 项, 涉及 49 个分片 71 处正文):
+- Ramses II 年代笔误遗漏副本 (3ed2e92):
+  - ruler 例句: "Ramses II, ruler of Egypt in 13,000 BC" -> "in the 13th century BC" (part-426.txt)
+- 例句末尾逗号改句号遗漏副本 (3ed2e92, 5 个分片共 6 处):
+  - ambassador / ambassadorial 例句: "ambassador to Washington," -> "ambassador to Washington." (part-013.txt, 2 处)
+  - deep 例句: "deep, reassuring voice," -> "deep, reassuring voice." (part-123.txt)
+  - freely 例句: "government interference," -> "government interference." (part-195.txt)
+  - mounting 例句: "mounting debts," -> "mounting debts." (part-318.txt)
+  - with 例句: "come up with some new ideas," -> "come up with some new ideas." (part-557.txt)
+- 比分连字符空格及反引号遗漏副本 (c8ad511, 2 个分片共 3 处):
+  - beating 释义短语例句: "`I hear... 12 -2.'" -> "'I hear... 12-2.'" (part-036.txt, part-497.txt, 3 处)
+- 连字符后夹杂标签的空格遗漏副本 (c8ad511):
+  - coloured 例句: "brightly- <span class=\"nodeword\">coloured</span>" -> "brightly-<span class=\"nodeword\">coloured</span>" (part-088.txt)
+- 释义/同义/百科括号右侧多余空格全词典统一 (f5c0e0b, 41 个分片共 60 处):
+  - 修复 Thesaurus 同义词栏与百科释义中的 "(=... )" 闭括号前空格: "be very amusing )" -> "be very amusing)" (18 处), "they are guilty )" -> "they are guilty)" (6 处), "from a very young age )" (5 处), "in a very short form )" (5 处), "cannot do something )" (4 处), "in a particular way )" (4 处), "with their hands )" (4 处), "have been used )" (4 处), "accepted as normal )" (4 处), "earning it by working )" (3 处), "(=ten amendments )" (1 处), "(=someone who plays the cello )" (1 处), "(=ice cream served between two biscuits )" (1 处).
+
 
 v2026.11.21
 

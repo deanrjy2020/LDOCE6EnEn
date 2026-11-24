@@ -1577,6 +1577,65 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
         self.assertNotIn('sleepless an night', shards['part-509.txt'])
         self.assertIn('had kept her sleepless all night.', shards['part-509.txt'])
 
+    def test_missed_duplicate_fixes_20261123(self):
+        """Regression test for missed duplicates from commits 3ed2e92, c8ad511, and f5c0e0b."""
+        entries_dir = Path("dictionary/entries")
+        shards = {}
+        for shard_path in sorted(entries_dir.glob("part-*.txt")):
+            shards[shard_path.name] = shard_path.read_text(encoding="utf-8")
+
+        # 1. Ramses II: in 13,000 BC -> in the 13th century BC
+        self.assertNotIn("in 13,000 BC</li>", shards["part-426.txt"])
+        self.assertIn("Ramses II, <span class=\"nodeword\">ruler</span> of Egypt in the 13th century BC</li>", shards["part-426.txt"])
+
+        # 2. Trailing comma in example list items -> period
+        self.assertNotIn("ambassador to Washington,</li>", shards["part-013.txt"])
+        self.assertIn("Sir Auckland Geddes is the British <span class=\"nodeword\">ambassador</span> to Washington.</li>", shards["part-013.txt"])
+        self.assertNotIn("reassuring voice,</li>", shards["part-123.txt"])
+        self.assertIn("He has a <span class=\"nodeword\">deep</span>, reassuring voice.</li>", shards["part-123.txt"])
+        self.assertNotIn("government interference,</li>", shards["part-195.txt"])
+        self.assertIn("TV companies need the ability to operate <span class=\"nodeword\">freely</span>, with the minimum of government interference.</li>", shards["part-195.txt"])
+        self.assertNotIn("mounting debts,</li>", shards["part-318.txt"])
+        self.assertIn("He struggled on in the face of <span class=\"nodeword\">mounting</span> debts.</li>", shards["part-318.txt"])
+        self.assertNotIn("new ideas,</li>", shards["part-557.txt"])
+        self.assertIn("see if we can come up with some new ideas.</li>", shards["part-557.txt"])
+
+        # 3. 12 -2 -> 12-2 and backtick
+        for part_name in ["part-036.txt", "part-497.txt"]:
+            self.assertNotIn("12 -2", shards[part_name])
+            self.assertIn("'I hear you took a bit of a <span class=\"nodeword\">beating</span> last night.' 'Yeah, we lost 12-2.'</li>", shards[part_name])
+
+        # 4. brightly- coloured -> brightly-coloured
+        self.assertNotIn("brightly- <span class=\"nodeword\">coloured</span>", shards["part-088.txt"])
+        self.assertIn("brightly-<span class=\"nodeword\">coloured</span>", shards["part-088.txt"])
+
+        # 5. (=X ) -> (=X)
+        item5_checks = [
+            'be very amusing <span class="neutral">)</span>',
+            'someone cannot be considered guilty until it is officially proved that they are guilty <span class="neutral">)</span>',
+            'a child who is extremely good at doing something, for example playing music or speaking languages, from a very young age <span class="neutral">)</span>',
+            'to explain something in a very short form <span class="neutral">)</span>',
+            'say this when you do not know something or cannot do something <span class="neutral">)</span>',
+            'taught to believe, think, or act in a particular way <span class="neutral">)</span>',
+            'people who work in offices, banks etc, rather than in factories or with their hands <span class="neutral">)</span>',
+            'used to say that half of the contents of a packet. bottle etc have been used <span class="neutral">)</span>',
+            'racism that has happened for so long in a society or organization, that it has become accepted as normal <span class="neutral">)</span>',
+            'money that someone has from property, investments etc rather than earning it by working <span class="neutral">)</span>',
+            '(=ten <span class="nondv"><span class="refhwd">amendment</span><span class="suffix">s</span></span> )',
+            '(=someone who plays the <span class="nondv"><span class="refhwd">cello</span></span> )',
+            '(=ice cream served between two <span class="nondv"><span class="refhwd">biscuit</span><span class="suffix">s</span></span> )',
+        ]
+        for bad in item5_checks:
+            self.assertEqual(
+                [name for name, text in shards.items() if bad in text],
+                [],
+                f"Trailing space before closing paren still found: {bad}"
+            )
+        self.assertIn('be very amusing<span class="neutral">)</span>', shards['part-014.txt'])
+        self.assertIn('(=ten <span class="nondv"><span class="refhwd">amendment</span><span class="suffix">s</span></span>)', shards['part-041.txt'])
+        self.assertIn('(=someone who plays the <span class="nondv"><span class="refhwd">cello</span></span>)', shards['part-151.txt'])
+        self.assertIn('(=ice cream served between two <span class="nondv"><span class="refhwd">biscuit</span><span class="suffix">s</span></span>)', shards['part-165.txt'])
+
 
 
 if __name__ == '__main__':
