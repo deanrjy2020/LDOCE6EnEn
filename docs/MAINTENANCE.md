@@ -129,7 +129,7 @@ I/O failure injection and fixed-seed roundtrip properties are now in `tests/test
 
 Read-only content tests share `tools/content_test_source.py`: one validated manifest index, cached queried bodies, and at most 16 parsed shards. The cache exists only within the test process; every --test or --build starts a fresh process. Tests that mutate source files must use a fresh ContentSource instance or call source_for.cache_clear() before reading the edited source. Production lookup, merge, packaging and file-mutation tests do not use this cache. All test suites still run; run.py prints elapsed time and exit status for unittest, smoke and reference suites.
 
-Accepted output hashes are tracked in root md5.txt. Ordinary --build fails on a changed hash or file inventory. For an intentional reviewed fix, use --build --update-md5 without changing version.txt unless the user explicitly requests a version bump, and review the snapshot diff with the source. Both modes still require tests and MDX read-back to pass. Keep the same MDX basename and use a fresh output directory; failed builds leave artifacts for inspection and never silently update the snapshot.
+Root md5.txt tracks accepted hashes for `LDOCE6EnEn*` output files. Ordinary --build fails on a changed hash or file inventory within that set. For an intentional reviewed fix, use --build --update-md5 without changing version.txt unless the user explicitly requests a version bump, and review the snapshot diff with the source. Both modes still require tests and MDX read-back to pass. Keep the same MDX basename and use a fresh output directory; failed builds leave artifacts for inspection and never silently update the snapshot.
 
 ## Explicit record deletion exception (2026-11-11)
 

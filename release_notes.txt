@@ -5,6 +5,45 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
+1. 修复 36 处交叉引用的跳转目标和显示编号.
+   每行列出来源词条、交叉引用短语及目标义项的变化. 方括号内是目标词条的同形词编号.
+   - beam / "broad in the beam" -> broad [1] 第 1 义 -> 第 11 义
+   - best / "the best/better part of" -> part [1] 第 6 义 -> 第 9 义
+   - big / "think big" -> think [1] 第 39 义 -> 第 38 义
+   - blow / "strike a blow for somebody/something" -> strike [1] 第 13 义 -> 第 17 义
+   - bothered / "hot and bothered" -> hot [1] 第 12 义 -> 第 11 义
+   - deck / "all hands on deck" -> hand [1] 第 39 义 -> 第 37 义
+   - dinner / "more something than you've had hot dinners" -> hot [1] 第 30 义 -> 第 29 义
+   - eye / "in the public eye" -> public [1] 第 4 义 -> 第 11 义
+   - feet / "feet of clay" -> foot [1] 第 26 义 -> 第 27 义
+   - finger / "have green fingers" -> green [1] 第 10 义 -> 第 9 义
+   - finger / "have sticky fingers" -> sticky 第 6 义 -> 第 5 义
+   - fire / "get on like a house on fire" -> house [1] 第 13 义 -> 第 11 义
+   - fire / "set the world on fire" -> world [1] 第 22 义 -> 第 26 义
+   - head / "turn somebody's head" -> turn [1] 第 18 义 -> 第 17 义
+   - horn / "blow your own trumpet/horn" -> blow [1] 第 21 义 -> 第 19 义
+   - horn / "lock horns" -> lock [1] 第 6 义 -> 第 7 义
+   - join / "join/combine forces" -> force [1] 第 10 义 -> 第 9 义
+   - long-term / "in the long term" -> term [1] 第 4 义 -> 第 6 义
+   - money / "give somebody a (good) run for their money" -> run [2] 第 11 义 -> 第 12 义
+   - money / "have a (good) run for your money" -> run [2] 第 12 义 -> 第 13 义
+   - much / "so much the better" -> better [3] 第 2 义 -> 第 4 义
+   - nature / "be/become second nature (to somebody)" -> second [1] 第 10 义 -> 第 11 义
+   - pipe / "exhaust pipe" -> exhaust [2] 第 2 义 -> 第 1 义
+   - place / "have/take pride of place" -> pride [1] 第 6 义 -> 第 7 义
+   - pump / "all hands to the pumps" -> hand [1] 第 39 义 -> 第 37 义
+   - roll / "set/start/keep the ball rolling" -> ball [1] 第 5 义 -> 第 6 义
+   - roll / "heads will roll" -> head [1] 第 36 义 -> 第 37 义
+   - roll / "let the good times roll" -> let [1] 第 20 义 -> 第 21 义
+   - rough / "cut up rough" -> cut [1] 第 6 义 -> cut up 第 4 义, 显示为 "at cut up(4)"
+   - salt / "rub salt into the wound" -> rub [1] 第 7 义 -> 第 6 义
+   - set / "set something to music" -> music 第 1 义 -> 第 5 义
+   - set / "set the world on fire/alight" -> world [1] 第 22 义 -> 第 26 义
+   - set / "set the world to rights" -> world [1] 第 23 义 -> 第 27 义
+   - tie / "somebody's hands are tied" -> hand [1] 第 44 义 -> 第 43 义
+   - twice / "think twice" -> think [1] 第 8 义 -> 第 7 义
+   - water / "in hot water" -> hot [1] 第 10 义 -> 第 9 义
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:

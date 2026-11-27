@@ -556,3 +556,9 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - Replaced the erroneous `ise` card with a `carbonise` redirect to `carbonize` (r006602). The native suffix `-ise` (r024316), the base shards and the manifest retain their original contents.
 - The two added regressions fail on `9e6a66f` and pass with the repaired indexes. The phrasal-verb test checks the senses reached by `coax out of` and `coax from`. Git checkout filters with `core.autocrlf=true` retained LF for all six redirect files and both build documents.
 - A fresh `--build --update-md5` passed 357 unit tests, smoke and reference tests. MDX read-back verified all 118,380 records. Output is `build/review-top3-fixed-20261128/LDOCE6EnEn.mdx`. MDX MD5 is `04e98b1f055dc0d812e3fa6bfe1b212e`. Eudic verification remains pending user review.
+
+## Wrong-sense cross-references (558d0e0)
+
+- Corrected 36 cross-references in 28 records. Each reference now targets the anchor for the intended phrase and displays the sense number at that anchor. For example, `join/combine forces` targets `force` sense 9, `exhaust pipe` targets the noun `exhaust` sense 1, and `cut up rough` targets `cut up` sense 4.
+- Source review checked all 36 target phrases and sense numbers. The regression tests in `tests/test_wrong_sense_links_20261127.py` check the source link, its displayed number, and the phrase at the target anchor.
+- The local v2026.11.28 MDX contains the pre-fix cross-references. A fresh build of this checkout and Eudic verification remain pending.

@@ -186,6 +186,8 @@ def build_dictionary(project, target, reference, pack_runner=None, resources=Non
         print(f'Copied resource: {destination}', flush=True)
     checksums = print_md5s(target.parent)
     if md5_file is not None:
+        checksums = {name: digest for name, digest in checksums.items()
+                     if Path(name).name.startswith(target.stem)}
         output_snapshot = target.parent / md5_file.name
         if update_md5 and output_snapshot.resolve() != Path(md5_file).resolve():
             verify_md5(checksums, output_snapshot, update=True)

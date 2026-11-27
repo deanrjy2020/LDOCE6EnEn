@@ -497,14 +497,28 @@ class JumpBuildTests(unittest.TestCase):
                              pack_runner=lambda *args: self.fail('packed with invalid output path'))
         self.assertEqual(snapshot.read_text(encoding='utf-8'), 'previous snapshot')
 
-    def test_documents_are_included_in_snapshot(self):
+    def test_snapshot_only_tracks_files_with_the_dictionary_prefix(self):
         features = self.root / 'features.txt'
         notes = self.root / 'release_notes.txt'
         for path in (features, notes):
             path.write_text(path.name, encoding='utf-8')
+        resources = self.root / 'resources'
+        resources.mkdir()
+        for name in ('LDOCE6EnEn.css', 'readme.txt'):
+            (resources / name).write_text(name, encoding='utf-8')
         snapshot = self.root / 'md5.txt'
-        build_dictionary(self.project, self.target, None, md5_file=snapshot,
-                         update_md5=True, features_file=features, release_notes_file=notes,
-                         pack_runner=lambda source, target, reference: target.write_bytes(b'mdx'))
-        self.assertIn('*features.txt', snapshot.read_text(encoding='utf-8'))
-        self.assertIn('*release_notes.txt', snapshot.read_text(encoding='utf-8'))
+        for directory, update in (('first', True), ('second', False)):
+            output = self.root / directory
+            output.mkdir()
+            (output / 'LDOCE6EnEn.mdd').write_bytes(b'mdd')
+            notes.write_text(directory, encoding='utf-8')
+            build_dictionary(self.project, output / 'LDOCE6EnEn.mdx', None,
+                             md5_file=snapshot, update_md5=update, resources=resources,
+                             features_file=features, release_notes_file=notes,
+                             pack_runner=lambda source, target, reference: target.write_bytes(b'mdx'))
+            names = [line.split(' *', 1)[1] for line in snapshot.read_text(encoding='utf-8').splitlines()]
+            self.assertEqual(names, ['LDOCE6EnEn.css', 'LDOCE6EnEn.mdd', 'LDOCE6EnEn.mdx', 'LDOCE6EnEn.txt'])
+            self.assertEqual((output / snapshot.name).read_bytes(), snapshot.read_bytes())
+            self.assertEqual((output / notes.name).read_bytes(), notes.read_bytes())
+            self.assertTrue((output / features.name).is_file())
+            self.assertTrue((output / 'readme.txt').is_file())
