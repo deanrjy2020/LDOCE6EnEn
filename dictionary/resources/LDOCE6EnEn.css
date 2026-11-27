@@ -178,3 +178,6 @@ span[onclick*="toggle"]{-webkit-touch-callout:none;-webkit-user-select:none;-kht
 .hs0:before{content:"‧"}
 .arrow{color:#333;border:1px solid #666;border-radius:2px;font-size:smaller}
 .dict-faq img[src*="cover"]{max-height:8em}
+.phrvbref{margin-top:12px;font-size:1.05em}
+.refline{margin-bottom:8px}
+.phrvbref .propform,.phrvbref .propformprep{display:inline}

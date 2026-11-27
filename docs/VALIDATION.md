@@ -513,3 +513,46 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
   - 1 possessive pronoun error: Hobson's novel ... since it's release -> since its release.
 - Added tests/test_lla_bugfixes_20261121.py confirming fail-before (3 failures) and pass-after (3 passing tests).
 - All 12 LLA tests pass. Manifest, dictionary keys, record IDs/order, source formatting, HTML attributes, and resources are unchanged.
+
+## TODO 6: spelling-variant lookup paths (2026-11-23)
+
+- Implemented 1,069 spelling-variant lookup paths under `dictionary/entries-links/spelling_variant_links.txt` using standard MDX `@@@LINK=target` redirect syntax.
+- Preserved the fixed-manifest contract: 565 base shards (`part-001.txt` through `part-565.txt`), `dictionary/manifest.json`, and `config/baseline.json` remain completely unmodified.
+- Target accuracy: verified `theater` -> `theatre`, `judgement` -> `judgment`, `judgemental` -> `judgmental`, `breathalyse` -> `breathalyze`, `psychoanalyse` -> `psychoanalyze`, `blank check` -> `blank cheque`, `cell phone` -> `cellphone`, `labor camp` -> `labour camp`, `façade` -> `facade`, `résumé` -> `resume`.
+- Confirmed `judgmentally` / `judgementally` do not exist in the source corpus and are not synthesized.
+- Updated `tools/build_dictionary.py` to append files from `dictionary/entries-links/*.txt` to the merged stream prior to MDX packing.
+- Added focused regression suite `tests/test_variants.py`: verifies all 1,069 targets exist in `manifest.json`, zero variant keys collide with manifest keys, no circular redirects or chains exist, and build append integration succeeds.
+- Full build verified read-back of all 53,814 records (52,745 active base records + 1,069 variant links). Output: `build/LDOCE6EnEn_v2026.11.21_variants/LDOCE6EnEn.mdx`. `--update-md5` accepted new MDX and TXT hashes; all resource hashes and version date (2026.11.21) remain unchanged. Eudic verification remains pending user review.
+
+## Features 2-6: jump-card & link-redirect indexes + sense-def enrichment (2026-11-26)
+
+- Added standalone jump cards under `dictionary/entries-jumps/` and `@@@LINK=` redirects under `dictionary/entries-links/` for Phrasal Verbs, Lexical Units, Collocations, Preposition Collocations, and Propforms without modifying any base shard (`part-001.txt`..`part-565.txt`), `dictionary/manifest.json`, or `config/baseline.json`.
+- Updated `tools/build_dictionary.py` (`_merge_jump_files`) to merge jump cards sharing a `casefold()` key across `entries-jumps/*.txt` and copy `features.txt` alongside `release_notes.txt`.
+- Updated `dictionary/resources/LDOCE6EnEn.css` with `.phrvbref`, `.refline`, and `.phrvbref .propform,.phrvbref .propformprep{display:inline}` so `.propform` and `.propformprep` stay inline inside jump cards.
+- Updated `tools/generate_collocations.py` (`_extract_enclosing_def`) to fall back to the direct `<span class="def">` of the enclosing `subsense`, `sense`, or `phrvbentry` (stopping at box boundaries) when no trailing `gloss`/`def` follows the span (`collocations.txt`: 6,667/6,667 reflines; `prep_collocations.txt`: 7,570/7,572; `propforms.txt`: 5,825/5,828).
+- Regression suites: `tests/test_variants.py`, `tests/test_phrasal_verbs.py`, `tests/test_lexical_units.py`, `tests/test_collocations.py`, `tests/test_prep_collocations.py`, `tests/test_propforms.py`.
+
+## Features 2-6: slash alias repair (2026-11-27)
+
+- Inventoried 13,141 slash-bearing references, including 357 phrasal-verb object-only slash occurrences removed by existing normalization. Audited the remaining 12,784 references; corrected alias expansion for 1,206 references through 1,198 explicit grouping rules. See `SLASH_ALIAS_REVIEW.md`. (Note 2026-11-27: the numbered `build/slash-review-20261127/changes.txt` cited here was written to the untracked `build/` directory and is not preserved in the repo; the surviving tracked evidence is `tools/slash_expansions.tsv`, `tools/repair_slash_aliases.py`, and `features.txt` appendices.)
+- Removed 1,900 erroneous redirects, added 1,783 aliases, moved 29 misassigned reference lines back to independent cards, and copied 125 existing reference lines to matching cards without redirect collisions. The one-time scope check preserves every original reference line and its multiplicity, with only the recorded copies added. All 32,698 redirects resolve without cycles or conflicts. A second repair preview produces zero file changes.
+- Used lookup for all 834 affected host keys. (Note 2026-11-27: the `build/slash-review-20261127/lookup-records.json` cited here was written to the untracked `build/` directory and is not preserved in the repo.) No base record body or ID changed. The 565 original shards, manifest, baseline config, resources and version.txt remain unchanged. Selected original MDX remains the 20240202 baseline, MD5 `01f052e6ce6c8a94b47f79550bb2411a`.
+- Confirmed the focused slash tests fail on the original generator/content and pass after repair. The added ownership and existing-card merge checks also fail before source edits and pass afterward. Updated the old `coax out from` expectation to the source's `coax from` branch, and preserved assertions for the five original merged cards while allowing valid additional merges. All 16 focused phrasal/slash tests pass.
+- Final build ran `python -m unittest discover -s tests -v`: all 316 tests pass. Smoke and reference suites pass. `python run.py --build --update-md5 --output build/slash-fix-20261127/LDOCE6EnEn.mdx` passed full read-back of 119,778 records, including duplicates. (Note 2026-11-27: the `build/slash-review-20261127/build.log` cited here was written to the untracked `build/` directory and is not preserved in the repo.) MDX MD5: `3d3b43eaaf2e89982b37d8f747d20a8a`.
+- Reviewed final source/tool/documentation diffs and passed `git diff --check`. Root md5.txt changes only the MDX/TXT hashes; all resource hashes are unchanged. No commit, push or version bump. Reader checks remain pending user review, especially `bias against`, `answer a call`, `cast about for`, and the independent `away from` card. Automated checks do not prove that every phrase interpretation or reader behavior is correct.
+
+## Jump-index integrity follow-up
+
+- Reviewed the six defects in `fd9b20f`. The causes, examples, and maintenance workflow are in [Jump-card and redirect integrity](JUMP_INDEX_INTEGRITY.md).
+- Compared with the original index snapshot. The repair retained all 37,408 original reference lines, including their multiplicities, and produced 34,776 unique case-folded jump keys and 30,859 redirects. The only old redirect lookups absent under StripKey are the erroneous `ahead behind the curve` and `ahead behind time`. The redirect validator found no dangling targets or stripped-key collisions. A second repair preview proposed zero file changes.
+- The focused regressions detect the original malformed aliases, mixed query ownership, redirect collisions, non-idempotent repair, and build publication problems. The focused run passed 88 tests. Fixture runs against the previous builder reproduced all three build test failures, including the redirect subcases.
+- A fresh `--build --update-md5` passed 355 unit tests, smoke, and reference tests. MDX read-back verified 118,380 records. All 52,745 base records match the pre-fix build byte for byte. Independently verified all eight accepted output hashes, including features.txt and release_notes.txt. Output: `build/jump-review-fixes-fd9b20f/output/LDOCE6EnEn.mdx`.
+- The full-corpus runner passed using the pristine import from `254508d` and the TXT unpacked from the selected original MDX. Its SHA-256 matched `config/baseline.json`. The runner verified shard reproduction, byte-exact round-trip, scope rejection, and HTML fault injection. Report: `build/jump-review-fixes-fd9b20f/full-validation/validation_report.json`.
+- The selected 20240202 MDX is identified by MD5 `01f052e6ce6c8a94b47f79550bb2411a`. The repair touches only auxiliary indexes, build tools, tests, notes, and new accepted output hashes. Eudic verification remains pending user review.
+
+## Shared lookup aliases and checkout line endings (2026-11-28)
+
+- Replaced 197 redirects with query cards that aggregate matching senses. Verified that the 410 copied reference lines match their source lines and that a second repair preview proposes zero changes. The reviewed slash aliases without base-key conflicts all resolve to cards containing their corresponding references.
+- Replaced the erroneous `ise` card with a `carbonise` redirect to `carbonize` (r006602). The native suffix `-ise` (r024316), the base shards and the manifest retain their original contents.
+- The two added regressions fail on `9e6a66f` and pass with the repaired indexes. The phrasal-verb test checks the senses reached by `coax out of` and `coax from`. Git checkout filters with `core.autocrlf=true` retained LF for all six redirect files and both build documents.
+- A fresh `--build --update-md5` passed 357 unit tests, smoke and reference tests. MDX read-back verified all 118,380 records. Output is `build/review-top3-fixed-20261128/LDOCE6EnEn.mdx`. MDX MD5 is `04e98b1f055dc0d812e3fa6bfe1b212e`. Eudic verification remains pending user review.

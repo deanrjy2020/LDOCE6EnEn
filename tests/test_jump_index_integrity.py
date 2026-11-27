@@ -1,0 +1,510 @@
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+
+from build_dictionary import build_dictionary, validate_redirects
+from content_test_source import source_for
+from dictionary_tools import split_dictionary
+from lookup_keys import auxiliary_records
+from repair_slash_aliases import plan
+
+
+class JumpIndexTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.project = ROOT / 'dictionary'
+        cls.cards = {}
+        for path in (cls.project / 'entries-jumps').glob('*.txt'):
+            for key, body in auxiliary_records(path):
+                folded = key.casefold()
+                cls.cards[folded] = cls.cards.get(folded, '') + body
+        cls.link_files = sorted((cls.project / 'entries-links').glob('*.txt'))
+        cls.redirects = {key.casefold(): body.removeprefix('@@@LINK=')
+                         for path in cls.link_files for key, body in auxiliary_records(path)}
+
+    def test_global_redirect_constraints(self):
+        validate_redirects(self.project, self.cards, self.link_files)
+
+    def test_auxiliary_headwords_have_no_parentheses(self):
+        self.assertEqual(
+            sorted(key for key in self.cards.keys() | self.redirects.keys() if '(' in key or ')' in key),
+            [],
+        )
+
+    def test_removed_parentheses_keep_lookup_paths(self):
+        card = self.cards['at full tilt']
+        self.assertIn('full_1_s31"', card)
+        self.assertIn('tilt_2_s2"', card)
+        self.assertEqual(self.redirects.get('on the radar'), 'on the radar screen')
+        self.assertIn('radar_s3"', self.cards['on the radar screen'])
+
+    def test_optional_word_omissions_keep_matching_references(self):
+        for query, anchors in {
+            'at the top': ('at_s1',),
+            'cast a glance': ('cast_1_s8', 'glance_2_s1'),
+            'go back to': ('go_1_s122', 'back_1_s2'),
+            'in stable condition': ('stable_1_s1', 'condition_1_s8'),
+            'last post': ('post_1_s5',),
+            'set against': ('set_1_s38', 'set_3_s6'),
+            'tighten your grip': ('tighten_s5', 'grip_1_s2'),
+            'within sight': ('sight_1_s6', 'within_s2'),
+        }.items():
+            with self.subTest(query=query):
+                self.assertIsNone(self.redirects.get(query))
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', self.cards.get(query, ''))
+        self.assertNotIn('heap_1_s8"', self.cards.get('at the top', ''))
+        self.assertIn('way_1_s22"', self.cards[self.redirects['clear the way'].casefold()])
+
+    def test_shared_optional_queries_keep_all_matching_sources(self):
+        for query, anchors in {
+            'all day': {'all__s3', 'day_s3'},
+            'come naturally': {'come_1_s30', 'naturally_s3'},
+            'hold responsible': {'hold_1_s10', 'responsible_s1'},
+        }.items():
+            with self.subTest(query=query):
+                card = self.cards.get(query, '')
+                self.assertEqual(card.count('<div class="refline">'), len(anchors))
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', card)
+                self.assertIsNone(self.redirects.get(query))
+        self.assertIn('long_2_s17"', self.cards['all day long'])
+
+    def test_hyphenated_all_day_has_an_exact_adjective_card(self):
+        adjective = self.cards.get('all-day', '')
+        self.assertEqual(adjective.count('<div class="refline">'), 1)
+        self.assertIn('all__s3"', adjective)
+        self.assertIn('continuing for the whole day or night', adjective)
+        self.assertIn('day_s3"', self.cards['all day'])
+        self.assertEqual(self.redirects.get('all-night'), 'all-day/all-night')
+        self.assertIn('all__s3"', self.cards['all-day/all-night'])
+
+    def test_optional_queries_resolve_across_features(self):
+        for query, anchors in {
+            'shoot a glance': ('shoot_1_s7', 'glance_2_s1'),
+            'throw a glance': ('throw_1_s20', 'glance_2_s1'),
+            'you know what': ('know_1_s30', 'know_1_s70'),
+            'make a call': ('call_2_s5', 'call_2_s7'),
+            'second hand': ('hand_1_s28',),
+            'by comparison': ('comparison_s1',),
+            'in dirt': ('dirt_s2',),
+        }.items():
+            with self.subTest(query=query):
+                self.assertIsNone(self.redirects.get(query))
+                body = self.cards.get(query, '')
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', body)
+        self.assertNotIn('pale_2_s5"', self.cards.get('by comparison', ''))
+        self.assertNotIn('rub_1_s14"', self.cards.get('in dirt', ''))
+        self.assertIn('pale_2_s5"', self.cards['pale in/by comparison'])
+        self.assertEqual(self.redirects.get('all sorts'), 'all sorts of')
+        self.assertIn('sort_1_s1"', self.cards['all sorts of'])
+
+    def test_slash_phrases_keep_their_complements(self):
+        for key in ('ahead behind the curve', 'ahead behind time'):
+            self.assertNotIn(key, self.redirects)
+            self.assertNotIn(key, self.cards)
+        self.assertIn('entry://curve#', self.cards['ahead of the curve'])
+        self.assertIn('entry://ahead#', self.cards['ahead of'])
+        self.assertNotIn('entry://curve#', self.cards['ahead of'])
+
+    def test_shared_alias_has_both_sources_without_polluting_other_queries(self):
+        self.assertIn('shoot_1_s48', self.cards['shoot at'])
+        self.assertIn('shoot_1_s2"', self.cards['shoot at'])
+        self.assertNotIn('shoot_1_s2"', self.cards['shoot for/at'])
+        self.assertIn('close_2_s4', self.cards['close to'])
+        self.assertNotIn('close_2_s4', self.cards['close up/up close/close to'])
+
+    def test_reviewed_alias_keeps_both_amount_senses(self):
+        self.assertIsNone(self.redirects.get('a little more'))
+        card = self.cards['a little more']
+        self.assertIn('little_3_s2"', card)
+        self.assertIn('more_2_s2"', card)
+        self.assertNotIn('more_2_s2"', self.cards['a little more/better/further'])
+
+    def test_carbonise_uses_the_full_british_spelling(self):
+        self.assertEqual(self.redirects.get('carbonise'), 'carbonize')
+        self.assertNotIn('ise', self.redirects)
+        self.assertNotIn('ise', self.cards)
+
+    def test_have_to_reaches_the_modal_entry(self):
+        anchor = '6504937708254a64972bf4d4ccdfcc9d_LDOCE6_have_3'
+        modal = f'entry://have#{anchor}"'
+        self.assertIsNone(self.redirects.get('have to'))
+        self.assertEqual(self.redirects.get('have got to'), 'have to')
+        self.assertEqual(self.redirects.get('have got to do'), 'have to')
+        self.assertIn(modal, self.cards.get('have to', ''))
+        self.assertIn(modal, self.cards.get('have to do', ''))
+        self.assertIn('have_2_s20"', self.cards['have to do'])
+        self.assertNotIn('yourself_s8"', self.cards.get('have to', ''))
+
+        [have] = source_for(self.project).bodies('have')
+        _, marker, modal_entry = have.partition(f'<a name="{anchor}"></a>')
+        self.assertTrue(marker)
+        self.assertIn('class="lexvar">have to do something</span>', modal_entry)
+        self.assertIn('class="lexvar"> have got to do something</span>', modal_entry)
+        self.assertIn('you must do it because it is necessary', modal_entry)
+
+        self.assertEqual(self.redirects.get('have to yourself'), 'have all to yourself')
+        reflexive = self.cards.get('have all to yourself', '')
+        self.assertIn('yourself_s8"', reflexive)
+        self.assertIn('have_2_s37"', reflexive)
+        self.assertEqual(self.redirects.get('have got to yourself'), 'have got all to yourself')
+
+    def test_power_and_leave_queries_preserve_required_people(self):
+        self.assertEqual(self.redirects.get('be in power'), 'in power')
+        self.assertIn('power_1_s2"', self.cards['in power'])
+        self.assertNotIn('be in power', self.cards)
+        personal = self.cards.get("be in somebody's power", '')
+        self.assertIn('power_1_s19"', personal)
+        self.assertIn('power_1_s15"', personal)
+        self.assertIn('power_1_s15"', self.cards[self.redirects["be within somebody's power"].casefold()])
+
+        for key in ('leave it to to do', 'leave it up to to do', 'leave it to'):
+            self.assertNotIn(key, self.cards)
+            self.assertIsNone(self.redirects.get(key))
+        short = self.cards.get('leave it to somebody', '')
+        full = self.cards.get('leave it to somebody to do', '')
+        for body in (short, full):
+            self.assertIn('leave_1_s12"', body)
+            self.assertIn('leave_1_s30"', body)
+        self.assertIn('leave_1_s12"', self.cards['leave it up to somebody to do'])
+        self.assertEqual(self.redirects.get('leave it to sb'), 'leave it to somebody')
+
+    def test_variant_collisions_preserve_unrelated_targets(self):
+        self.assertNotIn('a-z', self.redirects)
+        self.assertIn('entry://A to Z', self.cards['a-z'])
+        self.assertNotIn('-log', self.redirects)
+        self.assertIn('entry://-logue', self.cards['-log'])
+
+    def test_recipient_queries_reach_their_own_senses(self):
+        for key, anchors in {
+            'owe it to somebody to do': ('owe_s8',),
+            'owe it to yourself to do': ('owe_s10',),
+            'appeal to somebody to do': ('appeal_1_s1', 'appeal_2_s1'),
+            'beckon to somebody to do': ('beckon_s1',),
+            'it occurs to somebody to do': ('occur_s4',),
+            'look to somebody to do': ('look_1_s101',),
+            'motion to somebody to do': ('motion_2_s1',),
+            'sign to somebody to do': ('sign_2_s11',),
+            'signal to somebody to do': ('signal_2_s1',),
+            'signal to do': ('signal_1_s1',),
+        }.items():
+            with self.subTest(key=key):
+                body = self.cards.get(key, '')
+                self.assertEqual(body.count('<div class="refline">'), len(anchors))
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', body)
+
+        for verb in ('beckon', 'signal'):
+            key = f'{verb} to somebody to do'
+            self.assertEqual(self.redirects.get(f'{verb} somebody to do'), key)
+            self.assertEqual(self.redirects.get(f'{verb} to sb to do'), key)
+        self.assertNotIn('beckon to do', self.redirects)
+        present = self.cards.keys() | self.redirects.keys()
+        self.assertFalse(any(' to to do' in key for key in present))
+
+    def test_reviewed_slash_branches_reach_the_expected_senses(self):
+        for key, anchor in {
+            'all eyes are on': 'eye_1_s66', 'all eyes are watching': 'eye_1_s66',
+            'calculate how much': 'calculate_s1', 'calculate how many': 'calculate_s1',
+            'all-inclusive': 'inclusive_s1', 'battery-powered': 'powered_s1',
+            'nuclear-powered': 'powered_s1', 'ex-wife': 'wife_s1',
+            'half-full': 'full_1_s1', 'well-ventilated': 'ventilate_s1',
+            'sorry': 'sorry_s2', "that's tough": 'tough_1_s7', 'yours truly': 'yours_s7',
+        }.items():
+            with self.subTest(key=key):
+                target = self.redirects.get(key, key).casefold()
+                self.assertIn(f'{anchor}"', self.cards.get(target, ''))
+        for alias in (
+            'all eyes are on on', 'all eyes are watching on', 'calculate how how many',
+            'calculate how much many', 'all-inclusive inclusive', 'battery-powered powered',
+            'nuclear-powered powered', 'ex-wife wife', 'half-full full',
+            'well-ventilated ventilated', 'sorry sorry', 'tough tough', 'yours yours',
+        ):
+            with self.subTest(alias=alias):
+                self.assertNotIn(alias, self.redirects)
+
+    def test_audited_queries_reach_every_matching_sense(self):
+        for query, anchors in {
+            'for fear': ('fear_1_s3',),
+            'glance at': ('glance_1_s1', 'glance_1_s2'),
+            'retreat into': ('retreat_1_s2', 'retreat_1_s4'),
+            'bound up': ('bound_3_s1',),
+            'football boots': ('football_s1',),
+            'right there': ('right_2_s1',),
+            'tv station': ('tv_s1',),
+            'next year': ('next_1_s1', 'year_s2'),
+            'the next day': ('next_1_s1',),
+            'something special': ('special_1_s1',),
+            'something suspicious': ('suspicious_s2',),
+            'something happens': ('happen_s1',),
+            'something happens to': ('happen_s3',),
+            'say something about': ('say_1_s1',),
+            "something's the matter": ('matter_1_s9',),
+            'leave something to be desired': ('leave_1_s21',),
+            'find it in yourself to do': ('find_1_s21',),
+            'find it in your heart to do': ('find_1_s21',),
+            '5%': ('percent_1_s2', 'percent_2_s2'),
+            '10%': ('percent_1_s2', 'percent_2_s2'),
+            '5 percent': ('percent_1_s2', 'percent_2_s2'),
+            '10 percent': ('percent_1_s2', 'percent_2_s2'),
+            'come under attack': ('come_1_s254', 'attack_1_s2', 'attack_1_s3'),
+            'one day': ('one_3_s3', 'day_s7'),
+            'above freezing': ('freezing_2_s2', 'above_1_s2'),
+            'retreat to': ('retreat_1_s2', 'retreat_1_s4'),
+            'on an equal footing': ('equal_1_s6', 'footing_s1'),
+            'know nothing about': ('know_1_s1',),
+            'know nothing of': ('know_1_s1',),
+            'insofar as': ('far_1_s38',),
+            'in so far as': ('far_1_s38',),
+        }.items():
+            with self.subTest(query=query):
+                target = self.redirects.get(query, query).casefold()
+                body = self.cards.get(target, '')
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', body)
+
+        for invalid in ('5 percent 5%', '5 percent /10 percent', 'the matter', 'leave a lot'):
+            self.assertNotIn(invalid, self.redirects)
+
+    def test_shared_queries_keep_distinct_senses(self):
+        for query, anchors in {
+            'be sick of': ('sick_1_s11', 'sight_1_s24'),
+            'burrow into': ('burrow_1_s1', 'burrow_1_s2', 'burrow_1_s3'),
+            'climb up': ('climb_1_s1', 'climb_1_s4'),
+            'creep into': ('creep_1_s1', 'creep_1_s3', 'creep_1_s5'),
+            'explain how': ('explain_s1', 'explain_s2'),
+            'explain what': ('explain_s1', 'explain_s2'),
+            'explain why': ('explain_s1', 'explain_s2'),
+            'fight over': ('fight_1_s1', 'fight_1_s2', 'fight_1_s6', 'fight_2_s1', 'fight_2_s3'),
+            'gnaw at': ('gnaw_s1', 'gnaw_s3'),
+            'peep into': ('peep_1_s1', 'peep_2_s1'),
+            'play a part': ('part_1_s6', 'play_1_s5', 'play_1_s7'),
+            'play a role': ('play_1_s5', 'play_1_s7'),
+            'shine in': ('shine_1_s1', 'shine_1_s6'),
+            'stream out': ('stream_2_s1', 'stream_2_s2', 'stream_2_s5'),
+        }.items():
+            with self.subTest(query=query):
+                body = self.cards.get(self.redirects.get(query, query).casefold(), '')
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', body)
+
+    def test_short_queries_keep_senses_with_omissible_words(self):
+        for query, anchors in {
+            'a judgment': ('judgment_s1', 'judgment_s5'),
+            'a load': ('load_1_s1', 'load_1_s3'),
+            'a pig': ('pig_1_s1', 'pig_1_s5'),
+            'at the periphery': ('periphery_s1', 'periphery_s3'),
+            'keep in touch': ('touch_2_s4', 'touch_2_s6'),
+            'keep quiet': ('keep_1_s34', 'keep_1_s12'),
+            'my word': ('word_1_s30', 'word_1_s59'),
+            'on the periphery': ('periphery_s1', 'periphery_s3'),
+            'put the clock back': ('clock_1_s5', 'clock_1_s7'),
+            'smitten by': ('smitten_2_s1', 'smitten_2_s3'),
+            'smitten with': ('smitten_2_s1', 'smitten_2_s3'),
+            'spill into': ('spill_1_s2', 'spill_1_s10'),
+            'spill onto': ('spill_1_s2', 'spill_1_s10'),
+            'stay in touch': ('touch_2_s4', 'touch_2_s6'),
+            'the bill': ('bill_1_s1', 'bill_1_s14'),
+            'the business': ('business_s2', 'business_s35'),
+            'the field': ('field_1_s1', 'field_1_s11'),
+        }.items():
+            with self.subTest(query=query):
+                body = self.cards.get(self.redirects.get(query, query).casefold(), '')
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', body)
+        self.assertNotIn('keep quiet/keep quiet', self.cards.keys() | self.redirects.keys())
+
+    def test_short_queries_exclude_senses_that_require_other_words(self):
+        for query, (anchor, wrong) in {
+            'be strung along/across': ('string_2_s4', 'string_2_s7'),
+            'concern about': ('concern_1_s1', 'concern_2_s5'),
+            'concern with': ('concern_1_s1', 'concern_2_s5'),
+            'drenched in': ('drenched_s1', 'drenched_s3'),
+            'gaze at': ('gaze_1_s1', 'navel_s3'),
+            'in years': ('year_s4', 'come_1_s24'),
+            'rap on': ('rap_2_s1', 'rap_2_s6'),
+            'relation to': ('relation_s6', 'bear_1_s10'),
+            'to one side': ('side_1_s1', 'leave_1_s24'),
+        }.items():
+            with self.subTest(query=query):
+                body = self.cards.get(self.redirects.get(query, query).casefold(), '')
+                self.assertIn(f'{anchor}"', body)
+                self.assertNotIn(f'{wrong}"', body)
+
+    def test_shorthand_and_correctly_punctuated_queries(self):
+        for query, anchor in {
+            'the others': 'other_s2',
+            'have sth to say': 'say_1_s1',
+            'know sth about': 'know_1_s1',
+            'know sth of': 'know_1_s1',
+            'say sth about': 'say_1_s1',
+            'sth happens': 'happen_s1',
+            'sth happens to': 'happen_s3',
+            'sth special': 'special_1_s1',
+            'sth suspicious': 'suspicious_s2',
+            "sth's the matter": 'matter_1_s9',
+            'there is sth sinister about': 'sinister_s1',
+            'if the cap fits, wear it': 'fit_1_s11',
+            'when in rome, do as the romans do': 'rome_s5',
+            "i don't want to sound, but": 'want_1_s16',
+            'explain to sb why': 'explain_s1',
+        }.items():
+            with self.subTest(query=query):
+                target = self.redirects.get(query, query).casefold()
+                self.assertIn(f'{anchor}"', self.cards.get(target, ''))
+        self.assertFalse(any(' ,' in k for k in self.cards.keys() | self.redirects.keys()))
+
+    def test_truncated_redirects_do_not_own_queries(self):
+        for query in (
+            '20 minutes', 'at a', 'at weekly', 'better than', 'cut it', 'give the',
+            'go right', 'have the', 'in good', 'in its', 'keep your', 'make a',
+            'minute now', 'not too', 'on radar', 'or death', 'put a', "there's a",
+            'will do', 'you are', 'explain to how', 'explain to what', 'explain to why',
+        ):
+            with self.subTest(query=query):
+                self.assertNotIn(query, self.redirects)
+        for query in ('all of 20 minutes', 'cut it out', 'on the radar', 'at a stroke'):
+            with self.subTest(query=query):
+                self.assertIn(query, self.cards.keys() | self.redirects.keys())
+
+    def test_reviewed_repair_is_idempotent(self):
+        _, report = plan(self.project)
+        self.assertEqual(report['changed_files'], [])
+        self.assertNotIn('talk to face to face', self.redirects)
+        self.assertNotIn('talk to face to face', self.cards)
+
+    def test_no_space_around_slash_in_auxiliary_keys(self):
+        bad = [
+            (path.name, key)
+            for path in (*sorted((self.project / 'entries-jumps').glob('*.txt')), *self.link_files)
+            for key, _ in auxiliary_records(path)
+            if ' /' in key or '/ ' in key
+        ]
+        self.assertEqual(bad, [])
+
+    def test_no_casefold_duplicate_keys_within_jump_files(self):
+        dups = []
+        for path in sorted((self.project / 'entries-jumps').glob('*.txt')):
+            seen = set()
+            for key, _ in auxiliary_records(path):
+                folded = key.casefold()
+                if folded in seen:
+                    dups.append((path.name, key))
+                seen.add(folded)
+        self.assertEqual(dups, [])
+
+    def test_bumpy_ride_and_bad_time_queries_include_all_matching_senses(self):
+        for query, anchors in {
+            'a bumpy ride': ('ride_2_s6', 'ride_2_s1'),
+            'a bad time': ('bad_1_s8', 'time_1_s4'),
+        }.items():
+            with self.subTest(query=query):
+                resolved = self.redirects.get(query, query).casefold()
+                body = self.cards.get(resolved, '')
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', body)
+
+        self.assertIsNone(self.redirects.get('a bad time'))
+        self.assertIn('ride_2_s1"', self.cards['a smooth/comfortable/bumpy ride'])
+        self.assertIn('bad_1_s8"', self.cards['a bad time/moment'])
+        self.assertIn('time_1_s4"', self.cards['a good/bad time'])
+        self.assertEqual(self.redirects.get('a bad moment'), 'a bad time/moment')
+        self.assertEqual(self.redirects.get('a good time'), 'a good/bad time')
+
+    def test_be_bound_excludes_bound_together_by(self):
+        self.assertIsNone(self.redirects.get('be bound'))
+        be_bound = self.cards.get('be bound', '')
+        self.assertIn('bound_2_s4"', be_bound)
+        self.assertIn('bind_1_s3"', be_bound)
+        self.assertNotIn('bound_2_s10"', be_bound)
+
+        be_bound_by = self.cards.get('be bound by', '')
+        for anchor in ('bound_2_s4', 'bind_1_s3', 'bound_2_s10'):
+            self.assertIn(f'{anchor}"', be_bound_by)
+
+    def test_propforms_keep_required_subject_and_object_slots(self):
+        import generate_lexical_units as glu
+
+        self.assertEqual(glu.normalize_without_placeholders('call for somebody to do something'),
+                         'call for somebody to do')
+        self.assertEqual(glu.to_canonical_key('call for somebody to do something'),
+                         'call for somebody to do')
+        self.assertEqual(glu.normalize_without_placeholders("it's time somebody did something"),
+                         "it's time somebody did")
+        self.assertEqual(glu.to_canonical_key("it's time somebody did something"),
+                         "it's time somebody did")
+
+        self.assertNotIn('call for to do', self.cards)
+        self.assertNotIn('call for to do', self.redirects)
+        self.assertNotIn("it's time did", self.cards)
+        self.assertNotIn("it's time did", self.redirects)
+
+        for query in ('call for somebody to do', 'call for sb to do', 'call for somebody to do something'):
+            with self.subTest(query=query):
+                resolved = self.redirects.get(query, query).casefold()
+                self.assertIn('call_2_s6"', self.cards.get(resolved, ''))
+        for query in ("it's time somebody did", "it's time sb did", "it's time somebody did something"):
+            with self.subTest(query=query):
+                resolved = self.redirects.get(query, query).casefold()
+                self.assertIn('time_1_s4"', self.cards.get(resolved, ''))
+
+        self.assertIn('call_1_s51"', self.cards.get('call for', ''))
+        self.assertIn('call_2_s1"', self.cards.get('call for', ''))
+        self.assertIn('time_1_s4"', self.cards.get("it's time to do", ''))
+
+
+class JumpBuildTests(unittest.TestCase):
+    def setUp(self):
+        temp = TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.project = self.root / 'dictionary'
+        source = self.root / 'base.txt'
+        source.write_bytes(b'AZ\n<p>Arizona</p>\n</>\n')
+        split_dictionary(source, self.project)
+        self.target = self.root / 'out' / 'Book.mdx'
+
+    def test_invalid_redirects_fail_before_pack(self):
+        links = self.project / 'entries-links'
+        links.mkdir()
+        for record, message in (
+            ('A-Z\n@@@LINK=AZ\n</>\n', 'Conflicting redirect key'),
+            ('alias\n@@@LINK=missing\n</>\n', 'Invalid redirect target'),
+            ('alias\n@@@LINK=AZ\n</>\n(a)lias\n@@@LINK=AZ\n</>\n', 'Conflicting redirect key'),
+        ):
+            with self.subTest(record=record):
+                (links / 'test.txt').write_text(record, encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, message):
+                    build_dictionary(self.project, self.target, None,
+                                     pack_runner=lambda *args: self.fail('packed invalid redirects'))
+                self.assertFalse(self.target.with_suffix('.txt').exists())
+
+    def test_document_failure_preserves_accepted_snapshot(self):
+        features = self.root / 'features.txt'
+        features.write_text('Guide', encoding='utf-8')
+        (self.target.parent / 'features.txt').mkdir(parents=True)
+        snapshot = self.root / 'md5.txt'
+        snapshot.write_text('previous snapshot', encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'Cannot copy build document'):
+            build_dictionary(self.project, self.target, None, md5_file=snapshot,
+                             update_md5=True, features_file=features,
+                             pack_runner=lambda *args: self.fail('packed with invalid output path'))
+        self.assertEqual(snapshot.read_text(encoding='utf-8'), 'previous snapshot')
+
+    def test_documents_are_included_in_snapshot(self):
+        features = self.root / 'features.txt'
+        notes = self.root / 'release_notes.txt'
+        for path in (features, notes):
+            path.write_text(path.name, encoding='utf-8')
+        snapshot = self.root / 'md5.txt'
+        build_dictionary(self.project, self.target, None, md5_file=snapshot,
+                         update_md5=True, features_file=features, release_notes_file=notes,
+                         pack_runner=lambda source, target, reference: target.write_bytes(b'mdx'))
+        self.assertIn('*features.txt', snapshot.read_text(encoding='utf-8'))
+        self.assertIn('*release_notes.txt', snapshot.read_text(encoding='utf-8'))

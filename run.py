@@ -140,6 +140,8 @@ def main():
             parser.error('Resource directory missing: dictionary/resources')
         if not (ROOT / 'release_notes.txt').is_file():
             parser.error('Release notes missing: release_notes.txt')
+        if not (ROOT / 'features.txt').is_file():
+            parser.error('Features file missing: features.txt')
         target = (args.output or get_default_build_output()).resolve()
         if target.exists():
             parser.error(f'Refusing to overwrite: {target}. Specify a new --output.')
@@ -153,7 +155,8 @@ def main():
         command = [str(get_venv_python()), str(ROOT / 'tools/build_dictionary.py'),
                    '--project', str(ROOT / 'dictionary'), '--output', str(target),
                    '--resources', str(ROOT / 'dictionary/resources'),
-                   '--release-notes', str(ROOT / 'release_notes.txt')]
+                   '--release-notes', str(ROOT / 'release_notes.txt'),
+                   '--features', str(ROOT / 'features.txt')]
         if reference is not None:
             command.extend(['--reference', str(reference)])
         if args.update_md5:

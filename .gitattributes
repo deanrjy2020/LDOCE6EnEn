@@ -3,3 +3,6 @@
 *.md text eol=lf
 *.whl binary
 dictionary/resources/** -text
+/dictionary/entries-links/*.txt text eol=lf
+/features.txt text eol=lf
+/release_notes.txt text eol=lf

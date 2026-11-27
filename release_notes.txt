@@ -5,6 +5,30 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
+1, 增加拼写变体 (Spelling Variants) 索引重定向:
+   不改动原字典正文, 在 dictionary/entries-links/spelling_variant_links.txt 中增加 787 条 @@@LINK= 变体重定向, 另 6 组去标点后撞正常词条的改为 dictionary/entries-jumps/spelling_variants.txt 里的独立卡片, 其余变体去标点后与目标词条同 key, 查词时直接命中目标 (另 4 组与 Lexical Units / Phrasal Verbs 重名的已合并至对应直达卡片), 覆盖英美拼写 (-ise/-ize, -or/-our, -er/-re)、词尾简写还原及变音符规范, 解决直接检索变体词头时“查无此词”的问题. (详见 features.txt 第 2 节)
+   例: 查 "theater" -> 自动跳转至 "theatre".
+
+2, 增加短语动词 (Phrasal Verbs) 独立直达卡片与变体索引:
+   不改动原字典正文, 扫描全库 2,392 个短语动词区块并去重后生成 2,305 张独立直达卡片 (dictionary/entries-jumps/phrasal_verbs.txt) 与 235 条斜杠/可选小品词重定向别名 (dictionary/entries-links/phrasal_verb_links.txt), 合计新增 2,540 个直接检索入口. 剥离宾语占位符与 ↔ 符号, 保留原词头标签并精准跳转至宿主动词锚点. (详见 features.txt 第 3 节)
+   例: 查 "grub up" -> 跳转至卡片 "grub up/out" -> 直达宿主词条 grub 对应锚点.
+
+3, 增加习语与固定搭配 (Lexical Units) 独立直达卡片与变体索引:
+   不改动原字典正文, 提取全库 16,860 处带锚点的 <span class="lexunit"> 释义并补录 have to, 共 14,517 张独立直达卡片 (dictionary/entries-jumps/lexical_units.txt) 与 11,561 条括号/斜杠拆分重定向别名 (dictionary/entries-links/lexical_unit_links.txt). 卡片保留原短语、标签及释义摘要并精准跳转至宿主词条锚点, 同名卡片在打包时自动合并展示. (详见 features.txt 第 4 节)
+   例: 查 "take advantage of" -> 展示 "take advantage of somebody at advantage — 释义摘要", 点击直达 advantage 对应锚点.
+
+4, 增加义项内高频词语搭配 (Collocations) 独立直达卡片与变体索引:
+   不改动原字典正文, 提取全库 7,712 处 <span class="collo"> 搭配生成 6,654 张独立直达卡片 (dictionary/entries-jumps/collocations.txt) 与 13,639 条括号/斜杠拆分重定向别名 (dictionary/entries-links/collocation_links.txt). (详见 features.txt 第 5 节)
+   例: 查 "fall into abeyance" -> 展示 "fall into abeyance at abeyance (=no longer be used)", 点击直达 abeyance 对应锚点.
+
+5, 增加语法介词搭配 (Preposition Collocations) 独立直达卡片与变体索引:
+   不改动原字典正文, 提取全库 8,417 处 <span class="propformprep"> 搭配生成 6,476 张独立直达卡片 (dictionary/entries-jumps/prep_collocations.txt) 与 2,036 条重定向别名 (dictionary/entries-links/prep_collocation_links.txt). (详见 features.txt 第 6 节)
+   例: 查 "nip at" -> 聚合展示 nip 词条下 2 个匹配义项的直达链接.
+
+6, 增加语法句型搭配 (Propforms) 独立直达卡片与变体索引:
+   不改动原字典正文, 提取全库 6,728 处 <span class="propform"> 句型生成 5,331 张独立直达卡片 (dictionary/entries-jumps/propforms.txt) 与 2,303 条重定向别名 (dictionary/entries-links/propform_links.txt). (详见 features.txt 第 7 节)
+   例: 查 "ability to do" -> 展示 "ability to do something at ability", 点击直达 ability 对应锚点.
+
 v2026.11.23
 
 1, 修复 LLA 完整例句末尾缺失句号的错误 (核对原书第 589 页):

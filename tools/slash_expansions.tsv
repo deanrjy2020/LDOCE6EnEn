@@ -1,0 +1,1215 @@
+# Source after existing placeholder normalization	Reviewed grouping; {a|b} alternatives, (...) optional, ! literal slash
+$100/50 cents a clip	{$100|50 cents} a clip
+(be/get) in/out of/into a jam	{be in a jam|be out of a jam|get in a jam|get out of a jam|get into a jam|in a jam|out of a jam|into a jam}
+(every) now and then/now and again	(every) {now and then|now and again}
+(far/rather/a little) too much	({far|rather|a little}) too much
+(from) April to June inclusive/15 to 20 inclusive	(from) {April to June inclusive|15 to 20 inclusive}
+(Good) Lord/Oh Lord	{(Good) Lord|Oh Lord}
+(have a) good/excellent/poor command of	{excellent command of|good command of|have a good command of|have a poor command of|have an excellent command of|poor command of}
+(have a) late/early night	{early night|have a late night|have an early night|late night}
+(I'll be/I'm) damned if	({I'll be|I'm}) damned if
+(in) one way or another/one way or the other	(in) {one way or another|one way or the other}
+(it) sounds as if/as though	(it) sounds {as if|as though}
+(on) Friday night/that night	(on) {Friday night|that night}
+(on) that/the following/the previous day	(on) {that|the following|the previous} day
+(right/as if) on cue	({right|as if}) on cue
+(sound/strike/toll) the death knell for/of	({sound|strike|toll}) the death knell {for|of}
+10 kilos/20 pounds overweight	{10 kilos|20 pounds} overweight
+10% discount/discount of 25%	{10% discount|discount of 25%}
+10-/15-/20– denier	{10|15|20}-denier
+10/20 minutes before/after the hour	{10|20} minutes {before|after} the hour
+100 feet/30 metres high	{100 feet|30 metres} high
+12-/16-/20- bore	{12|16|20}-bore
+2 feet/10 metres in length	{2 feet|10 metres} in length
+2 metres/6 feet deep	{2 metres|6 feet} deep
+3 feet/1 cm/two inches thick	{3 feet|1 cm|two inches} thick
+3 inches/1 metre in diameter	{3 inches|1 metre} in diameter
+3 metres/5 miles short of	{3 metres|5 miles} short of
+3/5/8 sleeps until/till	{3|5|8} sleeps {until|till}
+30 mile/360 kilometre/2 hour round trip	{30 mile|360 kilometre|2 hour} round trip
+4 nights/3 weeks in a row	{4 nights|3 weeks} in a row
+40/50/60 if he's/she's a day	{40|50|60} if {he's|she's} a day
+5 metres/3 feet in breadth	{5 metres|3 feet} in breadth
+5 minutes/an hour/20 years ago	{5 minutes|an hour|20 years} ago
+5 percent/5%/10 percent/10%	{5 percent|5%|10 percent|10%}
+6ft/2m/12 inches tall	{6ft|2m|12 inches} tall
+a (damn/darned/darn) sight more/better	a ({damn|darned|darn}) sight {more|better}
+a (very/completely/entirely) different animal	{a completely different animal|a different animal|a very different animal|an entirely different animal}
+a 10 to 1 shot/50 to 1 shot	a {10 to 1|50 to 1} shot
+a big/smash/number 1 hit	a {big|smash|number 1} hit
+a bolt from/out of the blue	a bolt {from|out of} the blue
+a brilliant/enquiring/logical mind	{a brilliant mind|a logical mind|an enquiring mind}
+a cherry/peach/apple tree	{a cherry tree|a peach tree|an apple tree}
+a considerable/large/enormous amount	{a considerable amount|a large amount|an enormous amount}
+a cool million/hundred thousand	a cool {million|hundred thousand}
+a further 10 miles/5 minutes	a further {10 miles|5 minutes}
+a gas/oil/water leak	{a gas leak|a water leak|an oil leak}
+a good three miles/ten years	a good {three miles|ten years}
+a good/bad/ill omen	{a bad omen|a good omen|an ill omen}
+a good/excellent buy	{a good buy|an excellent buy}
+a great/good deal more/less	a {great|good} deal {more|less}
+a harsh/a cross/an angry word	{a harsh|a cross|an angry} word
+a height of 2,500 feet/10,000 metres	a height of {2,500 feet|10,000 metres}
+a height of six feet/ten metres	a height of {six feet|ten metres}
+a high/low pain/boredom threshold	a {high|low} {pain|boredom} threshold
+a length of 1 metre/2 feet	a length of {1 metre|2 feet}
+a lifespan of 5 days/10 years	a lifespan of {5 days|10 years}
+a little/many/some/any more	{a little|many|some|any} more
+a lot/not much to be said for (doing)	{a lot|not much} to be said for (doing)
+a man/woman/person of his/her years	{a man of his years|a woman of her years|a person of his years|a person of her years}
+a media/marketing/advertising blitz	{a marketing blitz|a media blitz|an advertising blitz}
+a monthly/annual allowance	{a monthly allowance|an annual allowance}
+a new/cruel/unexpected/strange twist	{a cruel twist|a new twist|a strange twist|an unexpected twist}
+a one-/two-/three- foot	a {one|two|three}-foot
+a one-/two-/three- inch	a {one|two|three}-inch
+a parallel/an alternative universe	{a parallel|an alternative} universe
+a penny for your thoughts/a penny for them	{a penny for your thoughts|a penny for them}
+a perfect/cast-iron/unshakeable alibi	{a cast-iron alibi|a perfect alibi|an unshakeable alibi}
+a real/awful/terrible nuisance	{a real nuisance|a terrible nuisance|an awful nuisance}
+a rough/easy ride	{a rough ride|an easy ride}
+a sense/air of finality	{a sense of finality|an air of finality}
+a shot across the bows/a warning shot (across the bows)	{a shot across the bows|a warning shot (across the bows)}
+a soft/easy touch	{a soft touch|an easy touch}
+a stone's throw from/away (from )	a stone's throw {from|away (from )}
+a teenage/adolescent boy	{a teenage boy|an adolescent boy}
+a thick German/Yorkshire accent	a thick {German|Yorkshire} accent
+a vast/impressive/wide array	{a vast array|a wide array|an impressive array}
+a warm/good/enthusiastic reception	{a good reception|a warm reception|an enthusiastic reception}
+a week tomorrow/tomorrow week	{a week tomorrow|tomorrow week}
+a year/a week/a moment/an hour or two	{a year|a week|a moment|an hour} or two
+abandon/give up/drop a pretence	{abandon|give up|drop} a pretence
+accession to power/to the throne	accession {to power|to the throne}
+act as if/like	act {as if|like}
+act for/act on behalf	{act for|act on behalf}
+acting manager/head teacher/director	acting {manager|head teacher|director}
+acutely aware/conscious (of/that)	acutely {aware|conscious} ({of|that})
+adapt/itself (to )	adapt (itself) (to )
+add a new/an extra/another dimension (to )	add {a new|an extra|another} dimension (to )
+address a problem/question/issue	{address a problem|address a question|address an issue}
+adopt an approach/policy/attitude	{adopt a policy|adopt an approach|adopt an attitude}
+advance your career/a cause/your interests	advance {your career|a cause|your interests}
+advertise on television/in a newspaper	advertise {on television|in a newspaper}
+afford an opportunity/chance	{afford a chance|afford an opportunity}
+ahead of/behind the curve	{ahead of|behind} the curve
+ahead of/behind time	{ahead of|behind} time
+all eyes are on/watching/fixed on	all eyes are {on|watching|fixed on}
+all of 50p/20 minutes	all of {50p|20 minutes}
+all sorts/kinds of wrong/crazy	all {sorts|kinds} of {wrong|crazy}
+all-inclusive/fully inclusive	{all-inclusive|fully inclusive}
+an academic/practical turn of mind	{a practical turn of mind|an academic turn of mind}
+an acoustic/an electric/a classical guitar	{an acoustic|an electric|a classical} guitar
+an actor turned politician/a housewife turned author	{an actor turned politician|a housewife turned author}
+an advertising/employment/travel agency	{a travel agency|an advertising agency|an employment agency}
+an army/naval/military officer	{a military officer|a naval officer|an army officer}
+an easy/hard call	{a hard call|an easy call}
+an empty/idle/vain boast	{a vain boast|an empty boast|an idle boast}
+an extra ten minutes/three metres	an extra {ten minutes|three metres}
+an hour's/a two-hour drive	{an hour's|a two-hour} drive
+an independent/positive/free thinker	{a free thinker|a positive thinker|an independent thinker}
+an old/firm/particular favourite	{a firm favourite|a particular favourite|an old favourite}
+announce a decision/intention/plan	{announce a decision|announce a plan|announce an intention}
+answer the phone/a call/the door	answer {the phone|a call|the door}
+appeal to better nature/sense of justice	appeal to {better nature|sense of justice}
+appear for/on behalf of	appear {for|on behalf of}
+appear from nowhere/out of nowhere	appear {from nowhere|out of nowhere}
+apply/devote/channel your energies into/to	{apply your energies to|devote your energies to|channel your energies into|channel your energies to}
+aren't you forgetting/haven't you forgotten	{aren't you forgetting|haven't you forgotten}
+argue into/out of doing	argue {into|out of} doing
+arise from/out of	arise {from|out of}
+as a consequence (of )/in consequence (of )	{as a consequence (of )|in consequence (of )}
+as fast as his/her legs could carry him/her	as fast as {his legs could carry him|her legs could carry her}
+as if/as though	{as if|as though}
+as if/as though/like you own the place	{as if|as though|like} you own the place
+as like as not/like enough	{as like as not|like enough}
+as little as £5/3 months/10 feet	as little as {£5|3 months|10 feet}
+as mad as a hatter/March hare	as mad as a {hatter|March hare}
+as much/as many/the same again	{as much|as many|the same} again
+as nice/as stupid as they come	{as nice|as stupid} as they come
+as plain as day/the nose on your face	as plain as {day|the nose on your face}
+as tough as nails/as tough as old boots	{as tough as nails|as tough as old boots}
+as/so far as I know/I can remember/I can tell/I can see	{as|so} far as {I know|I can remember|I can tell|I can see}
+assume a manner/air/expression	{assume a manner|assume an air|assume an expression}
+at a distance of 2 feet/10 metres	at a distance of {2 feet|10 metres}
+at all hours/at any hour (of the day or night)	{at all hours|at any hour (of the day or night)}
+at harvest/at harvest time	{at harvest|at harvest time}
+at His/Her Majesty's pleasure	at {His|Her} Majesty's pleasure
+at invitation/at the invitation of	{at invitation|at the invitation of}
+at one pole/at opposite poles	{at one pole|at opposite poles}
+at side/at the side of	{at side|at the side of}
+at ten thirty/2 o'clock sharp	at {ten thirty|2 o'clock} sharp
+at three o'clock/seven thirty on the dot	at {three o'clock|seven thirty} on the dot
+at your best/worst/most effective	at your {best|worst|most effective}
+at/with the push/touch of a button	{at|with} the {push|touch} of a button
+back into/out of/away from	back {into|out of|away from}
+back into/towards/out of	back {into|towards|out of}
+battery-powered/nuclear-powered/mains powered	{battery-powered|nuclear-powered|mains powered}
+be 12/21 years of age	be {12|21} years of age
+be a good/quick/easy lay	{be a good lay|be a quick lay|be an easy lay}
+be a long time/ten years in the making	be {a long time|ten years} in the making
+be a love and/there's a love	{be a love and|there's a love}
+be a pleasure to read/work with/watch	be a pleasure to {read|work with|watch}
+be ahead of/lead the field	{be ahead of|lead} the field
+be all downhill (from here)/be downhill all the way (from here)	{be all downhill (from here)|be downhill all the way (from here)}
+be born under a lucky/unlucky star	{be born under a lucky star|be born under an unlucky star}
+be cut off from/closed to/isolated from the outside world	be {cut off from|closed to|isolated from} the outside world
+be doubled up/over with laughter/pain	be doubled {up|over} with {laughter|pain}
+be drawn/pulled/picked out of the/a hat	be {drawn|pulled|picked} out of {the|a} hat
+be duty bound/honour bound to do	be {duty bound|honour bound} to do
+be dying for/to do	be dying {for|to do}
+be eaten up with/by jealousy/anger/curiosity	be eaten up {with|by} {jealousy|anger|curiosity}
+be engraved in/on your memory/mind/heart	be engraved {in|on} your {memory|mind|heart}
+be etched on/in your memory/mind	be etched {on|in} your {memory|mind}
+be four weeks/three months in arrears	be {four weeks|three months} in arrears
+be gagging to do/be gagging for	{be gagging to do|be gagging for}
+be getting/be going nowhere fast	{be getting|be going} nowhere fast
+be given/get an airing	{be given|get} an airing
+be given/get your marching orders	{be given|get} your marching orders
+be glad of an opportunity/chance/excuse to do	{be glad of a chance to do|be glad of an excuse to do|be glad of an opportunity to do}
+be hard hit/be hit hard	{be hard hit|be hit hard}
+be in line for/be in line to do	{be in line for|be in line to do}
+be in no hurry/not be in any hurry (to do )	{be in no hurry|not be in any hurry} (to do )
+be in no mood for/to do	be in no mood {for|to do}
+be in the firing line/in the line of fire	be {in the firing line|in the line of fire}
+be in the running/out of the running	be {in the running|out of the running}
+be in work mode/holiday mode	be in {work mode|holiday mode}
+be in/at/to the forefront of mind/attention	be {in|at|to} the forefront of {mind|attention}
+be in/go into/come out of a coma	{be in|go into|come out of} a coma
+be in/go into/come out of hiding	{be in|go into|come out of} hiding
+be in/out of season	be {in|out of} season
+be in/out of the frame (for )	be {in|out of} the frame (for )
+be inclined to do/inclined to	be {inclined to do|inclined to}
+be inextricably linked/bound up/mixed	be inextricably {linked|bound up|mixed}
+be itching to do/be itching for	{be itching to do|be itching for}
+be more so/less so/too much so	be {more so|less so|too much so}
+be no/few/not many takers	be {no|few|not many} takers
+be not speaking/not be on speaking terms	{be not speaking|not be on speaking terms}
+be of a gardener/an expert	be of {a gardener|an expert}
+be of one mind/of the same mind/of like mind	be {of one mind|of the same mind|of like mind}
+be of secondary importance/be a secondary consideration	{be of secondary importance|be a secondary consideration}
+be of/have no fixed abode/address	{be of|have} no fixed {abode|address}
+be on the same/a different wavelength	be on {the same|a different} wavelength
+be one crazy woman/be one interesting job	{be one crazy woman|be one interesting job}
+be one up (on )/get one up on	{be one up (on )|get one up on}
+be onto a good thing/a winner	be onto {a good thing|a winner}
+be out for/be out to do	{be out for|be out to do}
+be out of/off your head	be {out of|off} your head
+be piped into/from/out of	be piped {into|from|out of}
+be ranked fourth/number one	be ranked {fourth|number one}
+be seized with/by terror/desire	be seized {with|by} {terror|desire}
+be slated to do/be slated for	{be slated to do|be slated for}
+be spoiling for a fight/argument	{be spoiling for a fight|be spoiling for an argument}
+be such that/as to do	be such {that|as to do}
+be thankful/grateful for small mercies/favours	be {thankful|grateful} for small {mercies|favours}
+be through to/reach the final	{be through to|reach} the final
+be well/favourably/kindly disposed (to/towards )	be {well|favourably|kindly} disposed ({to|towards} )
+be worried sick/be sick with worry	{be worried sick|be sick with worry}
+be worth nothing/not be worth anything	{be worth nothing|not be worth anything}
+be/be filed/be listed under	{be|be filed|be listed} under
+be/feel like a new man/woman	{be|feel} like a new {man|woman}
+be/get caught in/without	{be|get} caught {in|without}
+be/get entangled in/with	{be|get} entangled {in|with}
+be/get togged up/out	{be|get} togged {up|out}
+be/go beyond the bounds of credibility/reason/decency	{be|go} beyond the bounds of {credibility|reason|decency}
+bear a (close/striking/uncanny ) resemblance to	{bear a close resemblance to|bear a resemblance to|bear a striking resemblance to|bear an uncanny resemblance to}
+bear no malice/ill will	bear no {malice|ill will}
+best/well/ideally/perfectly suited to/for	{best|well|ideally|perfectly} suited {to|for}
+better still/even better	{better still|even better}
+bias against/towards/in favour of	bias {against|towards|in favour of}
+biased against/towards/in favour of	biased {against|towards|in favour of}
+bid good afternoon/good morning	bid {good afternoon|good morning}
+billow out of/up	billow {out of|up}
+blow your/brains out	blow {your|} brains out
+bored stiff/to tears/to death/out of your mind	bored {stiff|to tears|to death|out of your mind}
+brand leader/leading brand	{brand leader|leading brand}
+break an agreement/contract	{break a contract|break an agreement}
+break free of/slip its moorings	{break free of|slip} its moorings
+break into a smile/a song/applause	break into {a smile|a song|applause}
+break out in spots/a rash/a sweat	break out in {spots|a rash|a sweat}
+break with tradition/the past	break with {tradition|the past}
+bring charges/a lawsuit/a court case/a prosecution/a claim (against )	bring {charges|a lawsuit|a court case|a prosecution|a claim} (against )
+bring to an end/close/halt/conclusion	{bring to a close|bring to a conclusion|bring to a halt|bring to an end}
+bring up short/with a start	bring {up short|up with a start}
+bring up/raise a family	{bring up|raise} a family
+buck naked/naked as a jaybird	{buck naked|naked as a jaybird}
+bump up to/out of/from	bump {up to|out of|from}
+burn your fingers/get your fingers burned	{burn your fingers|get your fingers burned}
+bury the hatchet/bury your differences	{bury the hatchet|bury your differences}
+by a margin of 10 points/100 votes	by a margin of {10 points|100 votes}
+by far/far and away	{by far|far and away}
+by/from the sound of it/things	{by|from} the sound of {it|things}
+by/out of/from habit	{by|out of|from} habit
+by/some/many calculations	by ({some|many}) calculations
+by/through/out of force of habit	{by|through|out of} force of habit
+calculate how much/how many	calculate how {much|many}
+call a doctor/the police/a cab	call {a doctor|the police|a cab}
+call a meeting/strike/election	{call a meeting|call a strike|call an election}
+call for/demand an end to	{call for|demand} an end to
+call it £10/two hours	call it {£10|two hours}
+carry insurance/a guarantee	carry {insurance|a guarantee}
+carry on as usual/as you are/regardless	carry on {as usual|as you are|regardless}
+carry on/go on regardless	{carry on|go on} regardless
+carry out/conduct a survey	{carry out|conduct} a survey
+carry out/do work	{carry out|do} work
+carry too far/to extremes/to excess	carry {too far|to extremes|to excess}
+carve out of/from	carve {out of|from}
+cash a cheque/postal order/draft	cash a {cheque|postal order|draft}
+cast a critical/expert eye	{cast a critical eye|cast an expert eye}
+cast in a role/a part/the lead	cast in {a role|a part|the lead}
+catch some/a few rays	catch {some|a few} rays
+catch/pick up/get a bug	{catch|pick up|get} a bug
+cause pain/inflict pain on	{cause pain|inflict pain on}
+cause/bring on/trigger a reaction	{cause|bring on|trigger} a reaction
+cause/kick up/make a stink	{cause|kick up|make} a stink
+cement a relationship/alliance	{cement a relationship|cement an alliance}
+centre of population/population centre	{centre of population|population centre}
+centre of population/urban centre	{centre of population|urban centre}
+challenge a view/an idea/an assumption	challenge {a view|an idea|an assumption}
+change (into/out of) gear	change ({into|out of}) gear
+change beyond/out of all recognition	change {beyond|out of} all recognition
+change into/out of	change {into|out of}
+charge rent/a fee/interest	charge {rent|a fee|interest}
+cheap at the price/at any price	cheap {at the price|at any price}
+cherish a hope/an idea/a dream	cherish {a hope|an idea|a dream}
+chuck on/out of/into	chuck {on|out of|into}
+claim benefit/an allowance/damages	claim {benefit|an allowance|damages}
+clarify issues/a statement/matters	clarify {issues|a statement|matters}
+clasp your hands/arms around/behind	clasp your {hands|arms} {around|behind}
+clip out of/from	clip {out of|from}
+close on/close to	{close on|close to}
+clue to/about/as to	clue {to|about|as to}
+coax into/out of (doing)	coax {into|out of} (doing)
+coax out of/from	coax {out of|from}
+coax out of/from/into	coax {out of|from|into}
+coin money/coin it (in)	{coin money|coin it (in)}
+collect tax/rent/a debt	collect {tax|rent|a debt}
+come 50/100 miles/kilometres	come {50|100} {miles|kilometres}
+come face to face/find face to face (with )	{come face to face|find face to face} (with )
+come in/into/out of	come {in|into|out of}
+come into/pop into your head	{come into|pop into} your head
+come July/next year/the next day	come {July|next year|the next day}
+come out in spots/a rash	come out in {spots|a rash}
+come out of/come up smelling of roses	{come out of|come up} smelling of roses
+come right out with/come right out and say	{come right out with|come right out and say}
+come through/across/by way of	come {through|across|by way of}
+come to a decision/conclusion/agreement	{come to a conclusion|come to a decision|come to an agreement}
+come to think of it/come to that	{come to think of it|come to that}
+come to/bring to/reach fruition	{come to|bring to|reach} fruition
+come to/meet a sticky end	{come to|meet} a sticky end
+come to/reach a dead end	{come to|reach} a dead end
+come to/reach an understanding	{come to|reach} an understanding
+come to/rise to/achieve prominence (as )	{come to|rise to|achieve} prominence (as )
+come with/carry a guarantee	{come with|carry} a guarantee
+come, come/come now	{come, come|come now}
+compass points/points of the compass	{compass points|points of the compass}
+compound a crime/an offence	compound {a crime|an offence}
+conclude an agreement/treaty/contract	{conclude a contract|conclude a treaty|conclude an agreement}
+conduct a survey/investigation/review	{conduct a review|conduct a survey|conduct an investigation}
+conduct an experiment/a test	conduct {an experiment|a test}
+conduct an orchestra/choir	{conduct a choir|conduct an orchestra}
+conduct/carry out/do a poll	{conduct|carry out|do} a poll
+confirm a booking/reservation/appointment	{confirm a booking|confirm a reservation|confirm an appointment}
+conform to a pattern/model/ideal	{conform to a model|conform to a pattern|conform to an ideal}
+confusion about/over/as to	confusion {about|over|as to}
+conservative with a small 'c'/democrat with a small 'd'	{conservative with a small 'c'|democrat with a small 'd'}
+contract a marriage/alliance	{contract a marriage|contract an alliance}
+convey a sense/an impression/an idea	convey {a sense|an impression|an idea}
+cost a (small) fortune/a pretty penny	cost {a (small) fortune|a pretty penny}
+cost a bomb/a packet	cost {a bomb|a packet}
+couldn't be better/worse/more pleased	couldn't be {better|worse|more pleased}
+counter an argument/an allegation/a criticism	counter {an argument|an allegation|a criticism}
+crammed with/crammed full of	{crammed with|crammed full of}
+crawl into/out of bed	crawl {into|out of} bed
+crop of dark hair/blonde curls	crop of {dark hair|blonde curls}
+cross the Atlantic/the Channel	cross {the Atlantic|the Channel}
+crush a rebellion/uprising/revolt	{crush a rebellion|crush a revolt|crush an uprising}
+custodian of tradition/moral values	custodian of {tradition|moral values}
+cut by £1 million/$5 billion/half	cut by {£1 million|$5 billion|half}
+cut in half/in two	cut {in half|in two}
+dangle in front of/before	dangle {in front of|before}
+darkest Africa/South America	darkest {Africa|South America}
+day after day/year after year	{day after day|year after year}
+days turned into weeks/months turned into years	{days turned into weeks|months turned into years}
+deal in antiques/second-hand books	deal in {antiques|second-hand books}
+deal in drugs/stolen goods	deal in {drugs|stolen goods}
+deal with a problem/issue/matter	{deal with a matter|deal with a problem|deal with an issue}
+decide against/in favour of (doing)	decide {against|in favour of} (doing)
+decide in favour of/against	decide {in favour of|against}
+defy logic/the odds	defy {logic|the odds}
+deliver a speech/lecture/address	{deliver a lecture|deliver a speech|deliver an address}
+dental/family planning/antenatal clinic	{dental|family planning|antenatal} clinic
+deny a charge/allegation/claim	{deny a charge|deny a claim|deny an allegation}
+descendants/the descendants of	{descendants|the descendants of}
+describe a circle/an arc	describe {a circle|an arc}
+develop a sense/awareness/knowledge of	{develop a knowledge of|develop a sense of|develop an awareness of}
+die a natural/violent/agonizing death	{die a natural death|die a violent death|die an agonizing death}
+different parts/all parts of	{different parts|all parts} of
+dig out of trouble/a mess/a hole	dig out of {trouble|a mess|a hole}
+directly in front of/behind/under	directly {in front of|behind|under}
+dirty great/dirty big	{dirty great|dirty big}
+disagreement about/over/as to/on	disagreement {about|over|as to|on}
+disappear/vanish from/off the face of the earth	{disappear|vanish} {from|off} the face of the earth
+discretion over/as to	discretion {over|as to}
+dissolve into/in laughter/tears	dissolve {into|in} {laughter|tears}
+divert into/to/(away) from	divert {into|to|(away) from}
+do 10 miles/20 kms	do {10 miles|20 kms}
+do 30/40 mpg	do {30|40} mpg
+do lunch/do a movie	{do lunch|do a movie}
+do up/undo a zip	{do up|undo} a zip
+do/carry out/conduct a post-mortem	{do|carry out|conduct} a post-mortem
+do/carry out/conduct an analysis	{do|carry out|conduct} an analysis
+do/if you know/see what I mean	{do|if} you {know|see} what I mean
+do/take A/S levels	{do|take} {A|S} levels
+do/work a (10-/12-/24- hour) shift	{do|work} a ({10|12|24}-hour) shift
+dodge an issue/question	{dodge a question|dodge an issue}
+doesn't hear too well/very well	doesn't hear {too well|very well}
+don't give a hoot/don't care two hoots	{don't give a hoot|don't care two hoots}
+don't know/can't tell which is which	{don't know|can't tell} which is which
+doom and gloom/gloom and doom	{doom and gloom|gloom and doom}
+down your/London way	down {your|London} way
+drag to/into/out of	drag {to|into|out of}
+draw back/open the curtains	{draw back|open} the curtains
+draw the curtains/a blind	draw {the curtains|a blind}
+draw to a close/end	{draw to a close|draw to an end}
+draw up/compile a shortlist	{draw up|compile} a shortlist
+draw up/issue guidelines	{draw up|issue} guidelines
+draw/make inferences (about/from )	{draw|make} inferences ({about|from} )
+draw/paint a/picture	{draw|paint} {a|} picture
+drink silly/into a stupor/to death	drink {silly|into a stupor|to death}
+drive up the wall/out of their mind	drive {up the wall|out of their mind}
+drop charges/drop a case	{drop charges|drop a case}
+due to the fact (that)/owing to the fact (that)	{due to the fact (that)|owing to the fact (that)}
+early bird/early riser	{early bird|early riser}
+eat alive/eat for breakfast	{eat alive|eat for breakfast}
+eke out a living/existence	{eke out a living|eke out an existence}
+end your life/end it all	{end your life|end it all}
+endorse a proposal/an idea/a candidate	endorse {a proposal|an idea|a candidate}
+enlighten as to/on/about	enlighten {as to|on|about}
+enter into an agreement/contract	{enter into a contract|enter into an agreement}
+enter its third week/sixth day/second year	enter its {third week|sixth day|second year}
+enter/go into/join a profession	{enter|go into|join} a profession
+entertain an idea/hope/thought	{entertain a hope|entertain a thought|entertain an idea}
+equal/unequal/the same terms	{equal|unequal|the same} terms
+establish/build up/develop (a) rapport	{establish|build up|develop} (a) rapport
+every few feet/ten yards	every {few feet|ten yards}
+every few seconds/ten days	every {few seconds|ten days}
+ex-wife/former wife	{ex-wife|former wife}
+excite comment/speculation/a reaction	excite {comment|speculation|a reaction}
+explain (to somebody) why/how/what	explain (to somebody) {why|how|what}
+extend 100 km/30 yards (from )	extend {100 km|30 yards} (from )
+extradite to/from Britain/the US	extradite {to|from} {Britain|the US}
+face/take on/accept a challenge	{face|take on|accept} a challenge
+fall far/a long way/well short of	fall {far|a long way|well} short of
+fall into/avoid the trap of doing	{fall into|avoid} the trap of doing
+fall into/belong in/fit into a category	{fall into|belong in|fit into} a category
+fall short of a goal/target/ideal	{fall short of a goal|fall short of a target|fall short of an ideal}
+fear not/never fear	{fear not|never fear}
+feed an addiction/need	{feed a need|feed an addiction}
+feel a death/a loss	feel {a death|a loss}
+feel as if/as though	feel {as if|as though}
+feel like/turn to jelly	{feel like|turn to} jelly
+feeling against/in favour of	feeling {against|in favour of}
+fight an election/a campaign	fight {an election|a campaign}
+fight tooth and nail (for )/fight tooth and nail	{fight tooth and nail (for )|fight tooth and nail}
+fill (up)/fill your face	{fill (up)|fill your face}
+fill in/fill out/complete a questionnaire	{fill in|fill out|complete} a questionnaire
+fill to the brim/to overflowing	fill {to the brim|to overflowing}
+fill your time/the days (with )	fill {your time|the days} (with )
+find guilty/not guilty (of )	find {guilty|not guilty} (of )
+find it in your heart/yourself to do	find it in {your heart|yourself} (to do)
+finish off/finish off by doing	{finish off|finish off by doing}
+first round/second round tie	{first round|second round} tie
+fish/fruit and vegetable/flower market	{fish|fruit and vegetable|flower} market
+five feet/two metres square	{five feet|two metres} square
+five hours/two weeks solid	{five hours|two weeks} solid
+five metres/two miles wide	{five metres|two miles} wide
+five miles/ten feet away	{five miles|ten feet} away
+five minutes/an hour fast	{five minutes|an hour} fast
+five minutes/three hours early	{five minutes|three hours} early
+five minutes/two hours away	{five minutes|two hours} away
+five minutes/two hours before	{five minutes|two hours} before
+five-year-old girl/girl of ten	{five-year-old girl|girl of ten}
+flatly refuse/refuse point-blank (to do )	{flatly refuse|refuse point-blank} (to do )
+fling in/into prison/jail	fling {in|into} {prison|jail}
+fly down/across/out of	fly {down|across|out of}
+fly from/out of/in	fly {from|out of|in}
+fly into/out of	fly {into|out of}
+fly/slip under/the radar	{fly|slip} under (the) radar
+for a week/two weeks	for {a week|two weeks}
+for all the world as if/as though/like	for all the world {as if|as though|like}
+for all you are/he is worth	for all {you are|he is} worth
+for appearances' sake/for the sake of appearances	{for appearances' sake|for the sake of appearances}
+force prices/interest rates down/up	force {prices|interest rates} {down|up}
+forge a relationship/alliance/link (with )	{forge a link|forge a link with|forge a relationship|forge a relationship with|forge an alliance|forge an alliance with}
+formulate an idea/theory	{formulate a theory|formulate an idea}
+fortune/the gods smile on	{fortune|the gods} smile on
+frighten to death/frighten the life out of	{frighten to death|frighten the life out of}
+from a theoretical/political/economic standpoint	{from a political standpoint|from a theoretical standpoint|from an economic standpoint}
+from day to day/from minute to minute	{from day to day|from minute to minute}
+from place to place/house to house	from {place to place|house to house}
+from that/this day/time/moment forward	from {that|this} {day|time|moment} forward
+from viewpoint/from the viewpoint of	{from viewpoint|from the viewpoint of}
+from/out of/into your own pocket	{from|out of|into} your own pocket
+fulfil a requirement/condition/obligation	{fulfil a condition|fulfil a requirement|fulfil an obligation}
+fulfil an aim/a goal/an objective	fulfil {an aim|a goal|an objective}
+full/top marks for effort/trying/persistence	{full|top} marks for {effort|trying|persistence}
+gang member/member of a gang	{gang member|member of a gang}
+gather to you/gather up	{gather to you|gather up}
+gather/your strength/your thoughts	gather {yourself|your strength|your thoughts}
+gaze at/contemplate your navel	{gaze at|contemplate} your navel
+gear up/be geared up to do	{gear up|be geared up} to do
+get 30/40 mpg	get {30|40} mpg
+get a kick out of/from (doing)	get a kick {out of|from} (doing)
+get hold of an idea/an impression/a story	get hold of {an idea|an impression|a story}
+get out of/quit the rat race	{get out of|quit} the rat race
+get pleasure from/out of	get pleasure {from|out of}
+get stuck in/get stuck into	{get stuck in|get stuck into}
+get to/reach first base	{get to|reach} first base
+get/keep a hold on/of	{get|keep} a hold {on|of}
+getting on for 90/10 o'clock/2,000	getting on for {90|10 o'clock|2,000}
+give a fine/a sentence	give {a fine|a sentence}
+give an account/description	{give a description|give an account}
+give an impression/a sense/an idea	give {an impression|a sense|an idea}
+give ideas/put ideas into head	{give ideas|put ideas into head}
+give or take a few minutes/a penny/a mile	give or take {a few minutes|a penny|a mile}
+give prominence/give prominence to	{give prominence|give prominence to}
+give six months/three years	give {six months|three years}
+give the nod/get the nod from	{give the nod|get the nod from}
+give thought/give thought to	{give thought|give thought to}
+give time/a few weeks/all day	give {time|a few weeks|all day}
+give/go into/provide specifics	{give|go into|provide} specifics
+give/let out a yelp of pain/dismay/surprise	{give|let out} a yelp of {pain|dismay|surprise}
+give/let out/heave a sigh	{give|let out|heave} a sigh
+given the fact (that)/in view of the fact (that)	{given the fact (that)|in view of the fact (that)}
+go around with/go around together	{go around with|go around together}
+go down well/badly/a treat	go down {well|badly|a treat}
+go into/out of production	go {into|out of} production
+go off/walk off/leave in a huff	{go off|walk off|leave} in a huff
+go on/take a trip	{go on|take} a trip
+go so far/as far as to do	go {so far|as far} as to do
+go up/come down in estimation	{go up|come down} in estimation
+go up/come down in the world	{go up|come down} in the world
+God moves in a mysterious way/mysterious ways	God moves in {a mysterious way|mysterious ways}
+good for one month/a year	good for {one month|a year}
+good for some time/a hundred miles	good for {some time|a hundred miles}
+good offices/the good offices of	{good offices|the good offices of}
+great Scott/great Heavens	{great Scott|great Heavens}
+great/little significance (in/to/for )	{great|little} significance ({in|to|for} )
+Greater London/Los Angeles/Manchester	Greater {London|Los Angeles|Manchester}
+grow 2 inches/5 cm	grow {2 inches|5 cm}
+guess what/you'll never guess who/what	{guess what|you'll never guess who|you'll never guess what}
+half-full/three-quarters full	{half-full|three-quarters full}
+hang on words/every word	hang on {words|every word}
+hang up your hat/football boots/briefcase	hang up your {hat|football boots|briefcase}
+Happy Birthday/New Year/Christmas	Happy {Birthday|New Year|Christmas}
+hardened criminal/police officer	hardened {criminal|police officer}
+hardly a day/week/month goes by without/when	hardly a {day|week|month} goes by {without|when}
+haul off/onto/out of	haul {off|onto|out of}
+haul up before/in front of	haul up {before|in front of}
+haul up/out of	haul {up|out of}
+have a finger in every pie/in many pies	have a finger {in every pie|in many pies}
+have a job doing/have a job to do	{have a job doing|have a job to do}
+have a lot of/no time for	have {a lot of|no} time for
+have a lot/enough on your plate	have {a lot|enough} on your plate
+have a lot/too much to lose	have {a lot|too much} to lose
+have a swollen head/be swollen-headed	{have a swollen head|be swollen-headed}
+have an eye/a good eye for	have {an eye|a good eye} for
+have anything/nothing/to say	have {anything|nothing|} to say
+have lunch/a meal	have {lunch|a meal}
+have no business doing/have no business to do	{have no business doing|have no business to do}
+have nothing/not much/a lot going for	have {nothing|not much|a lot} going for
+have the misfortune to do/of doing	have the misfortune {to do|of doing}
+have time on your hands/time to kill	have {time on your hands|time to kill}
+have two weeks/six months to live	have {two weeks|six months} to live
+have your hair cut/your house painted	have {your hair cut|your house painted}
+have/make common cause (with/against )	{have|make} common cause ({with|against} )
+health problem/problem with your health	{health problem|problem with your health}
+heave in sight/into view	heave {in sight|into view}
+heave out of/into/onto	heave {out of|into|onto}
+here you are/here you go	{here you are|here you go}
+herein/therein lies the problem/dilemma	{herein|therein} lies the {problem|dilemma}
+high school/college diploma	{high school|college} diploma
+hint about/as to	hint {about|as to}
+his/her eyes were popping (out of his/her head)	{his eyes were popping (out of his head)|her eyes were popping (out of her head)}
+hit a peak/an all-time high	hit {a peak|an all-time high}
+hit a snag/problems/a bad patch	hit {a snag|problems|a bad patch}
+hit rock-bottom/an all-time low	hit {rock-bottom|an all-time low}
+hit the dirt/the deck	hit {the dirt|the deck}
+hit/strike the right/wrong note	{hit|strike} the {right|wrong} note
+hold/hang on for/like grim death	{hold|hang} on {for|like} grim death
+honour a promise/contract/agreement	{honour a contract|honour a promise|honour an agreement}
+how on earth/in the world	how {on earth|in the world}
+hustle into/out of/through	hustle {into|out of|through}
+I am/he is/you are too	{I am|he is|you are} too
+I can't rightly say/don't rightly know	I {can't rightly say|don't rightly know}
+I could do with a hand/use a hand	I {could do with a hand|could use a hand}
+I couldn't help myself/she couldn't help herself	{I couldn't help myself|she couldn't help herself}
+I don't blame you/you can hardly blame him	{I don't blame you|you can hardly blame him}
+I don't feel too hot/so hot/very hot	I don't feel {too hot|so hot|very hot}
+I don't know how to thank you/repay you	I don't know how to {thank you|repay you}
+I don't mind admitting/telling you/saying	I don't mind {admitting|telling you|saying}
+I give it six weeks/a month	I give it {six weeks|a month}
+I give you the chairman/prime minister/groom	I give you the {chairman|prime minister|groom}
+I hear what you say/what you're saying	I hear {what you say|what you're saying}
+I must/I'd better be getting along	{I must|I'd better} be getting along
+I take your point/point taken	{I take your point|point taken}
+I'd better mosey along/be moseying along	I'd better {mosey along|be moseying along}
+I'll be right with you/right there/right back	I'll be {right with you|right there|right back}
+I'll tell you/one thing/another thing	{I'll tell you|I'll tell you one thing|I'll tell you another thing}
+I'm buggered/bugger me	{I'm buggered|bugger me}
+I/you can't/couldn't ask for a better	{I|you} {can't|couldn't} ask for a better
+identity crisis/crisis of identity	{identity crisis|crisis of identity}
+If I should die, think only this of me:/That there's some corner of a foreign field/That is forever England	!
+if I'm dead/you're dead	if {I'm dead|you're dead}
+if you don't mind my saying so/if you don't mind me asking	{if you don't mind my saying so|if you don't mind me asking}
+immediately behind/above/below/in front of	immediately {behind|above|below|in front of}
+in (a) good/poor/excellent/terrible condition	{in a good condition|in a poor condition|in a terrible condition|in an excellent condition|in excellent condition|in good condition|in poor condition|in terrible condition}
+in 10 days'/five years'/a few minutes' time	in {10 days'|five years'|a few minutes'} time
+in a class of its own/in a different class	{in a class of its own|in a different class}
+in a couple of shakes/two shakes	in {a couple of shakes|two shakes}
+in a good/an ill/a bad humour	in {a good|an ill|a bad} humour
+in a professional/official capacity	{in a professional capacity|in an official capacity}
+in a southerly/easterly direction	{in a southerly direction|in an easterly direction}
+in a week/two weeks	in {a week|two weeks}
+in a world of your own/in your own little world	{in a world of your own|in your own little world}
+in an ideal/perfect world	{in a perfect world|in an ideal world}
+in every particular/in all particulars	{in every particular|in all particulars}
+in good time (for/to do )	in good time ({for|to do} )
+in name/in the name of	{in name|in the name of}
+in no time (at all)/in next to no time	{in no time (at all)|in next to no time}
+in one respect/in some respects	{in one respect|in some respects}
+in strict/the strictest confidence	in {strict|the strictest} confidence
+in such a way/manner that/as to do	in such a {way|manner} {that|as to do}
+in the hands of/in hands	{in the hands of|in hands}
+in the same mould (as )/in the mould of	{in the same mould (as )|in the mould of}
+in the same way/in various ways	{in the same way|in various ways}
+in this/neck of the woods	in (this) neck of the woods
+in/from/out of the wilderness	{in|from|out of} the wilderness
+in/into/out of the reckoning	{in|into|out of} the reckoning
+in/into/out of trouble	{in|into|out of} trouble
+in/out (of)/through the door	{in|out (of)|through} the door
+in/out of bond	{in|out of} bond
+in/out of circulation	{in|out of} circulation
+in/out of desperation	{in|out of} desperation
+in/out of position	{in|out of} position
+in/out of style	{in|out of} style
+in/out of the limelight	{in|out of} the limelight
+influence a decision/outcome/choice	{influence a choice|influence a decision|influence an outcome}
+inner city/urban renewal	{inner city|urban} renewal
+inside information/the inside story	{inside information|the inside story}
+into/out of recession	{into|out of} recession
+is (living) on another planet/what planet is on	{is (living) on another planet|what planet is on}
+is old enough to be his/her/your mother/father	is old enough to be {his|her|your} {mother|father}
+it amuses that/how/to do	it amuses {that|how|to do}
+it disgusts that/how/to do	it disgusts {that|how|to do}
+it interests that/how/to do	it interests {that|how|to do}
+it looks as if/as though/like	it looks {as if|as though|like}
+it seems (that)/it would seem (that)	{it seems (that)|it would seem (that)}
+it seems like/as if/as though	it seems {like|as if|as though}
+it shocks that/how/to do	it shocks {that|how|to do}
+it sounds as if/as though	it sounds {as if|as though}
+it upsets that/when/to do	it upsets {that|when|to do}
+it was nothing/think nothing of it	{it was nothing|think nothing of it}
+it's (only/just) a matter/question of time	it's ({only|just}) a {matter|question} of time
+it's brass monkeys/brass monkey weather	it's {brass monkeys|brass monkey weather}
+it/that is a load/weight off mind	{it|that} is a {load|weight} off mind
+jail for two months/six years/life	jail for {two months|six years|life}
+jam/the switchboard	jam (the) switchboard
+jolt into/out of	jolt {into|out of}
+jump from/out of/onto	jump {from|out of|onto}
+just/a little short of	{just|a little} short of
+keep a record/account/diary	{keep a diary|keep a record|keep an account}
+keep quiet/keep quiet (about )	{keep quiet|keep quiet (about )}
+keep quiet/keep quiet about	{keep quiet|keep quiet about}
+keep several/too many balls in the air	keep {several|too many} balls in the air
+keep your mind on the job/task in/at hand	keep your mind on the {job|task} {in|at} hand
+keep/have one eye/half an eye on	{keep|have} {one eye|half an eye} on
+kill a beer/bottle of wine	kill a {beer|bottle of wine}
+kill time/an hour	kill {time|an hour}
+kiss goodbye to/kiss goodbye	{kiss goodbye to|kiss goodbye}
+kiss goodbye/good night	kiss {goodbye|good night}
+knock out of/from	knock {out of|from}
+knock some sense into/into head	knock some sense {into|into head}
+know (/nothing ) about	know (nothing) about
+know (/nothing ) of	know (nothing) of
+know perfectly well/full well/only too well	know {perfectly well|full well|only too well}
+know/find out/learn to your cost	{know|find out|learn} to your cost
+last an hour/ten minutes	last {an hour|ten minutes}
+last two days/three weeks	last {two days|three weeks}
+launch/carry out/stage a raid	{launch|carry out|stage} a raid
+launch/set up/hold an inquiry (into )	{launch|set up|hold} an inquiry (into )
+lay down/establish ground rules for	{lay down|establish} ground rules for
+lay plans/a trap	lay {plans|a trap}
+layer upon layer/mile upon mile	{layer upon layer|mile upon mile}
+lead a merry old dance/a right old dance	lead {a merry old dance|a right old dance}
+lead an investigation/inquiry/campaign	{lead a campaign|lead an inquiry|lead an investigation}
+lead by ten points/two goals	lead by {ten points|two goals}
+lead from/out of	lead {from|out of}
+lead nowhere/not lead anywhere	{lead nowhere|not lead anywhere}
+leave a lot/something/much to be desired	{leave a lot to be desired|leave something to be desired|leave much to be desired|much to be desired}
+leave aside/to one side	leave {aside|to one side}
+leave until the last minute/until last	leave {until the last minute|until last}
+let it be known/make it known (that)	{let it be known|make it known} (that)
+let me remind you/may I remind you (that)	{let me remind you|may I remind you} (that)
+let out/give a cry	{let out|give} a cry
+let out/give a yell	{let out|give} a yell
+let us/let's assume (that)	{let us|let's} assume (that)
+let's face it/let's be honest	{let's face it|let's be honest}
+let's say (that)/just say (that)	{let's say (that)|just say (that)}
+level criticism/charges/accusations at/against	level {criticism|charges|accusations} {at|against}
+lift a restriction/an embargo/sanctions	lift {a restriction|an embargo|sanctions}
+lift onto/into/out of	lift {onto|into|out of}
+light years ahead/better than	light years {ahead|better than}
+like hell/the hell	{like hell|the hell}
+little tiny/tiny little	{little tiny|tiny little}
+little/a lot of/no persuading	{little|a lot of|no} persuading
+live a quiet/active/healthy life	{live a healthy life|live a quiet life|live an active life}
+live to (be) 80/90/live to the age of 80/90	{live to (be) {80|90}|live to the age of {80|90}}
+local/regional/tribal/family loyalty/loyalties	{local|regional|tribal|family} {loyalty|loyalties}
+lodge a complaint/protest/appeal	{lodge a complaint|lodge a protest|lodge an appeal}
+look as if/as though/like	look {as if|as though|like}
+look at/glance at/consult your watch	{look at|glance at|consult} your watch
+look out for/number one	look out for (number one)
+look what you're doing/look where you're going	{look what you're doing|look where you're going}
+look/feel like a million dollars/bucks	{look|feel} like a million {dollars|bucks}
+lose a chance/opportunity	{lose a chance|lose an opportunity}
+lose an arm/leg/eye	{lose a leg|lose an arm|lose an eye}
+lose by 1 goal/10 votes/20 points	lose by {1 goal|10 votes|20 points}
+lose time/2 days/3 hours	lose {time|2 days|3 hours}
+lucky/unfortunate enough to be/do	{lucky|unfortunate} enough to {be|do}
+maintain/keep up/restore morale	{maintain|keep up|restore} morale
+make (an) allowance/make allowances (for )	{make (an) allowance|make allowances} (for )
+make a big deal of/out of/about	make a big deal {of|out of|about}
+make a big thing of/about/out of	make a big thing {of|about|out of}
+make a day/night/evening of it	{make a day of it|make a night of it|make an evening of it}
+make a fuss/kick up a fuss (about )	{make a fuss|kick up a fuss} (about )
+make capital from/out of	make capital {from|out of}
+make eyes at/give the eye	{make eyes at|give the eye}
+make from/out of	make {from|out of}
+make the best/worst/most expensive	make the {best|worst|most expensive}
+make the meeting/the party/Tuesday	make {the meeting|the party|Tuesday}
+make up your mind/make your mind up	{make up your mind|make your mind up}
+make you want to cry/throw up	make you want to {cry|throw up}
+make your name/make a name for	{make your name|make a name for}
+make/carry out/do repairs	{make|carry out|do} repairs
+make/enter into/form/forge an alliance	{make|enter into|form|forge} an alliance
+make/find common cause (with/against )	{make|find} common cause ({with|against} )
+make/find time (for/to do )	{make|find} time ({for|to do} )
+make/put in/file a claim	{make|put in|file} a claim
+man of God/man of the cloth	{man of God|man of the cloth}
+manage a few words/a smile	manage {a few words|a smile}
+manoeuvre into/out of	manoeuvre {into|out of}
+many's the time/day (that/when)	many's the {time|day} ({that|when})
+marriage proposal/proposal of marriage	{marriage proposal|proposal of marriage}
+massive stroke/heart attack	massive {stroke|heart attack}
+matter a lot/a great deal	matter {a lot|a great deal}
+mean the world to/think the world of	{mean the world to|think the world of}
+meet a debt/cost/expense	{meet a cost|meet a debt|meet an expense}
+meet/talk to/explain face to face	{meet|explain} face to face
+miles older/better/too difficult	miles {older|better|too difficult}
+miss a chance/opportunity	{miss a chance|miss an opportunity}
+more than the rest/the others/everything else put together	more than {the rest|the others|everything else} put together
+most of the time/most days	{most of the time|most days}
+motion to do/motion that	{motion to do|motion that}
+mouth to feed/hungry mouth	{mouth to feed|hungry mouth}
+move away from/off/to	move {away from|off|to}
+move in/close in for the kill	{move in|close in} for the kill
+move over Madonna/Walt Disney/CD-ROMs	move over {Madonna|Walt Disney|CD-ROMs}
+move towards/away from	move {towards|away from}
+movement towards/away from	movement {towards|away from}
+much like/much as	{much like|much as}
+much the best/most interesting	much {the best|the most interesting}
+much/a lot less	{much|a lot} less
+much/a lot/far better	{much|a lot|far} better
+much/a lot/far less	{much|a lot|far} less
+much/a lot/far more	{much|a lot|far} more
+muddy the waters/the issue	muddy {the waters|the issue}
+murder/the truth will out	{murder|the truth} will out
+my goodness/goodness (gracious) me	{my goodness|goodness (gracious) me}
+my goodness/my God	{my goodness|my God}
+need not have done/need not do	{need not have done|need not do}
+negotiate an agreement/contract	{negotiate a contract|negotiate an agreement}
+nerve to do/for	nerve {to do|for}
+nerves are on edge/in tatters/frayed	nerves are {on edge|in tatters|frayed}
+never/not in a million years	{never|not} in a million years
+never/not in a month of Sundays	{never|not} in a month of Sundays
+next biggest/most common	next {biggest|most common}
+night and day/day and night	{night and day|day and night}
+night or day/day or night	{night or day|day or night}
+nine out of ten/three out of four	{nine out of ten|three out of four}
+nine times out of ten/99 times out of 100	{nine times out of ten|99 times out of 100}
+no/not much/little competition	{no|not much|little} competition
+none at all/none whatsoever	{none at all|none whatsoever}
+not a soul in sight/not a soul to be seen	{not a soul in sight|not a soul to be seen}
+not a/not one	{not a|not one}
+not amount to much/anything/a great deal	not amount to {much|anything|a great deal}
+not anymore/any longer	not {anymore|any longer}
+not before time/and about time (too)	{not before time|and about time (too)}
+not believe/think/do for a/one moment	not {believe|think|do} for {a|one} moment
+not bother/not bother your head	{not bother|not bother your head}
+not brook/brook no	{not brook|brook no}
+not fancy/not rate chances	not {fancy|rate} chances
+not get a wink of sleep/not sleep a wink	{not get a wink of sleep|not sleep a wink}
+not give a fig/not care a fig (about/for )	{not give a fig|not care a fig} ({about|for} )
+not give a second thought/another thought	not give {a second thought|another thought}
+not half as/so good/interesting (as )	not half {as|so} {good|interesting} (as )
+not harm/touch a hair of/on head	not {harm|touch} a hair {of|on} head
+not just/quite the opposite	not {just|quite} the opposite
+not matter much/matter little	{not matter much|matter little}
+not nearly/nowhere near enough	{not nearly|nowhere near} enough
+not stand/put up with/take any nonsense	not {stand|put up with|take} any nonsense
+not too/not very/not that keen on	{not too|not very|not that} keen on
+not trust an inch/not trust as far as you can throw them	{not trust an inch|not trust as far as you can throw them}
+not want for/want for nothing	{not want for|want for nothing}
+not worth the paper it is written on/printed on	not worth the paper it is {written on|printed on}
+nothing could be/is further from mind/thoughts	{nothing could be|nothing is} further from {mind|thoughts}
+nothing/no one can touch	{nothing|no one} can touch
+nothing/no one/nowhere in particular	{nothing|no one|nowhere} in particular
+nurse a grudge/grievance/ambition	{nurse a grievance|nurse a grudge|nurse an ambition}
+obey an order/command	{obey a command|obey an order}
+of all stripes/of every stripe	{of all stripes|of every stripe}
+of an evening/of a weekend	{of an evening|of a weekend}
+of every hue/of all hues	{of every hue|of all hues}
+of high/the right calibre	of {high|the right} calibre
+of Russian/Italian descent	of {Russian|Italian} descent
+of some sort/some sort of	{of some sort|some sort of}
+offer an opportunity/chance/possibility	{offer a chance|offer a possibility|offer an opportunity}
+oh, God/oh, dear	{oh, God|oh, dear}
+oh, okay/all right	oh, {okay|all right}
+old though it is/tired though he was	{old though it is|tired though he was}
+on a global/international/world scale	{on a global scale|on a world scale|on an international scale}
+on a heroic scale/of heroic proportions	{on a heroic scale|of heroic proportions}
+on a lighter note/in a lighter vein	{on a lighter note|in a lighter vein}
+on an equal footing (with )/on the same footing (as )	{on an equal footing (with )|on the same footing (as )}
+on an equal footing (with)/on the same footing (as)	{on an equal footing (with)|on the same footing (as)}
+on equal terms/on an equal footing	{on equal terms|on an equal footing}
+on part/on the part of	{on part|on the part of}
+on the right/wrong side of 30/40	on the {right|wrong} side of {30|40}
+on tiptoe/on (your) tiptoes	{on tiptoe|on (your) tiptoes}
+on/the doorstep	on (the) doorstep
+on/the radar (screen)	on (the) radar (screen)
+once a week/once every three months	{once a week|once every three months}
+once more/once again	{once more|once again}
+once/twice/three times a week	{once|twice|three times} a week
+one after another/one after the other	{one after another|one after the other}
+one in every three/two in every hundred	{one in every three|two in every hundred}
+one/a few extra	{one|a few} extra
+one/two/several of our/their number	{one|two|several} of {our|their} number
+only yesterday/last week/recently	only {yesterday|last week|recently}
+ooze from/out of/through	ooze {from|out of|through}
+open/pull down/draw the blinds	{open|pull down|draw} the blinds
+ouster/the ouster of	{ouster|the ouster of}
+out of/beyond range (of )	{out of|beyond} range (of )
+out of/beyond reach	{out of|beyond} reach
+out of/from left field	{out of|from} left field
+out of/from nowhere	{out of|from} nowhere
+out of/from/through the window	{out of|from|through} the window
+out of/in deference to	{out of|in} deference to
+out of/into alignment	{out of|into} alignment
+over/under the age of 5/18	{over|under} the age of {5|18}
+owe a lot/owe a great deal	{owe a lot|owe a great deal}
+packed with/full of	{packed with|full of}
+painful to watch/listen to/hear	painful to {watch|listen to|hear}
+paint/nail varnish/stain remover	{paint|nail varnish|stain} remover
+pass a law/bill/act	{pass a bill|pass a law|pass an act}
+pass up a chance/opportunity/offer	{pass up a chance|pass up an offer|pass up an opportunity}
+pastures new/greener pastures	{pastures new|greener pastures}
+pay $100 a day/£200 a week	pay {$100 a day|£200 a week}
+pay a fine/pay £100/$50 in fines	{pay a fine|pay {£100|$50} in fines}
+pay by cheque/credit card	pay by {cheque|credit card}
+pay heed to/take heed of	{pay heed to|take heed of}
+peace/human rights/environmental campaigners	{peace|human rights|environmental} campaigners
+perform a study/experiment/analysis	{perform a study|perform an analysis|perform an experiment}
+permit/promise/guarantee safe passage (to/for )	{permit|promise|guarantee} safe passage ({to|for} )
+pick up/lift the receiver	{pick up|lift} the receiver
+pick up/take up the gauntlet	{pick up|take up} the gauntlet
+piece of luck/good fortune	piece of {luck|good fortune}
+pile it on/pile on the drama	{pile it on|pile on the drama}
+pillar of society/the community/the church	pillar of {society|the community|the church}
+pirate radio/TV (station)	pirate {radio|TV} (station)
+pissed as a newt/pissed out of your head	{pissed as a newt|pissed out of your head}
+pitch a tent/pitch camp	{pitch a tent|pitch camp}
+pitch at a high level/the right level	pitch at {a high level|the right level}
+place/put demands on/upon	{place|put} demands {on|upon}
+plan ahead/plan for the future	{plan ahead|plan for the future}
+plank of an argument/policy/campaign	{plank of a campaign|plank of a policy|plank of an argument}
+plant a field/garden/area (with )	{plant a field|plant a field with|plant a garden|plant a garden with|plant an area|plant an area with}
+plant an idea/doubt/suspicion (in mind)	{plant a doubt|plant a doubt in mind|plant a suspicion|plant a suspicion in mind|plant an idea|plant an idea in mind}
+play a big/important part in	{play a big part in|play an important part in}
+play the idiot/the teacher	play {the idiot|the teacher}
+play the lead/the lead role	play {the lead|the lead role}
+plead guilty/not guilty/innocent	plead {guilty|not guilty|innocent}
+please Sir/Mrs Towers	please {Sir|Mrs Towers}
+plop into/out of/onto	plop {into|out of|onto}
+pluck from/out of	pluck {from|out of}
+pour into/out of	pour {into|out of}
+pour into/out of/from	pour {into|out of|from}
+prehistoric/Stone Age/modern man	{prehistoric|Stone Age|modern} man
+premarital sex/sex before marriage	{premarital sex|sex before marriage}
+presume on/upon friendship/generosity	presume {on|upon} {friendship|generosity}
+presumption against/in favour of	presumption {against|in favour of}
+pretence of/at (being/doing)	pretence {of|at} ({being|doing})
+process an application/claim/transaction	{process a claim|process a transaction|process an application}
+promise the moon/the earth	promise {the moon|the earth}
+propose a motion/amendment/resolution	{propose a motion|propose a resolution|propose an amendment}
+propose/put forward/table a motion	{propose|put forward|table} a motion
+prosecute under a law/Act	{prosecute under a law|prosecute under an Act}
+protect/look after/safeguard interests	{protect|look after|safeguard} interests
+protest/civil rights/peace march	{protest|civil rights|peace} march
+provoke a protest/an outcry/criticism	provoke {a protest|an outcry|criticism}
+pull into/away from/over	pull {into|away from|over}
+pull out of/from	pull {out of|from}
+pump from/out of	pump {from|out of}
+pump into/out of/through	pump {into|out of|through}
+punitive taxes/price increases	punitive {taxes|price increases}
+purple with rage/purple in the face	{purple with rage|purple in the face}
+pursue a goal/aim/objective	{pursue a goal|pursue an aim|pursue an objective}
+push your luck/push it	{push your luck|push it}
+put a figure on it/give an exact figure	{put a figure on it|give an exact figure}
+put a stop/an end to	put {a stop|an end} to
+put down a motion/an amendment	put down {a motion|an amendment}
+put down/crush a revolt	{put down|crush} a revolt
+put down/replace the receiver	{put down|replace} the receiver
+put on weight/12 lbs/4 kg	put on {weight|12 lbs|4 kg}
+put on/show a front	{put on|show} a front
+put one/over on	put (one) over on
+put up a proposal/argument/case	{put up a case|put up a proposal|put up an argument}
+put up/offer resistance	{put up|offer} resistance
+put years on/take years off	{put years on|take years off}
+puzzled about/as to/at	puzzled {about|as to|at}
+queer pitch/queer the pitch for	{queer pitch|queer the pitch for}
+quite a/quite some	{quite a|quite some}
+race against time/against the clock	race {against time|against the clock}
+race against time/the clock	race against {time|the clock}
+rain (down) blows/blows rain down	{rain (down) blows|blows rain down}
+raise 2/4/10 to the power of 2/3/4	raise {2|4|10} to the power of {2|3|4}
+raise a siege/embargo	{raise a siege|raise an embargo}
+raise/build (up)/boost self-esteem	{raise|build (up)|boost} self-esteem
+rake over the past/old coals	rake over {the past|old coals}
+ratify a treaty/an agreement/a decision	ratify {a treaty|an agreement|a decision}
+reach a decision/agreement	{reach a decision|reach an agreement}
+reach as far as/reach down to	{reach as far as|reach down to}
+reach majority/the age of majority	reach {majority|the age of majority}
+reach/come to/grow to maturity	{reach|come to|grow to} maturity
+receive a prize/award/gift	{receive a gift|receive a prize|receive an award}
+receive an injury/blow	{receive a blow|receive an injury}
+receive payment/money/a pension	receive {payment|money|a pension}
+receive/pick up/detect a signal	{receive|pick up|detect} a signal
+refute a hypothesis/a claim/an idea	refute {a hypothesis|a claim|an idea}
+refute an allegation/a suggestion	refute {an allegation|a suggestion}
+regain/get back/recover your sanity	{regain|get back|recover} your sanity
+render a decision/opinion/judgment	{render a decision|render a judgment|render an opinion}
+renege on an agreement/deal/promise	{renege on a deal|renege on a promise|renege on an agreement}
+renew a friendship/acquaintance	{renew a friendship|renew an acquaintance}
+represent a change/an advance/an increase	represent {a change|an advance|an increase}
+restore to power/the throne	restore to {power|the throne}
+retreat into/your shell/fantasy	retreat into {yourself|your shell|fantasy}
+return to/come back into the fold	{return to|come back into} the fold
+reverse into/out of	reverse {into|out of}
+reverse out of/into	reverse {out of|into}
+right in/in front of/by	right {in|in front of|by}
+rise from the table/your chair	rise from {the table|your chair}
+rise to/be promoted to/attain the rank of	{rise to|be promoted to|attain} the rank of
+rise to/reach heights	{rise to|reach} heights
+rise/be brought/come to the surface	{rise|be brought|come} to the surface
+rise/come back/return from the dead	{rise|come back|return} from the dead
+roll out the red carpet/give the red carpet treatment	{roll out the red carpet|give the red carpet treatment}
+rouse to/to do	rouse {to|to do}
+rub nose in it/in the dirt	rub nose {in it|in the dirt}
+rule in favour of/against	rule {in favour of|against}
+run a check/test/experiment	{run a check|run a test|run an experiment}
+run into/hit the buffers	{run into|hit} the buffers
+run late/early/on time	run {late|early|on time}
+run/carry out/make a check	{run|carry out|make} a check
+sail across/into/out of	sail {across|into|out of}
+sail the Pacific/the Atlantic	sail {the Pacific|the Atlantic}
+say a word/say a few words	{say a word|say a few words}
+say nothing/anything/(about )	say {nothing|anything|} (about )
+says everything/says it all	{says everything|says it all}
+scare the life/living daylights/hell out of	scare the {life|living daylights|hell} out of
+seal a joint/crack/opening/gap	{seal a crack|seal a gap|seal a joint|seal an opening}
+second a motion/proposal/amendment	{second a motion|second a proposal|second an amendment}
+second largest/most successful	second {largest|most successful}
+see how it goes/see how things go	{see how it goes|see how things go}
+see you tomorrow/at three/Sunday	see you {tomorrow|at three|Sunday}
+seize a chance/an opportunity/the initiative	seize {a chance|an opportunity|the initiative}
+sell at/for £100/$50/30p	sell {at|for} {£100|$50|30p}
+send/give your love (to ),	{send|give} your love (to ),
+serve in the army/air force/navy	serve in the {army|air force|navy}
+services/the services of	{services|the services of}
+set the wheels in motion/set the wheels turning	{set the wheels in motion|set the wheels turning}
+set up shop/set up in business	{set up shop|set up in business}
+set up/establish a working group (to do )	{set up|establish} a working group (to do )
+settle a bill/account/claim	{settle a bill|settle a claim|settle an account}
+settle a dispute/lawsuit/conflict/argument	{settle a conflict|settle a dispute|settle a lawsuit|settle an argument}
+settle a score/account	{settle a score|settle an account}
+sever ties/relations/connections/links (with/between )	sever {ties|relations|connections|links} ({with|between} )
+Shadow Chancellor/Foreign Secretary	Shadow {Chancellor|Foreign Secretary}
+shake hand/shake hands with	{shake hand|shake hands with}
+shake out of/off/from	shake {out of|off|from}
+shepherd into/out of/towards	shepherd {into|out of|towards}
+shoot a quick/sharp/warning look/glance	shoot a {quick|sharp|warning} {look|glance}
+shoot to number one/to the top of the charts	shoot {to number one|to the top of the charts}
+shuttle between/back and forth	shuttle {between|back and forth}
+sidestep a problem/issue/question	{sidestep a problem|sidestep a question|sidestep an issue}
+sign a bill/legislation/agreement into law	sign {a bill|legislation|an agreement} into law
+sign an agreement/contract/treaty	{sign a contract|sign a treaty|sign an agreement}
+silence falls/descends (on/upon )	silence {falls|descends} ({on|upon} )
+silence/a hush/sadness falls	{silence|a hush|sadness} falls
+sincere thanks/thank you/gratitude	sincere {thanks|thank you|gratitude}
+siphon out of/from	siphon {out of|from}
+six feet/ten metres in height	{six feet|ten metres} in height
+six feet/three metres broad	{six feet|three metres} broad
+six months/a year in advance	{six months|a year} in advance
+skip town/skip the country	{skip town|skip the country}
+slide into/out of	slide {into|out of}
+sling into/out of	sling {into|out of}
+slip into/out of	slip {into|out of}
+slum it/be slumming	{slum it|be slumming}
+smack in the middle/in front of	smack {in the middle|in front of}
+smuggle into/out of/from	smuggle {into|out of|from}
+snap in two/in half	snap {in two|in half}
+so I hear/so I've heard	{so I hear|so I've heard}
+so she is/so there are	{so she is|so there are}
+some friend you are/some help she was	{some friend you are|some help she was}
+some/a little/a long way ahead	{some|a little|a long} way ahead
+soon/not long/shortly after	{soon|not long|shortly} after
+sorry/I'm sorry	{sorry|I'm sorry}
+sound as if/as though	sound {as if|as though}
+spare ten minutes/an hour	spare {ten minutes|an hour}
+speak in favour of/against	speak {in favour of|against}
+speculate on/about (why/what )	speculate {on|about} ({why|what} )
+spend the night with/spend the night together	{spend the night with|spend the night together}
+split in two/down the middle	split {in two|down the middle}
+split up/break up with your girlfriend	{split up|break up} with your girlfriend
+spring out of/from	spring {out of|from}
+spurt from/out of	spurt {from|out of}
+stamp around/out of/off	stamp {around|out of|off}
+stand firm/stand fast	{stand firm|stand fast}
+stand on tiptoe/stand on your toes	{stand on tiptoe|stand on your toes}
+start a fight/argument	{start a fight|start an argument}
+start/get off on the wrong/right foot	{start|get} off on the {wrong|right} foot
+stay an order/ruling/execution	{stay a ruling|stay an execution|stay an order}
+stay for a year/ten minutes/a week	stay for {a year|ten minutes|a week}
+stay to dinner/stay for lunch	{stay to dinner|stay for lunch}
+steer towards/away from/through	steer {towards|away from|through}
+step into/fill shoes	{step into|fill} shoes
+stick out of/from/through	stick {out of|from|through}
+stick out to/stick out in mind	{stick out to|stick out in mind}
+stick out/stand out a mile	{stick out|stand out} a mile
+stick up from/out of/through	stick up {from|out of|through}
+stick/put the knife in/into	{stick|put} the knife {in|into}
+stimulate growth/demand/the economy	stimulate {growth|demand|the economy}
+stone deaf/deaf as a post	{stone deaf|deaf as a post}
+stoop to/that level	stoop to (that) level
+stop dead/short/in your tracks	stop {dead|short|in your tracks}
+stop/turn off/switch off an engine	{stop|turn off|switch off} an engine
+storefront church/law office/school	storefront {church|law office|school}
+storm out of/into/off	storm {out of|into|off}
+stray from/leave the fold	{stray from|leave} the fold
+strike a pose/attitude	{strike a pose|strike an attitude}
+string words/a sentence together	string {words|a sentence} together
+struggle up/out of/into	struggle {up|out of|into}
+student/marriage guidance/stress counsellor	{student|marriage guidance|stress} counsellor
+study for an exam/diploma	{study for a diploma|study for an exam}
+stumped for words/an answer/a reply	stumped for {words|an answer|a reply}
+subject to an ordeal/abuse/harassment	subject to {an ordeal|abuse|harassment}
+submit an application/claim/proposal	{submit a claim|submit a proposal|submit an application}
+such as it is/such as they are	{such as it is|such as they are}
+suck out of/from	suck {out of|from}
+suitable to use/be shown	suitable to {use|be shown}
+sure way to do/of doing	sure way {to do|of doing}
+suspect murder/foul play	suspect {murder|foul play}
+sweat blood/sweat your guts out	{sweat blood|sweat your guts out}
+sweat like a pig/sweat buckets	{sweat like a pig|sweat buckets}
+switch/turn a machine on/off	{switch|turn} a machine {on|off}
+tailor to meet/suit needs/requirements	tailor to {meet|suit} {needs|requirements}
+take a day/the afternoon off	take {a day|the afternoon} off
+take an active/leading part	{take a leading part|take an active part}
+take away/take (away) from	{take away|take (away) from}
+take home £120 per week/$600 a month	take home {£120 per week|$600 a month}
+take leave of/take your leave	{take leave of|take your leave}
+take out a policy/injunction/loan	{take out a loan|take out a policy|take out an injunction}
+take picture/take a picture of	{take picture|take a picture of}
+take the first/a wrong turn	take {the first|a wrong} turn
+take up a post/a position/duties	take up {a post|a position|duties}
+take up on an offer/promise/suggestion	{take up on a promise|take up on a suggestion|take up on an offer}
+take up/pick up the slack	{take up|pick up} the slack
+take up/pick up/continue where left off	{take up|pick up|continue} where left off
+take word for it/take it from	{take word for it|take it from}
+take/go for/have a wander	{take|go for|have} a wander
+take/have a bite (of/out of )	{take|have} a bite ({of|out of} )
+take/play an active part/role in	{take|play} an active {part|role} in
+take/stand for/put up with crap	{take|stand for|put up with} crap
+talk in a low voice/a whisper	talk in {a low voice|a whisper}
+talk/buy your way into/past	{talk|buy} your way {into|past}
+tax at 10%/a higher rate	tax at {10%|a higher rate}
+tear heart (out)/tear at heart	{tear heart (out)|tear at heart}
+tear off a strip/tear a strip off	{tear off a strip|tear a strip off}
+tear up an agreement/contract	{tear up a contract|tear up an agreement}
+tell where to go/where to get off	tell {where to go|where to get off}
+ten days'/three months' notice	{ten days'|three months'} notice
+ten feet/five metres across	{ten feet|five metres} across
+ten minutes' worth/a week's worth of	{ten minutes' worth|a week's worth} of
+ten minutes/five minutes slow	{ten minutes|five minutes} slow
+ten minutes/two hours late	{ten minutes|two hours} late
+ten pence/50-cent piece	{ten pence|50-cent} piece
+ten pounds' worth/$500 worth of	{ten pounds' worth|$500 worth} of
+ten to five/twenty to one	{ten to five|twenty to one}
+that's (just) the way is/that's (just) the way goes	{that's (just) the way is|that's (just) the way goes}
+that's a good girl/that's a clever dog	{that's a good girl|that's a clever dog}
+that's/it's Psychology 101/Marketing 101	{that's|it's} {Psychology 101|Marketing 101}
+that's/one thing's for certain	{that's|one thing's} for certain
+the (whole) student/movie star/travelling bit	the (whole) {student|movie star|travelling} bit
+the American/British way of life	the {American|British} way of life
+the best/greatest that/who ever lived	the {best|greatest} {that|who} ever lived
+the biggest/tallest/most expensive on earth	the {biggest|tallest|most expensive} on earth
+the bosom of the family/the Church	the bosom of {the family|the Church}
+the British/American people	the {British|American} people
+the colour/blood drains from face/cheeks	the {colour|blood} drains from {face|cheeks}
+the dentist/the dentist's	{the dentist|the dentist's}
+the dole queue/dole queues	the {dole queue|dole queues}
+the Easter/Christmas break	the {Easter|Christmas} break
+the English/French character	the {English|French} character
+the flat of hand/a knife/a sword	the flat of {hand|a knife|a sword}
+the germ of an idea/theory/feeling	{the germ of a feeling|the germ of a theory|the germ of an idea}
+the glare of publicity/the media/public scrutiny	the glare of {publicity|the media|public scrutiny}
+the Greek/Roman alphabet	the {Greek|Roman} alphabet
+the happiest/most exciting in the world	the {happiest|most exciting} in the world
+the last but one/the next but two	{the last but one|the next but two}
+the mass of people/the population/workers	the mass of {people|the population|workers}
+the Michael Jacksons/Mother Teresas/Microsofts of this world	the {Michael Jacksons|Mother Teresas|Microsofts} of this world
+the more , the more/the less	the more , {the more|the less}
+the North/South Pole	the {North|South} Pole
+the passing of time/the years	the passing of {time|the years}
+the patience of Job/the patience of a saint	{the patience of Job|the patience of a saint}
+the pivot on/around which turns/revolves	the pivot {on|around} which {turns|revolves}
+the prince of/a prince among	{the prince of|a prince among}
+the problem/answer lies with/in	the {problem|answer} lies {with|in}
+the right/wrong way around/round/up	the {right|wrong} way {around|round|up}
+the same/a different path	{the same|a different} path
+the secrets of life/nature/the universe	the secrets of {life|nature|the universe}
+the stigma of alcoholism/mental illness	the stigma of {alcoholism|mental illness}
+the strings/the string section	{the strings|the string section}
+the Western/Arab world	the {Western|Arab} world
+the winds/the wind section	{the winds|the wind section}
+the word is (that)/word has it (that)	{the word is (that)|word has it (that)}
+the/few days/weeks	(the) few {days|weeks}
+there I was/there they were	{there I was|there they were}
+there it is/there they are	{there it is|there they are}
+there you are/there you go	{there you are|there you go}
+there you go/she goes (again)	{there you go|there she goes} (again)
+there's a fair chance (that)/of	there's a fair chance {(that)|of}
+there's a good boy/clever dog	there's {a good boy|a clever dog}
+there's no harm in doing/it does no harm to do	{there's no harm in doing|it does no harm to do}
+think twice before doing/before you do	think twice {before doing|before you do}
+this time tomorrow/last week	this time {tomorrow|last week}
+three feet/two metres in width	{three feet|two metres} in width
+three goals/£200 to the good	{three goals|£200} to the good
+three minutes/ten seconds flat	{three minutes|ten seconds} flat
+three weeks/two years now	{three weeks|two years} now
+three years/five times running	{three years|five times} running
+three years/two months back	{three years|two months} back
+three/six full days/years/pages	{three|six} full {days|years|pages}
+through/out of necessity	{through|out of} necessity
+throw dice/a six/a four	throw {dice|a six|a four}
+throw in/cast your lot with	{throw in|cast} your lot with
+throw in/into prison/jail	throw {in|into} {prison|jail}
+time after time/time and time again	{time after time|time and time again}
+time is a great healer/heals all wounds	time {is a great healer|heals all wounds}
+time passes/goes by	time {passes|goes by}
+to delight/to the delight of	{to delight|to the delight of}
+to name but a few/a handful/three	to name but {a few|a handful|three}
+to such an extent/degree that	{to such a degree that|to such an extent that}
+to the tune of $1,000/£2 million	to the tune of {$1,000|£2 million}
+to your dying day/until the day you die	{to your dying day|until the day you die}
+today week/a week today	{today week|a week today}
+too good to be true/to last	too good {to be true|to last}
+top an offer/a bid	top {an offer|a bid}
+tough/that's tough	{tough|that's tough}
+treat like dirt/a dog	treat like {dirt|a dog}
+turn up late/early/on time	turn up {late|early|on time}
+turn/switch the radio on/off	{turn|switch} the radio {on|off}
+twenty weeks/three months pregnant	{twenty weeks|three months} pregnant
+twice/three times as many	{twice|three times} as many
+two days/three weeks after	{two days|three weeks} after
+two days/three weeks/five years apart	{two days|three weeks|five years} apart
+two days/three years previously	{two days|three years} previously
+two hours/three days long	{two hours|three days} long
+two metres/three miles long	{two metres|three miles} long
+two miles/six feet apart	{two miles|six feet} apart
+two points/five seconds adrift (of )	{two points|five seconds} adrift (of )
+two weeks/a month short of	{two weeks|a month} short of
+two years/three weeks later	{two years|three weeks} later
+two-storied/five storied	{two-storied|five storied}
+two/three doors away/down/up	{two|three} doors {away|down|up}
+uncertainty about/as to	uncertainty {about|as to}
+undertake a task/a project/research/a study	undertake {a task|a project|research|a study}
+up the workers/up the reds	{up the workers|up the reds}
+up to/until/to the present day	{up to|until|to} the present day
+use/turn to your/good advantage	{use|turn} to {your|good} advantage
+vanish without (a) trace/vanish off the face of the earth	{vanish without (a) trace|vanish off the face of the earth}
+variously described as/known as/called	variously {described as|known as|called}
+venture an opinion/question/word	{venture a question|venture a word|venture an opinion}
+veto legislation/a measure/a proposal	veto {legislation|a measure|a proposal}
+view a house/an apartment/a property	view {a house|an apartment|a property}
+vote a success/the best	vote {a success|the best}
+vote for/against/in favour of	vote {for|against|in favour of}
+vote for/in favour (of)/against	vote {for|in favour (of)|against}
+vote into/out of power/office/parliament	vote {into|out of} {power|office|parliament}
+wait (for) three hours/two weeks	wait (for) {three hours|two weeks}
+walk a mile/200 metres/a short distance	walk {a mile|200 metres|a short distance}
+walk off dinner/a meal	walk off {dinner|a meal}
+waltz in/into/up to	waltz {in|into|up to}
+wangle your way out of/into	wangle your way {out of|into}
+watch television/a film	watch {television|a film}
+watch what you say/your tongue/your language/your mouth	watch {what you say|your tongue|your language|your mouth}
+watch your weight/watch what you eat	{watch your weight|watch what you eat}
+wave goodbye/wave goodbye to	{wave goodbye|wave goodbye to}
+way out/out of/around	way {out|out of|around}
+we're/you're talking £500/three days	{we're|you're} talking {£500|three days}
+wear to a party/a dance/an interview	wear to {a party|a dance|an interview}
+weave your magic/weave a spell	{weave your magic|weave a spell}
+well done/well played	{well done|well played}
+well-ventilated/poorly ventilated	{well-ventilated|poorly ventilated}
+what is it now/now what	{what is it now|now what}
+what is the world/the country coming to	what is {the world|the country} coming to
+what on earth/in the world/in heaven's name	what {on earth|in the world|in heaven's name}
+what's the good of/what good is	{what's the good of|what good is}
+wheedle from/out of	wheedle {from|out of}
+wheedle your way in/into/out of	wheedle your way {in|into|out of}
+where on earth/in the world	where {on earth|in the world}
+wherever that is/may be	wherever that {is|may be}
+while I'm/you're at/about it	while {I'm|you're} {at|about} it
+who on earth/in the world	who {on earth|in the world}
+why on earth/why ever	{why on earth|why ever}
+wide-/narrow-/fine- bore	{wide|narrow|fine}-bore
+win a race/a game/an election	win {a race|a game|an election}
+win by 10 points/70 metres	win by {10 points|70 metres}
+wing its/their way to/across	wing {its|their} way {to|across}
+wipe off the face of the earth/wipe off the map	{wipe off the face of the earth|wipe off the map}
+with immediate effect/with effect from	{with immediate effect|with effect from}
+with the best of intentions/for the best of reasons	{with the best of intentions|for the best of reasons}
+with the compliments of/with our compliments	{with the compliments of|with our compliments}
+with the help of/with help	{with the help of|with help}
+with/at the touch of a button/key	{with|at} the touch of a {button|key}
+withdraw from sale/from the market	withdraw {from sale|from the market}
+within two feet/ten years either way	within {two feet|ten years} either way
+without/with no frills	{without|with no} frills
+work like magic/work like a charm	{work like magic|work like a charm}
+work out at/to £10/$500	work out {at|to} {£10|$500}
+work out how much/how many	work out {how much|how many}
+work up an appetite/a thirst/a sweat	work up {an appetite|a thirst|a sweat}
+working hours/hours of work	{working hours|hours of work}
+would give anything/a lot/your right arm for	would give {anything|a lot|your right arm} for
+would rather/would sooner than	{would rather|would sooner} than
+would you be kind enough to do/be so kind as to do	would you {be kind enough to do|be so kind as to do}
+wring from/out of	wring {from|out of}
+year after year/year in, year out	{year after year|year in, year out}
+you (can) bet your life/your bottom dollar	you (can) bet {your life|your bottom dollar}
+you are/he is a one	{you are|he is} a one
+You can/can't imagine how/what/why	You {can|can't} imagine {how|what|why}
+you need only do/all you need do is	{you need only do|all you need do is}
+you only have to read/look at/listen to	you only have to {read|look at|listen to}
+your better half/other half	your {better half|other half}
+Yours truly/Yours	{Yours truly|Yours}
+zip it/zip your lip	{zip it|zip your lip}

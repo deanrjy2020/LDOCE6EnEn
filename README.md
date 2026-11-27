@@ -87,11 +87,11 @@ Source: [forum bug list and discussion](https://forum.freemdict.com/t/topic/2470
 
 For each accepted fix, use `lookup` for every affected key, check repeated content across records, apply the risk-based test policy above, and complete the workflow in [MAINTENANCE.md](docs/MAINTENANCE.md). Preserve surrounding examples, attributes, anchors, whitespace, entities, and unrelated content. Update version.txt only when the user explicitly requests a version bump. Use a fresh build output with --update-md5 only for the reviewed change. Leave reader checks for layout, navigation, or audio changes to the user; do not automate Eudic unless explicitly requested.
 
-- [ ] 6. Investigate missing spelling-variant lookup paths.
-  - Confirmed manifest results: no keys for judgement, judgemental, judgementally, judgmentally, or theater. Keys exist for judgment (r024840, part-266.txt), judgmental (r024841, part-266.txt), and theatre (r046914, part-505.txt).
-  - A missing key is not proof that every reader fails to find the word. Inspect variant/run-on content and test each spelling in the actual reader first.
-  - Identify the correct target record or sense for each missing lookup. Inventory further variants only after these reported cases are understood; do not import an external variant list blindly.
-  - Any new aliases or keys need a separate design consistent with the fixed-manifest contract. Test target accuracy, duplicate preservation, and existing lookup behavior.
+- [x] 6. Investigate missing spelling-variant lookup paths.
+  - Implemented 1,069 spelling-variant lookup paths under `dictionary/entries-links/spelling_variant_links.txt` using standard `@@@LINK` format without modifying base shards, manifest, or baseline.
+  - Verified key cases: `theater` -> `theatre`, `judgement` -> `judgment`, `judgemental` -> `judgmental`, `breathalyse` -> `breathalyze`, `psychoanalyse` -> `psychoanalyze`.
+  - Confirmed `judgmentally` / `judgementally` do not exist in the corpus and are not invented.
+  - Regression test in `tests/test_variants.py` verifies zero conflicts with manifest keys, all targets exist, no redirect cycles, and build pipeline link integration.
 
 - [ ] 9. Investigate afternoon collocation-label capitalization.
   - Forum candidate: the label should distinguish the headword from the uppercase grammatical category, `afternoon + NOUN`.
@@ -362,7 +362,9 @@ Update version.txt only when the user explicitly requests a version bump, using 
 
 `md5.txt` stores the latest explicitly accepted build hashes. Names are relative to the output directory, so changing its versioned directory name does not cause a mismatch. Keep the MDX basename LDOCE6EnEn.mdx when selecting a different output directory. All files in that directory participate, including an MDD if present.
 
-Ordinary `python run.py --build` compares against md5.txt after tests, packing, read-back and resource copying. A missing/invalid snapshot or any mismatch returns a nonzero exit code. Generated artifacts remain available for inspection; the previous snapshot is preserved.
+Ordinary `python run.py --build` compares against md5.txt after tests, packing, read-back, and copying resources, features.txt, and release_notes.txt. The output copy of md5.txt is published separately. A missing or invalid snapshot or any mismatch returns a nonzero exit code. Generated artifacts remain available for inspection.
+
+The build checks auxiliary redirects against the manifest and jump-card keys before packing. See [Jump-card and redirect integrity](docs/JUMP_INDEX_INTEGRITY.md) for the lookup and repair rules.
 
 For reviewed content/resource changes, keep version.txt unchanged unless the user explicitly requests a version bump, then explicitly accept the new hashes:
 
