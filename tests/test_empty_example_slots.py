@@ -20,3 +20,6 @@ class EmptyExampleSlotTests(unittest.TestCase):
 
     def test_empty_slots_batch_2(self):
         self.assert_no_empty_slots(191, 380)
+
+    def test_empty_slots_batch_3(self):
+        self.assert_no_empty_slots(381, 565)

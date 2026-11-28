@@ -176,6 +176,60 @@ vYYYY.MM.DD (next release)
    - "pond" (r035554). THESAURUS 按钮展开区 / "areas and structures in a garden" / "water feature" (1 处), THESAURUS 按钮展开区 / "areas and structures in a garden" / "greenhouse" (1 处).
    - "pour" (r035874). THESAURUS 按钮展开区 / "decant" (1 处), THESAURUS 正文框 / "decant" (1 处).
 
+6. 清除正文分片 381-565 中 57 个只显示项目符号的空例句, 涉及 50 条词典记录.
+   模块分布为 LLA 33 处, THESAURUS 按钮展开区 20 处, THESAURUS 正文框 2 处, GRAMMAR 2 处.
+   下列各项按词条列出记录 ID、模块、分组标题 (如有)、组内词语和删除数量. LLA 指 Longman Language Activator.
+   - "predominant" (r036060). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "presenter" (r036198). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "primary" (r036352). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "prime" (r036362). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "principal" (r036409). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "producer" (r036558). THESAURUS 按钮展开区 / "maker" (1 处).
+   - "radio" (r037609). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "rockery" (r039455). THESAURUS 按钮展开区 / "areas and structures in a garden" / "water feature" (1 处), THESAURUS 按钮展开区 / "areas and structures in a garden" / "greenhouse" (1 处).
+   - "sad" (r040035). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "sadness" (r040056). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "sell" (r041294). LLA / "ways of saying or asking how much something costs" / "what's the damage" (1 处).
+   - "set" (r041525). LLA / "ways of saying or asking how much something costs" / "what's the damage" (1 处).
+   - "sex" (r041577). LLA / "to be sexually attracted to someone" / "be interested in" (1 处).
+   - "shake" (r041658). LLA / "to make something shake" / "agitate" (2 处).
+   - "shed" (r041782). THESAURUS 按钮展开区 / "areas and structures in a garden" / "water feature" (1 处), THESAURUS 按钮展开区 / "areas and structures in a garden" / "greenhouse" (1 处).
+   - "shipbuilder" (r041883). THESAURUS 按钮展开区 / "maker" (1 处).
+   - "sniffle" (r043063). LLA / "to cry" / "tears" (1 处).
+   - "snivel" (r043076). LLA / "to cry" / "tears" (1 处).
+   - "sob" (r043174). LLA / "to cry" / "tears" (1 处).
+   - "sorrow" (r043484). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "spill" (r043879). THESAURUS 按钮展开区 / "decant" (1 处).
+   - "splash" (r043941). THESAURUS 按钮展开区 / "decant" (1 处).
+   - "start" (r044415). THESAURUS 按钮展开区 / "to start happening" / "begin" (1 处), THESAURUS 正文框 / "to start happening" / "begin" (1 处).
+   - "step" (r044603). THESAURUS 按钮展开区 / "feat" (1 处).
+   - "tear" (r046509). LLA / "to cry" / "tears" (1 处).
+   - "television" (r046643). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "thunderous" (r047220). LLA / "extremely loud" / "thunderous" (1 处).
+   - "thunderously" (r047221). LLA / "extremely loud" / "thunderous" (1 处).
+   - "tip" (r047425). THESAURUS 按钮展开区 / "decant" (1 处).
+   - "top" (r047673). LLA / "extremely loud" / "thunderous" (1 处).
+   - "tsunami" (r048475). THESAURUS 按钮展开区 / "natural disasters" / "typhoon" (1 处).
+   - "typhoon" (r048779). THESAURUS 按钮展开区 / "natural disasters" / "typhoon" (1 处).
+   - "undergo" (r049115). LLA / "ways of saying something happens to someone or something" / "happen to" (1 处).
+   - "unhappiness" (r049321). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "unhappy" (r049322). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "use" (r049921). LLA / "no longer being used" / "idle" (2 处).
+   - "veejay" (r050160). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "VJ" (r050600). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "voice" (r050628). LLA / "extremely loud" / "thunderous" (1 处).
+   - "volume" (r050660). LLA / "extremely loud" / "thunderous" (1 处).
+   - "want" (r050889). LLA / "to be sexually attracted to someone" / "be interested in" (1 处).
+   - "water" (r051072). LLA / "to cry" / "tears" (1 处).
+   - "water feature" (r051095). THESAURUS 按钮展开区 / "areas and structures in a garden" / "water feature" (1 处), THESAURUS 按钮展开区 / "areas and structures in a garden" / "greenhouse" (1 处).
+   - "week" (r051294). GRAMMAR / "Patterns with week" / "a week" (1 处).
+   - "weep" (r051304). LLA / "to cry" / "tears" (1 处).
+   - "whimper" (r051592). LLA / "to cry" / "tears" (1 处).
+   - "whinge" (r051597). LLA / "someone who is always complaining" / "whinger" (1 处).
+   - "whinger" (r051598). LLA / "someone who is always complaining" / "whinger" (1 处).
+   - "year" (r052491). GRAMMAR / "Patterns with year" / "a year" (1 处).
+   - "young" (r052585). THESAURUS 按钮展开区 / "when you are young" / "adolescence" (1 处), THESAURUS 正文框 / "when you are young" / "adolescence" (1 处).
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
