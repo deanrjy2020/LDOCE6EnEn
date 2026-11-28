@@ -51,6 +51,17 @@ vYYYY.MM.DD (next release)
    - "enviroment" -> "environment" (1 处). 涉及 "parasite".
    - "Cauldfield" -> "Caulfield" (1 处). 涉及 "Caulfield, Holden".
 
+3. 删除 14 处重复词, 并补回 1 处食谱例句遗漏的尺寸.
+   - "best", "bride". "When when they left the church" -> "When they left the church".
+   - "Bradford, Barbara Taylor". "popular novels novels, many" -> "popular novels, many".
+   - "glow", "nimbus". "flickering green-gold gold light" -> "flickering green-gold light".
+   - "put", "putt", "putting". "song again again, putting" -> "song again, putting".
+   - "reduce". "They they reduce the" -> "They reduce the".
+   - "stringency", "stringent", "stringently". "stringent stringent standards" -> "stringent standards".
+   - "urgent", "urgently". "urgent questions questions." -> "urgent questions".
+   - "drain". "to to inch from stem end" -> "to 1/2 to 3/4 inch from stem end".
+     尺寸见 Los Angeles Times 原食谱 (https://www.latimes.com/archives/la-xpm-1996-10-10-fo-52225-story.html).
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
