@@ -5907,7 +5907,7 @@ disuse
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">idle</span></span>
 <div class="content">
 <span class="def"> if machines or factories are idle, they are not being used</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span></span><span class="thespropform">stand/sit/lie idle</span><span class="neutral">: </span>
+<span class="thespropform">stand/sit/lie idle</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Most of the factory stood idle during the strike.</span>
 <span class="example"><span class="neutral">· </span>The new machines may sit idle for months until they have been paid for.</span>
 <span class="example"><span class="neutral">· </span>Why is millions of pounds worth of state-of-the-art equipment lying idle?</span></div></span>
@@ -5987,7 +5987,7 @@ disused
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">idle</span></span>
 <div class="content">
 <span class="def"> if machines or factories are idle, they are not being used</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span></span><span class="thespropform">stand/sit/lie idle</span><span class="neutral">: </span>
+<span class="thespropform">stand/sit/lie idle</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Most of the factory stood idle during the strike.</span>
 <span class="example"><span class="neutral">· </span>The new machines may sit idle for months until they have been paid for.</span>
 <span class="example"><span class="neutral">· </span>Why is millions of pounds worth of state-of-the-art equipment lying idle?</span></div></span>

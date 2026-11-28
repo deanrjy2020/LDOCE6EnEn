@@ -62,6 +62,67 @@ vYYYY.MM.DD (next release)
    - "drain". "to to inch from stem end" -> "to 1/2 to 3/4 inch from stem end".
      尺寸见 Los Angeles Times 原食谱 (https://www.latimes.com/archives/la-xpm-1996-10-10-fo-52225-story.html).
 
+4. 清除正文分片 001-190 中 64 个只显示项目符号的空例句, 涉及 56 条词典记录.
+   移除内容仅为项目符号的空例句块, 保留实际例句和相邻内容.
+   模块分布为 LLA 41 处, THESAURUS 按钮展开区 21 处, THESAURUS 正文框 2 处.
+   下列各项按词条列出记录 ID、模块、分组标题 (如有)、组内词语和删除数量. LLA 指 Longman Language Activator.
+   - "act" (r000429). THESAURUS 按钮展开区 / "feat" (1 处).
+   - "action" (r000431). THESAURUS 按钮展开区 / "feat" (1 处), THESAURUS 正文框 / "Meaning 2" / "feat" (1 处).
+   - "agitate" (r000842). LLA / "to make something shake" / "agitate" (1 处).
+   - "anchor" (r001499). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "announcer" (r001632). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "attract" (r002585). LLA / "to be sexually attracted to someone" / "be interested in" (1 处).
+   - "bawl" (r003521). LLA / "to cry" / "tears" (1 处).
+   - "be" (r003548). LLA / "ways of saying or asking how much something costs" / "what's the damage" (1 处).
+   - "begin" (r003742). THESAURUS 按钮展开区 / "to start happening" / "begin" (1 处).
+   - "better" (r003990). LLA / "to cure someone" / "cure" (1 处).
+   - "blast" (r004467). LLA / "extremely loud" / "thunderous" (1 处).
+   - "blue" (r004670). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "central" (r007128). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "centrality" (r007139). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "centrally" (r007144). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "chief" (r007602). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "commence" (r008874). THESAURUS 按钮展开区 / "to start happening" / "begin" (1 处).
+   - "commentator" (r008884). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "common" (r008917). LLA / "when there are a lot of something" / "be ten a penny" (2 处).
+   - "commonplace" (r008931). LLA / "when there are a lot of something" / "be ten a penny" (1 处).
+   - "competitor" (r009029). LLA / "someone who takes part in something" / "player" (1 处).
+   - "complain" (r009036). LLA / "someone who is always complaining" / "whinger" (1 处).
+   - "contestant" (r009586). LLA / "someone who takes part in something" / "player" (1 处).
+   - "core" (r009874). THESAURUS 按钮展开区 / "predominant" (1 处).
+   - "cost" (r010023). LLA / "ways of saying or asking how much something costs" / "what's the damage" (2 处).
+   - "cry" (r010697). LLA / "to cry" / "tears" (2 处).
+   - "cure" (r010823). LLA / "to cure someone" / "cure" (2 处).
+   - "damage" (r011092). LLA / "ways of saying or asking how much something costs" / "what's the damage" (1 处).
+   - "deafening" (r011349). LLA / "extremely loud" / "thunderous" (1 处).
+   - "decant" (r011448). THESAURUS 按钮展开区 / "decant" (1 处).
+   - "decking" (r011498). THESAURUS 按钮展开区 / "areas and structures in a garden" / "water feature" (1 处), THESAURUS 按钮展开区 / "areas and structures in a garden" / "greenhouse" (1 处).
+   - "deed" (r011564). THESAURUS 按钮展开区 / "feat" (1 处).
+   - "depression" (r011983). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "despair" (r012097). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "despondency" (r012111). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "despondent" (r012112). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "despondently" (r012113). LLA / "a sad feeling" / "sorrow" (1 处).
+   - "disaster" (r012605). THESAURUS 按钮展开区 / "natural disasters" / "typhoon" (1 处), THESAURUS 正文框 / "natural disasters" / "typhoon" (1 处).
+   - "disuse" (r012988). LLA / "no longer being used" / "idle" (1 处).
+   - "disused" (r012989). LLA / "no longer being used" / "idle" (1 处).
+   - "DJ" (r013062). LLA / "someone who presents a television or radio programme" / "VJ/veejay" (1 处).
+   - "drizzle" (r013670). THESAURUS 按钮展开区 / "decant" (1 处).
+   - "drought" (r013693). THESAURUS 按钮展开区 / "natural disasters" / "typhoon" (1 处).
+   - "dust" (r013934). LLA / "no longer being used" / "idle" (1 处).
+   - "ear-splitting" (r014068). LLA / "extremely loud" / "thunderous" (1 处).
+   - "entrant" (r014981). LLA / "someone who takes part in something" / "player" (1 处).
+   - "entry" (r014995). LLA / "someone who takes part in something" / "player" (1 处).
+   - "everywhere" (r015437). LLA / "when there are a lot of something" / "be ten a penny" (1 处).
+   - "experience" (r015675). LLA / "ways of saying something happens to someone or something" / "happen to" (1 处).
+   - "fall" (r016040). LLA / "no longer being used" / "idle" (1 处).
+   - "famine" (r016101). THESAURUS 按钮展开区 / "natural disasters" / "typhoon" (1 处).
+   - "fancy" (r016118). LLA / "to be sexually attracted to someone" / "be interested in" (1 处).
+   - "feat" (r016338). THESAURUS 按钮展开区 / "feat" (1 处).
+   - "fetch" (r016498). LLA / "ways of saying or asking how much something costs" / "what's the damage" (1 处).
+   - "flood" (r017143). THESAURUS 按钮展开区 / "natural disasters" / "typhoon" (1 处).
+   - "flowerbed" (r017190). THESAURUS 按钮展开区 / "areas and structures in a garden" / "water feature" (1 处), THESAURUS 按钮展开区 / "areas and structures in a garden" / "greenhouse" (1 处).
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:

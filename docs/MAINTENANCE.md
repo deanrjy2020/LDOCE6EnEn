@@ -36,6 +36,12 @@ The source body spans multiple LF-terminated lines to make diffs useful. These L
 
 The initial `split -> merge --pristine` must reproduce the input byte for byte. SHA-256 and byte counts provide the migration check. An expected text change will change the output hash; do not update baseline hashes merely to make a check pass.
 
+## Pronunciation fields
+
+Keep the book's pronunciation display as imported. That includes an empty `pron` span next to an `amevarpron` span containing only dots and stress marks. Retain the original `proncodes` markup, spaces, slash and `$` separators, and audio links.
+
+This decision covers `Mad Magazine`, `People`, `Private Finance Initiative`, `Scottish Premier League`, `Suez Crisis`, `Time`, and `Underwriters' Laboratories`. For example, keep the string ` / $ ˈ. ˌ.../` in `Mad Magazine`. Keep the source for `Hegira calendar` as well. Exclude these forms from cleanup lists and preserve them when fixing other content in the same record.
+
 ## Derivative menu navigation
 
 The `chwd` entry menu opens the embedded host block that contains the selected derivative. Its `entry://#...` link targets the block's opening anchor so the reader sees the host heading and the surrounding entry. The derivative's `runon` span appears later in that block.

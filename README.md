@@ -209,14 +209,14 @@ UNVERIFIED: 未做实际 reader 检查, 官方页面和论坛截图未能获取.
 
 UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和发音. Reader 检查由用户完成. 本次仅整理文档, 不修改这 37 条正文或 manifest.
 
-### 5. Hegira calendar 音标破损为占位符点号 (N012)
+### 5. Hegira calendar 音标中的点号 (N012)
 
 来源: CONTENT_AUDIT_PLAN.md N012, 对应历史队列 H16. 决定不修复, 保留原状.
 
 - 位置: r021035 Hegira calendar, `part-231.txt:1699`.
-- 当前原文音标: `ˌ... ˈ...,.ˌ.. ˈ...` (占位符点号, 全库唯一一处).
+- 当前原文音标: `ˌ... ˈ...,.ˌ.. ˈ...` (含点号和重音符号).
 - 音频文件存在: `sound://hwd/bre/5/p028-000005954.mp3`.
-- 不修复原因: 替换为正确 IPA 需要出版方原文作为依据. 主词条 Hegira 音标 `/ˈhedʒərə, hɪˈdʒaɪrə/` 可参考, 但 "Hegira calendar" 组合音标未能从可靠来源核实, 不在缺乏证据的情况下自行填写.
+- 保留原书的音标显示和音频链接. `Hegira calendar` 的点号与其他已审查的占位音标适用同一规则. 见 [音标字段维护说明](docs/MAINTENANCE.md#pronunciation-fields).
 
 ### 6. beautiful 词条中的 visions visions 句式 (N006)
 

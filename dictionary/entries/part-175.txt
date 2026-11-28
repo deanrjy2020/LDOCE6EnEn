@@ -5282,7 +5282,7 @@ fall
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">idle</span></span>
 <div class="content">
 <span class="def"> if machines or factories are idle, they are not being used</span><span class="neutral">: </span>
-<span class="example"><span class="neutral">· </span></span><span class="thespropform">stand/sit/lie idle</span><span class="neutral">: </span>
+<span class="thespropform">stand/sit/lie idle</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>Most of the factory stood idle during the strike.</span>
 <span class="example"><span class="neutral">· </span>The new machines may sit idle for months until they have been paid for.</span>
 <span class="example"><span class="neutral">· </span>Why is millions of pounds worth of state-of-the-art equipment lying idle?</span></div></span>
@@ -17160,7 +17160,7 @@ famine
 <div class="content">
 <span class="def"> a violent tropical storm – used about storms in the Western Pacific Ocean</span><span class="neutral">: </span>
 <span class="example"><span class="neutral">· </span>A typhoon has hit the Philippines, lifting roofs off houses and uprooting trees.</span>
-<span class="example"><span class="neutral">· </span></span></div></span>
+</div></span>
 <span class="exponent"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span> <span class="exp display">tsunami</span></span>
 <div class="content">
 <span class="def"> a very large wave, caused by extreme conditions such as an earthquake, which can cause a lot of damage when it reaches land</span><span class="neutral">: </span>
