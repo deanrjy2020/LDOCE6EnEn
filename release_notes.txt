@@ -230,6 +230,94 @@ vYYYY.MM.DD (next release)
    - "year" (r052491). GRAMMAR / "Patterns with year" / "a year" (1 处).
    - "young" (r052585). THESAURUS 按钮展开区 / "when you are young" / "adolescence" (1 处), THESAURUS 正文框 / "when you are young" / "adolescence" (1 处).
 
+7. 修复 85 处语料标题或术语与后文粘连的问题. 标题或术语后加冒号, "Base artwork" 的两处术语释义沿用原文的 " - " 分隔符.
+   "feature" 中 "Most outstanding" 前的断句, "medium" 中第二个 "Speech" 前的断句, 以及 "lock" 和 "lockable" 的日期断句尚未核实. 这些位置保留原文.
+   COLLOCATIONS FROM THE CORPUS (77 处)
+   - "administrative" (r000555). "Public and administrative law Law can" -> "Public and administrative law: Law can".
+   - "administratively" (r000556). "Public and administrative law Law can" -> "Public and administrative law: Law can".
+   - "admission" (r000571). "Counselling and psychotherapy Psychotherapy commences" -> "Counselling and psychotherapy: Psychotherapy commences".
+   - "ally" (r001203). "The Spirit brings reconciliation Reconciliation is" -> "The Spirit brings reconciliation: Reconciliation is".
+   - "analyst" (r001477). "Sources of Additional Information Information about" -> "Sources of Additional Information: Information about".
+   - "anorexia" (r001660). "Early descriptions Descriptions of" -> "Early descriptions: Descriptions of".
+   - "arise" (r002106). "Emergency admissions Admissions do" -> "Emergency admissions: Admissions do".
+   - "arouse" (r002176). "Political Pluralism and the Media Media analysis" -> "Political Pluralism and the Media: Media analysis".
+   - "available" (r002748). "Shopping for Quail Quail, one" -> "Shopping for Quail: Quail, one".
+   - "benefit" (r003875). "Punishing the young Young people" -> "Punishing the young: Young people".
+   - "bird" (r004265). "Shopping for Quail Quail, one" -> "Shopping for Quail: Quail, one".
+   - "carbon" (r006591) (2 处). "Cast Iron Iron with" -> "Cast Iron: Iron with".
+   - "carbon" (r006591). "Wrought Iron Iron possessing" -> "Wrought Iron: Iron possessing".
+   - "career" (r006650). "Sources of Additional Information Information about" -> "Sources of Additional Information: Information about".
+   - "characteristic" (r007334). "Biochemical Adaptation in Parasites Parasites -" -> "Biochemical Adaptation in Parasites: Parasites -".
+   - "charcoal" (r007342). "How to use charcoal Charcoal will" -> "How to use charcoal: Charcoal will".
+   - "closely" (r008307). "The Spirit brings reconciliation Reconciliation is" -> "The Spirit brings reconciliation: Reconciliation is".
+   - "cocktail" (r008506). "Cooking with Capers Capers are" -> "Cooking with Capers: Capers are".
+   - "companion" (r008977). "Adolescent Egocentrism Egocentrism is" -> "Adolescent Egocentrism: Egocentrism is".
+   - "concert" (r009161). "Market purchases Purchases by" -> "Market purchases: Purchases by".
+   - "constant" (r009482). "Adolescent Egocentrism Egocentrism is" -> "Adolescent Egocentrism: Egocentrism is".
+   - "continuous" (r009616). "Financial information Information of" -> "Financial information: Information of".
+   - "continuously" (r009617). "Financial information Information of" -> "Financial information: Information of".
+   - "contrast" (r009648). "Ten Bel Geminis Geminis provide" -> "Ten Bel Geminis: Geminis provide".
+   - "controversy" (r009679). "Political Pluralism and the Media Media analysis" -> "Political Pluralism and the Media: Media analysis".
+   - "defend" (r011608). "Understanding the Role of Antibodies Antibodies are" -> "Understanding the Role of Antibodies: Antibodies are".
+   - "direct" (r012518). "The study of small mammal fossils Fossils provide" -> "The study of small mammal fossils: Fossils provide".
+   - "disorder" (r012818). "Origins of schizophrenia Schizophrenia is" -> "Origins of schizophrenia: Schizophrenia is".
+   - "drawing" (r013560). "Base artwork artwork requiring" -> "Base artwork - artwork requiring".
+   - "dressing" (r013606). "Basic vinaigrette Vinaigrette is" -> "Basic vinaigrette: Vinaigrette is".
+   - "employment" (r014713). "Sources of Additional Information Information about" -> "Sources of Additional Information: Information about".
+   - "energy" (r014827). "Taking Breaks to Increase Productivity Productivity increases" -> "Taking Breaks to Increase Productivity: Productivity increases".
+   - "feature" (r016347). "Developing management Management development should be an obsession Most outstanding" -> "Developing management: Management development should be an obsession Most outstanding".
+   - "fungal" (r018229). "Rot in Timber Timber decay" -> "Rot in Timber: Timber decay".
+   - "game" (r018428). "Shopping for Quail Quail, one" -> "Shopping for Quail: Quail, one".
+   - "gamely" (r018434). "Shopping for Quail Quail, one" -> "Shopping for Quail: Quail, one".
+   - "greeting" (r019806). "Calligraphy at Christmas Christmas is" -> "Calligraphy at Christmas: Christmas is".
+   - "hospital" (r021919). "Counselling and psychotherapy Psychotherapy commences" -> "Counselling and psychotherapy: Psychotherapy commences".
+   - "implication" (r022799). "Deflationary gap Gap analysis" -> "Deflationary gap: Gap analysis".
+   - "implication" (r022799). "Political Pluralism and the Media Media analysis" -> "Political Pluralism and the Media: Media analysis".
+   - "impose" (r022822). "The costs of unemployment Unemployment is" -> "The costs of unemployment: Unemployment is".
+   - "individual" (r023228). "Causes, symptoms and tactics of conflict Conflict may" -> "Causes, symptoms and tactics of conflict: Conflict may".
+   - "ion" (r024171). "Protein bound leucine Leucine was" -> "Protein bound leucine: Leucine was".
+   - "king" (r025245). "The reign of Wulfhere Wulfhere was" -> "The reign of Wulfhere: Wulfhere was".
+   - "lighting" (r026441). "Taken to Task Task lighting" -> "Taken to Task: Task lighting".
+   - "lightly" (r026443). "Methods of Excavation Excavation is" -> "Methods of Excavation: Excavation is".
+   - "link" (r026581). "The study of small mammal fossils Fossils provide" -> "The study of small mammal fossils: Fossils provide".
+   - "location" (r026824). "Storing Knowledge Knowledge within" -> "Storing Knowledge: Knowledge within".
+   - "meal" (r028447). "For more information: Available from: Healthy Eating Eating regular" -> "For more information: Available from: Healthy Eating: Eating regular".
+   - "medium" (r028560) (2 处). "Qualities of speech Speech is immediate and flexible Speech is the" -> "Qualities of speech: Speech is immediate and flexible Speech is the".
+   - "mood" (r029824). "Origins of schizophrenia Schizophrenia is" -> "Origins of schizophrenia: Schizophrenia is".
+   - "movie" (r030145). "Lessons to be learned from three decades of horror HORROR movies" -> "Lessons to be learned from three decades of horror: HORROR movies".
+   - "normal" (r031444). "The management of Disinfection Disinfection in" -> "The management of Disinfection: Disinfection in".
+   - "output" (r032790). "Central government Government services" -> "Central government: Government services".
+   - "panic" (r033335). "Hyperventilation and Anxiety Symptoms Symptoms of" -> "Hyperventilation and Anxiety Symptoms: Symptoms of".
+   - "practice" (r035944). "The management of Disinfection Disinfection in" -> "The management of Disinfection: Disinfection in".
+   - "practitioner" (r035948). "International co-operation between clearinghouses Clearinghouses were" -> "International co-operation between clearinghouses: Clearinghouses were".
+   - "professional" (r036573). "Benefits of Membership Membership of" -> "Benefits of Membership: Membership of".
+   - "professionalization" (r036577). "Benefits of Membership Membership of" -> "Benefits of Membership: Membership of".
+   - "professionalize" (r036578). "Benefits of Membership Membership of" -> "Benefits of Membership: Membership of".
+   - "prohibit" (r036643). "Public and administrative law Law can" -> "Public and administrative law: Law can".
+   - "reasonable" (r038006). "Duties of employees Employees must" -> "Duties of employees: Employees must".
+   - "reasonableness" (r038007). "Duties of employees Employees must" -> "Duties of employees: Employees must".
+   - "reconciliation" (r038119). "The Spirit brings reconciliation Reconciliation is" -> "The Spirit brings reconciliation: Reconciliation is".
+   - "regulate" (r038426). "Public and administrative law Law can" -> "Public and administrative law: Law can".
+   - "regulatory" (r038429). "Maintaining competition Competition is" -> "Maintaining competition: Competition is".
+   - "relation" (r038487). "Other foreign relations Relations with" -> "Other foreign relations: Relations with".
+   - "relaxed" (r038498). "Ten Bel Geminis Geminis provide" -> "Ten Bel Geminis: Geminis provide".
+   - "salad" (r040150). "Basic vinaigrette Vinaigrette is" -> "Basic vinaigrette: Vinaigrette is".
+   - "scatter" (r040568). "The World Distribution of Volcanoes Volcanoes are" -> "The World Distribution of Volcanoes: Volcanoes are".
+   - "shop" (r041968). "Village information scheme for Exmoor Exmoor National" -> "Village information scheme for Exmoor: Exmoor National".
+   - "substance" (r045309). "How to use charcoal Charcoal will" -> "How to use charcoal: Charcoal will".
+   - "unnoticed" (r049501). "Countering ageism Ageism surrounds" -> "Countering ageism: Ageism surrounds".
+   - "village" (r050451). "Village information scheme for Exmoor Exmoor National" -> "Village information scheme for Exmoor: Exmoor National".
+   - "visual" (r050557). "Geometric perspective Perspective, the" -> "Geometric perspective: Perspective, the".
+   EXAMPLES FROM THE CORPUS (8 处)
+   - "anorexia" (r001660). "Early descriptions Descriptions of" -> "Early descriptions: Descriptions of".
+   - "faint" (r015990). "Hyperventilation and Anxiety Symptoms Symptoms of" -> "Hyperventilation and Anxiety Symptoms: Symptoms of".
+   - "halftone" (r020360). "Base artwork artwork requiring" -> "Base artwork - artwork requiring".
+   - "ideal" (r022449). "Emergency admissions Admissions do" -> "Emergency admissions: Admissions do".
+   - "nourishing" (r031586). "For more information: Available from: Healthy Eating Eating regular" -> "For more information: Available from: Healthy Eating: Eating regular".
+   - "protein" (r036833). "Understanding the Role of Antibodies Antibodies are" -> "Understanding the Role of Antibodies: Antibodies are".
+   - "salad dressing" (r040154). "Basic vinaigrette Vinaigrette is" -> "Basic vinaigrette: Vinaigrette is".
+   - "vinaigrette" (r050464). "Basic vinaigrette Vinaigrette is" -> "Basic vinaigrette: Vinaigrette is".
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:

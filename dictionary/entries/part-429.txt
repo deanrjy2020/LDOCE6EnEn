@@ -7059,7 +7059,7 @@ salad
 <span class="example"><span class="neutral">· </span>What did the <span class="colloinexa">salad cream</span> say in the fridge?</span></div></span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">dressing</span></span>
 <div class="content">
-<span class="example"><span class="neutral">· </span>Basic vinaigrette Vinaigrette is a simple <span class="colloinexa">salad dressing</span> of oil and vinegar.</span>
+<span class="example"><span class="neutral">· </span>Basic vinaigrette: Vinaigrette is a simple <span class="colloinexa">salad dressing</span> of oil and vinegar.</span>
 <span class="example"><span class="neutral">· </span>She wants to make her own flavored olive oil with garlic to use for cooking, <span class="colloinexa">salad dressings</span> and such.</span>
 <span class="example"><span class="neutral">· </span>Bordeaux mustard is especially good in <span class="colloinexa">salad dressings</span>.</span>
 <span class="example"><span class="neutral">· </span>Fabio raised it, ironically, but Sergio was already back in the kitchen, doing something officious with the <span class="colloinexa">salad dressing</span>.</span>
@@ -8006,7 +8006,7 @@ salad dressing
 <span class="entry">
 <span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
 <ul class="exas">
-<li>Basic vinaigrette Vinaigrette is a simple <span class="nodeword">salad</span> dressing of oil and vinegar.</li>
+<li>Basic vinaigrette: Vinaigrette is a simple <span class="nodeword">salad</span> dressing of oil and vinegar.</li>
 <li>Fabio raised it, ironically, but Sergio was already back in the kitchen, doing something officious with the <span class="nodeword">salad</span> dressing.</li>
 <li>Plump red tomatoes, crisp green salads fresh with the bite of radish, spring onion and a trickle of <span class="nodeword">salad</span> dressing.</li>
 <li>Remember how the cool <span class="nodeword">salad</span> dressing ran smoothly over the crunchy lettuce.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>

@@ -10968,7 +10968,7 @@ halftone
 <span class="entry">
 <span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
 <ul class="exas">
-<li>Base artwork artwork requiring additional components such as <span class="nodeword">halftones</span> or line drawings to be added before the reproduction stage.</li>
+<li>Base artwork - artwork requiring additional components such as <span class="nodeword">halftones</span> or line drawings to be added before the reproduction stage.</li>
 <li>Frequently used in discussions about scanners as a measure of their ability to capture <span class="nodeword">halftone</span> images.</li>
 <li>Linen tester a magnifying glass designed for checking the dot image of a <span class="nodeword">halftone</span>.</li>
 <li>The scanner manufacturers use lots of clever software to simulate <span class="nodeword">halftones</span> by a process called dithering.</li>
