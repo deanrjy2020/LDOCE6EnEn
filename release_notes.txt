@@ -44,6 +44,13 @@ vYYYY.MM.DD (next release)
    - twice / "think twice" -> think [1] 第 8 义 -> 第 7 义
    - water / "in hot water" -> hot [1] 第 10 义 -> 第 9 义
 
+2. 修复释义和例句中的 20 处拼写错误.
+   - "prefered" -> "preferred" (11 处). 涉及 "chance" (3 处), "do" (4 处), "doing", "rate" (2 处), "width".
+   - "occurence" -> "occurrence" (4 处). 涉及 "impairment", "preclude", "vascular", "weighty".
+   - "accomodate" -> "accommodate" (3 处). 涉及 "creepy-crawly", "turbine", "wind".
+   - "enviroment" -> "environment" (1 处). 涉及 "parasite".
+   - "Cauldfield" -> "Caulfield" (1 处). 涉及 "Caulfield, Holden".
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
