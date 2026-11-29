@@ -5,6 +5,8 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
+v2026.11.28
+
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
    不改动原字典正文, 在 dictionary/entries-links/spelling_variant_links.txt 中增加 787 条 @@@LINK= 变体重定向, 另 6 组去标点后撞正常词条的改为 dictionary/entries-jumps/spelling_variants.txt 里的独立卡片, 其余变体去标点后与目标词条同 key, 查词时直接命中目标 (另 4 组与 Lexical Units / Phrasal Verbs 重名的已合并至对应直达卡片), 覆盖英美拼写 (-ise/-ize, -or/-our, -er/-re)、词尾简写还原及变音符规范, 解决直接检索变体词头时“查无此词”的问题. (详见 features.txt 第 2 节)
    例: 查 "theater" -> 自动跳转至 "theatre".
