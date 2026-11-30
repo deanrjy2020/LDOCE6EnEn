@@ -318,6 +318,10 @@ vYYYY.MM.DD (next release)
    - "salad dressing" (r040154). "Basic vinaigrette Vinaigrette is" -> "Basic vinaigrette: Vinaigrette is".
    - "vinaigrette" (r050464). "Basic vinaigrette Vinaigrette is" -> "Basic vinaigrette: Vinaigrette is".
 
+8. 恢复 9 处截断例句的句末省略号, 包括 "anthem" 的 "will be played by..." 和 "add up to" 例句的 8 个副本.
+
+9. 恢复 "comma" 释义中逗号符号前的空格 (11 处), 使符号和周围文字分开显示.
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
