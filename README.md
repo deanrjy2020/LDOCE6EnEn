@@ -24,7 +24,8 @@ build/                  # 全部生成物: MDX, 合并 TXT, 测试临时文件 (
 cd /c/code/LDOCE6EnEn
 python run.py --setup
 python run.py --test
-python run.py --build                                 # tests -> merge -> pack -> read-back
+python run.py --build                                 # merge -> pack -> read-back
+python run.py --test --build                          # tests -> merge -> pack -> read-back
 ```
 
 打包保持自动回读校验和拒绝覆盖. 创建日期读取 root 下的 version.txt, 其他支持的头字段和索引加密模式沿用原版. 不保证原版 MD5 复现.
@@ -65,14 +66,14 @@ python tests/smoke.py .
 3. Run:
 
 ```bash
-python run.py --build
+python run.py --test --build
 ```
 
-Build runs all test suites, merges the current shards into a TXT (kept next to the MDX), packs MDX, and reads it back to compare all records. It never reuses an old TXT and does not require an old TXT, --baseline, or --allow.
+`--build` merges the current shards into a TXT (kept next to the MDX), packs MDX, and reads it back to compare all records. Add `--test` to run all test suites first. A test failure stops the combined command before packaging. The build always merges the live shards and requires no previous TXT, --baseline, or --allow.
 Header settings come from the tracked text file config/mdx-header.xml. The original MDX and merged TXT are not needed for daily builds. A missing header config is an error; --no-reference explicitly opts out. CreationDate uses the fixed date in version.txt (also with --no-reference).
 Default output folder is `build/LDOCE6EnEn_vYYYY.MM.DD/`, using the version date in version.txt, for example `build/LDOCE6EnEn_v2026.11.10/`. It holds LDOCE6EnEn.mdx, the merged .txt with the same name, and the resources below. Existing files (MDX or TXT) are protected, including another build of the same version; choose a new --output, for example `python run.py --build --output build/fix-002/LDOCE6EnEn.mdx` (TXT: build/fix-002/LDOCE6EnEn.txt). Explicit --output paths are used as given.
 After a successful build and resource copy, the command prints the MD5 of every file in the output directory, including nested resources, in `hash *path` format. Paths under the repository are relative to its root; external Windows paths use Git Bash drive syntax. MDD files are not copied automatically, but an MDD already in the output directory is included in the checksum listing.
-Every --build also saves its complete stdout/stderr, including tests, packing and errors, to `build/log_vYYYY.MM.DD.txt` while displaying it in the terminal. For example: `build/log_v2026.11.10.txt`. A new attempt for the same version overwrites that version's log, even if the attempt fails. After printing MD5 values, --build compares output files whose names start with the MDX stem against the tracked root md5.txt. Changed, missing or extra files in that set fail the command without changing md5.txt.
+Every --build also saves its complete stdout/stderr, including packing, errors and any requested tests, to `build/log_vYYYY.MM.DD.txt` while displaying it in the terminal. For example: `build/log_v2026.11.10.txt`. A new attempt for the same version overwrites that version's log, even if the attempt fails. After printing MD5 values, --build compares output files whose names start with the MDX stem against the tracked root md5.txt. Changed, missing or extra files in that set fail the command without changing md5.txt.
 Merge is internal, not a CLI command. Tests and read-back cannot guarantee semantic correctness or reader rendering. The user checks affected entries in Eudic before accepting the fix; do not automatically attempt reader UI automation.
 
 ## Resources
@@ -362,16 +363,16 @@ Update version.txt only when the user explicitly requests a version bump, using 
 
 `md5.txt` stores the latest explicitly accepted build hashes for `LDOCE6EnEn*` files, including `LDOCE6EnEn.mdd` if present. The build selects files by the MDX stem. Names are relative to the output directory, so changing its versioned directory name does not cause a mismatch. Keep the MDX basename LDOCE6EnEn.mdx when selecting a different output directory.
 
-Ordinary `python run.py --build` compares against md5.txt after tests, packing, read-back, and copying resources, features.txt, and release_notes.txt. The output copy of md5.txt is published separately. A missing or invalid snapshot or any mismatch returns a nonzero exit code. Generated artifacts remain available for inspection.
+Ordinary `python run.py --build` compares against md5.txt after packing, read-back, and copying resources, features.txt, and release_notes.txt. The output copy of md5.txt is published separately. A missing or invalid snapshot or any mismatch returns a nonzero exit code. Generated artifacts remain available for inspection.
 
 The build checks auxiliary redirects against the manifest and jump-card keys before packing. See [Jump-card and redirect integrity](docs/JUMP_INDEX_INTEGRITY.md) for the lookup and repair rules.
 
 For reviewed content/resource changes, keep version.txt unchanged unless the user explicitly requests a version bump, then explicitly accept the new hashes:
 
 ```bash
-python run.py --build --update-md5
+python run.py --test --build --update-md5
 # If this version already has outputs, choose a fresh directory:
-python run.py --build --update-md5 --output build/reviewed-fix/LDOCE6EnEn.mdx
+python run.py --test --build --update-md5 --output build/reviewed-fix/LDOCE6EnEn.mdx
 ```
 
-This flag accepts new output hashes; use it only after reviewing the intended change. Tests and read-back still run and must pass. It never repairs a failed test or round-trip by changing the snapshot. Review md5.txt together with the source/version diff. Do not use --update-md5 merely to silence an unexplained mismatch. The root file can also be checked from an output directory using `md5sum -c /d/freemdict/LDOCE6EnEn/md5.txt`.
+This flag accepts new output hashes after successful packing and read-back. Use it after reviewing the intended change. With `--test`, the tests must pass before packaging starts. Review md5.txt together with the source/version diff. Do not use --update-md5 merely to silence an unexplained mismatch. The root file can also be checked from an output directory using `md5sum -c /d/freemdict/LDOCE6EnEn/md5.txt`.

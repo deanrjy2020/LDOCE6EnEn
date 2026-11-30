@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -40,6 +41,28 @@ class EntryLayoutTests(unittest.TestCase):
         self.assertEqual(output.read_bytes(), self.raw)
         result = self.run_cli('lookup', self.project, 'first')
         self.assertEqual(json.loads(result.stdout)[0]['id'], 'r000001')
+        self.assertRegex(result.stderr.strip(), r'^=== Total time: \d+\.\d{3} s ===$')
+
+    def test_total_time_after_help_and_argument_error(self):
+        for args, code in ((('--help',), 0), ((), 2)):
+            with self.subTest(args=args):
+                result = self.run_cli(*args)
+                self.assertEqual(result.returncode, code)
+                self.assertEqual(result.stderr.count('Total time:'), 1)
+                self.assertRegex(result.stderr.splitlines()[-1], r'^=== Total time: \d+\.\d{3} s ===$')
+
+    def test_logged_build_prints_total_time_once(self):
+        (self.work / 'tools').mkdir()
+        for name in ('run.py', 'tools/build_log.py', 'tools/build_version.py', 'version.txt'):
+            shutil.copyfile(ROOT / name, self.work / name)
+        env = {**os.environ, 'PYTHONUTF8': '1'}
+        env.pop('LDOCE_LOGGED_BUILD', None)
+        result = subprocess.run([sys.executable, 'run.py', '--test', '--build', '--help'],
+                                capture_output=True, text=True, encoding='utf-8', env=env, cwd=self.work)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn('usage:', result.stdout)
+        self.assertNotIn('Total time:', result.stdout)
+        self.assertRegex(result.stderr.strip(), r'^=== Total time: \d+\.\d{3} s ===$')
 
     def test_invalid_input_runs_tool_and_returns_its_diagnostic(self):
         self.source.write_bytes(b'bad\n')

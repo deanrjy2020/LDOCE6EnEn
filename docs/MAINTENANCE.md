@@ -36,27 +36,37 @@ The source body spans multiple LF-terminated lines to make diffs useful. These L
 
 The initial `split -> merge --pristine` must reproduce the input byte for byte. SHA-256 and byte counts provide the migration check. An expected text change will change the output hash; do not update baseline hashes merely to make a check pass.
 
+## Derivative menu navigation
+
+The `chwd` entry menu opens the embedded host block that contains the selected derivative. Its `entry://#...` link targets the block's opening anchor so the reader sees the host heading and the surrounding entry. The derivative's `runon` span appears later in that block.
+
+- `Canadian (noun, adjective)` opens the `Canada` block at its heading.
+- The two `Congolese (noun, adjective)` items open their respective blocks for the Republic of the Congo and the Democratic Republic of the Congo. The two destinations are intentional, even though the menu labels are identical.
+- The two `-ically` items open the `-ic` and `-ical` blocks respectively.
+
+During review, resolve the link in the same record and check that the destination is the opening of the correct host block. Preserve a valid host-block link even if the derivative appears below the landing point. Do not add an `_runon` anchor to make the link scroll further. For a genuine navigation fix, regression tests should check which host block the menu opens.
+
 ## Daily workflow (Git Bash)
 
 The AI must complete these steps by default for an actual dictionary bugfix:
 
 1. Locate all affected records, including duplicate keys, and edit only the relevant TXT bodies.
 2. Choose verification by risk. For an unambiguous, localized spelling or punctuation correction, inspect the intended phrase and neighboring content, check all corpus occurrences, and verify the exact diff; no new permanent test is required. For sense assignment, repeated-content synchronization, navigation, HTML structure, or tool logic changes, add or reuse a focused regression test. When a regression test is required, keep it in tests/test_*.py and run the same test against pre-fix content and fixed content, and confirm fail-before/pass-after. Reuse existing coverage when it already detects this exact bug. Keep the test for future builds.
-3. Run `python run.py --build`. If the default output already exists, select a fresh --output without deleting previous artifacts.
+3. Run `python run.py --test --build` to test and package in one command. If the required tests already passed, use `python run.py --build` to package. Select a fresh --output if the default output already exists.
 4. Review the final Git diff for both missing intended edits and unrelated changes. Keep keys, IDs, manifest metadata and shard boundaries unchanged.
 5. The user performs Eudic/dictionary-reader checks. Do not attempt reader UI automation unless explicitly requested. Complete automated checks and --build, provide the output path, and report reader verification as pending user review.
 
 Do not stop at a TXT edit or ask the user to perform automated checks that the AI can run. Do not introduce a new expectation JSON or validation framework for every commit. Bulk migrations may justify a focused, one-time exact-transformation check. Documentation-only edits do not need new regression tests.
 
 The checks answer different questions: Git diff reviews scope; a regression test checks the reported bug; build read-back checks that packaging preserves the source. For higher-risk changes, a matching diff or successful read-back does not replace the regression test, and none of these alone proves there are no new bugs.
-The build runs tests, merges the live shards internally, packs MDX and verifies all records by read-back. It does not require an old TXT or a manually maintained allow list.
+The build merges the live shards internally, packs MDX and verifies all records by read-back. `--test` runs the tests. With both flags, tests must pass before packing starts. Build uses the live shards as its input.
 The tracked config/mdx-header.xml supplies header settings. The fixed release date in version.txt controls the build directory version and overrides MDX CreationDate; log filenames use the same version date; log headers retain the actual run timestamp. Update version.txt only when the user explicitly requests a version bump. Content/resource fixes, release preparation and other maintenance do not authorize a bump by themselves. Normal builds need neither original MDX nor an old TXT. Missing header config is an error unless --no-reference is explicit.
 
 ```bash
 python run.py lookup dictionary get
-python run.py --build
+python run.py --test --build
 # Preserve earlier outputs with a new name:
-python run.py --build --output build/fix-002/LDOCE6EnEn.mdx
+python run.py --test --build --output build/fix-002/LDOCE6EnEn.mdx
 ```
 
 Optional scope checks remain available for investigations, not as a build prerequisite. One-time import and analysis are internal utilities:
@@ -125,11 +135,11 @@ Shard naming and body-line rules: [FORMATTING.md](FORMATTING.md).
 - [ ] When fixing navigation, cover cross-record references, including an unchanged record referring to a changed anchor in another record. Current structural checks resolve local anchors only.
 - [ ] Before accepting layout, navigation, or audio changes, the user checks representative entries in the actual reader. Keep that verification pending until the user reports the result. Automated MDX read-back does not replace this check.
 
-I/O failure injection and fixed-seed roundtrip properties are now in `tests/test_dictionary_resilience.py`. They use disposable small dictionaries, never mutate the maintained corpus, and are included in the normal unittest discovery used by --test and --build. Faults cover partial writes, interrupted reads, publish failures and competing output creation; properties cover 80 generated dictionaries across multiple shard thresholds. Keep the independent hand-written fixtures and full-corpus checks as well. These tests do not establish semantic correctness or crash/power-loss durability.
+I/O failure injection and fixed-seed roundtrip properties are now in `tests/test_dictionary_resilience.py`. They use disposable small dictionaries, never mutate the maintained corpus, and are included in the normal unittest discovery used by --test. Faults cover partial writes, interrupted reads, publish failures and competing output creation; properties cover 80 generated dictionaries across multiple shard thresholds. Keep the independent hand-written fixtures and full-corpus checks as well. These tests do not establish semantic correctness or crash/power-loss durability.
 
-Read-only content tests share `tools/content_test_source.py`: one validated manifest index, cached queried bodies, and at most 16 parsed shards. The cache exists only within the test process; every --test or --build starts a fresh process. Tests that mutate source files must use a fresh ContentSource instance or call source_for.cache_clear() before reading the edited source. Production lookup, merge, packaging and file-mutation tests do not use this cache. All test suites still run; run.py prints elapsed time and exit status for unittest, smoke and reference suites.
+Read-only content tests share `tools/content_test_source.py`: one validated manifest index, cached queried bodies, and at most 16 parsed shards. The cache exists only within the test process. Each --test starts a fresh process. Tests that mutate source files must use a fresh ContentSource instance or call source_for.cache_clear() before reading the edited source. Production lookup, merge, packaging and file-mutation tests do not use this cache. `run.py` reports the exit status of each test suite and prints the total time for each command to stderr. For `--test --build`, the total includes both testing and building.
 
-Root md5.txt tracks accepted hashes for `LDOCE6EnEn*` output files. Ordinary --build fails on a changed hash or file inventory within that set. For an intentional reviewed fix, use --build --update-md5 without changing version.txt unless the user explicitly requests a version bump, and review the snapshot diff with the source. Both modes still require tests and MDX read-back to pass. Keep the same MDX basename and use a fresh output directory; failed builds leave artifacts for inspection and never silently update the snapshot.
+Root md5.txt tracks accepted hashes for `LDOCE6EnEn*` output files. Ordinary --build fails on a changed hash or file inventory within that set. For an intentional reviewed fix, use --build --update-md5 and review the snapshot diff with the source. The snapshot updates only after a successful build and MDX read-back. Add --test to also require the tests to pass in the same command. Update version.txt only when the user explicitly requests a version bump. Keep the same MDX basename and use a fresh output directory.
 
 ## Explicit record deletion exception (2026-11-11)
 

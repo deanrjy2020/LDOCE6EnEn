@@ -47,23 +47,20 @@ def run_tests():
     env = {**os.environ, 'PYTHONUTF8': '1'}
     print('=== 1/3 Running Unit Tests ===', flush=True)
     unittest_cmd = [str(python), '-m', 'unittest', 'discover', '-s', 'tests', '-v']
-    started = perf_counter()
     ret = subprocess.call(unittest_cmd, cwd=str(ROOT), env=env)
-    print(f'Unit tests: {perf_counter() - started:.3f} s (exit {ret})', flush=True)
+    print(f'Unit tests: exit {ret}', flush=True)
     if ret != 0:
         return ret
     print('\n=== 2/3 Running Smoke Test ===', flush=True)
     smoke_cmd = [str(python), str(ROOT / 'tests/smoke.py'), str(ROOT)]
-    started = perf_counter()
     ret = subprocess.call(smoke_cmd, cwd=str(ROOT), env=env)
-    print(f'Smoke test: {perf_counter() - started:.3f} s (exit {ret})', flush=True)
+    print(f'Smoke test: exit {ret}', flush=True)
     if ret != 0:
         return ret
     print('\n=== 3/3 Running Reference MDX Test ===', flush=True)
     ref_cmd = [str(python), str(ROOT / 'tests/reference.py')]
-    started = perf_counter()
     ret = subprocess.call(ref_cmd, cwd=str(ROOT), env=env)
-    print(f'Reference test: {perf_counter() - started:.3f} s (exit {ret})', flush=True)
+    print(f'Reference test: exit {ret}', flush=True)
     if ret != 0:
         return ret
     try:
@@ -90,13 +87,13 @@ def main():
         description='LDOCE6 dictionary maintenance and packaging.',
         epilog='Maintenance: run.py check|lookup|extract-lla --help'
     )
-    actions = parser.add_mutually_exclusive_group(required=True)
-    actions.add_argument('--build', action='store_true', help='Run tests, merge current dictionary shards, pack and verify MDX')
+    actions = parser.add_mutually_exclusive_group()
+    actions.add_argument('--build', action='store_true', help='Merge current dictionary shards, pack and verify MDX')
     actions.add_argument('--setup', action='store_true', help='Create/check the locked environment offline')
-    actions.add_argument('--test', action='store_true', help='Run all test suites (unit tests, smoke test, reference test)')
     actions.add_argument('--pack', action='store_true', help=argparse.SUPPRESS)
     actions.add_argument('--unpack', action='store_true', help=argparse.SUPPRESS)
     actions.add_argument('--verify', action='store_true', help=argparse.SUPPRESS)
+    parser.add_argument('--test', action='store_true', help='Run all test suites before building if --build is also given')
 
     parser.add_argument('input', nargs='?', type=input_path, help=argparse.SUPPRESS)
     parser.add_argument('--file', type=input_path, help=argparse.SUPPRESS)
@@ -107,6 +104,11 @@ def main():
     args = parser.parse_args()
     if args.update_md5 and not args.build:
         parser.error('--update-md5 requires --build')
+    other_action = args.setup or args.pack or args.unpack or args.verify
+    if args.test and other_action:
+        parser.error('--test can only be combined with --build')
+    if not (args.test or args.build or other_action):
+        parser.error('Specify an action: --test, --build, or --setup')
     if args.reference is not None and args.no_reference:
         parser.error('--reference and --no-reference cannot be combined')
     is_build = args.build or args.pack
@@ -116,7 +118,7 @@ def main():
         if args.file is not None or args.output is not None or args.input is not None:
             parser.error('--setup does not accept --file or --output')
         return subprocess.call([sys.executable, str(ROOT / 'tools/setup.py')], env=env)
-    if args.test:
+    if args.test and not args.build:
         if args.file is not None or args.output is not None or args.input is not None:
             parser.error('--test does not accept --file or --output')
         return run_tests()
@@ -149,10 +151,15 @@ def main():
             parser.error(f'Refusing to overwrite: {target.with_suffix(".txt")}. Specify a new --output.')
         if target.suffix != '.mdx' or target.is_relative_to((ROOT / 'dictionary').resolve()):
             parser.error('Output must be a .mdx outside dictionary/')
-        result = run_tests()
-        if result:
-            return result
-        command = [str(get_venv_python()), str(ROOT / 'tools/build_dictionary.py'),
+        python = get_venv_python()
+        if not python.is_file():
+            print('Environment missing. Run: python run.py --setup', file=sys.stderr)
+            return 1
+        if args.test:
+            result = run_tests()
+            if result:
+                return result
+        command = [str(python), str(ROOT / 'tools/build_dictionary.py'),
                    '--project', str(ROOT / 'dictionary'), '--output', str(target),
                    '--resources', str(ROOT / 'dictionary/resources'),
                    '--release-notes', str(ROOT / 'release_notes.txt'),
@@ -161,11 +168,9 @@ def main():
             command.extend(['--reference', str(reference)])
         if args.update_md5:
             command.append('--update-md5')
-        build_started = perf_counter()
         ret = subprocess.call(command, env=env)
-        elapsed = perf_counter() - build_started
         status = 'OK' if ret == 0 else f'FAILED (exit {ret})'
-        print(f'\n=== Build {status}: {elapsed:.1f} s total ===', flush=True)
+        print(f'\n=== Build {status} ===', flush=True)
         return ret
 
     source_input = args.file or args.input
@@ -218,9 +223,17 @@ def main():
     return subprocess.call(command, env=env)
 
 if __name__ == '__main__':
-    if '--build' in sys.argv[1:]:
-        sys.path.insert(0, str(ROOT / 'tools'))
-        from build_log import LOGGED_BUILD, run_logged
-        if os.environ.get(LOGGED_BUILD) != '1':
-            sys.exit(run_logged([sys.executable, '-u', str(Path(__file__).resolve()), *sys.argv[1:]], ROOT))
-    sys.exit(main())
+    started = perf_counter()
+    report_total = True
+    try:
+        if '--build' in sys.argv[1:]:
+            sys.path.insert(0, str(ROOT / 'tools'))
+            from build_log import LOGGED_BUILD, run_logged
+            if os.environ.get(LOGGED_BUILD) != '1':
+                sys.exit(run_logged([sys.executable, '-u', str(Path(__file__).resolve()), *sys.argv[1:]], ROOT))
+            report_total = False  # The outer invocation times the logged build.
+        sys.exit(main())
+    finally:
+        if report_total:
+            sys.stdout.flush()
+            print(f'=== Total time: {perf_counter() - started:.3f} s ===', file=sys.stderr, flush=True)

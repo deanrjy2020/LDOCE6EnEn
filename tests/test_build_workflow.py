@@ -86,13 +86,64 @@ class BuildWorkflowTests(unittest.TestCase):
                 build_dictionary(project,root/'new.mdx',None,pack_runner=lambda *a: None)
             self.assertEqual((root/'new.txt').read_bytes(),b'keep me')
 
-    def test_failed_tests_stop_build(self):
+    def test_build_runs_tests_only_when_requested(self):
         with tempfile.TemporaryDirectory() as temp:
-            target=Path(temp)/'new.mdx'
-            with patch.object(sys,'argv',['run.py','--build','--no-reference','--output',str(target)]), patch.object(entry,'run_tests',return_value=7), patch.object(entry.subprocess,'call') as call:
-                self.assertEqual(entry.main(),7)
-                call.assert_not_called()
-            self.assertFalse(target.exists())
+            root = Path(temp)
+            (root / 'dictionary/resources').mkdir(parents=True)
+            for name in ('release_notes.txt', 'features.txt'):
+                (root / name).touch()
+            python = root / '.venv/bin/python'
+            python.parent.mkdir(parents=True)
+            python.touch()
+            target = root / 'new.mdx'
+            for options, executable, test_result, exit_code, expected in (
+                (['--build'], python, 7, 0, ['build']),
+                (['--build', '--update-md5'], python, 7, 0, ['build']),
+                (['--test', '--build'], python, 0, 0, ['test', 'build']),
+                (['--build', '--test', '--update-md5'], python, 0, 0, ['test', 'build']),
+                (['--test', '--build', '--update-md5'], python, 7, 7, ['test']),
+                (['--build'], python.with_name('missing-python'), 0, 1, []),
+            ):
+                with self.subTest(options=options, exit_code=exit_code), \
+                     contextlib.redirect_stderr(io.StringIO()) as error:
+                    steps = []
+
+                    def run_tests():
+                        steps.append('test')
+                        return test_result
+
+                    def build(command, **kwargs):
+                        steps.append('build')
+                        self.assertEqual('--update-md5' in command, '--update-md5' in options)
+                        return 0
+
+                    argv = ['run.py', *options, '--no-reference', '--output', str(target)]
+                    with patch.object(sys, 'argv', argv), patch.object(entry, 'ROOT', root), \
+                         patch.object(entry, 'get_venv_python', return_value=executable), \
+                         patch.object(entry, 'run_tests', side_effect=run_tests), \
+                         patch.object(entry.subprocess, 'call', side_effect=build):
+                        self.assertEqual(entry.main(), exit_code)
+                    self.assertEqual(steps, expected)
+                    if exit_code == 1:
+                        self.assertIn('Environment missing.', error.getvalue())
+
+    def test_test_only_preserves_test_result_without_building(self):
+        with patch.object(sys, 'argv', ['run.py', '--test']), \
+             patch.object(entry, 'run_tests', return_value=7) as tests, \
+             patch.object(entry.subprocess, 'call') as call:
+            self.assertEqual(entry.main(), 7)
+            tests.assert_called_once_with()
+            call.assert_not_called()
+
+    def test_update_md5_requires_build(self):
+        with patch.object(sys, 'argv', ['run.py', '--test', '--update-md5']), \
+             patch.object(entry, 'run_tests') as tests, \
+             contextlib.redirect_stderr(io.StringIO()) as error:
+            with self.assertRaises(SystemExit) as result:
+                entry.main()
+            self.assertEqual(result.exception.code, 2)
+            self.assertIn('--update-md5 requires --build', error.getvalue())
+            tests.assert_not_called()
 
     def test_default_output_uses_the_name_entries_hardcode(self):
         with patch.object(entry, 'read_version', return_value=date(2026, 11, 10)):
