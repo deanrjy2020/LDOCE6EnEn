@@ -7,6 +7,13 @@ from dictionary_tools import _load_manifest
 
 
 @lru_cache(maxsize=1)
+def shard_texts(entries_dir):
+    """Share the decoded corpus across read-only tests that scan every shard."""
+    return {path.name: path.read_text(encoding='utf-8')
+            for path in sorted(entries_dir.glob('part-*.txt'))}
+
+
+@lru_cache(maxsize=1)
 def source_for(project):
     """Share the read-only fixture across content test modules in this process."""
     return ContentSource(project)

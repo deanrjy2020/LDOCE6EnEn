@@ -1,6 +1,7 @@
 """Regression tests for double commas and double periods in corpus examples."""
 from pathlib import Path
 import re
+from string import ascii_letters, digits
 import sys
 import unittest
 
@@ -37,13 +38,16 @@ class DoublePunctuationErrataTests(unittest.TestCase):
 
     def test_double_dots_at_tag_endings_absent(self):
         """Verify no word-ending double periods remain before closing tags (excluding preserved trailing clause)."""
-        pattern = re.compile(r'[a-zA-Z0-9]\.\.(?=</li>|</span>)')
+        pattern = re.compile(r'\.\.(?=</li>|</span>)')
+        word_endings = ascii_letters + digits
         for path in (ROOT / 'dictionary/entries').glob('part-*.txt'):
             text = path.read_text(encoding='utf-8')
             # Exclude known preserved trailing clause in confreres
             text = text.replace('confreres, and..</li>', '')
-            m = pattern.search(text)
-            self.assertIsNone(m, f"Found double period before tag in {path.name}: {m and m.group(0)}")
+            for match in pattern.finditer(text):
+                start = match.start()
+                if start > 0 and text[start - 1] in word_endings:
+                    self.fail(f"Found double period before tag in {path.name}: {text[start - 1:match.end()]}")
 
     def test_representative_dot_fixes(self):
         """Verify fixed representative dot contexts."""

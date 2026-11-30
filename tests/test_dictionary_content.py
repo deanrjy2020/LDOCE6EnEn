@@ -8,19 +8,9 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 from dictionary_tools import lookup_records
-from content_test_source import source_for
+from content_test_source import shard_texts, source_for
 
 PROJECT = ROOT / 'dictionary'
-
-
-@functools.lru_cache(maxsize=1)
-def _all_shard_texts(entries_dir_str: str) -> dict:
-    """Read all part-*.txt shards once; cached for the lifetime of the test process."""
-    entries_dir = Path(entries_dir_str)
-    return {
-        s.name: s.read_text(encoding='utf-8', errors='ignore')
-        for s in sorted(entries_dir.glob('part-*.txt'))
-    }
 
 
 @functools.lru_cache(maxsize=1)
@@ -820,7 +810,7 @@ class LexvarLeadingSlashTests(unittest.TestCase):
 
     def test_no_leading_slash_in_lexvar(self):
         pattern = re.compile(r'<span class="lexvar">/')
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         offenders = [name for name, text in shards.items() if pattern.search(text)]
         self.assertEqual(
             offenders,
@@ -865,7 +855,7 @@ class LittlewordsFormatTests(unittest.TestCase):
         self.assertIn('.thespropform .littlewords{font-weight:normal;text-transform:uppercase;font-size:70%}', css_text)
 
     def test_lla_unmatched_parens_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         offenders = []
         for name, text in shards.items():
             if '(=(=decide where a boundary will be' in text:
@@ -881,7 +871,7 @@ class LLASpellingErrataTests(unittest.TestCase):
     """Regression test for LLA spelling errata fixes (SP-01, SP-04)."""
 
     def test_sp01_agression_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         target_shards = [
             'part-009.txt', 'part-013.txt', 'part-023.txt', 'part-025.txt',
             'part-260.txt', 'part-338.txt', 'part-400.txt', 'part-483.txt'
@@ -894,7 +884,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected "agression" in shards: {offenders}')
 
     def test_sp04_defense_laywer_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         target_shards = [
             'part-004.txt', 'part-108.txt', 'part-124.txt', 'part-266.txt',
             'part-267.txt', 'part-276.txt', 'part-390.txt', 'part-521.txt',
@@ -907,7 +897,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected "defense laywer" in shards: {offenders}')
 
     def test_sp02_aquitted_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         target_shards = ['part-009.txt', 'part-025.txt']
         offenders = [name for name, text in shards.items()
                      if 'were aquitted of all charges' in text]
@@ -917,7 +907,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected "aquitted" in shards: {offenders}')
 
     def test_sp03_completly_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         target_shards = ['part-073.txt', 'part-319.txt', 'part-417.txt', 'part-494.txt', 'part-536.txt']
         offenders = [name for name, text in shards.items() if 'completly different' in text]
         for name in target_shards:
@@ -926,7 +916,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected "completly" in shards: {offenders}')
 
     def test_sp21_somethingor_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         target_shards = [
             'part-025.txt', 'part-243.txt', 'part-343.txt', 'part-441.txt',
             'part-507.txt', 'part-540.txt', 'part-552.txt'
@@ -938,7 +928,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected "somethingor" in shards: {offenders}')
 
     def test_sp22_ofsb_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         target_shards = ['part-169.txt', 'part-270.txt', 'part-512.txt']
         offenders = [name for name, text in shards.items() if 'ofsb' in text]
         for name in target_shards:
@@ -947,7 +937,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected "ofsb" in shards: {offenders}')
 
     def test_rp01_through_rp05_reduplications_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         patterns = [
             'however however adj/adv',
             'taste taste adjective',
@@ -964,7 +954,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected reduplications in shards: {offenders}')
 
     def test_rp06_early_break_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         target_shards = ['part-080.txt', 'part-152.txt', 'part-357.txt']
         offenders = [name for name, text in shards.items() if 'early-break' in text]
         for name in target_shards:
@@ -973,7 +963,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected "early-break" in shards: {offenders}')
 
     def test_sp05_through_sp11_spelling_errata_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         typos = ['critize', 'widepread', "vistors'", 'informaion', 'poeple', 'managd', 'revisting']
         offenders = [
             (name, typo)
@@ -984,7 +974,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected typos in shards: {offenders}')
 
     def test_sp12_through_sp20_spelling_errata_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         typos = [
             'harrassment', 'Harrassment', 'compamy', 'braod', 'attourney',
             'scrurrying', 'obained', 'frightrened', 'aggresssion', 'chariman'
@@ -998,7 +988,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected typos in shards: {offenders}')
 
     def test_ar01_through_ar05_articles_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         patterns = [
             'Even a expert',
             'giving a example',
@@ -1015,7 +1005,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertEqual(offenders, [], f'Found uncorrected article errors in shards: {offenders}')
 
     def test_gr01_gr02_grammar_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         entries_dir = Path(_entries_dir())
         unwanted = [
             'suffering for the effects of too much alcohol',
@@ -1033,7 +1023,7 @@ class LLASpellingErrataTests(unittest.TestCase):
         self.assertIn('use this at the end of letters to members of your family, close friends etc', (entries_dir / 'part-039.txt').read_text(encoding='utf-8'))
 
     def test_ca01_through_ca03_capitalization_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         entries_dir = Path(_entries_dir())
         unwanted = [
             'if you had followed my instructions, none of this would have happened.',
@@ -1083,7 +1073,7 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
     """Punctuation, quotes, encoding, and possessive corrections across corpus examples."""
 
     def test_single_quote_mismatches_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         unwanted = ['"Paris, Texas\'', '"empire\'']
         offenders = [(name, pat) for name, text in shards.items() for pat in unwanted if pat in text]
         self.assertEqual(offenders, [], f'Found uncorrected quote mismatches: {offenders}')
@@ -1091,7 +1081,7 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
         self.assertIn('The term "empire" is often <span class="nodeword">loosely</span> applied', shards['part-289.txt'])
 
     def test_missing_open_quote_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         unwanted = ['"I\'m off to work." Alright,']
         offenders = [(name, pat) for name, text in shards.items() for pat in unwanted if pat in text]
         self.assertEqual(offenders, [], f'Found uncorrected missing open quotes: {offenders}')
@@ -1099,12 +1089,12 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
             self.assertIn('"I\'m off to work." "Alright, have a <span class="nodeword">good</span> one."', shards[part])
 
     def test_latex_style_quotes_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         offenders = [name for name, text in shards.items() if '``' in text]
         self.assertEqual(offenders, [], f'Found uncorrected LaTeX `` quotes in shards: {offenders}')
 
     def test_encoding_errors_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         unwanted = ['D"rrie', 'Bj"rn']
         offenders = [(name, pat) for name, text in shards.items() for pat in unwanted if pat in text]
         self.assertEqual(offenders, [], f'Found uncorrected encoding errors: {offenders}')
@@ -1112,7 +1102,7 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
         self.assertIn('Former tennis <span class="nodeword">star</span> Björn Borg also attended', shards['part-475.txt'])
 
     def test_possessives_fixed(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         unwanted = [
             "womens' clothes",
             "womens' <span class=\"colloinexa\">basketball team</span>",
@@ -1137,12 +1127,12 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
         self.assertIn("he didn't chuck them in and hope for the best.", shards['part-045.txt'])
 
     def test_part102_spend_to_spent(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         self.assertNotIn("she wanted the money to be spend on local children's facilities.", shards['part-102.txt'])
         self.assertIn("she wanted the money to be spent on local children's facilities.", shards['part-102.txt'])
 
     def test_grammar_and_typo_fixes_20261123(self):
-        shards = _all_shard_texts(_entries_dir())
+        shards = shard_texts(PROJECT / 'entries')
         lla_text = (ROOT / 'dictionary' / 'lla' / 'extracted_lla.txt').read_text(encoding='utf-8')
 
         # 1. These decision -> These decisions
@@ -1185,10 +1175,7 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
 
     def test_content_bug_fixes_20261123_batch2(self):
         """Regression test for comparative, pronoun/preposition drop, and typo fixes."""
-        entries_dir = Path("dictionary/entries")
-        shards = {}
-        for shard_path in sorted(entries_dir.glob("part-*.txt")):
-            shards[shard_path.name] = shard_path.read_text(encoding="utf-8")
+        shards = shard_texts(PROJECT / 'entries')
 
         # 1. worse that someone hoped -> worse than someone hoped
         self.assertEqual(
@@ -1341,10 +1328,7 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
 
     def test_content_bug_fixes_20261123_batch3(self):
         """Regression test for infinitive tense, dropped auxiliaries, and comma spacing fixes."""
-        entries_dir = Path("dictionary/entries")
-        shards = {}
-        for shard_path in sorted(entries_dir.glob("part-*.txt")):
-            shards[shard_path.name] = shard_path.read_text(encoding="utf-8")
+        shards = shard_texts(PROJECT / 'entries')
 
         lla_text = Path("dictionary/lla/extracted_lla.txt").read_text(encoding="utf-8")
 
@@ -1424,10 +1408,7 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
 
     def test_content_bug_fixes_20261123_batch4(self):
         """Regression test for infinitive confusion, typos, dropped/transposed words, and a/an errors."""
-        entries_dir = Path("dictionary/entries")
-        shards = {}
-        for shard_path in sorted(entries_dir.glob("part-*.txt")):
-            shards[shard_path.name] = shard_path.read_text(encoding="utf-8")
+        shards = shard_texts(PROJECT / 'entries')
 
         # 1. not to fed -> not to feel
         self.assertEqual(
@@ -1579,10 +1560,7 @@ class CorpusPunctuationTypoTests(unittest.TestCase):
 
     def test_missed_duplicate_fixes_20261123(self):
         """Regression test for missed duplicates from commits 3ed2e92, c8ad511, and f5c0e0b."""
-        entries_dir = Path("dictionary/entries")
-        shards = {}
-        for shard_path in sorted(entries_dir.glob("part-*.txt")):
-            shards[shard_path.name] = shard_path.read_text(encoding="utf-8")
+        shards = shard_texts(PROJECT / 'entries')
 
         # 1. Ramses II: in 13,000 BC -> in the 13th century BC
         self.assertNotIn("in 13,000 BC</li>", shards["part-426.txt"])

@@ -98,12 +98,12 @@ class PropformsOutputTests(unittest.TestCase):
         }
         for key in cards:
             self.assertNotIn(key.casefold(), forbidden_cards_cf, f'Card key conflicts with @@@LINK: {key}')
+        allowed_targets = (cards.keys() | self.existing['pv_cards'] | self.existing['lu_cards']
+                           | self.existing['collo_cards'] | self.existing['prep_cards'])
         for src, target in links.items():
             self.assertNotIn(src.casefold(), forbidden_links_cf, f'Link key conflicts with existing corpus: {src}')
             self.assertNotIn(src.casefold(), cards_cf, f'Link key conflicts with card key: {src}')
-            self.assertIn(target, cards.keys() | self.existing['pv_cards'] | self.existing['lu_cards']
-                          | self.existing['collo_cards'] | self.existing['prep_cards'],
-                          f'Link target missing from jump cards: {src} -> {target}')
+            self.assertIn(target, allowed_targets, f'Link target missing from jump cards: {src} -> {target}')
             self.assertNotIn(target, links, f'Circular/chained link target: {src} -> {target}')
 
     def test_html_structure_of_jump_cards(self):

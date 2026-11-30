@@ -1,9 +1,12 @@
 """Regression tests for period spacing fixes (batch 02: 'word .' -> 'word.')."""
 from pathlib import Path
-import re
+import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+from content_test_source import shard_texts
+
 SHARD_DIR = ROOT / 'dictionary' / 'entries'
 LLA_PATH = ROOT / 'dictionary' / 'lla' / 'extracted_lla.txt'
 
@@ -34,18 +37,14 @@ class PeriodSpacingBatchTwoTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        # Read all shards once; keep as list of (filename, text) for speed.
-        cls.shards = [
-            (p.name, p.read_text(encoding='utf-8'))
-            for p in sorted(SHARD_DIR.glob('part-*.txt'))
-        ]
+        cls.shards = shard_texts(SHARD_DIR)
         cls.lla_text = LLA_PATH.read_text(encoding='utf-8')
 
     def test_old_strings_absent_from_shards(self):
         """Old 'word .' substrings must not appear anywhere in shard bodies."""
         for old, _new in SHARD_FIXES:
             with self.subTest(old=old):
-                hits = [name for name, text in self.shards if old in text]
+                hits = [name for name, text in self.shards.items() if old in text]
                 self.assertEqual(hits, [],
                     f"Old spaced phrase {old!r} still found in: {hits}")
 
@@ -53,7 +52,7 @@ class PeriodSpacingBatchTwoTests(unittest.TestCase):
         """Fixed 'word.' substrings must appear in at least one shard."""
         for _old, new in SHARD_FIXES:
             with self.subTest(new=new):
-                found = any(new in text for _name, text in self.shards)
+                found = any(new in text for text in self.shards.values())
                 self.assertTrue(found,
                     f"Fixed phrase {new!r} not found in any shard")
 
