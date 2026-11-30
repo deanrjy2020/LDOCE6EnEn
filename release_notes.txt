@@ -414,6 +414,10 @@ vYYYY.MM.DD (next release)
     - "Santa Clara ' s Redevelopment Agency" -> "Santa Clara's Redevelopment Agency" (5 处).
     - "A.' s finest rock band" -> "A.'s finest rock band".
 
+12. 修正 2 处交叉引用.
+    - "Butthead" 指向 "Beavis & Butthead" 的链接中, 将查找键里的 "&amp;" 写为 "&", 与目标词条的键一致. 保留显示文字和锚点.
+    - "Mark Antony" 的交叉引用原先指向 "Anthony, Susan B.", 现改为跳转到 "Antony, Mark" 并同步显示名称.
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
