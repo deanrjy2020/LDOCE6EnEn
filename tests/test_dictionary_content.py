@@ -575,7 +575,7 @@ class SentenceInitialStutterN005BatchTwoTests(unittest.TestCase):
 
 class SentenceInitialStutterN005BatchThreeTests(unittest.TestCase):
     """N005 Batch 3: sentence-initial duplicated topic/header stutter (47 items fixed,
-    skipped: Ce Ce idx=100, Chrys Chrys idx=111, Gordon Gordon idx=126)."""
+    with the Chrys example later synchronized across shards)."""
 
     SAMPLE_CHECKS = (
         # (shard_rel, bad_fragment, good_fragment_or_empty)
@@ -597,6 +597,9 @@ class SentenceInitialStutterN005BatchThreeTests(unittest.TestCase):
         ('dictionary/entries/part-258.txt',
          '· </span>Restrictive practices Restrictive practices',
          '· </span>Restrictive practices, in the form'),
+        ('dictionary/entries/part-267.txt',
+         '· </span>Chrys Chrys recommends',
+         '· </span>Chrys recommends a healthy dose of <span class="colloinexa">fresh</span> lemon'),
         ('dictionary/entries/part-268.txt',
          '· </span>Shocked Shocked',
          '· </span>Shocked '),
@@ -631,9 +634,6 @@ class SentenceInitialStutterN005BatchThreeTests(unittest.TestCase):
         ('dictionary/entries/part-234.txt',
          '· </span>Ce Ce',
          ''),  # presence check below
-        ('dictionary/entries/part-267.txt',
-         '· </span>Chrys Chrys',
-         ''),  # presence check below
         ('dictionary/entries/part-301.txt',
          '· </span>Gordon Gordon',
          ''),  # presence check below
@@ -642,7 +642,6 @@ class SentenceInitialStutterN005BatchThreeTests(unittest.TestCase):
     # Proper names that must still be present (skipped intentionally)
     PRESERVED_DOUBLES = {
         'dictionary/entries/part-234.txt': '· </span>Ce Ce',
-        'dictionary/entries/part-267.txt': '· </span>Chrys Chrys',
         'dictionary/entries/part-301.txt': '· </span>Gordon Gordon',
     }
 

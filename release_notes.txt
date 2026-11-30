@@ -322,6 +322,80 @@ vYYYY.MM.DD (next release)
 
 9. 恢复 "comma" 释义中逗号符号前的空格 (11 处), 使符号和周围文字分开显示.
 
+10. 修复 117 处例句的句首重复 (N005, 共 71 个不同句子, 涉及 82 个分片).
+    删除重复的单词或短语, 保留句首大写及词头和搭配高亮.
+    - abortion (part-001.txt:14612). "Legal abortion Legal abortion in Britain ..." -> "Legal abortion in Britain ...".
+    - accounting (part-003.txt:15709). "Accounting Theory Accounting theory is conventionally ..." -> "Accounting theory is conventionally ..." (3 处).
+    - accounting (part-003.txt:16471). "Commitment accounting Commitment accounting is much ..." -> "Commitment accounting is much ..." (2 处).
+    - accounting (part-003.txt:16495). "Fund accounting Fund accounting is a ..." -> "Fund accounting is a ...".
+    - acoustics (part-004.txt:14238). "Room acoustics Room acoustics can completely ..." -> "Room acoustics can completely ...".
+    - agency (part-009.txt:2954). "Employment agencies Employment agencies used to ..." -> "Employment agencies used to ...".
+    - animal (part-015.txt:15914). "Molluscs Molluscs belong to ..." -> "Molluscs belong to ..." (7 处).
+    - asset (part-023.txt:16526). "Fixed Assets Fixed assets capitalised during ..." -> "Fixed assets capitalised during ..." (9 处).
+    - babyhood (part-028.txt:10029). "Crying Crying is a ..." -> "Crying is a ...".
+    - bark (part-033.txt:3484). "Wood and bark Wood and bark are essential ..." -> "Wood and bark are essential ...".
+    - based (part-033.txt:19740). "Geographically based organisations Geographically based organisations such as ..." -> "Geographically based organisations such as ...".
+    - bass (part-034.txt:5927). "Ostinatos Ostinatos occur as ..." -> "Ostinatos occur as ...".
+    - brandy (part-052.txt:12882). "Orange rum butter Orange rum butter is a ..." -> "Orange rum butter is a ..." (3 处).
+    - brandy butter (part-052.txt:12962). "Orange rum butter Orange rum butter is a ..." -> "Orange rum butter is a ...".
+    - break (part-053.txt:2409). "Humour Humour can be ..." -> "Humour can be ..." (3 处).
+    - call (part-062.txt:17755). "Unsupervised Learning Unsupervised learning is sometimes ..." -> "Unsupervised learning is sometimes ...".
+    - college (part-088.txt:7756). "Sixth form colleges Sixth form colleges are separate ..." -> "Sixth form colleges are separate ...".
+    - college (part-088.txt:7758). "Tertiary colleges Tertiary colleges combine the ..." -> "Tertiary colleges combine the ..." (2 处).
+    - combination (part-089.txt:7083). "Systematic Cleaning Systematic cleaning is the ..." -> "Systematic cleaning is the ...".
+    - communication (part-091.txt:8055). "Computer Services Computer Services provide a ..." -> "Computer Services provide a ...".
+    - conduction (part-096.txt:8068). "Steaming Steaming is another ..." -> "Steaming is another ...".
+    - covenant (part-108.txt:15539). "Positive covenants Positive covenants don't run ..." -> "Positive covenants don't run ...".
+    - crop (part-113.txt:479). "Plantations plantations had an excellent ..." -> "Plantations had an excellent ..." (2 处).
+    - cryptographer (part-114.txt:19425). "Secret-Key Cryptography Secret-key cryptography involves the ..." -> "Secret-key cryptography involves the ..." (3 处).
+    - dairy cattle (part-118.txt:14999). "Kale Kale is grown ..." -> "Kale is grown ...".
+    - depressive (part-128.txt:12). "Antidepressants Antidepressants with sedative ..." -> "Antidepressants with sedative ...".
+    - digestion (part-132.txt:9893). "Incisor digestion Incisor digestion complements the ..." -> "Incisor digestion complements the ...".
+    - discharge (part-135.txt:7904). "Vaginal discharge Vaginal discharge is one ..." -> "Vaginal discharge is one ...".
+    - Down's syndrome (part-145.txt:18331). "Gareth Gareth was a ..." -> "Gareth was a ..." (原转录中的口吃重复).
+    - ear (part-152.txt:15757). "Garda Garda is a ..." -> "Garda is a ..." (6 处).
+    - educational (part-155.txt:8589). "HENLEY-NEDERLAND Henley-Nederland is an ..." -> "Henley-Nederland is an ..." (3 处).
+    - employee (part-159.txt:9796). "Employee trusts Employee trusts have increased ..." -> "Employee trusts have increased ...".
+    - examiner (part-168.txt:226). "External examiners External examiners work very ..." -> "External examiners work very ...".
+    - excuse (part-169.txt:4595). "Queries and Disputes Queries and disputes provide the ..." -> "Queries and disputes provide the ...".
+    - expenditure (part-170.txt:10740). "Research and development Research and development expenditure is ..." -> "Research and development expenditure is ...".
+    - farming (part-176.txt:11528). "Livestock Livestock farming has ..." -> "Livestock farming has ...".
+    - feint (part-179.txt:767). "Disguise Disguise your steps ..." -> "Disguise your steps ...".
+    - flexible (part-187.txt:4954). "Role Play Role play is one ..." -> "Role play is one ..." (2 处).
+    - fusion (part-200.txt:1469). "Nuclear Fusion Nuclear fusion - the ..." -> "Nuclear fusion - the ...".
+    - glance (part-208.txt:4085). "Ellingham Diagrams Ellingham diagrams show at ..." -> "Ellingham diagrams show at ...".
+    - goal (part-210.txt:11911). "Project Management Project management is concerned ..." -> "Project management is concerned ...".
+    - gunnery (part-220.txt:10612). "Nuln Nuln is famous ..." -> "Nuln is famous ...".
+    - improve (part-247.txt:15635). "Hydraulic Fracturing Hydraulic fracturing is a ..." -> "Hydraulic fracturing is a ..." (2 处).
+    - individual (part-251.txt:7213). "Personality Personality can be ..." -> "Personality can be ...".
+    - industry (part-251.txt:15023). "Price competition Price competition occurs in ..." -> "Price competition occurs in ..." (5 处).
+    - juice (part-267.txt:1687). "Chrys Chrys recommends a ..." -> "Chrys recommends a ...".
+    - lien (part-281.txt:13156). "Inventory Financing Inventory financing is commonly ..." -> "Inventory financing is commonly ...".
+    - literary (part-285.txt:15473). "Form criticism Form criticism is concerned ..." -> "Form criticism is concerned ...".
+    - merit (part-306.txt:20805). "Puisieulx Puisieulx is the ..." -> "Puisieulx is the ...".
+    - nonverbal (part-331.txt:11294). "Observing behaviour Observing behaviour is easy ..." -> "Observing behaviour is easy ..." (2 处).
+    - on (part-340.txt:8302). "Processing Processing have got ..." -> "Processing have got ..." (3 处).
+    - one (part-341.txt:530). "Accommodation Accommodation is in ..." -> "Accommodation is in ..." (3 处).
+    - PE (part-359.txt:4891). "Learning Learning is at ..." -> "Learning is at ...".
+    - pigmentation (part-367.txt:17136). "Melanism Melanism is an ..." -> "Melanism is an ...".
+    - Plasticine (part-371.txt:7541). "Plasticine Plasticine is an ..." -> "Plasticine is an ...".
+    - previous (part-384.txt:5645). "Partnership Pals Partnership pals are often ..." -> "Partnership pals are often ...".
+    - prodigy (part-387.txt:9411). "Child prodigies CHILD prodigies like Nicholas ..." -> "Child prodigies like Nicholas ...".
+    - prospect (part-390.txt:21262). "Employment Prospects Employment prospects are excellent, ..." -> "Employment prospects are excellent, ..." (2 处).
+    - publishing (part-393.txt:14083). "Primary Primary publishing remains ..." -> "Primary publishing remains ...".
+    - purpose-built (part-395.txt:10650). "Shopping centres Shopping centres are purpose-built ..." -> "Shopping centres are purpose-built ...".
+    - receivable (part-405.txt:6558). "Turnover Turnover comprises amounts ..." -> "Turnover comprises amounts ...".
+    - recoil (part-406.txt:3211). "They they do not recoil ..." -> "They do not recoil ...".
+    - sell (part-440.txt:7398). "Vending machines Vending machines usually sell ..." -> "Vending machines usually sell ...".
+    - soil (part-463.txt:7497). "Clay Soils Clay soils undergo a ..." -> "Clay soils undergo a ...".
+    - tantrum (part-498.txt:13843). "Temper tantrums Temper tantrums are commonly ..." -> "Temper tantrums are commonly ...".
+    - thanks (part-505.txt:3712). "Special thanks Special thanks from Link ..." -> "Special thanks from Link ...".
+    - transit (part-519.txt:8000). "Colonic transit time Colonic transit time was assessed ..." -> "Colonic transit time was assessed ..." (2 处).
+    - transit (part-519.txt:8076). "Orocaecal transit time Orocaecal transit time was measured ..." -> "Orocaecal transit time was measured ...".
+    - unpleasant (part-532.txt:2373). "Avoidance Learning Avoidance learning occurs when ..." -> "Avoidance learning occurs when ..." (2 处).
+    - urethra (part-535.txt:142). "Urethritis Urethritis simply means ..." -> "Urethritis simply means ...".
+    - yeast infection (part-562.txt:20877). "Thrush Thrush is caused ..." -> "Thrush is caused ...".
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:

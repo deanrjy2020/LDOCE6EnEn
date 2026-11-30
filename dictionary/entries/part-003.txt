@@ -15706,7 +15706,7 @@ accounting
 <span class="entry">
 <span class="popheader popexa">EXAMPLES FROM THE CORPUS</span>
 <ul class="exas">
-<li><span class="nodeword">Accounting</span> Theory Accounting theory is conventionally concerned with financial accounting, i.e. with accounting to external providers of finance.</li>
+<li><span class="nodeword">Accounting</span> theory is conventionally concerned with financial accounting, i.e. with accounting to external providers of finance.</li>
 <li>Academic, or theoretical, discourse is not privileged but is instead a form of <span class="nodeword">accounting</span> which uses abstraction to illuminate.</li>
 <li>However, these have been excluded, pending the results of a fundamental review of capital <span class="nodeword">accounting</span>.</li>
 <li>In order to deal with the problems of budgeting for this it is necessary to know something of company financial and cost <span class="nodeword">accounting</span>.</li>
@@ -16462,16 +16462,16 @@ accounting
 <span class="example"><span class="neutral">· </span>With his support and encouragement I took my first somewhat unsteady steps towards the production of a unit in <span class="colloinexa">financial accounting</span>.</span>
 <span class="example"><span class="neutral">· </span>It is also important to note, at the outset, the distinction between <span class="colloinexa">financial accounting</span> and management accounting.</span>
 <span class="example"><span class="neutral">· </span>In order to deal with the problems of budgeting for this it is necessary to know something of company <span class="colloinexa">financial</span> and cost <span class="colloinexa">accounting</span>.</span>
-<span class="example"><span class="neutral">· </span><span class="colloinexa">Accounting</span> Theory Accounting theory is conventionally concerned with <span class="colloinexa">financial</span> accounting, i.e. with accounting to external providers of finance.</span></div></span></span><span class="section">
+<span class="example"><span class="neutral">· </span><span class="colloinexa">Accounting theory</span> is conventionally concerned with <span class="colloinexa">financial</span> accounting, i.e. with accounting to external providers of finance.</span></div></span></span><span class="section">
 <span class="secheading">NOUN</span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">cash</span></span>
 <div class="content">
 <span class="example"><span class="neutral">· </span>Thus the recognition occurs one step earlier than under <span class="colloinexa">cash accounting</span>.</span>
 <span class="example"><span class="neutral">· </span>For example, one organization might adopt budgetary <span class="colloinexa">accounting, cash</span> accounting and fund accounting simultaneously.</span>
-<span class="example"><span class="neutral">· </span>Commitment <span class="colloinexa">accounting</span> Commitment accounting is much less widely adopted in practice than either <span class="colloinexa">cash</span> accounting or accruals accounting.</span></div></span>
+<span class="example"><span class="neutral">· </span>Commitment <span class="colloinexa">accounting</span> is much less widely adopted in practice than either <span class="colloinexa">cash</span> accounting or accruals accounting.</span></div></span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">commitment</span></span>
 <div class="content">
-<span class="example"><span class="neutral">· </span><span class="colloinexa">Commitment accounting</span> Commitment accounting is much less widely adopted in practice than either cash accounting or accruals accounting.</span>
+<span class="example"><span class="neutral">· </span><span class="colloinexa">Commitment accounting</span> is much less widely adopted in practice than either cash accounting or accruals accounting.</span>
 <span class="example"><span class="neutral">· </span>Because this is its primary function, <span class="colloinexa">commitment accounting</span> concentrates on orders issued.</span></div></span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">cost</span></span>
 <div class="content">
@@ -16492,7 +16492,7 @@ accounting
 <div class="content">
 <span class="example"><span class="neutral">· </span>Let us now examine the published accounts of a simplified local authority to see the effects of adopting <span class="colloinexa">fund accounting</span>.</span>
 <span class="example"><span class="neutral">· </span>Although the concept of <span class="colloinexa">fund accounting</span> is relatively simple, specific applications of it can be difficult to understand.</span>
-<span class="example"><span class="neutral">· </span><span class="colloinexa">Fund accounting</span> Fund accounting is a practice we were introduced to in Chapter 7.</span>
+<span class="example"><span class="neutral">· </span><span class="colloinexa">Fund accounting</span> is a practice we were introduced to in Chapter 7.</span>
 <span class="example"><span class="neutral">· </span>For example, one organization might adopt budgetary <span class="colloinexa">accounting</span>, cash accounting and <span class="colloinexa">fund</span> accounting simultaneously.</span>
 <span class="example"><span class="neutral">· </span>Their accounts look very different from the nationalized industries because they adopt budgetary <span class="colloinexa">accounting</span> and also because they adopt <span class="colloinexa">fund</span> accounting.</span>
 <span class="example"><span class="neutral">· </span>Therefore, we will postpone discussion of them until the section on <span class="colloinexa">fund accounting</span>.</span></div></span>

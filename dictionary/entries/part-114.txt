@@ -19422,7 +19422,7 @@ cryptographer
 <li>Clearly, one advantage of public-key <span class="nodeword">cryptography</span> is that no one can figure out the private key from the corresponding public key.</li>
 <li>Furthermore, public-key <span class="nodeword">cryptography</span> can be used for sender authentication, known as digital signatures.</li>
 <li>Public-Key <span class="nodeword">Cryptography</span> A more powerful form of cryptography involves the use of public keys.</li>
-<li>Secret-Key <span class="nodeword">Cryptography</span> Secret-key cryptography involves the use of a shared key for both encryption by the transmitter and decryption by the receiver.</li>
+<li><span class="nodeword">Secret-key</span> cryptography involves the use of a shared key for both encryption by the transmitter and decryption by the receiver.</li>
 <li>The potential commercial and military applications of quantum <span class="nodeword">cryptography</span> are breathtaking.</li>
 <li>These are the basics of single-key <span class="nodeword">cryptography</span>.</li>
 <li>Zimmermann was the target of a federal investigation for his role in creating a publicly available <span class="nodeword">cryptography</span> program called Pretty Good Privacy.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
@@ -19522,7 +19522,7 @@ cryptography
 <li>Clearly, one advantage of public-key <span class="nodeword">cryptography</span> is that no one can figure out the private key from the corresponding public key.</li>
 <li>Furthermore, public-key <span class="nodeword">cryptography</span> can be used for sender authentication, known as digital signatures.</li>
 <li>Public-Key <span class="nodeword">Cryptography</span> A more powerful form of cryptography involves the use of public keys.</li>
-<li>Secret-Key <span class="nodeword">Cryptography</span> Secret-key cryptography involves the use of a shared key for both encryption by the transmitter and decryption by the receiver.</li>
+<li><span class="nodeword">Secret-key</span> cryptography involves the use of a shared key for both encryption by the transmitter and decryption by the receiver.</li>
 <li>The potential commercial and military applications of quantum <span class="nodeword">cryptography</span> are breathtaking.</li>
 <li>These are the basics of single-key <span class="nodeword">cryptography</span>.</li>
 <li>Zimmermann was the target of a federal investigation for his role in creating a publicly available <span class="nodeword">cryptography</span> program called Pretty Good Privacy.</li></ul></span></div> <span class="popup-button" onclick="d8018d6852bc49e3b3e655364cf1439c.showAtLink(this)">word sets</span>
