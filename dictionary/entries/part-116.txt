@@ -9638,13 +9638,13 @@ cursor
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">place</span></span>
 <div class="content">
 <span class="example"><span class="neutral">· </span>The mouse pointer can be used to <span class="colloinexa">place</span> the text <span class="colloinexa">cursor</span> anywhere on the document and also to activate menus and commands.</span>
-<span class="example"><span class="neutral">· </span>Press Home Home up arrow. 2. <span class="colloinexa">Place</span> the <span class="colloinexa">cursor</span> on the word origin in the first paragraph.</span>
+<span class="example"><span class="neutral">· </span>Press Home up arrow. 2. <span class="colloinexa">Place</span> the <span class="colloinexa">cursor</span> on the word origin in the first paragraph.</span>
 <span class="example"><span class="neutral">· </span>Do this on the entry line by <span class="colloinexa">placing</span> the <span class="colloinexa">cursor</span> at each cell reference in turn and pressing F4.</span>
 <span class="example"><span class="neutral">· </span>Press Enter twice to <span class="colloinexa">place</span> the <span class="colloinexa">cursor</span> on the Type of Forms option. 7.</span>
 <span class="example"><span class="neutral">· </span>Alterations made by <span class="colloinexa">placing</span> the <span class="colloinexa">cursor</span> between two such embedded marks will conform with those instructions.</span>
 <span class="example"><span class="neutral">· </span>But if you <span class="colloinexa">place</span> the <span class="colloinexa">cursor</span> on a word, double-clicking the mouse highlights that word.</span>
 <span class="example"><span class="neutral">· </span>Press F4 to <span class="colloinexa">place</span> the <span class="colloinexa">cursor</span> on the indented position. 5.</span>
-<span class="example"><span class="neutral">· </span>Press Home Home up arrow to <span class="colloinexa">place</span> the <span class="colloinexa">cursor</span> at the beginning of the document. 5.</span></div></span>
+<span class="example"><span class="neutral">· </span>Press Home up arrow to <span class="colloinexa">place</span> the <span class="colloinexa">cursor</span> at the beginning of the document. 5.</span></div></span>
 <span class="collocate"><span onclick="d8018d6852bc49e3b3e655364cf1439c.toggle(this)" class="expandable"><span class="arrow">►</span>&nbsp;<span class="colloc collo">use</span></span>
 <div class="content">
 <span class="example"><span class="neutral">· </span>This is placed between two staves and moved to wherever you want it by <span class="colloinexa">using</span> the <span class="colloinexa">cursor</span> keys.</span>

@@ -6147,7 +6147,7 @@ processor
 <span class="example"><span class="neutral">· </span>This removes a lot of work from the <span class="colloinexa">main processor</span> which no longer has to bother with keyboard scanning, buffering, etc.</span>
 <span class="example"><span class="neutral">· </span>This has its own 80188 <span class="colloinexa">processor</span> on-board, so the cache relieves the <span class="colloinexa">main</span> processor of some of the donkey work.</span>
 <span class="example"><span class="neutral">· </span>The speed of the <span class="colloinexa">main processor</span> still has more effect on spreadsheet applications than the coprocessor.</span>
-<span class="example"><span class="neutral">· </span>When the coprocessor has finished its' task it passes the result to the <span class="colloinexa">main processor</span>.</span>
+<span class="example"><span class="neutral">· </span>When the coprocessor has finished its task it passes the result to the <span class="colloinexa">main processor</span>.</span>
 <span class="example"><span class="neutral">· </span>All very nice in theory but there are delays in passing information between coprocessor and <span class="colloinexa">main processor</span>.</span>
 <span class="example"><span class="neutral">· </span>The larger of the two chips fits in the <span class="colloinexa">main processor</span> socket, the smaller in the coprocessor socket.</span>
 <span class="example"><span class="neutral">· </span>The larger <span class="colloinexa">processor</span> fits in the <span class="colloinexa">main</span> processor slot the smaller in the coprocessor slot. 6.</span>

@@ -230,7 +230,7 @@ vYYYY.MM.DD (next release)
    - "year" (r052491). GRAMMAR / "Patterns with year" / "a year" (1 处).
    - "young" (r052585). THESAURUS 按钮展开区 / "when you are young" / "adolescence" (1 处), THESAURUS 正文框 / "when you are young" / "adolescence" (1 处).
 
-7. 修复 85 处语料标题或术语与后文粘连的问题. 标题或术语后加冒号, "Base artwork" 的两处术语释义沿用原文的 " - " 分隔符.
+7. 修复 85 处语料标题或术语与后文粘连的问题. 标题或术语后加冒号, "Base artwork" 的两处术语释义补入 " - " 分隔符, 与在线印刷术语表中同一句的写法一致 (https://www.tradulex.com/Glossaries/Bosshard_gloss_eng.htm).
    "feature" 中 "Most outstanding" 前的断句, "medium" 中第二个 "Speech" 前的断句, 以及 "lock" 和 "lockable" 的日期断句尚未核实. 这些位置保留原文.
    COLLOCATIONS FROM THE CORPUS (77 处)
    - "administrative" (r000555). "Public and administrative law Law can" -> "Public and administrative law: Law can".
@@ -395,6 +395,24 @@ vYYYY.MM.DD (next release)
     - unpleasant (part-532.txt:2373). "Avoidance Learning Avoidance learning occurs when ..." -> "Avoidance learning occurs when ..." (2 处).
     - urethra (part-535.txt:142). "Urethritis Urethritis simply means ..." -> "Urethritis simply means ...".
     - yeast infection (part-562.txt:20877). "Thrush Thrush is caused ..." -> "Thrush is caused ...".
+
+11. 修复 37 处例句中的语法、拼写、重复词、标点和专名截断问题, 涉及 27 个分片. 下列次数按修改的例句位置统计.
+    - "borrow more money that you can afford" -> "borrow more money than you can afford" (5 处).
+    - "deny that have used racial profiling" -> "deny that they have used racial profiling" (2 处).
+    - "These decision now seem misguided" -> "These decisions now seem misguided" (2 处).
+    - "he's a old pro" -> "he's an old pro".
+    - "upgrade its's technology" -> "upgrade its technology".
+    - "finished its' task" -> "finished its task".
+    - "Middlesborough General" -> "Middlesbrough General" (5 处).
+    - "let go at AT." -> "let go at AT&T." (4 处).
+    - "cutbacks at AT&." -> "cutbacks at AT&T.".
+    - "press Home Home up arrow to ..." -> "press Home up arrow to ..." (2 处).
+    - "Press Home Home up arrow. 2. ..." -> "Press Home up arrow. 2. ...".
+    - "Press Home Home down arrow to ..." -> "Press Home down arrow to ...".
+    - "Chris Chris was nearly 5" -> "Chris was nearly 5" (2 处).
+    - "upper upper echelons" -> "upper echelons" (3 处).
+    - "Santa Clara ' s Redevelopment Agency" -> "Santa Clara's Redevelopment Agency" (5 处).
+    - "A.' s finest rock band" -> "A.'s finest rock band".
 
 v2026.11.28
 
