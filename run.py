@@ -90,10 +90,12 @@ def main():
     actions = parser.add_mutually_exclusive_group()
     actions.add_argument('--build', action='store_true', help='Merge current dictionary shards, pack and verify MDX')
     actions.add_argument('--setup', action='store_true', help='Create/check the locked environment offline')
+    actions.add_argument('--eudic-test', action='store_true', help='Test lookup and link navigation in the locally installed Eudic')
     actions.add_argument('--pack', action='store_true', help=argparse.SUPPRESS)
     actions.add_argument('--unpack', action='store_true', help=argparse.SUPPRESS)
     actions.add_argument('--verify', action='store_true', help=argparse.SUPPRESS)
     parser.add_argument('--test', action='store_true', help='Run all test suites before building if --build is also given')
+    parser.add_argument('--eudic-exe', type=input_path, help='Override the Eudic executable for --eudic-test')
 
     parser.add_argument('input', nargs='?', type=input_path, help=argparse.SUPPRESS)
     parser.add_argument('--file', type=input_path, help=argparse.SUPPRESS)
@@ -104,14 +106,23 @@ def main():
     args = parser.parse_args()
     if args.update_md5 and not args.build:
         parser.error('--update-md5 requires --build')
-    other_action = args.setup or args.pack or args.unpack or args.verify
+    if args.eudic_exe is not None and not args.eudic_test:
+        parser.error('--eudic-exe requires --eudic-test')
+    other_action = args.setup or args.pack or args.unpack or args.verify or args.eudic_test
     if args.test and other_action:
         parser.error('--test can only be combined with --build')
     if not (args.test or args.build or other_action):
-        parser.error('Specify an action: --test, --build, or --setup')
+        parser.error('Specify an action: --test, --build, --setup, or --eudic-test')
     if args.reference is not None and args.no_reference:
         parser.error('--reference and --no-reference cannot be combined')
     is_build = args.build or args.pack
+
+    if args.eudic_test:
+        if (args.file is not None or args.output is not None or args.input is not None
+                or args.reference is not None or args.no_reference):
+            parser.error('--eudic-test does not accept dictionary build options')
+        from tests.eudic.eudic_test import run_eudic_test
+        return run_eudic_test(ROOT, args.eudic_exe)
 
     env = {**os.environ, 'PYTHONUTF8': '1'}
     if args.setup:

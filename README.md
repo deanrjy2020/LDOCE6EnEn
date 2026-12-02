@@ -59,6 +59,19 @@ python tests/smoke.py .
 
 依赖版本固定, 初始化仅使用离线 wheel; 无需激活虚拟环境. 未执行 Git 提交或推送.
 
+### 本地欧路查词和跳转测试
+
+在欧路中导入并启用要测的词典后, 从仓库根目录在 Git Bash 运行:
+
+```bash
+python run.py --eudic-test
+```
+
+此命令使用本机的欧路和已导入的词典, 跳过安装和文件复制.
+如果欧路装在自定义路径, 加 `--eudic-exe 'C:/path/to/eudic.exe'`.
+测试在同一个欧路窗口里连续查词和点击链接. 截图和 `summary.json` 保存在 `build/eudic-local/navigation/`.
+这条命令是 local run. 每日 regular run 和手动或 push 触发的 triggered run 见 [欧路渲染测试说明](tests/eudic/README.txt).
+
 ## Bugfix workflow
 
 1. Edit the relevant TXT bodies in dictionary/entries/part-xxx.txt.
