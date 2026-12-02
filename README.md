@@ -353,6 +353,14 @@ UNVERIFIED: 未做实际 Eudic 检查, 未逐项验证全部跨记录引用和�
   - `:` 属于 Thesaurus 既有结构体例, 不修改.
   - `;`, `!`, `?` 仍待分类处理.
 
+### 22. set-to 词条中指向 set1 的交叉引用
+
+来源: 2026-12-01 审阅及后续复核. 决定不修复, 保留原状.
+
+- 位置: `part-444.txt:1373` (词条 `set-to`, r041566).
+- 当前原文: `<span class="crossref"><span class="neutral"> →</span><span class="reflex"> set to</span><a href="entry://set#6504937708254a64972bf4d4ccdfcc9d_set_1"> <span class="refhwd"><span class="neutral">at </span>set</span><span class="refhomnum">1</span></a></span>`
+- 不修复原因: `set` 动词词条 (`set_1`) 中虽无对应的 `set to` 义项, 但该交叉引用为原版词典既有内容, 决定保留原状, 不删除或改写.
+
 ## Version date
 
 `version.txt` is tracked in Git and contains one date, for example `2026.11.10`. It controls the output folder version and MDX CreationDate (`2026-11-10`). Log filenames use the same version date; log headers retain the actual run timestamp. Missing, malformed or impossible version dates fail the build, including builds with explicit --output.

@@ -431,6 +431,11 @@ vYYYY.MM.DD (next release)
     - "bulgur wheat" /ˈbʌlgɑː wiːt $ -gɑːr/
     - "choux pastry" /ˌʃuː ˈpeɪstri/
 
+16. 修正审阅发现的例句、释义和交叉引用问题.
+    - 修正 "cryptography" 的两处语料例句高亮, 将高亮标记移到词头.
+    - 修正 7 处拼写 (含重复例句).
+    - 修正 "rip-off", "trail", "eye", "cross", "pitch" 和 "run-off" 的交叉引用义项及编号.
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
