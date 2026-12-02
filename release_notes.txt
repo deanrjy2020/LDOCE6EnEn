@@ -418,6 +418,8 @@ vYYYY.MM.DD (next release)
     - "Butthead" 指向 "Beavis & Butthead" 的链接中, 将查找键里的 "&amp;" 写为 "&", 与目标词条的键一致. 保留显示文字和锚点.
     - "Mark Antony" 的交叉引用原先指向 "Anthony, Susan B.", 现改为跳转到 "Antony, Mark" 并同步显示名称.
 
+13. 交换英音和美音的喇叭图标颜色. 英音用红色, 美音用蓝色.
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:

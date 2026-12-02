@@ -165,6 +165,14 @@ ul.exas li{font-style:italic;color:blue}
 .grambox .heading.newline{background-color:#6cd0f6}
 img[src*="spkr_"]{max-height:1em;margin-bottom:-3px;margin-right:2px}
 img[src*="spkr_g"]{max-height:.7em;margin-bottom:0}
+/*
+ * The MDD's spkr_r.png contains the blue icon and spkr_b.png the red icon.
+ * Use the red icon for British audio and the blue icon for American audio.
+ * If a future MDD rebuild swaps the two PNG contents under the same paths,
+ * remove both rules below so the entries use their original image references.
+ */
+a[href^="sound://hwd/bre/"] > img[src$="spkr_r.png"]{content:url("img/spkr_b.png")}
+a[href^="sound://hwd/ame/"] > img[src$="spkr_b.png"]{content:url("img/spkr_r.png")}
 .chwd{margin-top:10px}
 .chwd a{display:inline-block;background-color:green;color:white;padding-top:2px;padding-bottom:3px;padding-left:5px;padding-right:5px;margin-bottom:3px;text-decoration:none;font-size:80%;border-radius:2px}
 .chwd .hw{color:white}
