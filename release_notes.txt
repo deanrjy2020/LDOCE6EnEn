@@ -420,6 +420,12 @@ vYYYY.MM.DD (next release)
 
 13. 交换英音和美音的喇叭图标颜色. 英音用红色, 美音用蓝色.
 
+14. 修正 10 处交叉引用的落点.
+    - "additional" 和 "extra" 直达 "more" 的数量 Thesaurus.
+    - "celebrity", "great", "legend", "name", "personality" 和 "superstar" 直达 "star" 的 "a famous person" Thesaurus.
+    - "gift" 的交叉引用直达 "present" 的礼物义项. 该义项没有对应 Thesaurus, 使用普通交叉引用.
+    - "Third Reading" 直达 "bill" 的法案义项.
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
