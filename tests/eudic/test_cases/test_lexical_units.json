@@ -1,0 +1,181 @@
+[
+  {
+    "name": "have to modal construction",
+    "steps": [
+      {
+        "action": "search",
+        "text": "have to",
+        "entry": "have to",
+        "visible": "have to do something (also have got to do something especially British English) at have"
+      },
+      {
+        "action": "click",
+        "text": "have to do something (also have got to do something especially British English) at have",
+        "entry": "have",
+        "visible": "have to do something",
+        "visibleText": [
+          "if you have to do something, you must do it because it is necessary or because someone makes you do it"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "have to yourself uses the sharing senses",
+    "steps": [
+      {
+        "action": "search",
+        "text": "have to yourself",
+        "entry": "have all to yourself",
+        "alternateEntry": "have to yourself",
+        "visible": [
+          "have something (all) to yourself at yourself",
+          "have (got) something/somebody (all) to yourself at have"
+        ],
+        "visibleText": [
+          "if you have something to yourself, you do not have to share it with anyone else",
+          "if you have a place, time, or person all to yourself, you do not have to share them with anyone else"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "have (got) something/somebody (all) to yourself at have",
+        "entry": "have",
+        "visible": "have (got) something/somebody (all) to yourself",
+        "visibleText": [
+          "if you have a place, time, or person all to yourself, you do not have to share them with anyone else"
+        ]
+      },
+      {
+        "action": "search",
+        "text": "have to yourself",
+        "entry": "have all to yourself",
+        "alternateEntry": "have to yourself",
+        "visible": [
+          "have something (all) to yourself at yourself",
+          "have (got) something/somebody (all) to yourself at have"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "have something (all) to yourself at yourself",
+        "entry": "yourself",
+        "visible": "have something (all) to yourself",
+        "visibleText": [
+          "if you have something to yourself, you do not have to share it with anyone else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "answer aliases share the full slash card",
+    "steps": [
+      {
+        "action": "search",
+        "text": "answer a call",
+        "entry": "answer the phone/a call/the door",
+        "alternateEntry": "answer a call",
+        "visible": "answer the phone/a call/the door at answer",
+        "visibleText": [
+          "to pick up the telephone and speak when it rings or open the door when someone knocks or rings the bell"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "answer the phone/a call/the door at answer",
+        "entry": "answer",
+        "visible": " to pick up the telephone and speak when it rings or open the door when someone knocks or rings the bell"
+      },
+      {
+        "action": "search",
+        "text": "answer the door",
+        "entry": "answer the phone/a call/the door",
+        "alternateEntry": "answer the door",
+        "visible": "answer the phone/a call/the door at answer",
+        "visibleText": [
+          "to pick up the telephone and speak when it rings or open the door when someone knocks or rings the bell"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "answer the phone/a call/the door at answer",
+        "entry": "answer",
+        "visible": " to pick up the telephone and speak when it rings or open the door when someone knocks or rings the bell"
+      }
+    ]
+  },
+  {
+    "name": "percent aliases reach adjective and noun senses",
+    "steps": [
+      {
+        "action": "search",
+        "text": "5 percent",
+        "entry": "5 percent/5%/10 percent/10%",
+        "alternateEntry": "5 percent",
+        "visible": "5 percent (5%)/10 percent (10%) etc at percent",
+        "visibleText": [
+          "equal to five, ten etc parts out of a total of 100 parts",
+          "an amount equal to five, ten etc parts out of a total of 100 parts"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "5 percent (5%)/10 percent (10%) etc at percent",
+        "entry": "percent",
+        "visible": "\u00a0a 10% increase in house prices",
+        "clickIndex": 1
+      },
+      {
+        "action": "search",
+        "text": "5%",
+        "entry": "5 percent/5%/10 percent/10%",
+        "alternateEntry": "5%",
+        "visible": "5 percent (5%)/10 percent (10%) etc at percent",
+        "visibleText": [
+          "equal to five, ten etc parts out of a total of 100 parts",
+          "an amount equal to five, ten etc parts out of a total of 100 parts"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "5 percent (5%)/10 percent (10%) etc at percent",
+        "entry": "percent",
+        "visible": "\u00a0The bank charges interest at 14%.",
+        "clickIndex": 2
+      }
+    ]
+  },
+  {
+    "name": "a head card and ahead entry coexist",
+    "steps": [
+      {
+        "action": "search",
+        "text": "a head",
+        "entry": "a head",
+        "visible": "a head/per head at head",
+        "visibleText": [
+          "for each person"
+        ],
+        "alternateEntry": "ahead"
+      },
+      {
+        "action": "click",
+        "text": "a head/per head at head",
+        "entry": "head",
+        "visible": "a head/per head",
+        "visibleText": [
+          "for each person"
+        ]
+      },
+      {
+        "action": "search",
+        "text": "ahead",
+        "entry": "ahead",
+        "resultType": "Text",
+        "visible": "IN FRONT",
+        "visibleText": [
+          "a short distance in front of someone or something"
+        ]
+      }
+    ]
+  }
+]

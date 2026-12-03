@@ -1,0 +1,86 @@
+[
+  {
+    "name": "theater redirects to theatre",
+    "steps": [
+      {
+        "action": "search",
+        "text": "theater",
+        "entry": "theatre",
+        "alternateEntry": "theater",
+        "resultType": "Text",
+        "visible": " a building or place with a stage where plays and shows are performed"
+      }
+    ]
+  },
+  {
+    "name": "façade redirects to facade",
+    "steps": [
+      {
+        "action": "search",
+        "text": "façade",
+        "entry": "facade",
+        "alternateEntry": "façade",
+        "resultType": "Text",
+        "visible": "the front of a building, especially a large and important one"
+      }
+    ]
+  },
+  {
+    "name": "tee-shirt spelling card",
+    "steps": [
+      {
+        "action": "search",
+        "text": "tee-shirt",
+        "entry": "tee-shirt",
+        "visible": "t-shirt"
+      },
+      {
+        "action": "click",
+        "text": "t-shirt",
+        "entry": "T-shirt",
+        "visible": "\u00a0She was wearing jeans and a T-shirt."
+      }
+    ]
+  },
+  {
+    "name": "for ever shared spelling and lexical card",
+    "steps": [
+      {
+        "action": "search",
+        "text": "for ever",
+        "entry": "for ever",
+        "visible": [
+          "for ever at forever",
+          "for ever at ever"
+        ],
+        "visibleText": [
+          "for all time"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "for ever at forever",
+        "entry": "forever",
+        "visible": "for all future time"
+      },
+      {
+        "action": "search",
+        "text": "for ever",
+        "entry": "for ever",
+        "visible": [
+          "for ever at forever",
+          "for ever at ever"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "for ever at ever",
+        "entry": "ever",
+        "visible": "for ever",
+        "visibleText": [
+          "for all time"
+        ]
+      }
+    ]
+  }
+]

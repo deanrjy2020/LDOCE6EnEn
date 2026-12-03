@@ -1,0 +1,93 @@
+[
+  {
+    "name": "call for sb to do opens the request or order sense",
+    "steps": [
+      {
+        "action": "search",
+        "text": "call for sb to do",
+        "entry": "call for somebody to do",
+        "alternateEntry": "call for sb to do",
+        "visible": "call for somebody to do something at call",
+        "visibleText": [
+          "a request or order for something or for someone to do something"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "call for somebody to do something at call",
+        "entry": "call",
+        "visible": "REQUEST/ORDER",
+        "visibleText": [
+          "a request or order for something or for someone to do something"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "explain why aggregates two senses",
+    "steps": [
+      {
+        "action": "search",
+        "text": "explain why",
+        "entry": "explain why",
+        "visible": [
+          "explain (to somebody) why/how/what etc at explain",
+          "explain why/how/what etc at explain"
+        ],
+        "visibleText": [
+          "to tell someone about something in a way that is clear or easy to understand",
+          "to give a reason for something or to be a reason for something"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "explain (to somebody) why/how/what etc at explain",
+        "entry": "explain",
+        "visible": "to tell someone about something in a way that is clear or easy to understand"
+      },
+      {
+        "action": "search",
+        "text": "explain why",
+        "entry": "explain why",
+        "visible": [
+          "explain (to somebody) why/how/what etc at explain",
+          "explain why/how/what etc at explain"
+        ],
+        "visibleText": [
+          "to tell someone about something in a way that is clear or easy to understand",
+          "to give a reason for something or to be a reason for something"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "explain why/how/what etc at explain",
+        "entry": "explain",
+        "visible": "to give a reason for something or to be a reason for something"
+      }
+    ]
+  },
+  {
+    "name": "explain to sb why opens the recipient construction",
+    "steps": [
+      {
+        "action": "search",
+        "text": "explain to sb why",
+        "entry": "explain to somebody why/how/what",
+        "alternateEntry": "explain to sb why",
+        "visible": "explain (to somebody) why/how/what etc at explain",
+        "visibleText": [
+          "to tell someone about something in a way that is clear or easy to understand"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "explain (to somebody) why/how/what etc at explain",
+        "entry": "explain",
+        "visible": "explain (to somebody) why/how/what etc",
+        "visibleText": [
+          "to tell someone about something in a way that is clear or easy to understand"
+        ]
+      }
+    ]
+  }
+]

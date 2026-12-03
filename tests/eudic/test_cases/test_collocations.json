@@ -1,0 +1,86 @@
+[
+  {
+    "name": "fall into abeyance preserves the gloss",
+    "steps": [
+      {
+        "action": "search",
+        "text": "fall into abeyance",
+        "entry": "fall into abeyance",
+        "visible": "fall into abeyance at abeyance",
+        "visibleText": [
+          "no longer be used"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "fall into abeyance at abeyance",
+        "entry": "abeyance",
+        "visible": "in abeyance",
+        "visibleText": [
+          "something such as a custom, rule, or system that is in abeyance is not being used at the present time"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "a smooth ride opens the noun sense",
+    "steps": [
+      {
+        "action": "search",
+        "text": "a smooth ride",
+        "entry": "a smooth/comfortable/bumpy ride",
+        "alternateEntry": "a smooth ride",
+        "visible": "a smooth/comfortable/bumpy etc ride at ride",
+        "visibleText": [
+          "a journey in a vehicle, when you are not driving"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "a smooth/comfortable/bumpy etc ride at ride",
+        "entry": "ride",
+        "visible": "CAR/TRAIN ETC",
+        "visibleText": [
+          "a journey in a vehicle, when you are not driving"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "too much aliases share the optional-word card",
+    "steps": [
+      {
+        "action": "search",
+        "text": "too much",
+        "entry": "far/rather/a little too much",
+        "alternateEntry": "too much",
+        "visible": "(far/rather/a little) too much at much",
+        "visibleText": [
+          "a large amount of something"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "(far/rather/a little) too much at much",
+        "entry": "much",
+        "visible": "a large amount of something"
+      },
+      {
+        "action": "search",
+        "text": "a little too much",
+        "entry": "far/rather/a little too much",
+        "alternateEntry": "a little too much",
+        "visible": "(far/rather/a little) too much at much",
+        "visibleText": [
+          "a large amount of something"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "(far/rather/a little) too much at much",
+        "entry": "much",
+        "visible": "a large amount of something"
+      }
+    ]
+  }
+]

@@ -1,0 +1,250 @@
+[
+  {
+    "name": "get off navigation",
+    "steps": [
+      {
+        "comment": "短语动词. 查 get off, 确认跳转卡显示三个指向 get 的链接以及后两条链接的释义.",
+        "action": "search",
+        "text": "get off",
+        "entry": "get off",
+        "visible": [
+          "get off phrasal verb at get",
+          "get something off somebody spoken informal at get",
+          "get off something at get"
+        ],
+        "visibleText": [
+          "to receive something that someone gives you or sends you",
+          "to leave a place, or to help someone to leave a place"
+        ]
+      },
+      {
+        "comment": "短语动词和 anchor. 点击跳转卡后, 检查 get 打开. 检查 get off, phrasal verb 标签, 首个义项标题 LEAVE 和完整释义可见.",
+        "action": "click",
+        "text": "get off phrasal verb at get",
+        "entry": "get",
+        "visible": ["get off", "LEAVE"],
+        "visibleText": ["phrasal verb", "to leave a place, or to help someone to leave a place"]
+      }
+    ]
+  },
+  {
+    "name": "take off navigation",
+    "steps": [
+      {
+        "comment": "短语动词. 查 take off, 确认跳转卡显示指向 take 的链接.",
+        "action": "search",
+        "text": "take off",
+        "entry": "take off",
+        "visible": "take off phrasal verb at take"
+      },
+      {
+        "comment": "短语动词和 anchor. 点击跳转卡后, 检查 take off, phrasal verb 标签和脱衣义项的释义可见.",
+        "action": "click",
+        "text": "take off phrasal verb at take",
+        "entry": "take",
+        "visible": "take off",
+        "visibleText": ["phrasal verb", "to remove a piece of clothing"]
+      }
+    ]
+  },
+  {
+    "name": "tear up navigation",
+    "steps": [
+      {
+        "comment": "短语动词. 查 tear up, 确认跳转卡显示指向 tear 的链接.",
+        "action": "search",
+        "text": "tear up",
+        "entry": "tear up",
+        "visible": [
+          "tear something ↔ up phrasal verb at tear",
+          "tear up phrasal verb at tear"
+        ]
+      },
+      {
+        "comment": "短语动词和 anchor. 点击第一条链接, 检查 tear 打开且撕碎义项的释义可见.",
+        "action": "click",
+        "text": "tear something ↔ up phrasal verb at tear",
+        "entry": "tear",
+        "visible": "to tear a piece of paper or cloth into small pieces"
+      },
+      {
+        "comment": "历史返回. 从 tear 退回 tear up 跳转卡, 检查两条链接重新可见.",
+        "action": "back",
+        "entry": "tear up",
+        "visible": [
+          "tear something ↔ up phrasal verb at tear",
+          "tear up phrasal verb at tear"
+        ]
+      },
+      {
+        "comment": "短语动词和 anchor. 点击第二条链接, 检查 tear 打开且眼里含泪义项的释义可见.",
+        "action": "click",
+        "text": "tear up phrasal verb at tear",
+        "entry": "tear",
+        "visible": "tear up",
+        "visibleText": ["if you are tearing up, you are starting to have tears in your eyes because you feel very sad, happy etc"]
+      }
+    ]
+  },
+  {
+    "name": "grub up slash alias",
+    "steps": [
+      {
+        "action": "search",
+        "text": "grub up",
+        "entry": "grub up/out",
+        "alternateEntry": "grub up",
+        "visible": "grub something ↔ up/out phrasal verb at grub"
+      },
+      {
+        "action": "click",
+        "text": "grub something ↔ up/out phrasal verb at grub",
+        "entry": "grub",
+        "visible": "to dig plants out of the ground"
+      }
+    ]
+  },
+  {
+    "name": "go ahead merged phrasal and lexical card",
+    "steps": [
+      {
+        "action": "search",
+        "text": "go ahead",
+        "entry": "go ahead",
+        "visible": [
+          "go ahead phrasal verb at go",
+          "go ahead at ahead"
+        ],
+        "visibleText": [
+          "used to tell someone they can do something"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "go ahead phrasal verb at go",
+        "entry": "go",
+        "visible": "to start to do something, especially after planning it or asking permission to do it"
+      },
+      {
+        "action": "search",
+        "text": "go ahead",
+        "entry": "go ahead",
+        "visible": [
+          "go ahead phrasal verb at go",
+          "go ahead at ahead"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "go ahead at ahead",
+        "entry": "ahead",
+        "visible": "go ahead",
+        "visibleText": [
+          "used to tell someone they can do something"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "bring on constructs and bring upon alias",
+    "steps": [
+      {
+        "action": "search",
+        "text": "bring on",
+        "entry": "bring on",
+        "visible": [
+          "bring something ↔ on phrasal verb at bring",
+          "bring something on/upon somebody phrasal verb at bring"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "bring something ↔ on phrasal verb at bring",
+        "entry": "bring",
+        "visible": "to make something bad or unpleasant happen"
+      },
+      {
+        "action": "search",
+        "text": "bring upon",
+        "entry": "bring on/upon",
+        "alternateEntry": "bring upon",
+        "visible": [
+          "bring something on/upon somebody phrasal verb at bring",
+          "bring something on/upon yourself at bring"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "bring something on/upon somebody phrasal verb at bring",
+        "entry": "bring",
+        "visible": "to make something unpleasant happen to someone"
+      }
+    ]
+  },
+  {
+    "name": "bang on card merges four reference types",
+    "steps": [
+      {
+        "action": "search",
+        "text": "bang on",
+        "entry": "bang on",
+        "visible": [
+          "bang on phrasal verb British English at bang",
+          "bang on British English spoken at bang",
+          "bang on at bang",
+          "bang something on something at bang"
+        ],
+        "visibleText": [
+          "exactly correct",
+          "to hit something hard, making a loud noise",
+          "to hit a part of your body, or something you are carrying, against something by accident"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "bang on phrasal verb British English at bang",
+        "entry": "bang",
+        "visible": "bang on about",
+        "visibleText": ["to talk continuously about something in a boring way"]
+      },
+      {
+        "action": "back",
+        "entry": "bang on",
+        "visible": "bang on British English spoken at bang"
+      },
+      {
+        "action": "click",
+        "text": "bang on British English spoken at bang",
+        "entry": "bang",
+        "visible": "bang on",
+        "visibleText": ["exactly correct"]
+      },
+      {
+        "action": "back",
+        "entry": "bang on",
+        "visible": "bang on at bang"
+      },
+      {
+        "action": "click",
+        "text": "bang on at bang",
+        "entry": "bang",
+        "visible": "\u00a0Stop banging on the door!",
+        "visibleText": ["to hit something hard, making a loud noise"]
+      },
+      {
+        "action": "back",
+        "entry": "bang on",
+        "visible": "bang something on something at bang"
+      },
+      {
+        "action": "click",
+        "text": "bang something on something at bang",
+        "entry": "bang",
+        "visible": "bang something on something",
+        "visibleText": [
+          "to hit a part of your body, or something you are carrying, against something by accident"
+        ]
+      }
+    ]
+  }
+]

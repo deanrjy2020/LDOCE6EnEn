@@ -1,0 +1,88 @@
+[
+  {
+    "name": "bank part-of-speech navigation",
+    "steps": [
+      {
+        "comment": "普通词条, 同形异义词和 CSS. 查 bank, 检查音标 bæŋk, 两个大写名词义项标题和例句. 动词释义此时在可见区域外.",
+        "action": "search",
+        "text": "bank",
+        "entry": "bank",
+        "resultType": "Text",
+        "visible": ["bæŋk", "PLACE FOR MONEY", "\u00a0We have very little money in the bank.", "RIVER/LAKE"],
+        "hidden": ["\u0020to put or keep money in a bank"]
+      },
+      {
+        "comment": "同形异义词和 anchor. 点 verb 后, 词条仍是 bank. 脚本直接检查动词释义可见, 名词义项标题离开可见区域.",
+        "action": "click",
+        "text": "verb",
+        "entry": "bank",
+        "visible": "\u0020to put or keep money in a bank",
+        "hidden": ["PLACE FOR MONEY"]
+      },
+      {
+        "comment": "同形异义词和 anchor. 点 noun 后, 检查名词义项标题可见, 动词释义离开可见区域. 另跑的本地负向用例在点 noun 后要求显示动词义项, 并按预期失败.",
+        "action": "click",
+        "text": "noun",
+        "entry": "bank",
+        "visible": "PLACE FOR MONEY",
+        "hidden": ["\u0020to put or keep money in a bank"]
+      }
+    ]
+  },
+  {
+    "name": "sleep and hand part-of-speech navigation, 欧路26.11.4有bug, 会fail, 等修好了再enable",
+    "skip": ["all"],
+    "steps": [
+      {
+        "comment": "查 sleep, 确认页面显示动词释义.",
+        "action": "search",
+        "text": "sleep",
+        "entry": "sleep",
+        "resultType": "Text",
+        "visible": "\u00a0I usually sleep on my back.",
+        "hidden": ["BEING ASLEEP"]
+      },
+      {
+        "comment": "点击 noun 后, 确认同一词条滚动到名词义项.",
+        "action": "click",
+        "text": "noun",
+        "entry": "sleep",
+        "visible": "BEING ASLEEP",
+        "hidden": ["\u00a0I usually sleep on my back."]
+      },
+      {
+        "comment": "点击 verb 后, 确认同一词条滚回动词义项.",
+        "action": "click",
+        "text": "verb",
+        "entry": "sleep",
+        "visible": "\u00a0I usually sleep on my back.",
+        "hidden": ["BEING ASLEEP"]
+      },
+      {
+        "comment": "查 hand, 确认页面显示名词义项, 动词释义在可见区域外.",
+        "action": "search",
+        "text": "hand",
+        "entry": "hand",
+        "resultType": "Text",
+        "visible": "PART OF BODY",
+        "hidden": ["to give something to someone else with your hand"]
+      },
+      {
+        "comment": "点击 verb 后, 同一词条应滚动到 hand 的动词义项.",
+        "action": "click",
+        "text": "verb",
+        "entry": "hand",
+        "visible": "to give something to someone else with your hand",
+        "hidden": ["PART OF BODY"]
+      },
+      {
+        "comment": "点击 noun 后, 同一词条应滚回 hand 的名词义项.",
+        "action": "click",
+        "text": "noun",
+        "entry": "hand",
+        "visible": "PART OF BODY",
+        "hidden": ["to give something to someone else with your hand"]
+      }
+    ]
+  }
+]

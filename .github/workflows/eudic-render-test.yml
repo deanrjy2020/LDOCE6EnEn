@@ -1,0 +1,279 @@
+name: Eudic render test
+# An empty run name lets GitHub use the commit subject for multiline messages.
+run-name: >-
+  ${{ github.event_name == 'schedule' && 'Regular run' ||
+      github.event_name != 'push' && 'Triggered run' ||
+      github.event.head_commit.message &&
+      !contains(github.event.head_commit.message, fromJSON('"\n"')) &&
+      format('Triggered run: {0}', github.event.head_commit.message) || '' }}
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 11:17 UTC daily: 03:17 PST / 04:17 PDT, away from the top of the hour.
+    - cron: '17 11 * * *'
+  push:
+    paths:
+      - 'dictionary/**'
+      - 'tests/eudic/**'
+      - '.github/workflows/eudic-render-test.yml'
+
+concurrency:
+  group: eudic-render-test
+  cancel-in-progress: true
+
+jobs:
+  eudic-test:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    env:
+      EUDIC_DEPENDENCIES_TAG: 'test-dependencies'
+      EUDIC_VERSION: '26.11.4.0'
+      EUDIC_INSTALLER_ASSET: 'eudic_win_v2026.11.4.exe'
+      EUDIC_INSTALLER_SHA256: 'A1E9F687AE2CF9499E6FF6104BDD246D41D59A35E1D4FEA351FB6FFE6748B343'
+      EUDIC_MDD_SHA256: '021D99CD1AAFF6A9502778E164D4805EC551B28D60BF456EC0A84FD61BE80C61'
+      EUDIC_CI_DISPLAY_SIZE: '1920x1080'
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.14.2
+        uses: actions/setup-python@v5
+        with:
+          # Match the Windows Python build used to generate the tracked MDX checksum.
+          python-version: '3.14.2'
+
+      - name: Set up dictionary build
+        shell: pwsh
+        run: python run.py --setup
+
+      - name: Build MDX
+        shell: pwsh
+        run: |
+          $buildArgs = @('--build')
+          if ($env:GITHUB_EVENT_NAME -eq 'schedule') { $buildArgs = @('--test') + $buildArgs }
+          python run.py @buildArgs
+
+      - name: Locate built MDX
+        id: mdx
+        shell: pwsh
+        run: |
+          $mdx = Get-ChildItem build -Recurse -Filter LDOCE6EnEn.mdx | Select-Object -First 1
+          if (-not $mdx) { throw 'FATAL: built LDOCE6EnEn.mdx not found under build/' }
+          "mdx_dir=$($mdx.DirectoryName)" >> $env:GITHUB_OUTPUT
+          "mdx_path=$($mdx.FullName)" >> $env:GITHUB_OUTPUT
+          Write-Host "MDX: $($mdx.FullName) ($([int]($mdx.Length / 1MB)) MB)"
+
+      - name: Stage verified dictionary MDD
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EUDIC_MDX_DIR: ${{ steps.mdx.outputs.mdx_dir }}
+        run: |
+          $asset = 'LDOCE6EnEn.mdd'
+          $download = Join-Path $env:RUNNER_TEMP $asset
+          gh release download $env:EUDIC_DEPENDENCIES_TAG --repo $env:GITHUB_REPOSITORY --pattern $asset --output $download
+          if ($LASTEXITCODE -ne 0) { throw "Could not download '$asset' from the Test Dependencies release." }
+          $hash = (Get-FileHash -LiteralPath $download -Algorithm SHA256).Hash
+          if ($hash -ne $env:EUDIC_MDD_SHA256) {
+            throw "SHA-256 mismatch for '$asset': $hash"
+          }
+          # Stage the test resource after the dictionary build verifies its output hashes.
+          Move-Item -LiteralPath $download -Destination (Join-Path $env:EUDIC_MDX_DIR $asset) -Force
+          Write-Host "Staged '$asset' (SHA-256: $hash)."
+
+      - name: Set CI desktop resolution
+        shell: powershell
+        run: |
+          $expected = $env:EUDIC_CI_DISPLAY_SIZE
+          $width, $height = $expected -split 'x'
+          Set-DisplayResolution -Width ([int]$width) -Height ([int]$height) -Force
+          # Windows PowerShell can capture setres output with embedded NULs.
+          $actual = ([string](Get-DisplayResolution)).Replace([string][char]0, '').Trim()
+          Write-Host "Current desktop resolution: $actual"
+          if ($actual -cne $expected) {
+            throw "Expected desktop resolution $expected, got '$actual'."
+          }
+
+      - name: Install Eudic from GitHub Release
+        id: eudic
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $expectedVersion = $env:EUDIC_VERSION
+          $expectedRelease = ([version]$expectedVersion).ToString(3)
+
+          function Find-InstalledEudic {
+            $uninstallKeys = @(
+              'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\eudic'
+              'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\eudic'
+              'HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\eudic'
+            )
+            $candidates = @(
+              foreach ($key in $uninstallKeys) {
+                $record = Get-ItemProperty -LiteralPath $key -ErrorAction SilentlyContinue
+                if ($record.DisplayIcon) {
+                  ($record.DisplayIcon -replace ',\s*-?\d+$', '').Trim().Trim('"')
+                }
+                if ($record.InstallLocation) {
+                  Join-Path $record.InstallLocation 'eudic.exe'
+                }
+              }
+              (Join-Path $env:ProgramFiles 'Eudic/eudic.exe')
+              (Join-Path ${env:ProgramFiles(x86)} 'Eudic/eudic.exe')
+              (Join-Path $env:LOCALAPPDATA 'Programs/Eudic/eudic.exe')
+              (Get-Command eudic.exe -CommandType Application -ErrorAction SilentlyContinue).Source
+            )
+            foreach ($path in ($candidates | Select-Object -Unique)) {
+              if (-not $path -or [IO.Path]::GetFileName($path) -ne 'eudic.exe') { continue }
+              if (-not (Test-Path -LiteralPath $path -PathType Leaf)) {
+                Write-Host "Eudic executable not found at '$path'."
+                continue
+              }
+              $file = Get-Item -LiteralPath $path
+              $version = $file.VersionInfo
+              Write-Host "Found '$($file.FullName)' (FileVersion $($version.FileVersion))."
+              # The installed reader has its own revision, e.g. 26.11.4.671.
+              $release = '{0}.{1}.{2}' -f $version.FileMajorPart, $version.FileMinorPart, $version.FileBuildPart
+              if ($release -eq $expectedRelease) { return $file.FullName }
+            }
+          }
+
+          $asset = $env:EUDIC_INSTALLER_ASSET
+          $installer = Join-Path $env:RUNNER_TEMP $asset
+          gh release download $env:EUDIC_DEPENDENCIES_TAG --repo $env:GITHUB_REPOSITORY --pattern $asset --output $installer
+          if ($LASTEXITCODE -ne 0) { throw "Could not download '$asset' from the Test Dependencies release." }
+
+          $hash = (Get-FileHash -LiteralPath $installer -Algorithm SHA256).Hash
+          if ($hash -ne $env:EUDIC_INSTALLER_SHA256) {
+            throw "SHA-256 mismatch for '$asset': $hash"
+          }
+          # Use the silent switch documented for this installer.
+          $install = Start-Process -FilePath $installer -ArgumentList '/s' -PassThru -WindowStyle Hidden
+          if (-not $install.WaitForExit(180000)) {
+            Stop-Process -InputObject $install -ErrorAction SilentlyContinue
+            throw 'Eudic installer timed out.'
+          }
+          if ($install.ExitCode -ne 0) { throw "Eudic installer exited with code $($install.ExitCode)." }
+
+          $exe = Find-InstalledEudic
+          if (-not $exe) {
+            throw "Installed eudic.exe for release $expectedRelease was not found."
+          }
+          "eudic_exe=$exe" >> $env:GITHUB_OUTPUT
+          Write-Host "Eudic: $exe"
+          exit 0
+
+      - name: Start screen recording
+        shell: pwsh
+        run: |
+          # Diagnostic video of the Eudic UI during navigation. Best effort only:
+          # a missing ffmpeg or a failed start must never fail the test run.
+          $video = 'test-output/eudic-recording.mkv'
+          $recordingLog = 'test-output/ffmpeg.log'
+          New-Item -ItemType Directory -Force -Path (Split-Path $video) | Out-Null
+          try {
+            $ffmpeg = (Get-Command ffmpeg.exe -CommandType Application -ErrorAction SilentlyContinue).Source
+            if (-not $ffmpeg) {
+              choco install ffmpeg --yes --no-progress
+              if ($LASTEXITCODE -ne 0) { throw "Chocolatey exited with code $LASTEXITCODE." }
+              # Use the actual executable so the saved PID belongs to the recorder.
+              $ffmpeg = Join-Path $env:ChocolateyInstall 'lib/ffmpeg/tools/ffmpeg/bin/ffmpeg.exe'
+              if (-not (Test-Path -LiteralPath $ffmpeg -PathType Leaf)) {
+                throw "ffmpeg.exe not found at '$ffmpeg' after installation."
+              }
+            }
+            # 6 fps keeps the file small. Flush packets so the MKV can be read
+            # even when the recorder is stopped without writing a trailer.
+            $env:FFREPORT = "file=${recordingLog}:level=24"
+            $proc = Start-Process -FilePath $ffmpeg -ArgumentList @(
+              '-nostdin', '-nostats', '-loglevel', 'warning',
+              '-y', '-video_size', $env:EUDIC_CI_DISPLAY_SIZE, '-framerate', '6',
+              '-f', 'gdigrab', '-i', 'desktop',
+              '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-flush_packets', '1', $video
+            ) -PassThru -WindowStyle Hidden
+            if ($proc.WaitForExit(1000)) {
+              if (Test-Path -LiteralPath $recordingLog) {
+                Get-Content -LiteralPath $recordingLog
+              }
+              throw "ffmpeg exited during startup with code $($proc.ExitCode)."
+            }
+            $proc.Id | Set-Content 'test-output/ffmpeg.pid'
+            Write-Host "Screen recording started (ffmpeg PID $($proc.Id)) -> $video"
+          } catch {
+            Write-Warning "Screen recording unavailable: $_"
+          }
+          exit 0
+
+      - name: Run Eudic navigation
+        shell: pwsh
+        env:
+          EUDIC_MDX_DIR: ${{ steps.mdx.outputs.mdx_dir }}
+          EUDIC_EXE: ${{ steps.eudic.outputs.eudic_exe }}
+        run: |
+          $dictDir = Join-Path $env:APPDATA 'Francochinois\eudic\Dictionaries'
+          New-Item -ItemType Directory -Force -Path $dictDir | Out-Null
+          powershell -NoProfile -ExecutionPolicy Bypass -File tests/eudic/run-eudic-test.ps1 `
+            -OutDir test-output/navigation `
+            -MdxDir $env:EUDIC_MDX_DIR `
+            -DictDir $dictDir `
+            -EudicExe $env:EUDIC_EXE
+
+      - name: Stop screen recording
+        if: always()
+        shell: pwsh
+        run: |
+          $pidFile = 'test-output/ffmpeg.pid'
+          $video = 'test-output/eudic-recording.mkv'
+          if (Test-Path -LiteralPath $pidFile) {
+            $id = [int](Get-Content -LiteralPath $pidFile -Raw)
+            $recorder = Get-Process -Id $id -ErrorAction SilentlyContinue
+            if ($recorder.ProcessName -eq 'ffmpeg') {
+              Stop-Process -InputObject $recorder -Force -ErrorAction SilentlyContinue
+              $null = $recorder.WaitForExit(2000)
+            }
+          }
+          if (Test-Path -LiteralPath $video) {
+            Write-Host "Recording: $video ($([int]((Get-Item -LiteralPath $video).Length / 1MB)) MB)"
+          } else {
+            Write-Warning 'No recording file was produced.'
+          }
+
+      - name: Upload navigation recording
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eudic-recording-${{ github.run_number }}
+          path: test-output/eudic-recording.mkv
+          retention-days: 1
+          if-no-files-found: warn
+
+      - name: Upload navigation screenshots and summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eudic-screenshots-${{ github.run_number }}
+          path: test-output/navigation/
+          retention-days: 30
+
+      - name: Navigation summary
+        if: always()
+        shell: pwsh
+        run: |
+          $sum = Get-Content test-output/navigation/summary.json -Raw -ErrorAction SilentlyContinue | ConvertFrom-Json
+          $lines = @('# Eudic navigation test', '')
+          if ($sum) {
+            $passed = @($sum.results | Where-Object status -eq 'PASS').Count
+            $skipped = @($sum.results | Where-Object status -eq 'SKIP').Count
+            $lines += "Mode: $($sum.mode). $passed/$($sum.total) selected steps passed, $skipped skipped."
+            foreach ($step in $sum.results) {
+              $lines += "- $($step.status): $($step.action) $($step.text)"
+              if ($step.detail) { $lines += "  - $($step.detail)" }
+            }
+          } else {
+            $lines += 'No navigation report was written. See the job log.'
+          }
+          $lines -join "`n" >> $env:GITHUB_STEP_SUMMARY

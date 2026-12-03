@@ -1,0 +1,78 @@
+[
+  {
+    "name": "nip at links reach both senses",
+    "steps": [
+      {
+        "action": "search",
+        "text": "nip at",
+        "entry": "nip at",
+        "visible": "nip at at nip",
+        "visibleText": [
+          "to bite someone or something lightly",
+          "if cold weather or the wind nips at part of your body or at a plant, it hurts or damages it"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "nip at at nip",
+        "entry": "nip",
+        "visible": " to bite someone or something lightly",
+        "clickIndex": 1
+      },
+      {
+        "action": "search",
+        "text": "nip at",
+        "entry": "nip at",
+        "visible": "nip at at nip",
+        "visibleText": [
+          "to bite someone or something lightly",
+          "if cold weather or the wind nips at part of your body or at a plant, it hurts or damages it"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "nip at at nip",
+        "entry": "nip",
+        "visible": " if cold weather or the wind nips at part of your body or at a plant, it hurts or damages it",
+        "clickIndex": 2
+      }
+    ]
+  },
+  {
+    "name": "bias aliases share the preposition card",
+    "steps": [
+      {
+        "action": "search",
+        "text": "bias against",
+        "entry": "bias against/towards/in favour of",
+        "alternateEntry": "bias against",
+        "visible": "bias against/towards/in favour of at bias",
+        "visibleText": [
+          "an opinion about whether a person, group, or idea is good or bad that influences how you deal with it"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "bias against/towards/in favour of at bias",
+        "entry": "bias",
+        "visible": " an opinion about whether a person, group, or idea is good or bad that influences how you deal with it"
+      },
+      {
+        "action": "search",
+        "text": "bias in favour of",
+        "entry": "bias against/towards/in favour of",
+        "alternateEntry": "bias in favour of",
+        "visible": "bias against/towards/in favour of at bias",
+        "visibleText": [
+          "an opinion about whether a person, group, or idea is good or bad that influences how you deal with it"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "bias against/towards/in favour of at bias",
+        "entry": "bias",
+        "visible": " an opinion about whether a person, group, or idea is good or bad that influences how you deal with it"
+      }
+    ]
+  }
+]

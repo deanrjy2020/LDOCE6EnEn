@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import platform
+import re
 import subprocess
 import sys
 import tempfile
@@ -30,8 +31,32 @@ def check_environment():
             raise ValueError(f'{name} version changed; run run.py --setup')
 
 def run(*args):
-    subprocess.run([sys.executable, '-m', 'mdict_utils', *map(str, args)], check=True,
-                   env={**os.environ, 'PYTHONUTF8': '1'})
+    command = [sys.executable, '-m', 'mdict_utils', *map(str, args)]
+    env = {**os.environ, 'PYTHONUTF8': '1'}
+    if env.get('GITHUB_ACTIONS') != 'true' or '-a' not in args:
+        subprocess.run(command, check=True, env=env)
+        return
+
+    # The packer updates one terminal line with CR, which Actions logs as separate lines.
+    scan_progress = re.compile(r'Scan ".*": ([0-9]+)\n')
+    with subprocess.Popen(command, env=env, stdout=subprocess.PIPE, encoding='utf-8') as process:
+        pending_scan = None
+        for line in process.stdout:
+            match = scan_progress.fullmatch(line)
+            if match:
+                pending_scan = line
+                if int(match[1]) % 10_000 == 0:
+                    print(line, end='', flush=True)
+                    pending_scan = None
+                continue
+            if pending_scan is not None:
+                print(pending_scan, end='', flush=True)
+                pending_scan = None
+            print(line, end='', flush=True)
+        if pending_scan is not None:
+            print(pending_scan, end='', flush=True)
+        if returncode := process.wait():
+            raise subprocess.CalledProcessError(returncode, command)
 
 _IO_BUF = 2 * 1024 * 1024  # 2 MiB read/write buffer for large TXT files
 

@@ -1,0 +1,194 @@
+[
+  {
+    "name": "ice cream examples",
+    "steps": [
+      {
+        "comment": "特殊字符, CSS 和 JavaScript 初始状态. 查含空格的 ice cream, 检查两个义项的可数性标签和正文例句. EXAMPLES 按钮显示为大写, 额外例句区默认隐藏.",
+        "action": "search",
+        "text": "ice cream",
+        "entry": "ice cream",
+        "resultType": "Text",
+        "visible": ["[uncountable]", "[countable]", "\u00a0vanilla ice cream", "EXAMPLES"],
+        "hidden": ["EXAMPLES FROM OTHER DICTIONARIES"]
+      },
+      {
+        "comment": "JavaScript 展开. 第一次点 EXAMPLES, 检查额外例句区标题出现.",
+        "action": "click",
+        "text": "EXAMPLES",
+        "clickType": "Text",
+        "entry": "ice cream",
+        "before": {"hidden": ["EXAMPLES FROM OTHER DICTIONARIES"]},
+        "visible": "EXAMPLES FROM OTHER DICTIONARIES"
+      },
+      {
+        "comment": "JavaScript 折叠. 再点 EXAMPLES, 检查额外例句区标题消失, 正文例句可见.",
+        "action": "click",
+        "text": "EXAMPLES",
+        "clickType": "Text",
+        "entry": "ice cream",
+        "before": {"visible": ["EXAMPLES FROM OTHER DICTIONARIES"]},
+        "visible": "\u00a0vanilla ice cream",
+        "hidden": ["EXAMPLES FROM OTHER DICTIONARIES"]
+      }
+    ]
+  },
+  {
+    "name": "mother-in-law lookup",
+    "steps": [
+      {
+        "comment": "特殊字符. 查含连字符的 mother-in-law, 检查对应释义可见.",
+        "action": "search",
+        "text": "mother-in-law",
+        "entry": "mother-in-law",
+        "resultType": "Text",
+        "visible": "the mother of your wife or husband"
+      }
+    ]
+  },
+  {
+    "name": "o'clock pronunciation",
+    "steps": [
+      {
+        "comment": "特殊字符和音标. 查含撇号的 o'clock, 检查英式和美式音标以及正文短语可见.",
+        "action": "search",
+        "text": "o'clock",
+        "entry": "o'clock",
+        "resultType": "Text",
+        "visible": ["əˈklɒk", "əˈklɑːk", "one o'clock/two o'clock etc"]
+      },
+      {
+        "comment": "发音资源. 点击英式发音图标, 检查 Eudic 或其 Qt WebEngine 子进程在 3 s 内输出音频信号.",
+        "action": "click",
+        "text": "",
+        "label": "o'clock British pronunciation",
+        "clickType": "Image",
+        "entry": "o'clock",
+        "visible": "əˈklɒk",
+        "audio": true,
+        "skip": ["regular", "triggered"],
+        "requiresMdd": true
+      }
+    ]
+  },
+  {
+    "name": "glad cross-reference",
+    "steps": [
+      {
+        "comment": "Cross-reference. 查 glad, 检查指向同义词 happy 的参考链接可见.",
+        "action": "search",
+        "text": "glad",
+        "entry": "glad",
+        "visible": "happy"
+      },
+      {
+        "comment": "Cross-reference 和 anchor. 点 happy 后, 检查词条变为 happy, 且目标 Thesaurus 例句可见.",
+        "action": "click",
+        "text": "happy",
+        "entry": "happy",
+        "visible": "Are you happy in your new job?"
+      }
+    ]
+  },
+  {
+    "name": "wane antonym",
+    "steps": [
+      {
+        "comment": "反义词显示. 查 wane, 检查 OPP 标签和反义词 wax 可见.",
+        "action": "search",
+        "text": "wane",
+        "entry": "wane",
+        "resultType": "Text",
+        "visible": ["OPP", " \u00a0wax"]
+      },
+      {
+        "comment": "Cross-reference 和 anchor. 点击另列的 at wax2(4) 链接, 检查 wax 打开且 wax and wane 义项可见.",
+        "action": "click",
+        "text": " at wax2(4)",
+        "entry": "wax",
+        "visible": "wax and wane"
+      }
+    ]
+  },
+  {
+    "name": "apple illustration",
+    "steps": [
+      {
+        "comment": "图片资源. 查 apple, 检查词典区块中高度至少为 48 px 的插图可见.",
+        "action": "search",
+        "text": "apple",
+        "entry": "apple",
+        "resultType": "Image",
+        "visible": "",
+        "minimumHeight": 48,
+        "requiresMdd": true
+      },
+      {
+        "comment": "图片资源和 JavaScript. 点击 apple 插图, 检查图片高度至少达到点击前的 1.25 倍.",
+        "action": "click",
+        "text": "",
+        "label": "expand the apple illustration",
+        "clickType": "Image",
+        "clickMinimumHeight": 48,
+        "entry": "apple",
+        "resultType": "Image",
+        "visible": "",
+        "imageGrows": true,
+        "requiresMdd": true
+      }
+    ]
+  },
+  {
+    "name": "Canadian derivative menu returns to Canada host",
+    "steps": [
+      {
+        "action": "search",
+        "text": "Canadian",
+        "entry": "Canadian",
+        "visible": "Canadian noun, adjective"
+      },
+      {
+        "action": "click",
+        "text": "adjective",
+        "entry": "Canadian",
+        "visible": "relating to Canada or its people",
+        "hidden": [
+          "ˈkænədə"
+        ]
+      },
+      {
+        "action": "click",
+        "text": "Canadian noun, adjective",
+        "entry": "Canadian",
+        "visible": "ˈkænədə",
+        "before": {
+          "hidden": [
+            "ˈkænədə"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "salt cross-reference opens rub sense 6",
+    "steps": [
+      {
+        "action": "search",
+        "text": "salt",
+        "entry": "salt",
+        "visible": " at rub1(6)",
+        "visibleText": [
+          "rub salt into the wound"
+        ]
+      },
+      {
+        "action": "click",
+        "text": " at rub1(6)",
+        "entry": "rub",
+        "visible": "rub salt into the wound",
+        "visibleText": [
+          "to make a bad situation even worse for someone"
+        ]
+      }
+    ]
+  }
+]
