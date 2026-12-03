@@ -426,6 +426,11 @@ vYYYY.MM.DD (next release)
     - "gift" 的交叉引用直达 "present" 的礼物义项. 该义项没有对应 Thesaurus, 使用普通交叉引用.
     - "Third Reading" 直达 "bill" 的法案义项.
 
+15. 修正 "babycino", "bulgur wheat" 和 "choux pastry" 发音中的 5 处长音符号, 将 ASCII 冒号替换为 IPA 长音符号 ː (U+02D0).
+    - "babycino" /ˌbeɪbiˈtʃiːnəʊ/
+    - "bulgur wheat" /ˈbʌlgɑː wiːt $ -gɑːr/
+    - "choux pastry" /ˌʃuː ˈpeɪstri/
+
 v2026.11.28
 
 1, 增加拼写变体 (Spelling Variants) 索引重定向:
