@@ -7,6 +7,28 @@ from tests.test_dictionary_content import bodies
 
 
 class ReviewContentTests(unittest.TestCase):
+    def test_truncated_att_examples_keep_the_complete_company_name(self):
+        cases = (
+            ('company', 'Three', 1),
+            ('December', 'Among several dismissals', 1),
+            ('distance', 'Ericson reckons', 1),
+            ('headquarters', 'The building is the second', 1),
+            ('major', 'Future increases', 1),
+            ('publicly', 'Now voluntarily preparing', 1),
+            ('retailer', 'Those who are fired', 1),
+            ('telecommunications', 'Those who are fired', 1),
+            ('utility', 'Three', 2),
+        )
+        for key, beginning, count in cases:
+            with self.subTest(key=key):
+                examples = [
+                    line for body in bodies(key) for line in body.splitlines()
+                    if f'<span class="neutral">· </span>{beginning}' in line
+                    and 'AT&amp;' in line
+                ]
+                self.assertEqual(len(examples), count)
+                self.assertTrue(all('AT&amp;T...</span>' in line for line in examples))
+
     def test_cryptography_is_highlighted_in_both_corpus_examples(self):
         for key in ('cryptographer', 'cryptography'):
             with self.subTest(key=key):
