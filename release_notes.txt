@@ -396,7 +396,7 @@ vYYYY.MM.DD (next release)
     - urethra (part-535.txt:142). "Urethritis Urethritis simply means ..." -> "Urethritis simply means ...".
     - yeast infection (part-562.txt:20877). "Thrush Thrush is caused ..." -> "Thrush is caused ...".
 
-11. 修复 37 处例句中的语法、拼写、重复词、标点和专名截断问题, 涉及 27 个分片. 下列次数按修改的例句位置统计.
+11. 修复 33 处例句中的语法、拼写、重复词、标点和专名截断问题, 涉及 24 个分片. 下列次数按修改的例句位置统计.
     - "borrow more money that you can afford" -> "borrow more money than you can afford" (5 处).
     - "deny that have used racial profiling" -> "deny that they have used racial profiling" (2 处).
     - "These decision now seem misguided" -> "These decisions now seem misguided" (2 处).
@@ -406,9 +406,6 @@ vYYYY.MM.DD (next release)
     - "Middlesborough General" -> "Middlesbrough General" (5 处).
     - "let go at AT." -> "let go at AT&T." (4 处).
     - "cutbacks at AT&." -> "cutbacks at AT&T.".
-    - "press Home Home up arrow to ..." -> "press Home up arrow to ..." (2 处).
-    - "Press Home Home up arrow. 2. ..." -> "Press Home up arrow. 2. ...".
-    - "Press Home Home down arrow to ..." -> "Press Home down arrow to ...".
     - "Chris Chris was nearly 5" -> "Chris was nearly 5" (2 处).
     - "upper upper echelons" -> "upper echelons" (3 处).
     - "Santa Clara ' s Redevelopment Agency" -> "Santa Clara's Redevelopment Agency" (5 处).

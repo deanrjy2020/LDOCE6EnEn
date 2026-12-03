@@ -65,3 +65,21 @@ class ReviewContentTests(unittest.TestCase):
                 self.assertEqual(len(sections), 1)
                 definition_at = sections[0].index('<span class="def">')
                 self.assertIn(definition, sections[0][definition_at:].split('</span>', 1)[0])
+
+    def test_wordperfect_home_shortcut_examples_keep_both_home_presses(self):
+        cases = (
+            ('arrow', 'For a complete forward search', 'Home Home up', 1),
+            ('cursor', 'Press Home', 'Home Home up arrow', 2),
+            ('home', 'For a complete forward search', 'Home</span> Home up arrow', 1),
+            ('press', 'For a complete forward search', 'Home</span> Home up arrow', 1),
+            ('reach', 'Press Home', 'Home Home down arrow', 1),
+        )
+        for key, cue, expected, count in cases:
+            with self.subTest(key=key):
+                examples = [
+                    line for body in bodies(key) for line in body.splitlines()
+                    if '<span class="example">' in line and cue in line and 'arrow' in line
+                ]
+                self.assertEqual(len(examples), count)
+                self.assertTrue(all(expected in line for line in examples))
+
