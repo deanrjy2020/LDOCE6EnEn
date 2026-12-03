@@ -5,10 +5,13 @@ from collections import Counter
 from html.parser import HTMLParser
 import html as _html_module
 import json
+from os.path import abspath
 from pathlib import Path
 import re
 import sys
 from time import perf_counter
+
+from fsutil import md5_digest
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -661,7 +664,7 @@ def run_extract(source_path: Path, output_path: Path, order_path: Path | None = 
 
     # Write output
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    with open(output_path, "w", encoding="utf-8") as out:
+    with open(output_path, "w", encoding="utf-8", newline="\n") as out:
         for ck in sorted_keys:
             topic_data = seen_records[ck]
             out.write(format_tag_line(topic_data) + "\n")
@@ -676,6 +679,27 @@ def run_extract(source_path: Path, output_path: Path, order_path: Path | None = 
     elapsed = perf_counter() - started
     print(f"Done: {total_extracted} unique topics extracted and ordered in {elapsed:.2f}s")
     return 0
+
+
+def compare_extracted_lla(output_path: Path, baseline_path: Path) -> None:
+    try:
+        with baseline_path.open("rb") as baseline:
+            baseline_md5 = md5_digest(baseline)
+    except OSError:
+        print("WARNING: Unable to read LLA baseline", file=sys.stderr)
+        return
+
+    try:
+        with output_path.open("rb") as output:
+            output_md5 = md5_digest(output)
+    except OSError:
+        print("WARNING: Unable to read LLA output", file=sys.stderr)
+        return
+
+    if output_md5 == baseline_md5:
+        print("MATCH")
+    else:
+        print("WARNING: MISMATCH", file=sys.stderr)
 
 
 def main(args=None):
@@ -703,7 +727,20 @@ def main(args=None):
     )
 
     parsed = parser.parse_args(args)
-    return run_extract(parsed.source, parsed.output, parsed.order)
+    baseline_path = ROOT / "dictionary/lla/extracted_lla.txt"
+    try:
+        same_file = parsed.output.samefile(baseline_path)
+    except OSError:
+        same_file = False
+    if same_file or Path(abspath(parsed.output)) == baseline_path:
+        print("Error: LLA output would overwrite the baseline", file=sys.stderr)
+        return 1
+
+    result = run_extract(parsed.source, parsed.output, parsed.order)
+    if result == 0:
+        sys.stdout.flush()
+        compare_extracted_lla(parsed.output, baseline_path)
+    return result
 
 
 if __name__ == "__main__":

@@ -1,6 +1,7 @@
 """Tests for Longman Language Activator (LLA) extraction tool and statistics."""
 
 from collections import Counter
+from contextlib import redirect_stderr, redirect_stdout
 import io
 from pathlib import Path
 import sys
@@ -11,10 +12,51 @@ from unittest.mock import patch
 WORKSPACE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WORKSPACE / "tools"))
 
-from extract_lla import format_statistics, run_extract, _parse_lla_block
+from extract_lla import format_statistics, main, run_extract, _parse_lla_block
 
 
 class ExtractLLATests(unittest.TestCase):
+    def test_cli_compares_written_output_to_repository_baseline(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            (root / "version.txt").write_text("2026.12.03\n", encoding="utf-8")
+            source = root / "source.txt"
+            source.write_text("headword\n<div></div>\n</>\n", encoding="utf-8")
+            output = root / "custom-output.txt"
+            baseline = root / "dictionary/lla/extracted_lla.txt"
+            baseline.parent.mkdir(parents=True)
+
+            for initial, expected_stdout, expected_stderr in (
+                (b"", "MATCH", ""),
+                (b"different\n", "", "WARNING: MISMATCH\n"),
+                (None, "", "WARNING: Unable to read LLA baseline\n"),
+            ):
+                with self.subTest(baseline=initial):
+                    if initial is None:
+                        baseline.unlink()
+                    else:
+                        baseline.write_bytes(initial)
+                    output.write_bytes(b"previous output\n")
+                    stdout, stderr = io.StringIO(), io.StringIO()
+                    with patch("extract_lla.ROOT", root), redirect_stdout(stdout), redirect_stderr(stderr):
+                        result = main(["--source", str(source), "--output", str(output)])
+
+                    self.assertEqual(result, 0)
+                    self.assertEqual(output.read_bytes(), b"")
+                    status = stdout.getvalue().splitlines()[-1]
+                    if expected_stdout:
+                        self.assertEqual(status, expected_stdout)
+                    else:
+                        self.assertTrue(status.startswith("Done:"), status)
+                    self.assertEqual(stderr.getvalue(), expected_stderr)
+                    self.assertEqual(baseline.read_bytes() if baseline.exists() else None, initial)
+
+            baseline.write_bytes(b"preserve baseline\n")
+            with patch("extract_lla.ROOT", root), redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+                result = main(["--source", str(source), "--output", str(baseline)])
+            self.assertEqual(result, 1)
+            self.assertEqual(baseline.read_bytes(), b"preserve baseline\n")
+
     def test_format_statistics_empty(self):
         output = format_statistics(
             entries_with_lla=0,
@@ -129,7 +171,10 @@ class ExtractLLATests(unittest.TestCase):
 
             self.assertEqual(ret, 0)
             self.assertTrue(output_file.is_file())
-            content = output_file.read_text(encoding="utf-8")
+            output_bytes = output_file.read_bytes()
+            self.assertNotIn(b"\r\n", output_bytes)
+            self.assertTrue(output_bytes.endswith(b"\n"))
+            content = output_bytes.decode("utf-8")
             self.assertIn("test topic@@PHRASE0@@word one", content)
 
             stdout_val = stdout_buf.getvalue()
