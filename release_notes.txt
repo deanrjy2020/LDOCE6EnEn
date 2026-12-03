@@ -5,6 +5,8 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
+v2026.12.03
+
 1. 修复 36 处交叉引用的跳转目标和显示编号.
    每行列出来源词条、交叉引用短语及目标义项的变化. 方括号内是目标词条的同形词编号.
    - beam / "broad in the beam" -> broad [1] 第 1 义 -> 第 11 义
