@@ -29,6 +29,30 @@ _RE_GLOSS_SPACE_RPAREN = re.compile(r'\(=([^)]+?)\s+\)')
 _TAG_OR_TEXT_RE = re.compile(r'<(/?)(\w+)(?:[^>]*?class="([^">]+)")?[^>]*>|([^<]+)')
 
 
+def _finish_form_items(section):
+    """Merge the labelled regional pair shape, not every adjacent pattern."""
+    for phrase in section['phrases']:
+        items = phrase['items']
+        clean = []
+        i = 0
+        while i < len(items):
+            kind, text = items[i]
+            if kind in {'form', 'form_after_colon'}:
+                following = items[i + 1:i + 4]
+                if (len(following) == 3
+                        and [entry[0] for entry in following] == [
+                            'form_region', 'form_after_colon', 'form_region']
+                        and {following[0][1].casefold(), following[2][1].casefold()}
+                            == {'british', 'american'}):
+                    text += '@@VARIANT@@' + following[1][1]
+                    i += 3
+                clean.append(('form', text))
+            elif kind != 'form_region':
+                clean.append((kind, text))
+            i += 1
+        phrase['items'] = clean
+
+
 def _parse_lla_block(block: str) -> list:
     """Fast regex-based LLA block parser; equivalent to SequentialLLAParser.
 
@@ -95,19 +119,10 @@ def _parse_lla_block(block: str) -> list:
                             p2 = m3.group(2).strip()
                             clean_form = f'{p1}@@VARIANT@@{p2}'
                 if clean_form:
-                    items = current_exp['items']
-                    if items and items[-1][0] == 'form':
-                        # Two thespropform spans split only by a British/American
-                        # registerlab (e.g. 'defence lawyer' British : 'defense lawyer'
-                        # American) are one pattern with an Also variant, not two
-                        # patterns. The registerlab itself is not captured, so the
-                        # merge is detected here: a form directly following a form.
-                        # Full-book check 2026-12-06: only 3 such pairs exist
-                        # (902 defence/defense lawyer, 2957 trade/labor union,
-                        # 3629 be at/be in college).
-                        items[-1] = ('form', f"{items[-1][1]}@@VARIANT@@{clean_form}")
-                    else:
-                        items.append(('form', clean_form))
+                    kind = 'form_after_colon' if text.lstrip(' ·').startswith(':') else 'form'
+                    current_exp['items'].append((kind, clean_form))
+            elif capture_type == 'form_region':
+                current_exp['items'].append(('form_region', text))
             elif capture_type == 'gloss':
                 clean_gloss = text
                 if clean_gloss.startswith('(=') and clean_gloss.endswith(')'):
@@ -129,6 +144,7 @@ def _parse_lla_block(block: str) -> list:
         nonlocal current_section, current_exp
         _flush()
         if current_section and current_section.get('topic') and current_section.get('phrases'):
+            _finish_form_items(current_section)
             sections.append(current_section)
         current_section = None
         current_exp = None
@@ -206,6 +222,11 @@ def _parse_lla_block(block: str) -> list:
                     buf = []
                 elif 'thespropform' in cls_set:
                     capture_type = 'thespropform'
+                    capture_depth = 1
+                    buf = []
+                elif ('registerlab' in cls_set and current_exp and current_exp['items']
+                        and current_exp['items'][-1][0] in {'form', 'form_after_colon'}):
+                    capture_type = 'form_region'
                     capture_depth = 1
                     buf = []
                 elif 'gloss' in cls_set:
@@ -307,15 +328,10 @@ class SequentialLLAParser(HTMLParser):
                                 p2 = m_paren.group(2).strip()
                                 clean_form = f"{p1}@@VARIANT@@{p2}"
                     if clean_form:
-                        items = self._current_exp["items"]
-                        if items and items[-1][0] == "form":
-                            # Two thespropform spans split only by a British/American
-                            # registerlab are one pattern with an Also variant, not
-                            # two patterns (see _parse_lla_block; full-book check
-                            # 2026-12-06 found only 3 such pairs).
-                            items[-1] = ("form", f"{items[-1][1]}@@VARIANT@@{clean_form}")
-                        else:
-                            items.append(("form", clean_form))
+                        kind = 'form_after_colon' if text.lstrip(' ·').startswith(':') else 'form'
+                        self._current_exp['items'].append((kind, clean_form))
+                elif self._capture_type == "form_region":
+                    self._current_exp['items'].append(('form_region', text))
                 elif self._capture_type == "gloss":
                     clean_gloss = text
                     if clean_gloss.startswith("(=") and clean_gloss.endswith(")"):
@@ -338,6 +354,7 @@ class SequentialLLAParser(HTMLParser):
     def _close_section(self):
         self._flush_current_capture()
         if self.current_section and self.current_section.get("topic") and self.current_section.get("phrases"):
+            _finish_form_items(self.current_section)
             self.sections.append(self.current_section)
         self.current_section = None
         self._current_exp = None
@@ -396,6 +413,11 @@ class SequentialLLAParser(HTMLParser):
                 self._buf = []
             elif "thespropform" in classes:
                 self._capture_type = "thespropform"
+                self._capture_depth = 1
+                self._buf = []
+            elif ("registerlab" in classes and self._current_exp and self._current_exp['items']
+                  and self._current_exp['items'][-1][0] in {'form', 'form_after_colon'}):
+                self._capture_type = "form_region"
                 self._capture_depth = 1
                 self._buf = []
             elif "gloss" in classes:
