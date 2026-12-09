@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import sys
 
+from phrasal_coverage import PhrasalCoverage, extract_span_at
 from slash_expansion import reviewed_aliases
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,28 +45,6 @@ PLACEHOLDER_RE = re.compile(
     rf'\(\s*{PLACEHOLDER_GROUP}\s*\)|(?<!-)\b{PLACEHOLDER_GROUP}\b',
     re.IGNORECASE,
 )
-
-
-def extract_span_at(text, idx):
-    """Extract a balanced <span ...>...</span> starting at idx."""
-    gt = text.find('>', idx)
-    if gt == -1:
-        return None, idx
-    depth = 1
-    i = gt + 1
-    n = len(text)
-    while i < n and depth > 0:
-        if text[i:i + 6] == '<span ' or text[i:i + 5] == '<span>':
-            depth += 1
-            i += 5
-        elif text[i:i + 7] == '</span>':
-            depth -= 1
-            if depth == 0:
-                return text[idx:i + 7], i + 7
-            i += 7
-        else:
-            i += 1
-    return None, idx
 
 
 def extract_trailing_labels_and_def(body_flat, start_pos):
@@ -581,6 +560,7 @@ def load_existing_keys(project_dir):
     return {
         'manifest': manifest_keys,
         'pv_cards': pv_cards,
+        'phrasal_coverage': PhrasalCoverage(project_dir, manifest),
         'pv_links': set(pv_links_map.keys()),
         'pv_links_map': pv_links_map,
         'var_links': var_links,
@@ -727,6 +707,7 @@ def build_cards_and_links(entries_by_key, existing):
             ):
                 card_items[canonical].append(item)
 
+    coverage = existing.get('phrasal_coverage')
     cards = {}
     for canonical, items in sorted(card_items.items()):
         lines = ['<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">']
@@ -740,6 +721,8 @@ def build_cards_and_links(entries_by_key, existing):
         for item in items:
             host = item['host']
             anchor = item['anchor']
+            if coverage and coverage.covers(canonical, host, anchor):
+                continue
             raw_text = item['raw_text']
             labels_html = item['labels_html']
             def_html = item['def_html']
@@ -751,6 +734,8 @@ def build_cards_and_links(entries_by_key, existing):
                 f'<span class="neutral"> at </span><span class="refhwd">{host}</span></a></span>'
                 f'{def_suffix}</div>'
             )
+        if len(lines) == 1:
+            continue
         lines.append('</div></div>')
         cards[canonical] = '\n'.join(lines)
 
