@@ -15,6 +15,21 @@ on:
   push:
     paths:
       - 'dictionary/**'
+      # Changes to the build or its locked dependencies also need Windows validation.
+      - 'run.py'
+      - 'config/**'
+      - 'tools/build_*.py'
+      - 'tools/dictionary_tools.py'
+      - 'tools/fsutil.py'
+      - 'tools/lookup_keys.py'
+      - 'tools/reference_mdx.py'
+      - 'tools/setup.py'
+      - 'tools/tool.py'
+      - 'tools/toolchain.json'
+      - 'tools/requirements.lock'
+      - 'vendor/wheels/**'
+      - 'md5.txt'
+      - 'version.txt'
       - 'tests/eudic/**'
       - '.github/workflows/eudic-render-test.yml'
 

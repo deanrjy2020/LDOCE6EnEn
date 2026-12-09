@@ -12,7 +12,7 @@ from unittest.mock import patch
 WORKSPACE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WORKSPACE / "tools"))
 
-from extract_lla import format_statistics, format_tag_line, main, run_extract, _parse_lla_block
+from extract_lla import format_statistics, format_tag_line, main, run_extract, _parse_lla_block, SequentialLLAParser
 
 
 class ExtractLLATests(unittest.TestCase):
@@ -230,6 +230,33 @@ class ExtractLLATests(unittest.TestCase):
         self.assertNotIn('THESPROPFORM1', line)
         self.assertIn('GLOSS@@a lawyer who tries to prove that a person is not guilty of a crime', line)
         self.assertIn('EXAMPLE0@@Defense lawyer Charles Grieshammer said he was not surprised by the verdict.', line)
+
+    def test_only_labelled_regional_thespropforms_merge_in_both_parsers(self):
+        heading = (
+            '<span class="popheader popthes">Longman Language Activator</span>'
+            '<span class="section"><span class="secheading">food</span>'
+            '<span class="exponent"><span class="exp">food</span>'
+        )
+        form_a = '<span class="thespropform">cook dinner</span>'
+        form_b = '<span class="thespropform"><span class="neutral">: </span>order takeout</span>'
+        uk = '<span class="registerlab">British</span>'
+        us = '<span class="registerlab">American</span>'
+        for markup, expected in (
+            (form_a + form_b, ['cook dinner', 'order takeout']),
+            (form_a + uk + form_b, ['cook dinner', 'order takeout']),
+            (form_a + uk + form_b + uk, ['cook dinner', 'order takeout']),
+            (form_a + uk + form_b.replace(': ', '') + us, ['cook dinner', 'order takeout']),
+            (form_a + uk + form_b + us, ['cook dinner@@VARIANT@@order takeout']),
+        ):
+            raw = heading + markup + '</span></span>'
+            parser = SequentialLLAParser()
+            parser.feed(raw)
+            parser.finish()
+            for parsed in (_parse_lla_block(raw), parser.sections):
+                with self.subTest(markup=markup):
+                    actual = [value for kind, value in parsed[0]['phrases'][0]['items']
+                              if kind == 'form']
+                    self.assertEqual(actual, expected)
 
     def test_merged_thespropform_renumbers_following_forms(self):
         # Section 3629 shape: a form before the split pair and a form after
