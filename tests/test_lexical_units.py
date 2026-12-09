@@ -412,15 +412,17 @@ class LexicalUnitsOutputTests(unittest.TestCase):
         return links
 
     def test_card_and_link_counts(self):
-        """Full-corpus generation must produce ~14,513 cards and ~11,745 links.
+        """Full-corpus generation must produce ~14,517 cards and ~10,582 links.
         These numbers come from the full run of generate_lexical_units.py and act
         as a regression guard so we notice if the generator silently starts
-        producing more or fewer entries."""
+        producing more or fewer entries. The link total dropped from ~11,561
+        when 979 redundant/fragment aliases were removed (truncated slash
+        fragments and unexpanded slash keys)."""
         cards = self._parse_cards()
         links = self._parse_links()
         self.assertGreaterEqual(len(cards), 14000, 'Too few jump cards generated')
         self.assertLessEqual(len(cards), 15500, 'Unexpectedly many jump cards generated')
-        self.assertGreaterEqual(len(links), 11000, 'Too few link redirects generated')
+        self.assertGreaterEqual(len(links), 10000, 'Too few link redirects generated')
         self.assertLessEqual(len(links), 13000, 'Unexpectedly many link redirects generated')
 
     def test_no_parentheses_or_arrows_in_card_keys(self):

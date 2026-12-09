@@ -1,9 +1,6 @@
 $100 a clip
 @@@LINK=$100/50 cents a clip
 </>
-$30,000 gross
-@@@LINK=earn £20,000/$30,000 gross
-</>
 $50 a go
 @@@LINK=£3/$50 a go
 </>
@@ -12,9 +9,6 @@ $50 a pop
 </>
 $500 worth of
 @@@LINK=ten pounds' worth/$500 worth of
-</>
-$600 a month
-@@@LINK=take home £120 per week/$600 a month
 </>
 $7 a pop
 @@@LINK=$7/$50/25¢ a pop
@@ -46,29 +40,17 @@ $7 a pop
 1805 hours
 @@@LINK=1300/1530/1805 hours
 </>
-2 o'clock sharp
-@@@LINK=at ten thirty/2 o'clock sharp
-</>
 2.6 litre engine
 @@@LINK=2.6/3.5 litre engine
 </>
-20 kms
-@@@LINK=do 10 miles/20 kms
-</>
 20 summers
 @@@LINK=20/50 summers
-</>
-20-minute intervals
-@@@LINK=at weekly/20-minute intervals
 </>
 20-odd
 @@@LINK=20-odd/30-odd
 </>
 25¢ a pop
 @@@LINK=$7/$50/25¢ a pop
-</>
-3 metres
-@@@LINK=3 metres/5 miles short of
 </>
 3 metres short of
 @@@LINK=3 metres/5 miles short of
@@ -96,12 +78,6 @@ $7 a pop
 </>
 40 if she's a day
 @@@LINK=40/50/60 if he's/she's a day
-</>
-40% barrier
-@@@LINK=the 10-second/40% barrier
-</>
-400-metres hurdles
-@@@LINK=the 100-metres/400-metres hurdles
 </>
 5 miles short of
 @@@LINK=3 metres/5 miles short of
@@ -223,9 +199,6 @@ a beer fest
 a better bang for your buck
 @@@LINK=get a bigger/better bang for your buck
 </>
-a big fish in a little
-@@@LINK=a big fish in a little/small pond
-</>
 a big fish in a little pond
 @@@LINK=a big fish in a little/small pond
 </>
@@ -236,9 +209,6 @@ a big wheel
 @@@LINK=a/the big wheel
 </>
 a bigger bang for your buck
-@@@LINK=get a bigger/better bang for your buck
-</>
-a bigger/better bang for your buck
 @@@LINK=get a bigger/better bang for your buck
 </>
 a binding agreement
@@ -279,9 +249,6 @@ a blow-by-blow account
 </>
 a blow-by-blow description
 @@@LINK=a blow-by-blow account/description
-</>
-a bolt from
-@@@LINK=a bolt from/out of the blue
 </>
 a bolt from the blue
 @@@LINK=a bolt from/out of the blue
@@ -448,9 +415,6 @@ a different animal
 a different kettle of fish
 @@@LINK=another/a different kettle of fish
 </>
-a different wavelength
-@@@LINK=be on the same/a different wavelength
-</>
 a difficult one
 @@@LINK=a difficult/hard/good one
 </>
@@ -535,9 +499,6 @@ a few choice phrases
 a few choice words
 @@@LINK=a few choice words/phrases
 </>
-a few rays
-@@@LINK=catch some/a few rays
-</>
 a fight to the death
 @@@LINK=a fight to the death/finish
 </>
@@ -552,9 +513,6 @@ a fine man
 </>
 a fine woman
 @@@LINK=a fine man/woman
-</>
-a finger at
-@@@LINK=point the/a finger at
 </>
 a firm grasp
 @@@LINK=a firm grip/hold/grasp
@@ -694,9 +652,6 @@ a good ball
 a good bet
 @@@LINK=a good/safe bet
 </>
-a good eye for
-@@@LINK=have an eye/a good eye for
-</>
 a good few
 @@@LINK=a good few/many
 </>
@@ -790,9 +745,6 @@ a happy medium
 a happy place
 @@@LINK=a/your happy place
 </>
-a happy/good hunting ground
-@@@LINK=a happy/good hunting ground for
-</>
 a hard act to follow
 @@@LINK=a hard/tough act to follow
 </>
@@ -842,9 +794,6 @@ a hive of industry
 @@@LINK=a hive of industry/activity
 </>
 a host of people
-@@@LINK=a whole host of people/things
-</>
-a host of people/things
 @@@LINK=a whole host of people/things
 </>
 a host of things
@@ -952,9 +901,6 @@ a lot to be said for
 a lot to be said for doing
 @@@LINK=a lot/not much to be said for doing
 </>
-a lump in
-@@@LINK=a lump in/to throat
-</>
 a lump in throat
 @@@LINK=a lump in/to throat
 </>
@@ -994,9 +940,6 @@ a mathematical chance
 a matter of hours
 @@@LINK=a matter of seconds/weeks/hours
 </>
-a matter of life and
-@@@LINK=a matter of life and/or death
-</>
 a matter of life and death
 @@@LINK=a matter of life and/or death
 </>
@@ -1016,9 +959,6 @@ a mean trick
 @@@LINK=a dirty/rotten/mean trick
 </>
 a millstone around neck
-@@@LINK=a millstone round/around neck
-</>
-a millstone round
 @@@LINK=a millstone round/around neck
 </>
 a millstone round neck
@@ -1195,9 +1135,6 @@ a rack of lamb
 a rack of pork
 @@@LINK=a rack of lamb/pork
 </>
-a rap on
-@@@LINK=a rap on/over the knuckles
-</>
 a rap on the knuckles
 @@@LINK=a rap on/over the knuckles
 </>
@@ -1221,9 +1158,6 @@ a ray of light
 </>
 a record player
 @@@LINK=a CD/record/video player
-</>
-a ring of
-@@@LINK=have the/a ring of
 </>
 a rotten excuse for
 @@@LINK=a poor/rotten excuse for
@@ -1264,9 +1198,6 @@ a seller's market
 a semblance of
 @@@LINK=a/some semblance of
 </>
-a sentence together
-@@@LINK=string words/a sentence together
-</>
 a sheltered childhood
 @@@LINK=a sheltered life/childhood/upbringing
 </>
@@ -1279,9 +1210,6 @@ a sheltered upbringing
 a shot across the bows
 @@@LINK=a shot across the bows/a warning shot across the bows
 </>
-a shot across the bows/a warning shot
-@@@LINK=a shot across the bows/a warning shot across the bows
-</>
 a side of bacon
 @@@LINK=a side of beef/bacon
 </>
@@ -1292,9 +1220,6 @@ a sight better
 @@@LINK=a damn/darned/darn sight more/better
 </>
 a sight more
-@@@LINK=a damn/darned/darn sight more/better
-</>
-a sight more/better
 @@@LINK=a damn/darned/darn sight more/better
 </>
 a slice of the action
@@ -1364,9 +1289,6 @@ a stone's throw away from
 @@@LINK=a stone's throw from/away from
 </>
 a stone's throw from
-@@@LINK=a stone's throw from/away from
-</>
-a stone's throw from/away
 @@@LINK=a stone's throw from/away from
 </>
 a stylish dresser
@@ -1576,9 +1498,6 @@ a whole range
 a whole range of
 @@@LINK=a whole range/series/variety of
 </>
-a whole range/series/variety
-@@@LINK=a whole range/series/variety of
-</>
 a whole series
 @@@LINK=a whole range/series/variety of
 </>
@@ -1602,9 +1521,6 @@ a wide variation
 </>
 a wider canvas
 @@@LINK=a broader/wider/larger canvas
-</>
-a window on
-@@@LINK=a window on/to the world
 </>
 a window on the world
 @@@LINK=a window on/to the world
@@ -1645,12 +1561,6 @@ a word of warning
 a year or two
 @@@LINK=a year/a week/a moment/an hour or two
 </>
-a/the slippery slope
-@@@LINK=be on a/the slippery slope
-</>
-a/the waiting game
-@@@LINK=play a/the waiting game
-</>
 abdicate responsibility
 @@@LINK=abdicate your responsibility
 </>
@@ -1662,9 +1572,6 @@ abject misery
 </>
 abject poverty
 @@@LINK=abject poverty/misery/failure
-</>
-about doing
-@@@LINK=think of/about doing
 </>
 about your person
 @@@LINK=on/about your person
@@ -1771,9 +1678,6 @@ add the finishing touches to
 add to that
 @@@LINK=added to that/this
 </>
-add to that/this
-@@@LINK=added to that/this
-</>
 add to this
 @@@LINK=added to that/this
 </>
@@ -1837,9 +1741,6 @@ advantage sb
 advertise the fact
 @@@LINK=advertise the fact that
 </>
-advertising parlance
-@@@LINK=in medical/advertising parlance
-</>
 afford the luxury of
 @@@LINK=afford/have/enjoy the luxury of
 </>
@@ -1851,12 +1752,6 @@ after dark
 </>
 again and again
 @@@LINK=again and again/time and time again/over and over again
-</>
-again and again/time and again/over and over again
-@@@LINK=again and again/time and time again/over and over again
-</>
-against the wall
-@@@LINK=have your back to/against the wall
 </>
 aged 25
 @@@LINK=aged 5/25
@@ -1881,9 +1776,6 @@ ahead of the game
 </>
 ahead of time
 @@@LINK=ahead of/behind time
-</>
-ahead of your
-@@@LINK=ahead of your/its time
 </>
 ahead of your time
 @@@LINK=ahead of your/its time
@@ -1957,9 +1849,6 @@ all the more
 all the more reason to do
 @@@LINK=all the more reason why/to do
 </>
-all the more reason why
-@@@LINK=all the more reason why/to do
-</>
 all the more reason why do
 @@@LINK=all the more reason why/to do
 </>
@@ -2005,17 +1894,11 @@ allied organizations
 allied to
 @@@LINK=be allied to/with
 </>
-allied to/with
-@@@LINK=be allied to/with
-</>
 allied trades
 @@@LINK=allied industries/organizations/trades
 </>
 allied with
 @@@LINK=be allied to/with
-</>
-allowances for
-@@@LINK=make allowance/allowances for
 </>
 almighty crash
 @@@LINK=almighty din/crash/row
@@ -2032,20 +1915,11 @@ Almighty God
 almighty row
 @@@LINK=almighty din/crash/row
 </>
-almost fainted
-@@@LINK=I nearly/almost fainted
-</>
 almost fell off their chair
 @@@LINK=nearly/almost fell off their chair
 </>
 along ethnic lines
 @@@LINK=along religious/ethnic/party lines
-</>
-along famously
-@@@LINK=get on/along famously
-</>
-along like a house on fire
-@@@LINK=get on/along like a house on fire
 </>
 along party lines
 @@@LINK=along religious/ethnic/party lines
@@ -2059,9 +1933,6 @@ along the line
 along the way
 @@@LINK=along the way/line
 </>
-along these
-@@@LINK=along these/those lines
-</>
 along these lines
 @@@LINK=along these/those lines
 </>
@@ -2072,9 +1943,6 @@ always assuming
 @@@LINK=always assuming/supposing that
 </>
 always assuming that
-@@@LINK=always assuming/supposing that
-</>
-always assuming/supposing
 @@@LINK=always assuming/supposing that
 </>
 always supposing
@@ -2167,17 +2035,11 @@ an apt pupil
 an apt student
 @@@LINK=an apt pupil/student
 </>
-an ear to the ground
-@@@LINK=keep your/an ear to the ground
-</>
 an easy ride
 @@@LINK=a rough/easy ride
 </>
 an easy touch
 @@@LINK=a soft/easy touch
-</>
-an end to
-@@@LINK=put a stop/an end to
 </>
 an entirely different animal
 @@@LINK=a very/completely/entirely different animal
@@ -2329,9 +2191,6 @@ ankle socks
 announce sb
 @@@LINK=announce somebody/yourself
 </>
-announce sb/yourself
-@@@LINK=announce somebody/yourself
-</>
 announce somebody
 @@@LINK=announce somebody/yourself
 </>
@@ -2382,9 +2241,6 @@ any day now
 </>
 any given
 @@@LINK=any/a given
-</>
-any longer
-@@@LINK=not anymore/any longer
 </>
 any luck
 @@@LINK=any luck/no luck
@@ -2488,9 +2344,6 @@ approach lightly
 April to June inclusive
 @@@LINK=from April to June inclusive/15 to 20 inclusive
 </>
-April to June inclusive/15 to 20 inclusive
-@@@LINK=from April to June inclusive/15 to 20 inclusive
-</>
 aptly called
 @@@LINK=aptly named/described/called
 </>
@@ -2508,9 +2361,6 @@ aren't they just
 </>
 aren't you forgetting
 @@@LINK=aren't you forgetting/haven't you forgotten
-</>
-argue into
-@@@LINK=argue into/out of doing
 </>
 argue into doing
 @@@LINK=argue into/out of doing
@@ -2533,17 +2383,11 @@ arms akimbo
 army brat
 @@@LINK=army/navy/military brat
 </>
-around the bush
-@@@LINK=beat about/around the bush
-</>
 around the corner
 @@@LINK=just around/round the corner
 </>
 around your neck
 @@@LINK=hang around your neck
-</>
-around/round the corner
-@@@LINK=just around/round the corner
 </>
 arouse anger
 @@@LINK=arouse hostility/suspicion/resentment/anger
@@ -2602,9 +2446,6 @@ as a consequence
 as a consequence of
 @@@LINK=as a consequence of/in consequence of
 </>
-as a consequence of/in consequence
-@@@LINK=as a consequence of/in consequence of
-</>
 as a matter of course
 @@@LINK=as a matter of course/routine
 </>
@@ -2641,9 +2482,6 @@ as far as I know
 as far as I'm concerned
 @@@LINK=as/so far as I'm concerned
 </>
-as far as to do
-@@@LINK=go so far/as far as to do
-</>
 as fast as her legs could carry her
 @@@LINK=as fast as his/her legs could carry him/her
 </>
@@ -2665,9 +2503,6 @@ as from
 as good a place as any
 @@@LINK=as good a time/place as any
 </>
-as good a time
-@@@LINK=as good a time/place as any
-</>
 as good a time as any
 @@@LINK=as good a time/place as any
 </>
@@ -2676,9 +2511,6 @@ as good as new
 </>
 as guilty as sin
 @@@LINK=as miserable/ugly/guilty as sin
-</>
-as hard
-@@@LINK=as hard/tough as nails
 </>
 as if by magic
 @@@LINK=like magic/as if by magic
@@ -2737,9 +2569,6 @@ as much as possible
 as much as you like
 @@@LINK=as long as you like/as much as you like
 </>
-as nice
-@@@LINK=as nice/as stupid as they come
-</>
 as nice as they come
 @@@LINK=as nice/as stupid as they come
 </>
@@ -2749,9 +2578,6 @@ as of
 as per normal
 @@@LINK=as per usual/normal
 </>
-as pretty
-@@@LINK=as pretty/smart as the dickens
-</>
 as pretty as the dickens
 @@@LINK=as pretty/smart as the dickens
 </>
@@ -2760,9 +2586,6 @@ as quickly as possible
 </>
 as smart as the dickens
 @@@LINK=as pretty/smart as the dickens
-</>
-as solid
-@@@LINK=as solid/steady as a rock
 </>
 as solid as a rock
 @@@LINK=as solid/steady as a rock
@@ -2814,9 +2637,6 @@ ask pardon for
 </>
 ask yourself sth
 @@@LINK=ask yourself something
-</>
-ask/beg pardon
-@@@LINK=ask/beg pardon for
 </>
 asleep at the switch
 @@@LINK=asleep at the wheel/switch
@@ -2890,14 +2710,8 @@ at a future date
 at a good clip
 @@@LINK=at a good/rapid/fast clip
 </>
-at a great
-@@@LINK=at a great/fair lick
-</>
 at a great lick
 @@@LINK=at a great/fair lick
-</>
-at a later
-@@@LINK=at a later/future date
 </>
 at a later date
 @@@LINK=at a later/future date
@@ -2929,9 +2743,6 @@ at any minute
 at any second
 @@@LINK=at any second now
 </>
-at attention
-@@@LINK=stand to/at attention
-</>
 at breakneck pace
 @@@LINK=at breakneck speed/pace
 </>
@@ -2939,9 +2750,6 @@ at breakneck speed
 @@@LINK=at breakneck speed/pace
 </>
 at breathless pace
-@@@LINK=at a breathless pace/speed
-</>
-at breathless pace/speed
 @@@LINK=at a breathless pace/speed
 </>
 at breathless speed
@@ -2998,17 +2806,11 @@ at sea
 at second hand
 @@@LINK=at second/third/fourth hand
 </>
-at some
-@@@LINK=at some/great length
-</>
 at some length
 @@@LINK=at some/great length
 </>
 at state level
 @@@LINK=at local/state/national level
-</>
-at ten thirty
-@@@LINK=at ten thirty/2 o'clock sharp
 </>
 at ten thirty sharp
 @@@LINK=at ten thirty/2 o'clock sharp
@@ -3036,9 +2838,6 @@ at the periphery of
 </>
 at the pit of your stomach
 @@@LINK=in/at the pit of your stomach
-</>
-at the receiving end of
-@@@LINK=be on/at the receiving end of
 </>
 at the top of the heap
 @@@LINK=at the top/bottom of the heap
@@ -3078,9 +2877,6 @@ at-risk patients
 </>
 attach a condition
 @@@LINK=attach a condition to
-</>
-attach importance
-@@@LINK=attach importance/significance to
 </>
 attach importance to
 @@@LINK=attach importance/significance to
@@ -3124,12 +2920,6 @@ avert your gaze
 avoid the trap of doing
 @@@LINK=fall into/avoid the trap of doing
 </>
-away tears
-@@@LINK=blink back/away tears
-</>
-away with
-@@@LINK=have it off/away with
-</>
 awkward customer
 @@@LINK=awkward/tricky/tough customer
 </>
@@ -3163,9 +2953,6 @@ Bachelor of Science
 back copy
 @@@LINK=back issue/copy/number
 </>
-back is killing me
-@@@LINK=my head/back is killing me
-</>
 back issue
 @@@LINK=back issue/copy/number
 </>
@@ -3196,9 +2983,6 @@ bad 'un
 bad back
 @@@LINK=bad heart/leg/back
 </>
-bad books
-@@@LINK=be in good/bad books
-</>
 bad effort
 @@@LINK=good/bad/poor effort
 </>
@@ -3208,38 +2992,17 @@ bad enough
 bad feeling
 @@@LINK=bad/ill feeling
 </>
-bad fist of
-@@@LINK=make a good/bad fist of
-</>
-bad grace
-@@@LINK=with a good/bad grace
-</>
 bad heart
 @@@LINK=bad heart/leg/back
-</>
-bad judge of
-@@@LINK=a good/bad judge of
 </>
 bad leg
 @@@LINK=bad heart/leg/back
 </>
-bad light
-@@@LINK=show in a good/bad light
-</>
 bad lot
 @@@LINK=bad lot/sort/type
 </>
-bad news for
-@@@LINK=be good/bad news for
-</>
-bad place
-@@@LINK=be in a good/bad place
-</>
 bad practice
 @@@LINK=good/best/bad practice
-</>
-bad rap
-@@@LINK=a bum/bad rap
 </>
 bad sailor
 @@@LINK=bad/good sailor
@@ -3247,26 +3010,14 @@ bad sailor
 bad seller
 @@@LINK=good/bad/poor seller
 </>
-bad shot
-@@@LINK=a good/bad shot
-</>
 bad sort
 @@@LINK=bad lot/sort/type
 </>
 bad speller
 @@@LINK=good/bad/poor speller
 </>
-bad start
-@@@LINK=get off to a good/bad start
-</>
 bad timekeeper
 @@@LINK=good/bad timekeeper
-</>
-bad times
-@@@LINK=fall on hard/bad times
-</>
-bad turn
-@@@LINK=do a good/bad turn
 </>
 bad type
 @@@LINK=bad lot/sort/type
@@ -3322,9 +3073,6 @@ banking czar
 baptism by fire
 @@@LINK=baptism of/by fire
 </>
-baptism of
-@@@LINK=baptism of/by fire
-</>
 baptism of fire
 @@@LINK=baptism of/by fire
 </>
@@ -3343,9 +3091,6 @@ bargaining power
 baseball card
 @@@LINK=football/baseball card
 </>
-bashing your head against a brick wall
-@@@LINK=be like banging/bashing your head against a brick wall
-</>
 basic pay
 @@@LINK=basic salary/pay/pension
 </>
@@ -3359,9 +3104,6 @@ bask in glory
 @@@LINK=bask/bathe in reflected glory
 </>
 bask in reflected glory
-@@@LINK=bask/bathe in reflected glory
-</>
-bask/bathe in glory
 @@@LINK=bask/bathe in reflected glory
 </>
 bat your eyelashes
@@ -3451,9 +3193,6 @@ be a good cook
 be a good lay
 @@@LINK=be a good/quick/easy lay
 </>
-be a great
-@@@LINK=be a great/firm believer in
-</>
 be a great believer in
 @@@LINK=be a great/firm believer in
 </>
@@ -3472,17 +3211,11 @@ be a law unto herself
 be a law unto himself
 @@@LINK=be a law unto himself/herself
 </>
-be a long time
-@@@LINK=be a long time/ten years in the making
-</>
 be a long time in the making
 @@@LINK=be a long time/ten years in the making
 </>
 be a love and
 @@@LINK=be a love and/there's a love
-</>
-be a man
-@@@LINK=be a man/woman of the world
 </>
 be a man of the world
 @@@LINK=be a man/woman of the world
@@ -3503,9 +3236,6 @@ be a matter of preference
 @@@LINK=be a matter of personal taste/choice/preference
 </>
 be a matter of taste
-@@@LINK=be a matter of personal taste/choice/preference
-</>
-be a matter of taste/choice/preference
 @@@LINK=be a matter of personal taste/choice/preference
 </>
 be a mistress of
@@ -3541,9 +3271,6 @@ be a prime candidate
 be a prime candidate for
 @@@LINK=be a prime candidate/target for
 </>
-be a prime candidate/target
-@@@LINK=be a prime candidate/target for
-</>
 be a prime target
 @@@LINK=be a prime candidate/target for
 </>
@@ -3555,9 +3282,6 @@ be a quick lay
 </>
 be a sad commentary on
 @@@LINK=be a sad/tragic/devastating commentary on
-</>
-be a shadow
-@@@LINK=be a shadow/ghost of your former self
 </>
 be a shambles
 @@@LINK=be in a shambles
@@ -3652,9 +3376,6 @@ be all downhill
 be all downhill from here
 @@@LINK=be all downhill from here/be downhill all the way from here
 </>
-be all downhill from here/be downhill all the way
-@@@LINK=be all downhill from here/be downhill all the way from here
-</>
 be all innocence
 @@@LINK=be all smiles/innocence/sweetness
 </>
@@ -3699,9 +3420,6 @@ be another thing
 </>
 be answerable to
 @@@LINK=be answerable to for
-</>
-be associated
-@@@LINK=be associated with
 </>
 be at home
 @@@LINK=be/feel at home
@@ -3754,12 +3472,6 @@ be at the top of the agenda
 be at the top of the list
 @@@LINK=be at the top of the list/agenda
 </>
-be at variance
-@@@LINK=be at variance with
-</>
-be at/in/to the forefront
-@@@LINK=be at/in/to the forefront of
-</>
 be attuned to
 @@@LINK=be/become attuned to
 </>
@@ -3773,9 +3485,6 @@ be badly signposted
 @@@LINK=be well/clearly/badly signposted
 </>
 be banging your head against a brick wall
-@@@LINK=be like banging/bashing your head against a brick wall
-</>
-be banging/bashing your head against a brick wall
 @@@LINK=be like banging/bashing your head against a brick wall
 </>
 be bashing your head against a brick wall
@@ -3804,9 +3513,6 @@ be besieged with letters
 </>
 be besieged with requests
 @@@LINK=be besieged with letters/demands/requests
-</>
-be besotted
-@@@LINK=be besotted with
 </>
 be best hope
 @@@LINK=be last/only/best hope
@@ -3841,9 +3547,6 @@ be bitten by the showbiz bug
 be bitten by the travel bug
 @@@LINK=be bitten by the showbiz/travel/flying bug
 </>
-be blazed across
-@@@LINK=be blazed across/all over
-</>
 be blazed across over
 @@@LINK=be blazed across/all over
 </>
@@ -3864,9 +3567,6 @@ be born to be
 </>
 be born to do
 @@@LINK=be born to do/be
-</>
-be born under a lucky
-@@@LINK=be born under a lucky/unlucky star
 </>
 be born under a lucky star
 @@@LINK=be born under a lucky/unlucky star
@@ -3964,9 +3664,6 @@ be clearly signposted
 be climbing up the walls
 @@@LINK=be climbing/crawling up the walls
 </>
-be climbing/crawling the walls
-@@@LINK=be climbing/crawling up the walls
-</>
 be cold
 @@@LINK=be/feel/look/get cold
 </>
@@ -3989,9 +3686,6 @@ be conflicted about
 @@@LINK=be/feel conflicted about
 </>
 be conspicuous by its absence
-@@@LINK=be conspicuous by your/its absence
-</>
-be conspicuous by your
 @@@LINK=be conspicuous by your/its absence
 </>
 be conspicuous by your absence
@@ -4025,9 +3719,6 @@ be counting the hours
 @@@LINK=be counting down the minutes/hours/days
 </>
 be counting the minutes
-@@@LINK=be counting down the minutes/hours/days
-</>
-be counting the minutes/hours/days
 @@@LINK=be counting down the minutes/hours/days
 </>
 be crawling the walls
@@ -4354,9 +4045,6 @@ be going on 5 60
 be going on 5 o'clock
 @@@LINK=be going on for 5 o'clock/60/25
 </>
-be going on 5 o'clock/60/25
-@@@LINK=be going on for 5 o'clock/60/25
-</>
 be going on for 5 25
 @@@LINK=be going on for 5 o'clock/60/25
 </>
@@ -4450,9 +4138,6 @@ be high on a list
 be high on a list of
 @@@LINK=be high/low on a list of
 </>
-be high/low on a list
-@@@LINK=be high/low on a list of
-</>
 be hip to
 @@@LINK=be/get hip to
 </>
@@ -4466,9 +4151,6 @@ be hit rock bottom
 @@@LINK=be at/hit/reach rock bottom
 </>
 be hoist by your own petard
-@@@LINK=be hoist with/by your own petard
-</>
-be hoist with
 @@@LINK=be hoist with/by your own petard
 </>
 be hoist with your own petard
@@ -4513,9 +4195,6 @@ be in a cleft stick
 be in a dream world
 @@@LINK=be/live in a dream world
 </>
-be in a good
-@@@LINK=be in a good/bad place
-</>
 be in a good place
 @@@LINK=be in a good/bad place
 </>
@@ -4544,9 +4223,6 @@ be in at the beginning
 @@@LINK=be in at the beginning/start of
 </>
 be in at the beginning of
-@@@LINK=be in at the beginning/start of
-</>
-be in at the beginning/start
 @@@LINK=be in at the beginning/start of
 </>
 be in at the start
@@ -4588,16 +4264,10 @@ be in each other's pockets
 be in fine form
 @@@LINK=be in good/fine/great form
 </>
-be in good
-@@@LINK=be in good/bad books
-</>
 be in good form
 @@@LINK=be in good/fine/great form
 </>
 be in good running order
-@@@LINK=be in good working/running order
-</>
-be in good working
 @@@LINK=be in good working/running order
 </>
 be in good working order
@@ -4625,9 +4295,6 @@ be in no hurry
 @@@LINK=be in no hurry/not be in any hurry to do
 </>
 be in no hurry to do
-@@@LINK=be in no hurry/not be in any hurry to do
-</>
-be in no hurry/not be in any hurry
 @@@LINK=be in no hurry/not be in any hurry to do
 </>
 be in no mood for
@@ -4671,9 +4338,6 @@ be in service
 </>
 be in somebody's power to do
 @@@LINK=be in/within somebody's power to do
-</>
-be in the
-@@@LINK=be in the/a minority
 </>
 be in the balance
 @@@LINK=be/hang in the balance
@@ -4720,9 +4384,6 @@ be in the mood
 be in the mood for
 @@@LINK=be/feel in the mood for
 </>
-be in the national
-@@@LINK=be in the national/public interest
-</>
 be in the national interest
 @@@LINK=be in the national/public interest
 </>
@@ -4756,9 +4417,6 @@ be in work mode
 be in working order
 @@@LINK=be in good working/running order
 </>
-be in working/running order
-@@@LINK=be in good working/running order
-</>
 be in your 20s
 @@@LINK=be in your 20s/30s/40s
 </>
@@ -4767,9 +4425,6 @@ be in your 30s
 </>
 be in your 40s
 @@@LINK=be in your 20s/30s/40s
-</>
-be in/out of the frame
-@@@LINK=be in/out of the frame for
 </>
 be inclined
 @@@LINK=be/feel inclined to do
@@ -4805,9 +4460,6 @@ be intent on
 @@@LINK=be intent on/upon doing
 </>
 be intent on doing
-@@@LINK=be intent on/upon doing
-</>
-be intent on/upon
 @@@LINK=be intent on/upon doing
 </>
 be intent upon
@@ -4887,9 +4539,6 @@ be like a new man
 </>
 be like a new woman
 @@@LINK=be/feel like a new man/woman
-</>
-be like banging
-@@@LINK=be like banging/bashing your head against a brick wall
 </>
 be like banging your head against a brick wall
 @@@LINK=be like banging/bashing your head against a brick wall
@@ -5137,17 +4786,11 @@ be off duty
 be off the air
 @@@LINK=be on/off the air
 </>
-be on a
-@@@LINK=be on a/the slippery slope
-</>
 be on a different wavelength
 @@@LINK=be on the same/a different wavelength
 </>
 be on a par
 @@@LINK=be on a par with
-</>
-be on a razor
-@@@LINK=be on a razor/razor's edge
 </>
 be on a razor edge
 @@@LINK=be on a razor/razor's edge
@@ -5188,9 +4831,6 @@ be on release
 be on stream
 @@@LINK=come/be on stream
 </>
-be on the
-@@@LINK=be on the/your way out
-</>
 be on the air
 @@@LINK=be on/off the air
 </>
@@ -5230,14 +4870,8 @@ be on the record as saying
 be on the record as saying that
 @@@LINK=be/go on the record as saying that
 </>
-be on the right
-@@@LINK=be on the right/wrong track
-</>
 be on the right track
 @@@LINK=be on the right/wrong track
-</>
-be on the same
-@@@LINK=be on the same/a different wavelength
 </>
 be on the same wavelength
 @@@LINK=be on the same/a different wavelength
@@ -5275,12 +4909,6 @@ be on your high horse
 be on your way out
 @@@LINK=be on the/your way out
 </>
-be on/at the receiving end
-@@@LINK=be on/at the receiving end of
-</>
-be on/off air
-@@@LINK=be on/off the air
-</>
 be one crazy woman
 @@@LINK=be one crazy woman/be one interesting job
 </>
@@ -5301,9 +4929,6 @@ be one up on
 </>
 be only hope
 @@@LINK=be last/only/best hope
-</>
-be only too glad
-@@@LINK=be only too glad/pleased to do
 </>
 be only too glad to do
 @@@LINK=be only too glad/pleased to do
@@ -5331,9 +4956,6 @@ be out for
 </>
 be out like a light
 @@@LINK=go/be out like a light
-</>
-be out of
-@@@LINK=be out of/off your head
 </>
 be out of season
 @@@LINK=be in/out of season
@@ -5557,9 +5179,6 @@ be rewarded
 be riding the crest of a wave
 @@@LINK=be on/riding the crest of a wave
 </>
-be right up there
-@@@LINK=be right up there with
-</>
 be riveted by
 @@@LINK=be riveted on/to/by
 </>
@@ -5737,9 +5356,6 @@ be sprawled out
 be spread thin
 @@@LINK=be spread too thin/thinly
 </>
-be spread thin/thinly
-@@@LINK=be spread too thin/thinly
-</>
 be spread thinly
 @@@LINK=be spread too thin/thinly
 </>
@@ -5854,9 +5470,6 @@ be tarred with the same brush
 be taught at your mother's knee
 @@@LINK=learn/be taught at your mother's knee
 </>
-be teetering on the brink
-@@@LINK=be teetering on the brink/edge of
-</>
 be teetering on the brink of
 @@@LINK=be teetering on the brink/edge of
 </>
@@ -5968,9 +5581,6 @@ be thirty-something
 be thirty-sth
 @@@LINK=be thirty-something/forty-something
 </>
-be through
-@@@LINK=be through with
-</>
 be thrown in at the deep end
 @@@LINK=jump/be thrown in at the deep end
 </>
@@ -6020,9 +5630,6 @@ be top of the agenda
 @@@LINK=be at the top of the list/agenda
 </>
 be top of the list
-@@@LINK=be at the top of the list/agenda
-</>
-be top of the list/agenda
 @@@LINK=be at the top of the list/agenda
 </>
 be topped with
@@ -6142,9 +5749,6 @@ be water under the bridge
 be wearing your salesman's hat
 @@@LINK=be wearing your teacher's/salesman's hat
 </>
-be wearing your teacher's
-@@@LINK=be wearing your teacher's/salesman's hat
-</>
 be wearing your teacher's hat
 @@@LINK=be wearing your teacher's/salesman's hat
 </>
@@ -6174,9 +5778,6 @@ be well up in
 </>
 be well up on
 @@@LINK=be well up in/on
-</>
-be well/favourably/kindly disposed
-@@@LINK=be well/favourably/kindly disposed to/towards
 </>
 be wise to
 @@@LINK=get/be wise to
@@ -6241,60 +5842,6 @@ be yours for the asking
 be yours for the taking
 @@@LINK=be yours for the taking/asking
 </>
-be/become habituated to
-@@@LINK=be/become habituated to doing
-</>
-be/become second nature
-@@@LINK=be/become second nature to
-</>
-be/come up against a wall
-@@@LINK=be/come up against a brick wall
-</>
-be/fall hopelessly in love
-@@@LINK=be/fall hopelessly in love with
-</>
-be/feel conflicted
-@@@LINK=be/feel conflicted about
-</>
-be/feel honoured
-@@@LINK=be/feel honoured to do
-</>
-be/feel in the mood
-@@@LINK=be/feel in the mood for
-</>
-be/feel inclined
-@@@LINK=be/feel inclined to do
-</>
-be/get used to
-@@@LINK=be/get used to doing
-</>
-be/go on record as saying
-@@@LINK=be/go on the record as saying that
-</>
-be/go on record as saying that
-@@@LINK=be/go on the record as saying that
-</>
-be/go on the prowl
-@@@LINK=be/go on the prowl for
-</>
-be/go on the razzle
-@@@LINK=be/go out on the razzle
-</>
-be/go on the record as saying
-@@@LINK=be/go on the record as saying that
-</>
-be/keep/stay in touch
-@@@LINK=be/keep/stay in touch with
-</>
-be/keep/stay one step ahead
-@@@LINK=be/keep/stay one step ahead of
-</>
-be/lie/sit sprawled
-@@@LINK=be/lie/sit sprawled out
-</>
-be/mean everything
-@@@LINK=be/mean everything to
-</>
 beach bum
 @@@LINK=beach/ski bum
 </>
@@ -6305,9 +5852,6 @@ beaded with sweat
 @@@LINK=beaded with sweat/perspiration
 </>
 bear a relation to
-@@@LINK=bear a resemblance/relation to
-</>
-bear a resemblance
 @@@LINK=bear a resemblance/relation to
 </>
 bear left
@@ -6340,9 +5884,6 @@ beat a path
 beat a track
 @@@LINK=beat a path/track
 </>
-beat about
-@@@LINK=beat about/around the bush
-</>
 beat about the bush
 @@@LINK=beat about/around the bush
 </>
@@ -6372,9 +5913,6 @@ beat the shit out of
 </>
 beat to within an inch of their life
 @@@LINK=beat/thrash to within an inch of their life
-</>
-beat/knock the daylights out of
-@@@LINK=beat/knock the living daylights out of
 </>
 beats me
 @@@LINK=it beats me
@@ -6415,9 +5953,6 @@ become second nature to
 before dark
 @@@LINK=after/before/until dark
 </>
-before the day
-@@@LINK=before the day/year is out
-</>
 before the day is out
 @@@LINK=before the day/year is out
 </>
@@ -6448,9 +5983,6 @@ behind the curve
 behind time
 @@@LINK=ahead of/behind time
 </>
-believe for one minute
-@@@LINK=not think/believe for one minute
-</>
 believe me
 @@@LINK=believe you me
 </>
@@ -6463,14 +5995,8 @@ bend over backwards
 bend your efforts to
 @@@LINK=bend your mind/efforts to
 </>
-bend your mind
-@@@LINK=bend your mind/efforts to
-</>
 bend your mind to
 @@@LINK=bend your mind/efforts to
-</>
-bend/lean over backwards
-@@@LINK=bend/lean over backwards to do
 </>
 benefit concert
 @@@LINK=benefit concert/performance/match
@@ -6501,9 +6027,6 @@ best card
 </>
 best clothes
 @@@LINK=best dress/shoes/clothes
-</>
-best do
-@@@LINK=had better/best do
 </>
 best dress
 @@@LINK=best dress/shoes/clothes
@@ -6540,15 +6063,6 @@ betray your ideals
 </>
 betray your principles
 @@@LINK=betray your beliefs/principles/ideals
-</>
-better bang for your buck
-@@@LINK=get a bigger/better bang for your buck
-</>
-better for
-@@@LINK=none the worse/better for
-</>
-better part of
-@@@LINK=the best/better part of
 </>
 better safe than sorry
 @@@LINK=better to be safe than sorry
@@ -6595,9 +6109,6 @@ bid good afternoon
 bid good morning
 @@@LINK=bid good afternoon/good morning
 </>
-big again
-@@@LINK=half as much/big again
-</>
 big eater
 @@@LINK=big/light/fussy eater
 </>
@@ -6618,15 +6129,6 @@ big-bottomed
 </>
 big-budget
 @@@LINK=low-budget/big-budget
-</>
-bigger fish to fry
-@@@LINK=have other/bigger fish to fry
-</>
-biggest of all time
-@@@LINK=the best/biggest of all time
-</>
-biggest this side of
-@@@LINK=the best/biggest this side of
 </>
 bike racing
 @@@LINK=car/bike/greyhound racing
@@ -6667,9 +6169,6 @@ birds of a feather
 birthday greetings
 @@@LINK=birthday/Christmas greetings
 </>
-bit late in the day to do
-@@@LINK=it's a little/bit late in the day to do
-</>
 bite head off
 @@@LINK=bite/snap head off
 </>
@@ -6681,9 +6180,6 @@ black number
 </>
 black-bellied
 @@@LINK=black-bellied/fat-bellied/big-bellied
-</>
-black/elegant number
-@@@LINK=black/elegant little number
 </>
 blacken character
 @@@LINK=blacken name/character/reputation
@@ -6766,9 +6262,6 @@ blinding revelation
 blink away tears
 @@@LINK=blink back/away tears
 </>
-blink back
-@@@LINK=blink back/away tears
-</>
 blink back tears
 @@@LINK=blink back/away tears
 </>
@@ -6793,9 +6286,6 @@ block voting
 block way
 @@@LINK=block way/path/exit/escape
 </>
-blonde curls
-@@@LINK=crop of dark hair/blonde curls
-</>
 blood on your hands
 @@@LINK=have blood on your hands
 </>
@@ -6810,9 +6300,6 @@ bloodied but unbowed
 </>
 bloody but unbowed
 @@@LINK=bloody/bloodied but unbowed
-</>
-blow brains out
-@@@LINK=blow your brains out
 </>
 blow it
 @@@LINK=blow/blow me/blow it
@@ -6880,9 +6367,6 @@ bode well
 bode well for
 @@@LINK=bode well/ill for
 </>
-bode well/ill
-@@@LINK=bode well/ill for
-</>
 bold as you please
 @@@LINK=bold/calm/cool as you please
 </>
@@ -6903,9 +6387,6 @@ bolt-on extra
 </>
 bolt-on part
 @@@LINK=bolt-on part/component/extra
-</>
-boob job
-@@@LINK=a nose/boob job
 </>
 book fair
 @@@LINK=book/antiques/craft/trade fair
@@ -6946,17 +6427,11 @@ bother it
 bother them
 @@@LINK=bother it/them
 </>
-bottle of wine
-@@@LINK=kill a beer/bottle of wine
-</>
 bottled beer
 @@@LINK=bottled water/beer
 </>
 bottled water
 @@@LINK=bottled water/beer
-</>
-bottom of the heap
-@@@LINK=at the top/bottom of the heap
 </>
 bound for London
 @@@LINK=bound for London/Mexico
@@ -6982,9 +6457,6 @@ boyfriend jeans
 brain candy
 @@@LINK=mind/brain candy
 </>
-brains out
-@@@LINK=blow your brains out
-</>
 brand of humour
 @@@LINK=brand of humour/politics/religion
 </>
@@ -6993,9 +6465,6 @@ brand of politics
 </>
 brand of religion
 @@@LINK=brand of humour/politics/religion
-</>
-brass monkey weather
-@@@LINK=it's brass monkeys/brass monkey weather
 </>
 brass section
 @@@LINK=brass/rhythm/woodwind/string section
@@ -7102,9 +6571,6 @@ bring charges
 bring charges against
 @@@LINK=bring charges/a lawsuit/a court case/a prosecution/a claim against
 </>
-bring charges/a lawsuit/a court case/a prosecution/a claim
-@@@LINK=bring charges/a lawsuit/a court case/a prosecution/a claim against
-</>
 bring dividends
 @@@LINK=pay/bring dividends
 </>
@@ -7153,29 +6619,17 @@ bring out of herself
 bring out of himself
 @@@LINK=bring out of himself/herself
 </>
-bring out the best
-@@@LINK=bring out the best/worst in
-</>
 bring out the best in
 @@@LINK=bring out the best/worst in
 </>
 bring out the worst in
 @@@LINK=bring out the best/worst in
 </>
-bring pressure
-@@@LINK=bring pressure/influence to bear on
-</>
 bring pressure to bear
 @@@LINK=bring pressure/influence to bear on
 </>
 bring pressure to bear on
 @@@LINK=bring pressure/influence to bear on
-</>
-bring pressure/influence to bear
-@@@LINK=bring pressure/influence to bear on
-</>
-bring the conversation around
-@@@LINK=bring the conversation around/round to
 </>
 bring the conversation around to
 @@@LINK=bring the conversation around/round to
@@ -7252,9 +6706,6 @@ brokerage house
 brook no
 @@@LINK=not brook/brook no
 </>
-brought in
-@@@LINK=look like the cat dragged/brought in
-</>
 Brownie pack
 @@@LINK=Cub/Brownie pack
 </>
@@ -7275,9 +6726,6 @@ budding artist
 </>
 budding writer
 @@@LINK=budding artist/actor/writer
-</>
-budge an inch
-@@@LINK=not give/budge an inch
 </>
 budget-buster
 @@@LINK=crime-buster/budget-buster/sanctions-buster
@@ -7300,14 +6748,8 @@ build up steam
 builder's mate
 @@@LINK=builder's/plumber's/electrician's mate
 </>
-building inside out
-@@@LINK=turn a room/building inside out
-</>
 built-in obsolescence
 @@@LINK=planned/built-in obsolescence
-</>
-bulging at the seams
-@@@LINK=be bursting/bulging at the seams
 </>
 bulk buying
 @@@LINK=bulk buying/orders
@@ -7387,9 +6829,6 @@ bury your face in
 bury your face in your hands
 @@@LINK=bury your face/head in your hands
 </>
-bury your face/head
-@@@LINK=bury your face/head in
-</>
 bury your head
 @@@LINK=bury your face/head in
 </>
@@ -7404,9 +6843,6 @@ bus depot
 </>
 but then
 @@@LINK=but then again
-</>
-but wiser
-@@@LINK=sadder and/but wiser
 </>
 butter mountain
 @@@LINK=food/butter mountain
@@ -7455,9 +6891,6 @@ by dint of
 </>
 by far
 @@@LINK=by far/far and away
-</>
-by fire
-@@@LINK=baptism of/by fire
 </>
 by fits and starts
 @@@LINK=in/by fits and starts
@@ -7519,12 +6952,6 @@ by when
 by your lonesome
 @@@LINK=on/by your lonesome
 </>
-by your own petard
-@@@LINK=be hoist with/by your own petard
-</>
-by/through force of circumstance
-@@@LINK=by/through force of circumstances
-</>
 bygone age
 @@@LINK=bygone age/era/days
 </>
@@ -7535,9 +6962,6 @@ bygone era
 @@@LINK=bygone age/era/days
 </>
 bypass operation
-@@@LINK=heart bypass operation/surgery
-</>
-bypass operation/surgery
 @@@LINK=heart bypass operation/surgery
 </>
 bypass surgery
@@ -7554,9 +6978,6 @@ call in a debt
 </>
 call in a loan
 @@@LINK=call in a loan/debt
-</>
-call it
-@@@LINK=call it/things even
 </>
 call it even
 @@@LINK=call it/things even
@@ -7675,9 +7096,6 @@ can you beat it
 can you beat that
 @@@LINK=can you beat that/it
 </>
-can you expect
-@@@LINK=how do/can you expect
-</>
 can you possibly
 @@@LINK=could/can you possibly
 </>
@@ -7720,9 +7138,6 @@ can't complain
 can't do to save her life
 @@@LINK=can't do to save his/her life
 </>
-can't do to save his
-@@@LINK=can't do to save his/her life
-</>
 can't do to save his life
 @@@LINK=can't do to save his/her life
 </>
@@ -7741,13 +7156,7 @@ can't have
 can't help
 @@@LINK=can't help doing
 </>
-can't imagine
-@@@LINK=you can/can't imagine
-</>
 can't make head nor tail of
-@@@LINK=can't make head or/nor tail of
-</>
-can't make head or
 @@@LINK=can't make head or/nor tail of
 </>
 can't make head or tail of
@@ -7765,12 +7174,6 @@ can't very well
 can't wait
 @@@LINK=can't wait/can hardly wait
 </>
-can't/couldn't be arsed
-@@@LINK=can't/couldn't be arsed to do
-</>
-can't/couldn't be bothered
-@@@LINK=can't/couldn't be bothered to do
-</>
 canned laughter
 @@@LINK=canned music/laughter
 </>
@@ -7779,9 +7182,6 @@ canned music
 </>
 cannot not bring to do
 @@@LINK=cannot/could not bring to do
-</>
-cap to
-@@@LINK=tip your hat/cap to
 </>
 capable of
 @@@LINK=capable of doing
@@ -7815,15 +7215,6 @@ car tidy
 </>
 carbon-based
 @@@LINK=oil-based/carbon-based/computer-based
-</>
-cards are stacked against
-@@@LINK=the odds/cards are stacked against
-</>
-care a sod
-@@@LINK=not give/care a sod
-</>
-care beans about
-@@@LINK=not know/care beans about
 </>
 career soldier
 @@@LINK=career soldier/teacher
@@ -7876,9 +7267,6 @@ carry in your mind
 carry insurance
 @@@LINK=carry insurance/a guarantee
 </>
-carry the can
-@@@LINK=carry the can for
-</>
 carry to excess
 @@@LINK=carry too far/to extremes/to excess
 </>
@@ -7895,9 +7283,6 @@ cast a ballot
 @@@LINK=cast a vote/ballot
 </>
 cast a cloud over
-@@@LINK=cast a shadow/cloud over
-</>
-cast a shadow
 @@@LINK=cast a shadow/cloud over
 </>
 cast a shadow over
@@ -7993,9 +7378,6 @@ catch interest
 catch on the raw
 @@@LINK=catch/touch on the raw
 </>
-catch some
-@@@LINK=catch some/a few rays
-</>
 catch some rays
 @@@LINK=catch some/a few rays
 </>
@@ -8004,9 +7386,6 @@ catch some Z's
 </>
 catch unawares
 @@@LINK=take/catch unawares
-</>
-catch with their pants
-@@@LINK=catch with their pants/trousers down
 </>
 catch with their pants down
 @@@LINK=catch with their pants/trousers down
@@ -8020,17 +7399,11 @@ catch your fancy
 cats' home
 @@@LINK=dogs'/cats' home
 </>
-caught dead
-@@@LINK=I wouldn't be seen/caught dead
-</>
 cause a stink
 @@@LINK=cause/kick up/make a stink
 </>
 cave dweller
 @@@LINK=city/town/cave dweller
-</>
-caves in
-@@@LINK=the roof falls/caves in
 </>
 centre spread
 @@@LINK=double-page spread/centre spread
@@ -8125,9 +7498,6 @@ childbearing years
 chilled to the marrow
 @@@LINK=chilled/frozen/shocked to the marrow
 </>
-chills up and down your spine
-@@@LINK=send shivers/chills up and down your spine
-</>
 chocolate drop
 @@@LINK=lemon/fruit/chocolate drop
 </>
@@ -8139,9 +7509,6 @@ chocolate-flavoured
 </>
 chosen career
 @@@LINK=chosen field/career/profession
-</>
-chosen few
-@@@LINK=the privileged/chosen few
 </>
 chosen field
 @@@LINK=chosen field/career/profession
@@ -8194,9 +7561,6 @@ claim the moral high ground
 clamp restrictions on
 @@@LINK=clamp sanctions/restrictions on
 </>
-clamp sanctions
-@@@LINK=clamp sanctions/restrictions on
-</>
 clamp sanctions on
 @@@LINK=clamp sanctions/restrictions on
 </>
@@ -8208,9 +7572,6 @@ clap in jail
 </>
 clap in prison
 @@@LINK=clap in prison/jail/irons
-</>
-clean out of mind
-@@@LINK=go right/clean out of mind
 </>
 clean sheet
 @@@LINK=clean sheet/slate
@@ -8239,9 +7600,6 @@ clear your head
 clear your mind
 @@@LINK=clear your head/mind
 </>
-clear/pave/open/prepare the way
-@@@LINK=clear/pave/open/prepare the way for
-</>
 clearly worded
 @@@LINK=carefully/clearly/strongly worded
 </>
@@ -8265,12 +7623,6 @@ clever clogs
 </>
 clever dick
 @@@LINK=clever clogs/dick
-</>
-clever dog
-@@@LINK=there's a good boy/clever dog
-</>
-clever for your own good
-@@@LINK=too nice/clever for your own good
 </>
 climb on the bandwagon
 @@@LINK=climb/jump/get on the bandwagon
@@ -8356,9 +7708,6 @@ cloud the issue
 cloud the picture
 @@@LINK=cloud the issue/picture
 </>
-clutches of
-@@@LINK=fall into the hands/clutches of
-</>
 coal merchant
 @@@LINK=wine/coal/timber merchant
 </>
@@ -8390,9 +7739,6 @@ coin it in
 @@@LINK=coin money/coin it in
 </>
 coin money
-@@@LINK=coin money/coin it in
-</>
-coin money/coin it
 @@@LINK=coin money/coin it in
 </>
 cold cash
@@ -8491,9 +7837,6 @@ come as a surprise
 come as a surprise to
 @@@LINK=come as a surprise/relief/blow to
 </>
-come as a surprise/relief/blow
-@@@LINK=come as a surprise/relief/blow to
-</>
 come back from the dead
 @@@LINK=rise/come back/return from the dead
 </>
@@ -8501,9 +7844,6 @@ come back to earth
 @@@LINK=come back/down to earth with a bump
 </>
 come back to earth with a bump
-@@@LINK=come back/down to earth with a bump
-</>
-come back/down to earth
 @@@LINK=come back/down to earth with a bump
 </>
 come close
@@ -8525,9 +7865,6 @@ come easily
 @@@LINK=come easily/naturally to
 </>
 come easily to
-@@@LINK=come easily/naturally to
-</>
-come easily/naturally
 @@@LINK=come easily/naturally to
 </>
 come full circle
@@ -8632,9 +7969,6 @@ come over nervous
 come over shy
 @@@LINK=come over all shy/nervous
 </>
-come over shy/nervous
-@@@LINK=come over all shy/nervous
-</>
 come right
 @@@LINK=come good/right
 </>
@@ -8655,9 +7989,6 @@ come to a decision
 </>
 come to a halt
 @@@LINK=come to a halt/stop
-</>
-come to a pretty
-@@@LINK=come to a pretty/sorry pass
 </>
 come to a sorry pass
 @@@LINK=come to a pretty/sorry pass
@@ -8860,9 +8191,6 @@ compelling need
 compelling need to do
 @@@LINK=compelling need/desire/urge to do
 </>
-compelling need/desire/urge
-@@@LINK=compelling need/desire/urge to do
-</>
 compelling reason
 @@@LINK=compelling reason/argument/case
 </>
@@ -9046,9 +8374,6 @@ consider on its merits
 consider on its own merits
 @@@LINK=judge/consider on its own merits
 </>
-considerable store by
-@@@LINK=set great/considerable store by
-</>
 contact address
 @@@LINK=contact number/address/details
 </>
@@ -9081,9 +8406,6 @@ conventional forces
 </>
 conventional wisdom
 @@@LINK=the conventional wisdom
-</>
-conventional/received/traditional wisdom
-@@@LINK=the conventional/received/traditional wisdom
 </>
 convinced Christian
 @@@LINK=convinced Muslim/Christian
@@ -9190,9 +8512,6 @@ could always do
 could as well
 @@@LINK=may/might/could just as well
 </>
-could do
-@@@LINK=how can/could do
-</>
 could do for England
 @@@LINK=can/could do for England
 </>
@@ -9210,9 +8529,6 @@ could just as well
 </>
 could kill for
 @@@LINK=would/could kill for
-</>
-could not
-@@@LINK=wild horses would/could not
 </>
 could not bring to do
 @@@LINK=cannot/could not bring to do
@@ -9286,9 +8602,6 @@ courtesy of
 courtesy visit
 @@@LINK=courtesy visit/call
 </>
-cousin once
-@@@LINK=cousin once/twice removed
-</>
 cousin once removed
 @@@LINK=cousin once/twice removed
 </>
@@ -9319,9 +8632,6 @@ crank letter
 crash head-on
 @@@LINK=crash/collide/smash head-on
 </>
-crawl into
-@@@LINK=crawl into/out of bed
-</>
 crawl into bed
 @@@LINK=crawl into/out of bed
 </>
@@ -9336,9 +8646,6 @@ crawl the Net
 </>
 crawl the web
 @@@LINK=crawl the Net/web
-</>
-crawling up the walls
-@@@LINK=be climbing/crawling up the walls
 </>
 cream puff
 @@@LINK=cheese/jam/cream puff
@@ -9460,9 +8767,6 @@ customer-friendly
 customs post
 @@@LINK=border/military/customs/police post
 </>
-cut a fine
-@@@LINK=cut a fine/strange figure
-</>
 cut a fine figure
 @@@LINK=cut a fine/strange figure
 </>
@@ -9531,9 +8835,6 @@ damn you
 </>
 damned if
 @@@LINK=I'll be/I'm damned if
-</>
-damned thing after another
-@@@LINK=one damn/damned thing after another
 </>
 dance up a storm
 @@@LINK=dance/sing/cook up a storm
@@ -9607,9 +8908,6 @@ day-to-day work
 daylight between and
 @@@LINK=put daylight between and
 </>
-days to come
-@@@LINK=in years/days to come
-</>
 days turned into weeks
 @@@LINK=days turned into weeks/months turned into years
 </>
@@ -9681,12 +8979,6 @@ deep-set eyes
 </>
 deep-voiced
 @@@LINK=deep-voiced/squeaky-voiced/husky-voiced
-</>
-deer caught in headlights
-@@@LINK=like a rabbit/deer caught in headlights
-</>
-defences down
-@@@LINK=let your guard/defences down
 </>
 defray costs
 @@@LINK=defray costs/expenses
@@ -9798,9 +9090,6 @@ diametrically opposite
 </>
 did he heck
 @@@LINK=did he heck/will it heck
-</>
-die a
-@@@LINK=die a/the death
 </>
 die a death
 @@@LINK=die a/the death
@@ -9970,14 +9259,8 @@ do 20 kms
 do a bad turn
 @@@LINK=do a good/bad turn
 </>
-do a disappearing
-@@@LINK=do a disappearing/vanishing act
-</>
 do a disappearing act
 @@@LINK=do a disappearing/vanishing act
-</>
-do a good
-@@@LINK=do a good/bad turn
 </>
 do a good turn
 @@@LINK=do a good/bad turn
@@ -10044,9 +9327,6 @@ do us a favour
 </>
 do wonders
 @@@LINK=do/work wonders
-</>
-do you expect
-@@@LINK=what can/do you expect
 </>
 do you know
 @@@LINK=you know/do you know
@@ -10129,12 +9409,6 @@ doesn't wash
 doesn't wash with
 @@@LINK=doesn't/won't wash with
 </>
-doesn't/can't compare
-@@@LINK=doesn't/can't compare with
-</>
-doesn't/won't wash
-@@@LINK=doesn't/won't wash with
-</>
 doggy fashion
 @@@LINK=doggy style/fashion
 </>
@@ -10143,9 +9417,6 @@ doggy style
 </>
 dogs' home
 @@@LINK=dogs'/cats' home
-</>
-dole queues
-@@@LINK=the dole queue/dole queues
 </>
 domiciliary care
 @@@LINK=domiciliary services/care/visits
@@ -10180,9 +9451,6 @@ don't count your chickens
 don't give a hoot
 @@@LINK=don't give a hoot/don't care two hoots
 </>
-don't know
-@@@LINK=don't know/can't tell which is which
-</>
 don't know which is which
 @@@LINK=don't know/can't tell which is which
 </>
@@ -10197,9 +9465,6 @@ don't mind him
 </>
 don't mind if I do
 @@@LINK=I don't mind if I do
-</>
-don't rightly know
-@@@LINK=I can't rightly say/don't rightly know
 </>
 don't start
 @@@LINK=don't you start
@@ -10216,14 +9481,8 @@ doped up to the eyeballs
 double-page spread
 @@@LINK=double-page spread/centre spread
 </>
-down alley
-@@@LINK=right up/down alley
-</>
 down London way
 @@@LINK=down your/London way
-</>
-down to earth with a bump
-@@@LINK=come back/down to earth with a bump
 </>
 down your way
 @@@LINK=down your/London way
@@ -10318,9 +9577,6 @@ draw to one side
 draw upon
 @@@LINK=draw on/upon
 </>
-drawer on
-@@@LINK=shut the door/drawer on
-</>
 dream home
 @@@LINK=dream house/home/job
 </>
@@ -10404,9 +9660,6 @@ drop your gaze
 </>
 drop £2,000
 @@@LINK=drop $50/£2,000
-</>
-dropping like flies
-@@@LINK=be dying/dropping like flies
 </>
 drug dependence
 @@@LINK=drug/alcohol dependence
@@ -10501,9 +9754,6 @@ dying seconds
 E flat
 @@@LINK=E flat/B flat/A flat
 </>
-each to his
-@@@LINK=each to his/their own
-</>
 each to his own
 @@@LINK=each to his/their own
 </>
@@ -10537,23 +9787,14 @@ earn Brownie points
 earn its keep
 @@@LINK=earn your/its keep
 </>
-earn your
-@@@LINK=earn your/its keep
-</>
 earn your spurs
 @@@LINK=earn/win your spurs
-</>
-earn £20,000
-@@@LINK=earn £20,000/$30,000 gross
 </>
 earn £20,000 gross
 @@@LINK=earn £20,000/$30,000 gross
 </>
 earning power
 @@@LINK=earning/purchasing/bargaining power
-</>
-ears open
-@@@LINK=keep your eyes/ears open
 </>
 ease of application
 @@@LINK=ease of application/use
@@ -10578,9 +9819,6 @@ easy on the eye
 </>
 easy ride
 @@@LINK=a rough/easy ride
-</>
-easy touch
-@@@LINK=a soft/easy touch
 </>
 eat alive
 @@@LINK=eat alive/eat for breakfast
@@ -10618,14 +9856,8 @@ ecstatic praise
 ecstatic review
 @@@LINK=ecstatic review/praise/applause
 </>
-edge of
-@@@LINK=be teetering on the brink/edge of
-</>
 effort involved in doing
 @@@LINK=work/effort involved in doing
-</>
-efforts to
-@@@LINK=bend your mind/efforts to
 </>
 egg on your face
 @@@LINK=have egg on your face
@@ -10635,9 +9867,6 @@ eighteen-footer
 </>
 either end
 @@@LINK=either side/end/hand
-</>
-either event
-@@@LINK=in any/either event
 </>
 either hand
 @@@LINK=either side/end/hand
@@ -10711,12 +9940,6 @@ encouraging noises
 encouraging noises about
 @@@LINK=make encouraging/optimistic noises about
 </>
-encouraging/optimistic noises
-@@@LINK=make encouraging/optimistic noises about
-</>
-encouraging/optimistic noises about
-@@@LINK=make encouraging/optimistic noises about
-</>
 end it all
 @@@LINK=end your life/end it all
 </>
@@ -10746,15 +9969,6 @@ enjoy the luxury of
 </>
 enormous great
 @@@LINK=huge/enormous great
-</>
-enough courage to do
-@@@LINK=screw up the/enough courage to do
-</>
-enough on your plate
-@@@LINK=have a lot/enough on your plate
-</>
-enough rope
-@@@LINK=give some/enough rope
 </>
 enough to go around
 @@@LINK=enough/plenty to go around
@@ -10825,9 +10039,6 @@ estranged husband
 estranged wife
 @@@LINK=estranged husband/wife
 </>
-etched in stone
-@@@LINK=not be carved/etched in stone
-</>
 ethnic cooking
 @@@LINK=ethnic cooking/fashion/design
 </>
@@ -10882,14 +10093,8 @@ every bit as important
 every dog has his day
 @@@LINK=every dog has its/his day
 </>
-every dog has its
-@@@LINK=every dog has its/his day
-</>
 every dog has its day
 @@@LINK=every dog has its/his day
-</>
-every hand
-@@@LINK=on either/every hand
 </>
 every last ounce of courage
 @@@LINK=every last ounce of courage/energy/strength
@@ -10901,9 +10106,6 @@ every last ounce of strength
 @@@LINK=every last ounce of courage/energy/strength
 </>
 every ounce of courage
-@@@LINK=every last ounce of courage/energy/strength
-</>
-every ounce of courage/energy/strength
 @@@LINK=every last ounce of courage/energy/strength
 </>
 every ounce of energy
@@ -10921,18 +10123,6 @@ every second thing
 every second year
 @@@LINK=every second year/person/thing
 </>
-every word
-@@@LINK=hang on words/every word
-</>
-everything before you
-@@@LINK=carry all/everything before you
-</>
-everything but name
-@@@LINK=in all/everything but name
-</>
-everything it's cracked up to be
-@@@LINK=is not all/everything it's cracked up to be
-</>
 everything under the sun
 @@@LINK=everything/anything under the sun
 </>
@@ -10945,20 +10135,11 @@ evidence to the contrary
 exact a heavy price
 @@@LINK=exact a high/heavy price
 </>
-exact a high
-@@@LINK=exact a high/heavy price
-</>
 exact a high price
 @@@LINK=exact a high/heavy price
 </>
 exact revenge
 @@@LINK=exact revenge on
-</>
-exactly how you feel
-@@@LINK=I know just/exactly how you feel
-</>
-exactly so
-@@@LINK=be just/exactly so
 </>
 exam-setter
 @@@LINK=exam-setter/policy-setter
@@ -10993,9 +10174,6 @@ exchange of information
 exchange words with
 @@@LINK=exchange words/looks with
 </>
-exchange words/looks
-@@@LINK=exchange words/looks with
-</>
 excuse my French
 @@@LINK=pardon/excuse my French
 </>
@@ -11019,9 +10197,6 @@ expectant mother
 </>
 expense is no object
 @@@LINK=money/expense is no object
-</>
-experience of a lifetime
-@@@LINK=the chance/experience of a lifetime
 </>
 explore for gold
 @@@LINK=explore for oil/minerals/gold
@@ -11065,9 +10240,6 @@ extend the full width of
 extend the width of
 @@@LINK=run/extend the full width of
 </>
-extend/offer/hold out an olive branch
-@@@LINK=extend/offer/hold out an olive branch to
-</>
 extenuating circumstances
 @@@LINK=extenuating circumstances/factors
 </>
@@ -11104,9 +10276,6 @@ extreme surfer
 extreme surfing
 @@@LINK=extreme sports/surfing/skiing
 </>
-extreme to another
-@@@LINK=lurch from one crisis/extreme to another
-</>
 extreme west
 @@@LINK=extreme west/end/left
 </>
@@ -11121,9 +10290,6 @@ eyes popped
 </>
 eyes settles on
 @@@LINK=eyes/gaze settles on
-</>
-eyes/gaze/glance fall on
-@@@LINK=eyes/gaze/glance falls on
 </>
 F sharp
 @@@LINK=F sharp/D sharp/C sharp
@@ -11142,9 +10308,6 @@ face up
 </>
 face upwards
 @@@LINK=face up/upwards
-</>
-fact of the matter is that
-@@@LINK=the truth/fact of the matter is that
 </>
 fact-finding mission
 @@@LINK=fact-finding trip/visit/mission
@@ -11176,20 +10339,8 @@ failing this
 failure is not in vocabulary
 @@@LINK=the word failure/guilt/compromise is not in vocabulary
 </>
-failure/guilt/compromise is not in vocabulary
-@@@LINK=the word failure/guilt/compromise is not in vocabulary
-</>
 fair complected
 @@@LINK=light/fair/dark complected
-</>
-fair lick
-@@@LINK=at a great/fair lick
-</>
-faith on
-@@@LINK=pin your hopes/faith on
-</>
-fall flat on face
-@@@LINK=fall flat on your face
 </>
 fall from favour
 @@@LINK=fall from grace/favour
@@ -11215,9 +10366,6 @@ fall into a trap
 fall into the clutches of
 @@@LINK=fall into the hands/clutches of
 </>
-fall into the hands
-@@@LINK=fall into the hands/clutches of
-</>
 fall into the hands of
 @@@LINK=fall into the hands/clutches of
 </>
@@ -11228,9 +10376,6 @@ fall into the wrong hands
 @@@LINK=fall/get into the wrong hands
 </>
 fall on bad times
-@@@LINK=fall on hard/bad times
-</>
-fall on hard
 @@@LINK=fall on hard/bad times
 </>
 fall on hard times
@@ -11247,12 +10392,6 @@ fall through the net
 </>
 fall to bits
 @@@LINK=fall to pieces/bits
-</>
-falling apart at the seams
-@@@LINK=be coming/falling apart at the seams
-</>
-falls out of the market
-@@@LINK=the bottom drops/falls out of the market
 </>
 false arrest
 @@@LINK=false imprisonment/arrest
@@ -11317,17 +10456,11 @@ farming folk
 farthest afield
 @@@LINK=far/further/farthest afield
 </>
-fashion stakes
-@@@LINK=in the popularity/fashion stakes
-</>
 fast film
 @@@LINK=fast film/lens
 </>
 fast lens
 @@@LINK=fast film/lens
-</>
-fasten your eyes
-@@@LINK=fasten your eyes/gaze on
 </>
 fasten your eyes on
 @@@LINK=fasten your eyes/gaze on
@@ -11336,9 +10469,6 @@ fasten your gaze on
 @@@LINK=fasten your eyes/gaze on
 </>
 fat lot of good
-@@@LINK=a fat lot of good/use
-</>
-fat lot of good/use
 @@@LINK=a fat lot of good/use
 </>
 fat lot of use
@@ -11352,9 +10482,6 @@ fault-tolerant computer
 </>
 fault-tolerant machine
 @@@LINK=fault-tolerant computer/machine
-</>
-fear into heart
-@@@LINK=strike terror/fear into heart
 </>
 fear not
 @@@LINK=fear not/never fear
@@ -11383,9 +10510,6 @@ feed an addiction
 feed jokes to
 @@@LINK=feed lines/jokes to
 </>
-feed lines
-@@@LINK=feed lines/jokes to
-</>
 feed lines to
 @@@LINK=feed lines/jokes to
 </>
@@ -11399,9 +10523,6 @@ feel around
 @@@LINK=feel around/on/in for
 </>
 feel around for
-@@@LINK=feel around/on/in for
-</>
-feel around/on/in
 @@@LINK=feel around/on/in for
 </>
 feel at home
@@ -11548,9 +10669,6 @@ feel the force of
 feel the heat
 @@@LINK=feel the cold/heat
 </>
-feel themselves
-@@@LINK=not be/feel themselves
-</>
 feel trapped
 @@@LINK=be/feel trapped
 </>
@@ -11602,9 +10720,6 @@ field of view
 field of vision
 @@@LINK=field of vision/view
 </>
-fight another day
-@@@LINK=live to see/fight another day
-</>
 fight corner
 @@@LINK=fight your corner/fight corner
 </>
@@ -11622,9 +10737,6 @@ fight to the finish
 </>
 fight tooth and nail for
 @@@LINK=fight tooth and nail for/fight tooth and nail
-</>
-fight your way
-@@@LINK=fight your way through/past
 </>
 fight your way past
 @@@LINK=fight your way through/past
@@ -11656,12 +10768,6 @@ filthy weather
 final resort
 @@@LINK=last/final resort
 </>
-final stretch
-@@@LINK=the home/final stretch
-</>
-final word
-@@@LINK=the last/final word
-</>
 financially motivated
 @@@LINK=politically/economically/financially motivated
 </>
@@ -11673,9 +10779,6 @@ find common cause against
 </>
 find common cause with
 @@@LINK=make/find common cause with/against
-</>
-find favour
-@@@LINK=find favour with
 </>
 find fulfilment in
 @@@LINK=find comfort/pleasure/fulfilment in
@@ -11719,29 +10822,14 @@ find your way
 finders keepers
 @@@LINK=finders keepers losers weepers
 </>
-finds work for idle hands
-@@@LINK=the devil makes/finds work for idle hands
-</>
 fine-textured
 @@@LINK=smooth-textured/coarse-textured/fine-textured
 </>
 finely tuned
 @@@LINK=finely/highly tuned
 </>
-finger on
-@@@LINK=lay a hand/finger on
-</>
-fingers in the till
-@@@LINK=have your hands/fingers in the till
-</>
 finish on a high note
 @@@LINK=end/finish/begin on a high note
-</>
-firing blanks
-@@@LINK=be shooting/firing blanks
-</>
-firm believer in
-@@@LINK=be a great/firm believer in
 </>
 first former
 @@@LINK=first/second/sixth former
@@ -11778,9 +10866,6 @@ fit for the knacker's yard
 </>
 fit of madness
 @@@LINK=moment/fit of madness
-</>
-five feet
-@@@LINK=five feet/two metres square
 </>
 five feet square
 @@@LINK=five feet/two metres square
@@ -11854,9 +10939,6 @@ flash a smile
 flash a smile at
 @@@LINK=flash a smile/glance/look at
 </>
-flash a smile/glance/look
-@@@LINK=flash a smile/glance/look at
-</>
 flash fire
 @@@LINK=flash flood/fire
 </>
@@ -11908,9 +10990,6 @@ flattery will get you nowhere
 flexible working
 @@@LINK=flexible/short-time working
 </>
-flick a glance
-@@@LINK=flick a glance/look at
-</>
 flick a glance at
 @@@LINK=flick a glance/look at
 </>
@@ -11940,9 +11019,6 @@ fling into prison
 </>
 flip a coin
 @@@LINK=toss/flip a coin
-</>
-floating on air
-@@@LINK=be walking/floating on air
 </>
 flotation chamber
 @@@LINK=flotation chamber/compartment
@@ -12088,9 +11164,6 @@ for all the world as though
 for all the world like
 @@@LINK=for all the world as if/as though/like
 </>
-for all you are
-@@@LINK=for all you are/he is worth
-</>
 for all you are worth
 @@@LINK=for all you are/he is worth
 </>
@@ -12102,9 +11175,6 @@ for better or worse
 </>
 for Christ's sake
 @@@LINK=for God's/Christ's/goodness'/Heaven's/Pete's sake
-</>
-for days
-@@@LINK=for days/weeks on end
 </>
 for days on end
 @@@LINK=for days/weeks on end
@@ -12129,9 +11199,6 @@ for his part
 </>
 for luck
 @@@LINK=one for luck
-</>
-for my
-@@@LINK=for my/his part
 </>
 for my part
 @@@LINK=for my/his part
@@ -12247,9 +11314,6 @@ forgive a loan
 fork left
 @@@LINK=fork off left/right
 </>
-fork left/right
-@@@LINK=fork off left/right
-</>
 fork off left
 @@@LINK=fork off left/right
 </>
@@ -12348,9 +11412,6 @@ fraught with difficulties
 </>
 fraught with problems
 @@@LINK=fraught with problems/difficulties/danger
-</>
-free rein to
-@@@LINK=give full/free rein to
 </>
 freedom of manoeuvre
 @@@LINK=room for manoeuvre/freedom of manoeuvre
@@ -12532,9 +11593,6 @@ frosted glass
 frosted window
 @@@LINK=frosted glass/window
 </>
-frozen to the bone
-@@@LINK=be chilled/frozen to the bone
-</>
 frozen to the marrow
 @@@LINK=chilled/frozen/shocked to the marrow
 </>
@@ -12580,9 +11638,6 @@ full marks for trying
 full pelt
 @@@LINK=at full pelt
 </>
-full speed
-@@@LINK=full speed/steam ahead
-</>
 full speed ahead
 @@@LINK=full speed/steam ahead
 </>
@@ -12591,9 +11646,6 @@ full steam ahead
 </>
 full tilt
 @@@LINK=at full tilt
-</>
-full tilt/pelt
-@@@LINK=at full tilt/pelt
 </>
 full to the gills
 @@@LINK=full/packed/stuffed to the gills
@@ -12643,14 +11695,8 @@ fur-coated
 fur-collared
 @@@LINK=high-collared/open-collared/fur-collared
 </>
-further ado
-@@@LINK=without more/further ado
-</>
 fussy eater
 @@@LINK=big/light/fussy eater
-</>
-future date
-@@@LINK=at a later/future date
 </>
 gaily coloured
 @@@LINK=gaily coloured/painted/decorated
@@ -12662,9 +11708,6 @@ gaily painted
 @@@LINK=gaily coloured/painted/decorated
 </>
 gain access to
-@@@LINK=gain access/entry/admittance to
-</>
-gain access/entry/admittance
 @@@LINK=gain access/entry/admittance to
 </>
 gain admittance
@@ -12691,9 +11734,6 @@ gain entry to
 gain the upper hand
 @@@LINK=have/gain the upper hand
 </>
-gain/get access
-@@@LINK=gain/get access to
-</>
 gainful activity
 @@@LINK=gainful employment/work/activity
 </>
@@ -12705,9 +11745,6 @@ gainful work
 </>
 gale force wind
 @@@LINK=gale/hurricane force wind
-</>
-gales of laughter
-@@@LINK=a gale/gales of laughter
 </>
 galvanized iron
 @@@LINK=galvanized iron/metal
@@ -12734,9 +11771,6 @@ gas supply
 @@@LINK=gas/electricity/water supply
 </>
 gastric juice
-@@@LINK=gastric/digestive juices
-</>
-gastric/digestive juice
 @@@LINK=gastric/digestive juices
 </>
 gather force
@@ -12775,14 +11809,8 @@ gaze falls on
 gaze into space
 @@@LINK=look/stare/gaze into space
 </>
-gaze on
-@@@LINK=fasten your eyes/gaze on
-</>
 gaze settles on
 @@@LINK=eyes/gaze settles on
-</>
-general good
-@@@LINK=the common/general good
 </>
 generative grammar
 @@@LINK=generative grammar/linguistics/phonology
@@ -12809,9 +11837,6 @@ German-made
 @@@LINK=factory-made/German-made/homemade
 </>
 get a better bang for your buck
-@@@LINK=get a bigger/better bang for your buck
-</>
-get a bigger
 @@@LINK=get a bigger/better bang for your buck
 </>
 get a bigger bang for your buck
@@ -13013,9 +12038,6 @@ get off the hook
 @@@LINK=let/get off the hook
 </>
 get off to a bad start
-@@@LINK=get off to a good/bad start
-</>
-get off to a good
 @@@LINK=get off to a good/bad start
 </>
 get off to a good start
@@ -13258,18 +12280,6 @@ get your skates on
 get your way
 @@@LINK=get/have your own way
 </>
-get/enter into the spirit
-@@@LINK=get/enter into the spirit of
-</>
-get/have your way
-@@@LINK=get/have your own way
-</>
-get/receive your deserts
-@@@LINK=get/receive your just deserts
-</>
-gets light
-@@@LINK=it is/gets light
-</>
 getting on for 10 o'clock
 @@@LINK=getting on for 90/10 o'clock/2,000
 </>
@@ -13278,9 +12288,6 @@ getting on for 2,000
 </>
 getting on for 90
 @@@LINK=getting on for 90/10 o'clock/2,000
-</>
-ghost of your former self
-@@@LINK=be a shadow/ghost of your former self
 </>
 gilt-framed
 @@@LINK=gilt-framed/wood-framed
@@ -13309,9 +12316,6 @@ give a boost
 give a call
 @@@LINK=give a call/buzz
 </>
-give a dose
-@@@LINK=give a dose/taste of their own medicine
-</>
 give a dose of their own medicine
 @@@LINK=give a dose/taste of their own medicine
 </>
@@ -13326,9 +12330,6 @@ give a few weeks
 </>
 give a free hand
 @@@LINK=give a free hand/rein
-</>
-give a good
-@@@LINK=give a good/poor account of
 </>
 give a good account of
 @@@LINK=give a good/poor account of
@@ -13417,9 +12418,6 @@ give free rein
 give free rein to
 @@@LINK=give full/free rein to
 </>
-give full
-@@@LINK=give full/free rein to
-</>
 give full rein to
 @@@LINK=give full/free rein to
 </>
@@ -13470,9 +12468,6 @@ give prominence to
 </>
 give rein to
 @@@LINK=give full/free rein to
-</>
-give some
-@@@LINK=give some/enough rope
 </>
 give some rope
 @@@LINK=give some/enough rope
@@ -13528,14 +12523,8 @@ give to think
 give to understand
 @@@LINK=give to understand that
 </>
-give top
-@@@LINK=give top/star billing
-</>
 give top billing
 @@@LINK=give top/star billing
-</>
-give tuppence
-@@@LINK=not care/give tuppence
 </>
 give up for dead
 @@@LINK=give up for dead/lost
@@ -13557,9 +12546,6 @@ give your notice
 </>
 give your regrets
 @@@LINK=give/send your regrets
-</>
-give/get stick
-@@@LINK=give/get some stick
 </>
 given the circumstances
 @@@LINK=under/given the circumstances
@@ -13597,9 +12583,6 @@ glazed look
 gloom-monger
 @@@LINK=rumourmonger/gloom-monger/doom-monger
 </>
-glorious technicolour
-@@@LINK=in full/glorious technicolour
-</>
 glory be to God
 @@@LINK=glory be to God/Jesus
 </>
@@ -13607,9 +12590,6 @@ glory be to Jesus
 @@@LINK=glory be to God/Jesus
 </>
 glory to God
-@@@LINK=glory be to God/Jesus
-</>
-glory to God/Jesus
 @@@LINK=glory be to God/Jesus
 </>
 glory to Jesus
@@ -13654,9 +12634,6 @@ go all the way
 go along for the ride
 @@@LINK=come/go along for the ride
 </>
-go amiss
-@@@LINK=would not come/go amiss
-</>
 go around in circles
 @@@LINK=go/run around in circles
 </>
@@ -13692,9 +12669,6 @@ go counter to
 </>
 go deep
 @@@LINK=run/go deep
-</>
-go down a
-@@@LINK=go down a/this road
 </>
 go down a road
 @@@LINK=go down a/this road
@@ -13876,9 +12850,6 @@ go rushing
 go short
 @@@LINK=go short of
 </>
-go so far
-@@@LINK=go so far/as far as to do
-</>
 go so far as to do
 @@@LINK=go so far/as far as to do
 </>
@@ -13954,16 +12925,7 @@ go to some lengths
 go to some lengths to do
 @@@LINK=go to some/great/any lengths to do
 </>
-go to some/great/any lengths
-@@@LINK=go to some/great/any lengths to do
-</>
-go to the mat
-@@@LINK=go to the mat for
-</>
 go to the stake for
-@@@LINK=be prepared to go to the stake for/over
-</>
-go to the stake for/over
 @@@LINK=be prepared to go to the stake for/over
 </>
 go to the stake over
@@ -13999,9 +12961,6 @@ go with the territory
 go, girl
 @@@LINK=you go, girl
 </>
-go/be beyond reason
-@@@LINK=go/be beyond all reason
-</>
 God be praised
 @@@LINK=God/Heaven be praised
 </>
@@ -14029,26 +12988,8 @@ God moves in mysterious ways
 God rest her soul
 @@@LINK=God rest his/her soul
 </>
-God rest his
-@@@LINK=God rest his/her soul
-</>
 God rest his soul
 @@@LINK=God rest his/her soul
-</>
-God/oh God/good God
-@@@LINK=God/oh my God/good God almighty
-</>
-God/oh God/good God almighty
-@@@LINK=God/oh my God/good God almighty
-</>
-God/oh God/good God/God almighty
-@@@LINK=God/oh my God/good God/God almighty
-</>
-God/oh my God/good God
-@@@LINK=God/oh my God/good God almighty
-</>
-going like hot cakes
-@@@LINK=be selling/going like hot cakes
 </>
 gold-tipped
 @@@LINK=gold-tipped/steel-tipped/rubber-tipped
@@ -14074,23 +13015,11 @@ good 'un
 good boy
 @@@LINK=good girl/boy/dog
 </>
-good conscience
-@@@LINK=not in all/good conscience
-</>
-good deal
-@@@LINK=a great/good deal
-</>
 good dog
 @@@LINK=good girl/boy/dog
 </>
 good effort
 @@@LINK=good/bad/poor effort
-</>
-good fettle
-@@@LINK=in fine/good fettle
-</>
-good fun
-@@@LINK=is great/good fun
 </>
 good girl
 @@@LINK=good girl/boy/dog
@@ -14101,13 +13030,7 @@ good God almighty
 good heavens
 @@@LINK=good grief/God/Lord/heavens/gracious
 </>
-good hunting ground for
-@@@LINK=a happy/good hunting ground for
-</>
 good idea
-@@@LINK=that's a good idea/point/question
-</>
-good idea/point/question
 @@@LINK=that's a good idea/point/question
 </>
 good luck to him
@@ -14167,9 +13090,6 @@ good value
 good wishes
 @@@LINK=best/good/warmest wishes
 </>
-good/better/healthy start
-@@@LINK=good/better/healthy start in life
-</>
 goodness gracious
 @@@LINK=gracious me/good gracious/goodness gracious
 </>
@@ -14203,35 +13123,20 @@ grade creep
 graduate to
 @@@LINK=graduate from to
 </>
-grain of salt
-@@@LINK=take with a pinch/grain of salt
-</>
 grammar checker
 @@@LINK=spell/grammar checker
 </>
 grand age
 @@@LINK=grand old age
 </>
-grasping at straws
-@@@LINK=be clutching/grasping at straws
-</>
 gravitational field
 @@@LINK=magnetic/gravitational/force field
-</>
-great advantage
-@@@LINK=show to good/great advantage
 </>
 great Heavens
 @@@LINK=great Scott/great Heavens
 </>
 great heights
 @@@LINK=new/great/dizzy heights
-</>
-great hopes for
-@@@LINK=have high/great hopes for
-</>
-great length
-@@@LINK=at some/great length
 </>
 great minds
 @@@LINK=great minds think alike
@@ -14263,12 +13168,6 @@ Greater Los Angeles
 greater than the sum of its parts
 @@@LINK=greater/more/better than the sum of its parts
 </>
-greatest thing since sliced bread
-@@@LINK=the best/greatest thing since sliced bread
-</>
-greatly indebted to
-@@@LINK=be deeply/greatly indebted to
-</>
 green shoots
 @@@LINK=green shoots of recovery
 </>
@@ -14286,9 +13185,6 @@ grim-faced
 </>
 grin broadly
 @@@LINK=smile/grin broadly
-</>
-grin off face
-@@@LINK=wipe the smile/grin off face
 </>
 grist to the mill
 @@@LINK=all grist to the mill
@@ -14365,9 +13261,6 @@ had better do
 had it coming
 @@@LINK=had got it coming
 </>
-half a
-@@@LINK=half a/the chance
-</>
 half a chance
 @@@LINK=half a/the chance
 </>
@@ -14438,9 +13331,6 @@ hand down a sentence
 @@@LINK=hand down a decision/ruling/sentence
 </>
 hand in your notice
-@@@LINK=hand in your notice/give your notice
-</>
-hand in your notice/give notice
 @@@LINK=hand in your notice/give your notice
 </>
 hand on a plate
@@ -14533,14 +13423,8 @@ hard on heels
 hard on the heels of
 @@@LINK=hard/hot/close on the heels of
 </>
-hard to believe that
-@@@LINK=it's difficult/hard to believe that
-</>
 hard upon
 @@@LINK=hard upon/on
-</>
-hard work of
-@@@LINK=make heavy/hard work of
 </>
 hard-boiled fiction
 @@@LINK=hard-boiled film/thriller/fiction
@@ -14560,9 +13444,6 @@ hardened police officer
 harder still
 @@@LINK=better/harder/worse still
 </>
-hardly had than
-@@@LINK=no sooner/hardly had than
-</>
 hark at her
 @@@LINK=hark at him/her/you
 </>
@@ -14571,9 +13452,6 @@ hark at him
 </>
 hark at you
 @@@LINK=hark at him/her/you
-</>
-harm a fly
-@@@LINK=wouldn't hurt/harm a fly
 </>
 harm image
 @@@LINK=harm image/reputation
@@ -14632,9 +13510,6 @@ haunted expression
 haunted look
 @@@LINK=haunted expression/look
 </>
-have a
-@@@LINK=have a/no future
-</>
 have a bad opinion of
 @@@LINK=have a high/low/good/bad opinion of
 </>
@@ -14652,9 +13527,6 @@ have a breather
 </>
 have a butcher's
 @@@LINK=have/take a butcher's
-</>
-have a cat in hell's chance of doing
-@@@LINK=not stand/have a cat in hell's chance of doing
 </>
 have a charmed life
 @@@LINK=have/lead a charmed life
@@ -14722,9 +13594,6 @@ have a head for business
 have a head for facts
 @@@LINK=have a good head for figures/facts/business
 </>
-have a head for figures/facts/business
-@@@LINK=have a good head for figures/facts/business
-</>
 have a heart attack
 @@@LINK=give/have a heart attack
 </>
@@ -14740,9 +13609,6 @@ have a job to do
 have a knock-on effect
 @@@LINK=have a knock-on effect on
 </>
-have a late
-@@@LINK=have a late/early night
-</>
 have a late night
 @@@LINK=have a late/early night
 </>
@@ -14752,14 +13618,8 @@ have a leak
 have a look-in
 @@@LINK=get/have a look-in
 </>
-have a lot
-@@@LINK=have a lot/enough on your plate
-</>
 have a lot going for
 @@@LINK=have nothing/not much/a lot going for
-</>
-have a lot of
-@@@LINK=have a lot of/no time for
 </>
 have a lot of time for
 @@@LINK=have a lot of/no time for
@@ -14842,9 +13702,6 @@ have a taste
 have a thick head of hair
 @@@LINK=have a good/fine/thick head of hair
 </>
-have a thin
-@@@LINK=have a thin/thick skin
-</>
 have a thin skin
 @@@LINK=have a thin/thick skin
 </>
@@ -14858,9 +13715,6 @@ have a vague idea
 @@@LINK=have a vague idea/feeling/recollection that
 </>
 have a vague idea that
-@@@LINK=have a vague idea/feeling/recollection that
-</>
-have a vague idea/feeling/recollection
 @@@LINK=have a vague idea/feeling/recollection that
 </>
 have a vague recollection
@@ -14884,9 +13738,6 @@ have all the answers
 have an easy time
 @@@LINK=have an easy time of it
 </>
-have an eye
-@@@LINK=have an eye/a good eye for
-</>
 have an eye for
 @@@LINK=have an eye/a good eye for
 </>
@@ -14894,9 +13745,6 @@ have an idea
 @@@LINK=have an idea that
 </>
 have at their fingertips
-@@@LINK=have at your/their fingertips
-</>
-have at your
 @@@LINK=have at your/their fingertips
 </>
 have at your fingertips
@@ -14995,9 +13843,6 @@ have half an eye on
 have hide
 @@@LINK=have/tan hide
 </>
-have high
-@@@LINK=have high/great hopes for
-</>
 have high hopes for
 @@@LINK=have high/great hopes for
 </>
@@ -15013,9 +13858,6 @@ have in the palm of your hand
 have in your hot little hand
 @@@LINK=have/hold in your hot little hand
 </>
-have issues
-@@@LINK=have issues with
-</>
 have it away with
 @@@LINK=have it off/away with
 </>
@@ -15025,9 +13867,6 @@ have it in for
 have it made
 @@@LINK=have got it made
 </>
-have it off
-@@@LINK=have it off/away with
-</>
 have it off with
 @@@LINK=have it off/away with
 </>
@@ -15036,9 +13875,6 @@ have it out
 </>
 have it your way
 @@@LINK=have it your own way
-</>
-have its
-@@@LINK=have its/your moments
 </>
 have its moments
 @@@LINK=have its/your moments
@@ -15103,9 +13939,6 @@ have on your side
 have one eye on
 @@@LINK=keep/have one eye/half an eye on
 </>
-have other
-@@@LINK=have other/bigger fish to fry
-</>
 have other fish to fry
 @@@LINK=have other/bigger fish to fry
 </>
@@ -15169,9 +14002,6 @@ have the shits
 have the TV machine on
 @@@LINK=have got the TV/radio/washing machine on
 </>
-have the TV/radio/washing machine on
-@@@LINK=have got the TV/radio/washing machine on
-</>
 have the upper hand
 @@@LINK=have/gain the upper hand
 </>
@@ -15185,9 +14015,6 @@ have thick skin
 @@@LINK=have a thin/thick skin
 </>
 have thin skin
-@@@LINK=have a thin/thick skin
-</>
-have thin/thick skin
 @@@LINK=have a thin/thick skin
 </>
 have to dash
@@ -15229,9 +14056,6 @@ have written all over your face
 have your back against the wall
 @@@LINK=have your back to/against the wall
 </>
-have your back to
-@@@LINK=have your back to/against the wall
-</>
 have your back to the wall
 @@@LINK=have your back to/against the wall
 </>
@@ -15240,9 +14064,6 @@ have your beady eye on
 </>
 have your beady eyes on
 @@@LINK=have/keep your beady eyes on
-</>
-have your ears
-@@@LINK=have your ears/nose pierced
 </>
 have your ears pierced
 @@@LINK=have your ears/nose pierced
@@ -15262,9 +14083,6 @@ have your fingers in the till
 have your foot in the door
 @@@LINK=get/have/keep your foot in the door
 </>
-have your hands
-@@@LINK=have your hands/fingers in the till
-</>
 have your hands in the till
 @@@LINK=have your hands/fingers in the till
 </>
@@ -15277,9 +14095,6 @@ have your head screwed on right
 have your head screwed on straight
 @@@LINK=have your head screwed on straight/right
 </>
-have your heart
-@@@LINK=have your heart/sights set on
-</>
 have your heart set on
 @@@LINK=have your heart/sights set on
 </>
@@ -15288,9 +14103,6 @@ have your house painted
 </>
 have your moments
 @@@LINK=have its/your moments
-</>
-have your nose
-@@@LINK=have your nose/snout in the trough
 </>
 have your nose in a book
 @@@LINK=have your nose in a book/magazine/newspaper
@@ -15322,24 +14134,6 @@ have your way
 have your work cut out
 @@@LINK=have your work cut out for you
 </>
-have/exchange words
-@@@LINK=have/exchange words with
-</>
-have/get butterflies
-@@@LINK=have/get butterflies in your stomach
-</>
-have/get the feeling
-@@@LINK=have/get the feeling that
-</>
-have/keep your beady eye on
-@@@LINK=have/keep your beady eyes on
-</>
-have/keep your finger on the pulse
-@@@LINK=have/keep your finger on the pulse of
-</>
-have/make common cause
-@@@LINK=have/make common cause with/against
-</>
 haven't you forgotten
 @@@LINK=aren't you forgetting/haven't you forgotten
 </>
@@ -15357,9 +14151,6 @@ he is a one
 </>
 he is too
 @@@LINK=I am/he is/you are too
-</>
-he is worth
-@@@LINK=for all you are/he is worth
 </>
 he will never hear the end of it
 @@@LINK=I/he will never hear the end of it
@@ -15379,12 +14170,6 @@ he's like
 he's no oil painting
 @@@LINK=he's/she's no oil painting
 </>
-head in
-@@@LINK=bury your face/head in
-</>
-head in your hands
-@@@LINK=bury your face/head in your hands
-</>
 head of cattle
 @@@LINK=head of cattle/sheep
 </>
@@ -15400,9 +14185,6 @@ head of water
 headed paper
 @@@LINK=headed notepaper/paper
 </>
-heals all wounds
-@@@LINK=time is a great healer/heals all wounds
-</>
 health czar
 @@@LINK=banking/drug/health czar
 </>
@@ -15413,9 +14195,6 @@ healthy start in life
 @@@LINK=good/better/healthy start in life
 </>
 heap insults on
-@@@LINK=heap praise/insults on
-</>
-heap praise
 @@@LINK=heap praise/insults on
 </>
 heap praise on
@@ -15435,9 +14214,6 @@ heart bypass operation
 </>
 heart bypass surgery
 @@@LINK=heart bypass operation/surgery
-</>
-heart misses
-@@@LINK=heart misses/skips a beat
 </>
 heart skips a beat
 @@@LINK=heart misses/skips a beat
@@ -15469,9 +14245,6 @@ heavy clouds
 heavy day
 @@@LINK=heavy schedule/timetable/day
 </>
-heavy price
-@@@LINK=exact a high/heavy price
-</>
 heavy sarcasm
 @@@LINK=heavy irony/sarcasm
 </>
@@ -15487,12 +14260,6 @@ heavy sky
 heavy timetable
 @@@LINK=heavy schedule/timetable/day
 </>
-held fast
-@@@LINK=be stuck/held fast
-</>
-hell to pay
-@@@LINK=the devil/hell to pay
-</>
 her beloved
 @@@LINK=my/her beloved
 </>
@@ -15504,9 +14271,6 @@ her eyes were popping
 </>
 her eyes were popping out of her head
 @@@LINK=his/her eyes were popping out of his/her head
-</>
-her from me
-@@@LINK=you can tell him/her from me
 </>
 Her Highness
 @@@LINK=Your/Her/His Highness
@@ -15538,9 +14302,6 @@ here are
 here goes again
 @@@LINK=here/there goes again
 </>
-here he
-@@@LINK=here he/she is
-</>
 here he is doing
 @@@LINK=here he/she is doing
 </>
@@ -15559,17 +14320,11 @@ here you go
 here's the rub
 @@@LINK=there's/here's the rub
 </>
-herself to blame
-@@@LINK=only has himself/herself to blame
-</>
 hide a multitude of sins
 @@@LINK=cover/hide a multitude of sins
 </>
 high adventure
 @@@LINK=high drama/adventure
-</>
-high and dry
-@@@LINK=leave high and dry
 </>
 high colouring
 @@@LINK=high complexion/colouring
@@ -15637,9 +14392,6 @@ high-performance computers
 high-performance tyres
 @@@LINK=high-performance cars/computers/tyres
 </>
-high-pressure sales
-@@@LINK=high-pressure sales/selling methods
-</>
 high-pressure sales methods
 @@@LINK=high-pressure sales/selling methods
 </>
@@ -15657,9 +14409,6 @@ highly coloured
 </>
 highly tuned
 @@@LINK=finely/highly tuned
-</>
-him do
-@@@LINK=I'd like to see you/him do
 </>
 hip replacement
 @@@LINK=knee/hip/joint replacement
@@ -15702,9 +14451,6 @@ his word
 </>
 His Worship
 @@@LINK=Your/His Worship
-</>
-his/her eyes were popping
-@@@LINK=his/her eyes were popping out of his/her head
 </>
 hit a man when he's down
 @@@LINK=kick/hit a man when he's down
@@ -15808,9 +14554,6 @@ hold liable for
 hold no truck with
 @@@LINK=have/hold/want no truck with
 </>
-hold of
-@@@LINK=leave go/hold of
-</>
 hold on a minute
 @@@LINK=wait a minute/just a minute/hold on a minute/hang on a minute
 </>
@@ -15825,9 +14568,6 @@ hold out an olive branch
 </>
 hold out an olive branch to
 @@@LINK=extend/offer/hold out an olive branch to
-</>
-hold responsible/accountable/liable
-@@@LINK=hold responsible/accountable/liable for
 </>
 hold the advantage
 @@@LINK=hold the lead/advantage
@@ -15874,9 +14614,6 @@ holy cow
 holy mackerel
 @@@LINK=holy cow/mackerel
 </>
-holy matrimony
-@@@LINK=be joined in marriage/holy matrimony
-</>
 home-loving
 @@@LINK=peace-loving/fun-loving/home-loving
 </>
@@ -15906,12 +14643,6 @@ hop a plane
 </>
 hop a train
 @@@LINK=hop a plane/bus/train
-</>
-hope in
-@@@LINK=repose your trust/hope in
-</>
-hope of doing
-@@@LINK=stand a chance/hope of doing
 </>
 horn-rimmed glasses
 @@@LINK=horn-rimmed glasses/spectacles
@@ -16006,9 +14737,6 @@ how am I to know
 how are things going
 @@@LINK=how are things going/how's it going/how goes it
 </>
-how can
-@@@LINK=how can/could do
-</>
 how can do
 @@@LINK=how can/could do
 </>
@@ -16023,9 +14751,6 @@ how could do
 </>
 how did I know
 @@@LINK=how was I to know/how did I know
-</>
-how do
-@@@LINK=how do/can you expect
 </>
 how do I know
 @@@LINK=how should I know/how am I to know/how do I know
@@ -16090,9 +14815,6 @@ hum of approval
 hum of excitement
 @@@LINK=hum of excitement/approval
 </>
-hundred thousand
-@@@LINK=a cool million/hundred thousand
-</>
 hungry mouth
 @@@LINK=mouth to feed/hungry mouth
 </>
@@ -16100,9 +14822,6 @@ hurl abuse
 @@@LINK=hurl abuse/insults/accusations at
 </>
 hurl abuse at
-@@@LINK=hurl abuse/insults/accusations at
-</>
-hurl abuse/insults/accusations
 @@@LINK=hurl abuse/insults/accusations at
 </>
 hurl accusations
@@ -16163,9 +14882,6 @@ I can only think
 @@@LINK=I can only think/suppose/assume that
 </>
 I can only think that
-@@@LINK=I can only think/suppose/assume that
-</>
-I can only think/suppose/assume
 @@@LINK=I can only think/suppose/assume that
 </>
 I can tell you
@@ -16264,16 +14980,10 @@ I don't suppose
 I don't want to be, but
 @@@LINK=I don't want to sound/be, but
 </>
-I don't want to sound
-@@@LINK=I don't want to sound/be, but
-</>
 I don't want to sound, but
 @@@LINK=I don't want to sound/be, but
 </>
 I don't wish to be nosy
-@@@LINK=I don't wish to interfere/be nosy
-</>
-I don't wish to interfere
 @@@LINK=I don't wish to interfere/be nosy
 </>
 I don't wish to interfere nosy
@@ -16358,9 +15068,6 @@ I know exactly how you feel
 @@@LINK=I know just/exactly how you feel
 </>
 I know how you feel
-@@@LINK=I know just/exactly how you feel
-</>
-I know just
 @@@LINK=I know just/exactly how you feel
 </>
 I know just how you feel
@@ -16504,9 +15211,6 @@ I would imagine
 I wouldn't be caught dead
 @@@LINK=I wouldn't be seen/caught dead
 </>
-I wouldn't be seen
-@@@LINK=I wouldn't be seen/caught dead
-</>
 I wouldn't be seen dead
 @@@LINK=I wouldn't be seen/caught dead
 </>
@@ -16543,9 +15247,6 @@ I'd like to believe that
 I'd like to see him do
 @@@LINK=I'd like to see you/him do
 </>
-I'd like to see you
-@@@LINK=I'd like to see you/him do
-</>
 I'd like to see you do
 @@@LINK=I'd like to see you/him do
 </>
@@ -16553,9 +15254,6 @@ I'd like to think
 @@@LINK=I'd like to think/believe that
 </>
 I'd like to think that
-@@@LINK=I'd like to think/believe that
-</>
-I'd like to think/believe
 @@@LINK=I'd like to think/believe that
 </>
 I'd put money on
@@ -16585,9 +15283,6 @@ I'll have
 I'll knock your block off
 @@@LINK=I'll knock your head/block off
 </>
-I'll knock your head
-@@@LINK=I'll knock your head/block off
-</>
 I'll knock your head off
 @@@LINK=I'll knock your head/block off
 </>
@@ -16597,16 +15292,10 @@ I'll say that for
 I'll say that much for
 @@@LINK=I'll say this/that much for
 </>
-I'll say this
-@@@LINK=I'll say this/that much for
-</>
 I'll say this for
 @@@LINK=I'll say this/that much for
 </>
 I'll say this much for
-@@@LINK=I'll say this/that much for
-</>
-I'll say this/that for
 @@@LINK=I'll say this/that much for
 </>
 I'll show him
@@ -16614,12 +15303,6 @@ I'll show him
 </>
 I'll show them
 @@@LINK=I'll show him/them
-</>
-I'll tell you
-@@@LINK=I'll tell you one thing/another thing
-</>
-I'll tell you another thing
-@@@LINK=I'll tell you one thing/another thing
 </>
 I'll tell you one thing
 @@@LINK=I'll tell you one thing/another thing
@@ -16654,9 +15337,6 @@ I'm not telling
 I'm not worthy
 @@@LINK=I'm/We're not worthy
 </>
-I'm only
-@@@LINK=I'm only/just doing my job
-</>
 I'm only doing my job
 @@@LINK=I'm only/just doing my job
 </>
@@ -16674,15 +15354,6 @@ I'm talking about
 </>
 I'm telling you
 @@@LINK=I can tell you/I'm telling you
-</>
-I'm/we're/you're talking
-@@@LINK=I'm/we're/you're talking about
-</>
-I/you can count on one hand
-@@@LINK=I/you can count on the fingers of one hand
-</>
-I/you might as well be hanged for a sheep as a lamb
-@@@LINK=I/you might as well be hanged for a sheep as for a lamb
 </>
 ice field
 @@@LINK=snow/ice field
@@ -16720,9 +15391,6 @@ if it comes to the point
 if it kills me
 @@@LINK=even if it kills me
 </>
-if it wasn't
-@@@LINK=if it wasn't/weren't for
-</>
 if it wasn't for
 @@@LINK=if it wasn't/weren't for
 </>
@@ -16750,9 +15418,6 @@ if the truth be told
 if truth be known
 @@@LINK=if the truth be known/told
 </>
-if truth be known/told
-@@@LINK=if the truth be known/told
-</>
 if truth be told
 @@@LINK=if the truth be known/told
 </>
@@ -16767,12 +15432,6 @@ if you must
 </>
 if you're in doubt
 @@@LINK=if/when you're in doubt
-</>
-if/when in doubt
-@@@LINK=if/when you're in doubt
-</>
-ill for
-@@@LINK=bode well/ill for
 </>
 illuminated book
 @@@LINK=illuminated manuscript/book
@@ -16801,9 +15460,6 @@ immune reaction
 immune response
 @@@LINK=immune response/reaction
 </>
-impression that
-@@@LINK=run away with the idea/impression that
-</>
 in 10 days' time
 @@@LINK=in 10 days'/five years'/a few minutes' time
 </>
@@ -16812,9 +15468,6 @@ in a bad humour
 </>
 in a bad light
 @@@LINK=in a new/different/bad light
-</>
-in a big
-@@@LINK=in a big/small way
 </>
 in a big way
 @@@LINK=in a big/small way
@@ -16888,14 +15541,8 @@ in all but name
 in all particulars
 @@@LINK=in every particular/in all particulars
 </>
-in alliance
-@@@LINK=in alliance with
-</>
 in an ill humour
 @@@LINK=in a good/an ill/a bad humour
-</>
-in any
-@@@LINK=in any/either event
 </>
 in any event
 @@@LINK=in any/either event
@@ -16960,9 +15607,6 @@ in fairness
 in financial terms
 @@@LINK=in general/practical/financial terms
 </>
-in fine
-@@@LINK=in fine/good fettle
-</>
 in fine fettle
 @@@LINK=in fine/good fettle
 </>
@@ -16989,9 +15633,6 @@ in front of the television
 </>
 in front of the TV
 @@@LINK=in front of the television/TV/computer
-</>
-in front/up front
-@@@LINK=in the front/up front
 </>
 in full possession of your faculties
 @@@LINK=in full possession of your faculties/senses
@@ -17038,9 +15679,6 @@ in its entirety
 in itself
 @@@LINK=in/of itself
 </>
-in justification
-@@@LINK=in justification of
-</>
 in large measure
 @@@LINK=in large measure/in some measure
 </>
@@ -17061,12 +15699,6 @@ in lieu
 </>
 in living memory
 @@@LINK=in/within living memory
-</>
-in many pies
-@@@LINK=have a finger in every pie/in many pies
-</>
-in medical
-@@@LINK=in medical/advertising parlance
 </>
 in medical parlance
 @@@LINK=in medical/advertising parlance
@@ -17119,9 +15751,6 @@ in order for
 in order that
 @@@LINK=in order for/that
 </>
-in our
-@@@LINK=in our/their midst
-</>
 in our midst
 @@@LINK=in our/their midst
 </>
@@ -17150,9 +15779,6 @@ in poor shape
 @@@LINK=in good/bad/poor shape
 </>
 in possession of your faculties
-@@@LINK=in full possession of your faculties/senses
-</>
-in possession of your faculties/senses
 @@@LINK=in full possession of your faculties/senses
 </>
 in possession of your senses
@@ -17194,9 +15820,6 @@ in some measure
 in some respects
 @@@LINK=in one respect/in some respects
 </>
-in sync
-@@@LINK=in sync with
-</>
 in that regard
 @@@LINK=in this/that regard
 </>
@@ -17210,9 +15833,6 @@ in the dying minutes
 @@@LINK=in the dying minutes/seconds/moments of
 </>
 in the dying minutes of
-@@@LINK=in the dying minutes/seconds/moments of
-</>
-in the dying minutes/seconds/moments
 @@@LINK=in the dying minutes/seconds/moments of
 </>
 in the dying moments
@@ -17230,9 +15850,6 @@ in the dying seconds of
 in the fashion stakes
 @@@LINK=in the popularity/fashion stakes
 </>
-in the final
-@@@LINK=in the final/last analysis
-</>
 in the final analysis
 @@@LINK=in the final/last analysis
 </>
@@ -17246,9 +15863,6 @@ in the interest of efficiency
 @@@LINK=in the interests of justice/safety/efficiency
 </>
 in the interest of justice
-@@@LINK=in the interests of justice/safety/efficiency
-</>
-in the interest of justice/safety/efficiency
 @@@LINK=in the interests of justice/safety/efficiency
 </>
 in the interest of safety
@@ -17268,9 +15882,6 @@ in the last analysis
 </>
 in the lee of
 @@@LINK=in/under the lee of
-</>
-in the line of fire
-@@@LINK=be in the firing line/in the line of fire
 </>
 in the long term
 @@@LINK=in the long run/term
@@ -17304,9 +15915,6 @@ in the order of
 </>
 in the pit of your stomach
 @@@LINK=in/at the pit of your stomach
-</>
-in the popularity
-@@@LINK=in the popularity/fashion stakes
 </>
 in the popularity stakes
 @@@LINK=in the popularity/fashion stakes
@@ -17386,9 +15994,6 @@ in trim
 in trouble
 @@@LINK=in/into/out of trouble
 </>
-in tune with
-@@@LINK=in tune with, out of tune with
-</>
 in two shakes
 @@@LINK=in a couple of shakes/two shakes
 </>
@@ -17419,9 +16024,6 @@ in your own sweet way
 in your stocking feet
 @@@LINK=in your stockinged/stocking feet
 </>
-in your stockinged
-@@@LINK=in your stockinged/stocking feet
-</>
 in your stockinged feet
 @@@LINK=in your stockinged/stocking feet
 </>
@@ -17431,17 +16033,8 @@ in-service courses
 in-service training
 @@@LINK=in-service training/courses
 </>
-in/at the vanguard
-@@@LINK=in/at the vanguard of
-</>
-in/into a spin
-@@@LINK=in/into a flat spin
-</>
 inch your way somewhere
 @@@LINK=push/grope/inch your way somewhere
-</>
-inclined to
-@@@LINK=be inclined to do/inclined to
 </>
 income bracket
 @@@LINK=income/tax/age bracket
@@ -17469,9 +16062,6 @@ infant school
 </>
 infant teacher
 @@@LINK=infant school/teacher/class
-</>
-influence to bear on
-@@@LINK=bring pressure/influence to bear on
 </>
 information gathering
 @@@LINK=intelligence/information gathering
@@ -17536,9 +16126,6 @@ instrument of fate
 instrument of God
 @@@LINK=instrument of fate/God
 </>
-insults on
-@@@LINK=heap praise/insults on
-</>
 intellectual gymnastics
 @@@LINK=mental/intellectual/moral gymnastics
 </>
@@ -17593,9 +16180,6 @@ into a spin
 into a tailspin
 @@@LINK=in/into a tailspin
 </>
-into eyes
-@@@LINK=tears spring to/into eyes
-</>
 into mothballs
 @@@LINK=in/into mothballs
 </>
@@ -17604,9 +16188,6 @@ into the reckoning
 </>
 into trouble
 @@@LINK=in/into/out of trouble
-</>
-into view
-@@@LINK=heave in sight/into view
 </>
 introductory offer
 @@@LINK=introductory offer/price
@@ -17683,9 +16264,6 @@ is living on another planet
 is no go
 @@@LINK=is a no go
 </>
-is not all
-@@@LINK=is not all/everything it's cracked up to be
-</>
 is not all it's cracked up to be
 @@@LINK=is not all/everything it's cracked up to be
 </>
@@ -17696,9 +16274,6 @@ is not shy about
 @@@LINK=is not shy about doing
 </>
 is on another planet
-@@@LINK=is living on another planet/what planet is on
-</>
-is on another planet/what planet is on
 @@@LINK=is living on another planet/what planet is on
 </>
 is on your side
@@ -17722,9 +16297,6 @@ is up herself
 is up himself
 @@@LINK=is so up himself/herself
 </>
-is up himself/herself
-@@@LINK=is so up himself/herself
-</>
 is up to their tricks
 @@@LINK=is up to their old tricks
 </>
@@ -17733,9 +16305,6 @@ is worth waiting for
 </>
 isn't she just
 @@@LINK=isn't she just/aren't they just
-</>
-it a break
-@@@LINK=give me/it a break
 </>
 it bag
 @@@LINK=it bag/dress/shoes
@@ -17803,9 +16372,6 @@ it is for to do
 it is incumbent on to do
 @@@LINK=it is incumbent upon/on to do
 </>
-it is incumbent upon
-@@@LINK=it is incumbent upon/on to do
-</>
 it is incumbent upon to do
 @@@LINK=it is incumbent upon/on to do
 </>
@@ -17813,9 +16379,6 @@ it is kind of
 @@@LINK=it is kind/stupid/careless of to do
 </>
 it is kind of to do
-@@@LINK=it is kind/stupid/careless of to do
-</>
-it is kind/stupid/careless of
 @@@LINK=it is kind/stupid/careless of to do
 </>
 it is light
@@ -17839,9 +16402,6 @@ it is stupid of to do
 it just so happens
 @@@LINK=as it happens/it just so happens
 </>
-it might
-@@@LINK=it might/would be as well
-</>
 it might be as well
 @@@LINK=it might/would be as well
 </>
@@ -17857,16 +16417,10 @@ it takes all sorts
 it was nothing
 @@@LINK=it was nothing/think nothing of it
 </>
-it won't
-@@@LINK=it won't/wouldn't kill to do
-</>
 it won't kill
 @@@LINK=it won't/wouldn't kill to do
 </>
 it won't kill to do
-@@@LINK=it won't/wouldn't kill to do
-</>
-it won't/wouldn't kill
 @@@LINK=it won't/wouldn't kill to do
 </>
 it works for me
@@ -17908,25 +16462,16 @@ it's a football thing
 it's a girl thing
 @@@LINK=it's a girl/football/music thing
 </>
-it's a little
-@@@LINK=it's a little/bit late in the day to do
-</>
 it's a little late in the day
 @@@LINK=it's a little/bit late in the day to do
 </>
 it's a little late in the day to do
 @@@LINK=it's a little/bit late in the day to do
 </>
-it's a little/bit late in the day
-@@@LINK=it's a little/bit late in the day to do
-</>
 it's a matter of fact
 @@@LINK=it's a matter of fact that
 </>
 it's a matter of time
-@@@LINK=it's only/just a matter/question of time
-</>
-it's a matter/question of time
 @@@LINK=it's only/just a matter/question of time
 </>
 it's a mercy
@@ -17942,9 +16487,6 @@ it's a safe bet
 @@@LINK=it's a safe/sure/fair bet that
 </>
 it's a safe bet that
-@@@LINK=it's a safe/sure/fair bet that
-</>
-it's a safe/sure/fair bet
 @@@LINK=it's a safe/sure/fair bet that
 </>
 it's a shame
@@ -17977,9 +16519,6 @@ it's always the way
 it's an ill wind
 @@@LINK=it's an ill wind that blows nobody any good
 </>
-it's been nice meeting
-@@@LINK=it's been nice meeting/talking to you
-</>
 it's been nice meeting to you
 @@@LINK=it's been nice meeting/talking to you
 </>
@@ -17992,16 +16531,10 @@ it's brass monkey weather
 it's brass monkeys
 @@@LINK=it's brass monkeys/brass monkey weather
 </>
-it's difficult
-@@@LINK=it's difficult/hard to believe that
-</>
 it's difficult to believe
 @@@LINK=it's difficult/hard to believe that
 </>
 it's difficult to believe that
-@@@LINK=it's difficult/hard to believe that
-</>
-it's difficult/hard to believe
 @@@LINK=it's difficult/hard to believe that
 </>
 it's easy for you to say
@@ -18064,9 +16597,6 @@ it's no wonder
 it's no wonder that
 @@@LINK=it's no/small/little wonder that
 </>
-it's no/small/little wonder
-@@@LINK=it's no/small/little wonder that
-</>
 it's not every day
 @@@LINK=it's not every day that
 </>
@@ -18124,17 +16654,11 @@ it's time I was moving
 it's tipping down
 @@@LINK=it's tipping it down
 </>
-its weight in gold
-@@@LINK=worth your/its weight in gold
-</>
 ivy-clad
 @@@LINK=snow-clad/ivy-clad
 </>
 jam puff
 @@@LINK=cheese/jam/cream puff
-</>
-jam switchboard
-@@@LINK=jam the switchboard
 </>
 Java-enabled
 @@@LINK=Internet-enabled/Java-enabled
@@ -18187,14 +16711,8 @@ join forces
 join forces with
 @@@LINK=join/combine forces with
 </>
-join/combine forces
-@@@LINK=join/combine forces with
-</>
 joint replacement
 @@@LINK=knee/hip/joint replacement
-</>
-jokes to
-@@@LINK=feed lines/jokes to
 </>
 joking aside
 @@@LINK=joking apart/aside
@@ -18206,9 +16724,6 @@ judge on its merits
 @@@LINK=judge/consider on its own merits
 </>
 judge on its own merits
-@@@LINK=judge/consider on its own merits
-</>
-judge/consider on its merits
 @@@LINK=judge/consider on its own merits
 </>
 judging by
@@ -18241,9 +16756,6 @@ jump thrown in at the deep end
 jump to your feet
 @@@LINK=get/jump/rise to your feet
 </>
-just a matter of time
-@@@LINK=it's only/just a matter of time
-</>
 just a minute
 @@@LINK=just a minute/second/moment
 </>
@@ -18252,9 +16764,6 @@ just a moment
 </>
 just a second
 @@@LINK=just a minute/second/moment
-</>
-just around
-@@@LINK=just around/round the corner
 </>
 just around the corner
 @@@LINK=just around/round the corner
@@ -18267,12 +16776,6 @@ just as big
 </>
 just as good
 @@@LINK=just as good/bad/big
-</>
-just doing my job
-@@@LINK=I'm only/just doing my job
-</>
-just human nature
-@@@LINK=it's only/just human nature
 </>
 just imagine
 @@@LINK=just think/imagine/look
@@ -18313,9 +16816,6 @@ justice has been done
 justice has been served
 @@@LINK=justice has been done/served
 </>
-keep a
-@@@LINK=keep a/the lid on
-</>
 keep a diary
 @@@LINK=keep a record/account/diary
 </>
@@ -18344,9 +16844,6 @@ keep an eye open
 @@@LINK=keep an eye open/out for
 </>
 keep an eye open for
-@@@LINK=keep an eye open/out for
-</>
-keep an eye open/out
 @@@LINK=keep an eye open/out for
 </>
 keep an eye out
@@ -18415,12 +16912,6 @@ keep one step ahead
 keep one step ahead of
 @@@LINK=be/keep/stay one step ahead of
 </>
-keep pace
-@@@LINK=keep pace with
-</>
-keep perfect
-@@@LINK=keep perfect/good time
-</>
 keep perfect time
 @@@LINK=keep perfect/good time
 </>
@@ -18429,9 +16920,6 @@ keep quiet about
 </>
 keep regular
 @@@LINK=be/keep regular
-</>
-keep several
-@@@LINK=keep several/too many balls in the air
 </>
 keep several balls in the air
 @@@LINK=keep several/too many balls in the air
@@ -18496,9 +16984,6 @@ keep your eye in
 keep your eye on
 @@@LINK=have/keep your eye on
 </>
-keep your eyes
-@@@LINK=keep your eyes/ears open
-</>
 keep your eyes open
 @@@LINK=keep your eyes/ears open
 </>
@@ -18537,12 +17022,6 @@ keep your spirits up
 </>
 keep your strength up
 @@@LINK=keep your spirits/strength/morale up
-</>
-keep/stay a jump ahead
-@@@LINK=keep/stay a jump ahead of
-</>
-keep/stay/steer clear
-@@@LINK=keep/stay/steer clear of
 </>
 kick a man when he's down
 @@@LINK=kick/hit a man when he's down
@@ -18585,9 +17064,6 @@ kill the clock
 </>
 kill time
 @@@LINK=kill time/an hour
-</>
-kind enough to do
-@@@LINK=would you be good/kind enough to do
 </>
 kind of person
 @@@LINK=kind of person/thing/place
@@ -18663,9 +17139,6 @@ know all the answers
 </>
 know different
 @@@LINK=know different/otherwise
-</>
-know full
-@@@LINK=know full/perfectly well
 </>
 know in your bones
 @@@LINK=feel/know in your bones
@@ -18772,14 +17245,8 @@ large as life
 large it
 @@@LINK=large it up
 </>
-large part of
-@@@LINK=a good/large part of
-</>
 large-sized
 @@@LINK=large-sized/medium-sized/pocket-size
-</>
-last analysis
-@@@LINK=in the final/last analysis
 </>
 last resort
 @@@LINK=last/final resort
@@ -18795,9 +17262,6 @@ late hours
 </>
 late riser
 @@@LINK=early/late riser
-</>
-late/early night
-@@@LINK=have a late/early night
 </>
 laugh hard
 @@@LINK=laugh/cry hard
@@ -18815,9 +17279,6 @@ launch up
 @@@LINK=launch forwards/up/from
 </>
 lay a finger on
-@@@LINK=lay a hand/finger on
-</>
-lay a hand
 @@@LINK=lay a hand/finger on
 </>
 lay a hand on
@@ -18840,9 +17301,6 @@ lay concrete
 </>
 lay down a marker
 @@@LINK=put/lay/set down a marker
-</>
-lay emphasis
-@@@LINK=lay emphasis/stress on
 </>
 lay emphasis on
 @@@LINK=lay emphasis/stress on
@@ -18882,9 +17340,6 @@ lay the groundwork
 </>
 lay your cards on the table
 @@@LINK=put/lay your cards on the table
-</>
-lay/provide the foundation for
-@@@LINK=lay/provide the foundations for
 </>
 layer upon layer
 @@@LINK=layer upon layer/mile upon mile
@@ -18961,9 +17416,6 @@ leave a wife
 leave aside
 @@@LINK=leave aside/to one side
 </>
-leave go
-@@@LINK=leave go/hold of
-</>
 leave go of
 @@@LINK=leave go/hold of
 </>
@@ -18978,9 +17430,6 @@ leave it to sb to do
 </>
 leave its mark on
 @@@LINK=leave/make its mark on
-</>
-leave little
-@@@LINK=leave little/nothing to the imagination
 </>
 leave little to the imagination
 @@@LINK=leave little/nothing to the imagination
@@ -19048,9 +17497,6 @@ lend colour to
 lend support
 @@@LINK=lend your support to
 </>
-lend weight
-@@@LINK=lend weight/support to
-</>
 lend weight to
 @@@LINK=lend weight/support to
 </>
@@ -19096,16 +17542,10 @@ let her rip
 let him
 @@@LINK=let him/her/them
 </>
-let it
-@@@LINK=let it/her rip
-</>
 let it be known
 @@@LINK=let it be known/make it known that
 </>
 let it be known that
-@@@LINK=let it be known/make it known that
-</>
-let it be known/make it known
 @@@LINK=let it be known/make it known that
 </>
 let it rip
@@ -19118,9 +17558,6 @@ let me remind you
 @@@LINK=let me remind you/may I remind you that
 </>
 let me remind you that
-@@@LINK=let me remind you/may I remind you that
-</>
-let me remind you/may I remind you
 @@@LINK=let me remind you/may I remind you that
 </>
 let off steam
@@ -19139,9 +17576,6 @@ let them
 @@@LINK=let him/her/them
 </>
 let your defences down
-@@@LINK=let your guard/defences down
-</>
-let your guard
 @@@LINK=let your guard/defences down
 </>
 let your guard down
@@ -19187,9 +17621,6 @@ level teaspoon
 @@@LINK=level teaspoon/cup of
 </>
 level teaspoon of
-@@@LINK=level teaspoon/cup of
-</>
-level teaspoon/cup
 @@@LINK=level teaspoon/cup of
 </>
 level voice
@@ -19243,9 +17674,6 @@ lie in second
 lie in second place
 @@@LINK=lie in second/third/fourth place
 </>
-lie in second/third/fourth
-@@@LINK=lie in second/third/fourth place
-</>
 lie in third
 @@@LINK=lie in second/third/fourth place
 </>
@@ -19261,12 +17689,6 @@ lie second
 lie second place
 @@@LINK=lie in second/third/fourth place
 </>
-lie second/third/fourth
-@@@LINK=lie in second/third/fourth place
-</>
-lie second/third/fourth place
-@@@LINK=lie in second/third/fourth place
-</>
 lie sprawled
 @@@LINK=be/lie/sit sprawled out
 </>
@@ -19278,9 +17700,6 @@ lie third
 </>
 lie third place
 @@@LINK=lie in second/third/fourth place
-</>
-lies heavy on your hands
-@@@LINK=time hangs/lies heavy on your hands
 </>
 lieutenant colonel
 @@@LINK=lieutenant colonel/general/governor
@@ -19333,9 +17752,6 @@ like a flash
 like a knife through butter
 @@@LINK=like a hot knife through butter
 </>
-like a rabbit
-@@@LINK=like a rabbit/deer caught in headlights
-</>
 like a rabbit caught in headlights
 @@@LINK=like a rabbit/deer caught in headlights
 </>
@@ -19375,9 +17791,6 @@ linguistic gymnastics
 little 'un
 @@@LINK=good 'un/bad 'un/little 'un
 </>
-little account
-@@@LINK=of no/little account
-</>
 little devil
 @@@LINK=little/old devil
 </>
@@ -19392,9 +17805,6 @@ little did think
 </>
 little ones
 @@@LINK=little/young ones
-</>
-little short of
-@@@LINK=be nothing/little short of
 </>
 little wonder
 @@@LINK=it's no/small/little wonder that
@@ -19418,9 +17828,6 @@ live the life of Riley
 @@@LINK=live/lead/have the life of Riley
 </>
 live to fight another day
-@@@LINK=live to see/fight another day
-</>
-live to see
 @@@LINK=live to see/fight another day
 </>
 live to see another day
@@ -19452,9 +17859,6 @@ lodge an appeal
 </>
 lone father
 @@@LINK=lone mother/father/parent
-</>
-lone furrow
-@@@LINK=plough a lonely/lone furrow
 </>
 lone mother
 @@@LINK=lone mother/father/parent
@@ -19513,9 +17917,6 @@ look a picture
 look a treat
 @@@LINK=look/work a treat
 </>
-look askance
-@@@LINK=look askance at
-</>
 look awful
 @@@LINK=look/feel awful
 </>
@@ -19549,9 +17950,6 @@ look like shit
 look like the cat brought in
 @@@LINK=look like the cat dragged/brought in
 </>
-look like the cat dragged
-@@@LINK=look like the cat dragged/brought in
-</>
 look like the cat dragged in
 @@@LINK=look like the cat dragged/brought in
 </>
@@ -19567,9 +17965,6 @@ look what you're doing
 look where you're going
 @@@LINK=look what you're doing/look where you're going
 </>
-looks with
-@@@LINK=exchange words/looks with
-</>
 loosely packed
 @@@LINK=tightly/loosely/densely packed
 </>
@@ -19579,9 +17974,6 @@ loosen your hold
 Lord knows
 @@@LINK=Lord only knows
 </>
-Lord/Oh Lord
-@@@LINK=Good Lord/Oh Lord
-</>
 lose by a whisker
 @@@LINK=win/lose by a whisker
 </>
@@ -19590,9 +17982,6 @@ lose in the telling
 </>
 lose in the translation
 @@@LINK=lose in the translation/telling
-</>
-lose touch
-@@@LINK=lose touch with
 </>
 lose your heart to
 @@@LINK=give/lose your heart to
@@ -19630,9 +18019,6 @@ love every minute of
 love from
 @@@LINK=love from/lots of love/all my love
 </>
-love/enjoy/hate every minute
-@@@LINK=love/enjoy/hate every minute of
-</>
 lovely and clean
 @@@LINK=lovely and warm/fresh/clean
 </>
@@ -19645,17 +18031,11 @@ lovely and warm
 low mark
 @@@LINK=high/low mark
 </>
-low on a list of
-@@@LINK=be high/low on a list of
-</>
 low-backed
 @@@LINK=high-backed/straight-backed/low-backed
 </>
 low-budget
 @@@LINK=low-budget/big-budget
-</>
-lower reaches of
-@@@LINK=the higher/lower reaches of
 </>
 lower the tone
 @@@LINK=lower the tone of
@@ -19683,9 +18063,6 @@ lucky me
 </>
 lucky you
 @@@LINK=lucky you/me
-</>
-lurch from one crisis
-@@@LINK=lurch from one crisis/extreme to another
 </>
 lurch from one crisis to another
 @@@LINK=lurch from one crisis/extreme to another
@@ -19734,9 +18111,6 @@ mains gas
 </>
 mains water
 @@@LINK=mains gas/water/electricity
-</>
-major part of
-@@@LINK=the greater/major part of
 </>
 majority decision
 @@@LINK=majority vote/decision/verdict
@@ -19789,12 +18163,6 @@ make a fuss
 make a fuss about
 @@@LINK=make a fuss/kick up a fuss about
 </>
-make a fuss/kick up a fuss
-@@@LINK=make a fuss/kick up a fuss about
-</>
-make a good
-@@@LINK=make a good/bad fist of
-</>
 make a good fist of
 @@@LINK=make a good/bad fist of
 </>
@@ -19840,9 +18208,6 @@ make a stink
 make all the right noises
 @@@LINK=make all the right noises about
 </>
-make allowance/allowances
-@@@LINK=make allowance/allowances for
-</>
 make amends
 @@@LINK=make amends to/for
 </>
@@ -19879,16 +18244,10 @@ make captain
 make compelling reading
 @@@LINK=make for interesting/fascinating/compelling reading
 </>
-make encouraging
-@@@LINK=make encouraging/optimistic noises about
-</>
 make encouraging noises
 @@@LINK=make encouraging/optimistic noises about
 </>
 make encouraging noises about
-@@@LINK=make encouraging/optimistic noises about
-</>
-make encouraging/optimistic noises
 @@@LINK=make encouraging/optimistic noises about
 </>
 make eyes at
@@ -19927,9 +18286,6 @@ make headlines
 make heard
 @@@LINK=make heard/understood/known
 </>
-make heavy
-@@@LINK=make heavy/hard work of
-</>
 make heavy work of
 @@@LINK=make heavy/hard work of
 </>
@@ -19940,9 +18296,6 @@ make inroads on
 @@@LINK=make inroads into/on
 </>
 make interesting reading
-@@@LINK=make for interesting/fascinating/compelling reading
-</>
-make interesting/fascinating/compelling reading
 @@@LINK=make for interesting/fascinating/compelling reading
 </>
 make into an art form
@@ -19977,9 +18330,6 @@ make love to
 </>
 make love with
 @@@LINK=make love to/with
-</>
-make me
-@@@LINK=make me/you sick
 </>
 make me sick
 @@@LINK=make me/you sick
@@ -20068,17 +18418,11 @@ make up your mind
 make water
 @@@LINK=make/pass water
 </>
-make way
-@@@LINK=make way for
-</>
 make you puke
 @@@LINK=make you want to puke
 </>
 make you sick
 @@@LINK=make me/you sick
-</>
-make your
-@@@LINK=make your/an entrance
 </>
 make your entrance
 @@@LINK=make your/an entrance
@@ -20091,15 +18435,6 @@ make your mind up
 </>
 make your pile
 @@@LINK=make a/your pile
-</>
-make/be so bold
-@@@LINK=make/be so bold as to do
-</>
-make/find common cause
-@@@LINK=make/find common cause with/against
-</>
-make/grab headlines
-@@@LINK=make/grab the headlines
 </>
 male bonding
 @@@LINK=male/female bonding
@@ -20134,9 +18469,6 @@ many a true word spoken in jest
 many times
 @@@LINK=five/ten/many times
 </>
-many years' standing
-@@@LINK=of five/many years' standing
-</>
 many's the day
 @@@LINK=many's the time/day that/when
 </>
@@ -20153,9 +18485,6 @@ many's the time that
 @@@LINK=many's the time/day that/when
 </>
 many's the time when
-@@@LINK=many's the time/day that/when
-</>
-many's the time/day
 @@@LINK=many's the time/day that/when
 </>
 many-faceted
@@ -20263,12 +18592,6 @@ may we
 may yet do
 @@@LINK=could/may/might yet do
 </>
-may/might/could as well
-@@@LINK=may/might/could just as well
-</>
-mean diddly
-@@@LINK=not know/mean diddly
-</>
 mean everything
 @@@LINK=be/mean everything to
 </>
@@ -20347,9 +18670,6 @@ meet an expense
 meet eye
 @@@LINK=meet eyes/gaze/glance
 </>
-meet eye/gaze/glance
-@@@LINK=meet eyes/gaze/glance
-</>
 meet eyes
 @@@LINK=meet eyes/gaze/glance
 </>
@@ -20382,9 +18702,6 @@ mental impairment
 </>
 mentally challenged
 @@@LINK=visually/physically/mentally challenged
-</>
-mention but a few
-@@@LINK=to name/mention but a few
 </>
 mention in passing
 @@@LINK=mention/note in passing
@@ -20578,9 +18895,6 @@ mixed response
 mixed reviews
 @@@LINK=mixed reaction/response/reviews
 </>
-mixed/multiple heritage
-@@@LINK=of mixed/multiple heritage
-</>
 mob of cattle
 @@@LINK=mob of sheep/cattle
 </>
@@ -20695,9 +19009,6 @@ months yet
 moral gymnastics
 @@@LINK=mental/intellectual/moral gymnastics
 </>
-moral values
-@@@LINK=custodian of tradition/moral values
-</>
 mordant humour
 @@@LINK=mordant wit/satire/humour
 </>
@@ -20760,9 +19071,6 @@ mortal terror
 </>
 mortal wound
 @@@LINK=mortal blow/danger/wound
-</>
-most common
-@@@LINK=next biggest/most common
 </>
 mother figure
 @@@LINK=father/mother/authority figure
@@ -20917,9 +19225,6 @@ must be pushing along
 must dash
 @@@LINK=I must dash/I have to dash
 </>
-must dash/I have to dash
-@@@LINK=I must dash/I have to dash
-</>
 must fly
 @@@LINK=I must fly
 </>
@@ -20968,9 +19273,6 @@ my dear boy
 my God
 @@@LINK=my goodness/my God
 </>
-my goodness/goodness me
-@@@LINK=my goodness/goodness gracious me
-</>
 my head is killing me
 @@@LINK=my head/back is killing me
 </>
@@ -20985,12 +19287,6 @@ my Sunday best
 </>
 myriads of
 @@@LINK=a myriad of/myriads of
-</>
-mysteries of
-@@@LINK=unlock the secrets/mysteries of
-</>
-mysterious ways
-@@@LINK=God moves in a mysterious way/mysterious ways
 </>
 nag up one side and down the other
 @@@LINK=criticize/nag/hassle up one side and down the other
@@ -21079,9 +19375,6 @@ natural-born singer
 natural-born story-teller
 @@@LINK=natural-born singer/story-teller
 </>
-naturally to
-@@@LINK=come easily/naturally to
-</>
 naughty films
 @@@LINK=naughty jokes/magazines/films
 </>
@@ -21097,9 +19390,6 @@ navy brat
 near as damn it
 @@@LINK=as near as damn it
 </>
-near for comfort
-@@@LINK=too close/near for comfort
-</>
 near impossible
 @@@LINK=near perfect/impossible
 </>
@@ -21112,9 +19402,6 @@ near relation
 near relative
 @@@LINK=near relative/relation
 </>
-near the end of your rope
-@@@LINK=be at/near the end of your rope
-</>
 nearly fell off their chair
 @@@LINK=nearly/almost fell off their chair
 </>
@@ -21126,12 +19413,6 @@ necessary consequence
 </>
 neck and neck
 @@@LINK=neck and neck with
-</>
-neck of the woods
-@@@LINK=in this neck of the woods
-</>
-neck on the block
-@@@LINK=put your head/neck on the block
 </>
 need a cold shower
 @@@LINK=take/need a cold shower
@@ -21304,9 +19585,6 @@ next-door office
 nice meeting to you
 @@@LINK=it's been nice meeting/talking to you
 </>
-nice meeting/talking to you
-@@@LINK=it's been nice meeting/talking to you
-</>
 nice talking to you
 @@@LINK=it's been nice meeting/talking to you
 </>
@@ -21357,12 +19635,6 @@ no end of problems
 </>
 no end of trouble
 @@@LINK=no end of trouble/problems
-</>
-no future
-@@@LINK=have a/no future
-</>
-no future in
-@@@LINK=there's a/no future in
 </>
 no good
 @@@LINK=no good/not much good/not any good
@@ -21418,13 +19690,7 @@ no small degree
 no small task
 @@@LINK=no small degree/achievement/task
 </>
-no sooner
-@@@LINK=no sooner/hardly had than
-</>
 no sooner did than
-@@@LINK=no sooner had/did than
-</>
-no sooner had
 @@@LINK=no sooner had/did than
 </>
 no sooner had than
@@ -21432,9 +19698,6 @@ no sooner had than
 </>
 no strings
 @@@LINK=no strings attached
-</>
-no time for
-@@@LINK=have a lot of/no time for
 </>
 no two ways about it
 @@@LINK=there are no two ways about it
@@ -21451,20 +19714,11 @@ no wonder that
 no-confidence vote
 @@@LINK=vote of no-confidence/no-confidence vote/motion of no-confidence
 </>
-no/small/little wonder
-@@@LINK=it's no/small/little wonder that
-</>
-no/small/little wonder that
-@@@LINK=it's no/small/little wonder that
-</>
 noble gas
 @@@LINK=noble gas/metal
 </>
 noble metal
 @@@LINK=noble gas/metal
-</>
-nobody's fool
-@@@LINK=be no/nobody's fool
 </>
 nominal charge
 @@@LINK=nominal sum/charge/fee
@@ -21514,9 +19768,6 @@ none the worse
 none the worse for
 @@@LINK=none the worse/better for
 </>
-none the worse/better
-@@@LINK=none the worse/better for
-</>
 none too savoury
 @@@LINK=not very savoury/none too savoury
 </>
@@ -21531,15 +19782,6 @@ nonsense rhymes
 </>
 nonsense verse
 @@@LINK=nonsense poems/verse/rhymes
-</>
-nor money
-@@@LINK=not for love or/nor money
-</>
-nor tail of
-@@@LINK=can't make head or/nor tail of
-</>
-nose pierced
-@@@LINK=have your ears/nose pierced
 </>
 not a
 @@@LINK=not a/not one
@@ -21616,9 +19858,6 @@ not be alone in
 not be any the wiser
 @@@LINK=be none the wiser/not be any the wiser
 </>
-not be carved
-@@@LINK=not be carved/etched in stone
-</>
 not be carved in stone
 @@@LINK=not be carved/etched in stone
 </>
@@ -21639,9 +19878,6 @@ not be in any hurry
 </>
 not be in any hurry to do
 @@@LINK=be in no hurry/not be in any hurry to do
-</>
-not be in the same league
-@@@LINK=not be in the same league as
 </>
 not be myself
 @@@LINK=not feel/be myself
@@ -21665,9 +19901,6 @@ not be themselves
 @@@LINK=not be/feel themselves
 </>
 not before time
-@@@LINK=not before time/and about time too
-</>
-not before time/and about time
 @@@LINK=not before time/and about time too
 </>
 not believe a word
@@ -21700,12 +19933,6 @@ not budge an inch
 not by any means
 @@@LINK=by no means/not by any means
 </>
-not care
-@@@LINK=not care/give tuppence
-</>
-not care a fig
-@@@LINK=not give a fig/not care a fig about/for
-</>
 not care a fig about
 @@@LINK=not give a fig/not care a fig about/for
 </>
@@ -21714,9 +19941,6 @@ not care a fig for
 </>
 not care a sod
 @@@LINK=not give/care a sod
-</>
-not care beans
-@@@LINK=not know/care beans about
 </>
 not care beans about
 @@@LINK=not know/care beans about
@@ -21760,9 +19984,6 @@ not flinch from
 not for love nor money
 @@@LINK=not for love or/nor money
 </>
-not for love or
-@@@LINK=not for love or/nor money
-</>
 not for love or money
 @@@LINK=not for love or/nor money
 </>
@@ -21771,9 +19992,6 @@ not for want of
 </>
 not get a wink of sleep
 @@@LINK=not get a wink of sleep/not sleep a wink
-</>
-not give
-@@@LINK=not give/budge an inch
 </>
 not give a damn
 @@@LINK=not give a damn about
@@ -21785,9 +20003,6 @@ not give a fig about
 @@@LINK=not give a fig/not care a fig about/for
 </>
 not give a fig for
-@@@LINK=not give a fig/not care a fig about/for
-</>
-not give a fig/not care a fig
 @@@LINK=not give a fig/not care a fig about/for
 </>
 not give a second glance
@@ -21817,28 +20032,13 @@ not give another thought
 not give tuppence
 @@@LINK=not care/give tuppence
 </>
-not half as good
-@@@LINK=not half as/so good/interesting as
-</>
 not half as good as
-@@@LINK=not half as/so good/interesting as
-</>
-not half as interesting
 @@@LINK=not half as/so good/interesting as
 </>
 not half as interesting as
 @@@LINK=not half as/so good/interesting as
 </>
-not half as/so good/interesting
-@@@LINK=not half as/so good/interesting as
-</>
-not half so good
-@@@LINK=not half as/so good/interesting as
-</>
 not half so good as
-@@@LINK=not half as/so good/interesting as
-</>
-not half so interesting
 @@@LINK=not half as/so good/interesting as
 </>
 not half so interesting as
@@ -21907,9 +20107,6 @@ not in a million years
 not in a month of Sundays
 @@@LINK=never/not in a month of Sundays
 </>
-not in all
-@@@LINK=not in all/good conscience
-</>
 not in all conscience
 @@@LINK=not in all/good conscience
 </>
@@ -21925,16 +20122,10 @@ not in the least
 not in your wildest dreams
 @@@LINK=not/never in your wildest dreams
 </>
-not just
-@@@LINK=not just/quite the opposite
-</>
 not just any job
 @@@LINK=not just any old man/woman/job
 </>
 not just any man
-@@@LINK=not just any old man/woman/job
-</>
-not just any man/woman/job
 @@@LINK=not just any old man/woman/job
 </>
 not just any old job
@@ -21952,29 +20143,17 @@ not just any woman
 not just the opposite
 @@@LINK=not just/quite the opposite
 </>
-not know
-@@@LINK=not know/care beans about
-</>
-not know beans
-@@@LINK=not know/care beans about
-</>
 not know beans about
 @@@LINK=not know/care beans about
 </>
 not know diddly
 @@@LINK=not know/mean diddly
 </>
-not know/care beans
-@@@LINK=not know/care beans about
-</>
 not lead anywhere
 @@@LINK=lead nowhere/not lead anywhere
 </>
 not leave side
 @@@LINK=be at side/stay by side/not leave side
-</>
-not lift
-@@@LINK=not lift/raise a finger
 </>
 not lift a finger
 @@@LINK=not lift a finger to do
@@ -22023,9 +20202,6 @@ not one iota
 </>
 not pay a blind bit of notice
 @@@LINK=not take/pay a blind bit of notice
-</>
-not pull any
-@@@LINK=not pull any/your punches
 </>
 not pull any punches
 @@@LINK=not pull any/your punches
@@ -22084,9 +20260,6 @@ not sit well
 not sit well with
 @@@LINK=not sit well/easily/comfortably with
 </>
-not sit well/easily/comfortably
-@@@LINK=not sit well/easily/comfortably with
-</>
 not sleep a wink
 @@@LINK=not get a wink of sleep/not sleep a wink
 </>
@@ -22099,28 +20272,16 @@ not so big
 not so good
 @@@LINK=not so big/good/bad
 </>
-not stand
-@@@LINK=not stand/have a cat in hell's chance of doing
-</>
 not stand a cat in hell's chance
 @@@LINK=not stand/have a cat in hell's chance of doing
 </>
 not stand a cat in hell's chance of doing
 @@@LINK=not stand/have a cat in hell's chance of doing
 </>
-not stand/have a cat in hell's chance
-@@@LINK=not stand/have a cat in hell's chance of doing
-</>
-not take
-@@@LINK=not take/pay a blind bit of notice
-</>
 not take a blind bit of notice
 @@@LINK=not take/pay a blind bit of notice
 </>
 not that long
-@@@LINK=not all that long/many
-</>
-not that long/many
 @@@LINK=not all that long/many
 </>
 not that many
@@ -22146,9 +20307,6 @@ not the slightest difference
 </>
 not the slightest doubt
 @@@LINK=not the slightest chance/doubt/difference
-</>
-not think
-@@@LINK=not think/believe for one minute
 </>
 not think for a moment
 @@@LINK=not believe/think/do for a/one moment
@@ -22192,15 +20350,6 @@ not worth the paper it is printed on
 not worth the paper it is written on
 @@@LINK=not worth the paper it is written on/printed on
 </>
-not/never be a great one for
-@@@LINK=not/never be a great one for doing
-</>
-not/never be one for
-@@@LINK=not/never be a great one for doing
-</>
-not/never be one for doing
-@@@LINK=not/never be a great one for doing
-</>
 note in passing
 @@@LINK=mention/note in passing
 </>
@@ -22225,14 +20374,8 @@ nothing of the kind
 nothing on earth
 @@@LINK=no/nothing on earth
 </>
-nothing to choose between
-@@@LINK=there is little/nothing to choose between
-</>
 nothing to it
 @@@LINK=there's nothing to it
-</>
-nothing to the imagination
-@@@LINK=leave little/nothing to the imagination
 </>
 nothing's the matter
 @@@LINK=what's the matter/something's the matter/nothing's the matter
@@ -22244,9 +20387,6 @@ now and again
 @@@LINK=every now and then/now and again
 </>
 now and then
-@@@LINK=every now and then/now and again
-</>
-now and then/now and again
 @@@LINK=every now and then/now and again
 </>
 now's the time to do
@@ -22306,9 +20446,6 @@ odd fish
 oddly enough
 @@@LINK=strangely/oddly/curiously enough
 </>
-odds are loaded against
-@@@LINK=the dice/odds are loaded against
-</>
 of a high order
 @@@LINK=of a high order/of the highest order
 </>
@@ -22342,9 +20479,6 @@ of every description
 of every stripe
 @@@LINK=of all stripes/of every stripe
 </>
-of five
-@@@LINK=of five/many years' standing
-</>
 of five years' standing
 @@@LINK=of five/many years' standing
 </>
@@ -22360,17 +20494,11 @@ of little consequence
 of many years' standing
 @@@LINK=of five/many years' standing
 </>
-of mixed
-@@@LINK=of mixed/multiple heritage
-</>
 of mixed heritage
 @@@LINK=of mixed/multiple heritage
 </>
 of multiple heritage
 @@@LINK=of mixed/multiple heritage
-</>
-of no
-@@@LINK=of no/little account
 </>
 of no account
 @@@LINK=of no/little account
@@ -22385,9 +20513,6 @@ of some description
 @@@LINK=of every/some/any description
 </>
 of that kind
-@@@LINK=of the/that kind
-</>
-of the
 @@@LINK=of the/that kind
 </>
 of the highest order
@@ -22408,12 +20533,6 @@ off day
 off period
 @@@LINK=off period/season
 </>
-off scot-free
-@@@LINK=get away/off scot-free
-</>
-off the air
-@@@LINK=be on/off the air
-</>
 off the beaten path
 @@@LINK=off the beaten track/path
 </>
@@ -22426,13 +20545,7 @@ off the mark
 off week
 @@@LINK=off day/week
 </>
-off your head
-@@@LINK=be out of/off your head
-</>
 offer a prayer
-@@@LINK=offer up a prayer/sacrifice
-</>
-offer a prayer/sacrifice
 @@@LINK=offer up a prayer/sacrifice
 </>
 offer a sacrifice
@@ -22498,9 +20611,6 @@ old bag
 old bastard
 @@@LINK=old fool/bastard/bat
 </>
-old coals
-@@@LINK=rake over the past/old coals
-</>
 old customs die hard
 @@@LINK=old habits/traditions/customs die hard
 </>
@@ -22543,9 +20653,6 @@ on a lighter note
 on alert
 @@@LINK=on the alert for
 </>
-on alert for
-@@@LINK=on the alert for
-</>
 on all counts
 @@@LINK=on all/several/both counts
 </>
@@ -22560,9 +20667,6 @@ on British soil
 </>
 on cue
 @@@LINK=right/as if on cue
-</>
-on either
-@@@LINK=on either/every hand
 </>
 on either hand
 @@@LINK=on either/every hand
@@ -22587,9 +20691,6 @@ on heels
 </>
 on its way
 @@@LINK=on the/your/its way
-</>
-on loan
-@@@LINK=on loan from
 </>
 on mature consideration
 @@@LINK=on mature reflection/consideration
@@ -22623,12 +20724,6 @@ on television
 </>
 on that account
 @@@LINK=on that account/on this account
-</>
-on the
-@@@LINK=on the/your way out
-</>
-on the alert
-@@@LINK=on the alert for
 </>
 on the contrary
 @@@LINK=on the contrary/quite the contrary
@@ -22693,9 +20788,6 @@ on the way
 on the way out
 @@@LINK=on the/your way out
 </>
-on the wrong
-@@@LINK=on the wrong/right side of the law
-</>
 on the wrong side of 30
 @@@LINK=on the right/wrong side of 30/40
 </>
@@ -22714,14 +20806,8 @@ on tippytoes
 on tiptoe
 @@@LINK=on tiptoe/on your tiptoes
 </>
-on tiptoe/on tiptoes
-@@@LINK=on tiptoe/on your tiptoes
-</>
 on tiptoes
 @@@LINK=on tiptoe/on your tiptoes
-</>
-on to do
-@@@LINK=it is incumbent upon/on to do
 </>
 on tow
 @@@LINK=under/on tow
@@ -22747,17 +20833,11 @@ on your way
 on your way out
 @@@LINK=on the/your way out
 </>
-on/upon production of
-@@@LINK=on/upon the production of
-</>
 once every three months
 @@@LINK=once a week/once every three months
 </>
 once in a while
 @@@LINK=every once in a while
-</>
-once is
-@@@LINK=once is/was enough
 </>
 once is enough
 @@@LINK=once is/was enough
@@ -22776,9 +20856,6 @@ one after the other
 </>
 one bit at a time
 @@@LINK=a/one bit at a time
-</>
-one damn
-@@@LINK=one damn/damned thing after another
 </>
 one damn thing after another
 @@@LINK=one damn/damned thing after another
@@ -22807,16 +20884,10 @@ one morning
 one o'clock
 @@@LINK=one o'clock/two o'clock
 </>
-one out
-@@@LINK=the odd man/one out
-</>
 one thing after another
 @@@LINK=one damn/damned thing after another
 </>
 one way or another
-@@@LINK=in one way or another/one way or the other
-</>
-one way or another/one way or the other
 @@@LINK=in one way or another/one way or the other
 </>
 one way or the other
@@ -22838,9 +20909,6 @@ one-stop store
 @@@LINK=one-stop shop/store
 </>
 only has herself to blame
-@@@LINK=only has himself/herself to blame
-</>
-only has himself
 @@@LINK=only has himself/herself to blame
 </>
 only has himself to blame
@@ -22875,9 +20943,6 @@ open fire
 </>
 open texture
 @@@LINK=open weave/texture
-</>
-open the door
-@@@LINK=open the door/way to
 </>
 open the door to
 @@@LINK=open the door/way to
@@ -22915,9 +20980,6 @@ opera buff
 opera nut
 @@@LINK=golf/opera nut
 </>
-opposite side of the coin
-@@@LINK=the other/opposite side of the coin
-</>
 optimistic noises
 @@@LINK=make encouraging/optimistic noises about
 </>
@@ -22931,9 +20993,6 @@ or whatever
 @@@LINK=or/and whatever else
 </>
 or whatever else
-@@@LINK=or/and whatever else
-</>
-or/and whatever
 @@@LINK=or/and whatever else
 </>
 orchestra seats
@@ -22987,20 +21046,11 @@ our man in
 our shores
 @@@LINK=these/British/our shores
 </>
-out for
-@@@LINK=keep an eye open/out for
-</>
-out of bed
-@@@LINK=crawl into/out of bed
-</>
 out of bond
 @@@LINK=in/out of bond
 </>
 out of business
 @@@LINK=go out of business
-</>
-out of doing
-@@@LINK=argue into/out of doing
 </>
 out of focus
 @@@LINK=in focus/out of focus
@@ -23009,9 +21059,6 @@ out of force of habit
 @@@LINK=by/through/out of force of habit
 </>
 out of interest
-@@@LINK=just out of interest/as a matter of interest
-</>
-out of interest/as a matter of interest
 @@@LINK=just out of interest/as a matter of interest
 </>
 out of keeping
@@ -23035,12 +21082,6 @@ out of play
 out of proportion
 @@@LINK=out of all proportion
 </>
-out of sync
-@@@LINK=out of sync with
-</>
-out of the frame for
-@@@LINK=be in/out of the frame for
-</>
 out of the mouths of babes
 @@@LINK=out of the mouths of babes and sucklings
 </>
@@ -23053,9 +21094,6 @@ out of the wilderness
 out of trouble
 @@@LINK=in/into/out of trouble
 </>
-out of tune with
-@@@LINK=in tune with, out of tune with
-</>
 out the wazoo
 @@@LINK=out/up the wazoo
 </>
@@ -23064,9 +21102,6 @@ outgoing chancellor
 </>
 outgoing president
 @@@LINK=outgoing president/chancellor
-</>
-outlive its
-@@@LINK=outlive its/your usefulness
 </>
 outlive its usefulness
 @@@LINK=outlive its/your usefulness
@@ -23101,14 +21136,8 @@ outward voyage
 over and over
 @@@LINK=over and over again
 </>
-over the knuckles
-@@@LINK=a rap on/over the knuckles
-</>
 over the way
 @@@LINK=across/over the way
-</>
-over with a fine-tooth comb
-@@@LINK=go through/over with a fine-tooth comb
 </>
 overgrown child
 @@@LINK=overgrown schoolboy/child
@@ -23145,9 +21174,6 @@ owe an explanation
 </>
 owe it to sb to do
 @@@LINK=owe it to somebody to do
-</>
-owe loyalty
-@@@LINK=owe loyalty/allegiance to
 </>
 owe loyalty to
 @@@LINK=owe loyalty/allegiance to
@@ -23199,9 +21225,6 @@ pale by comparison
 </>
 pale imitation
 @@@LINK=pale imitation of
-</>
-pale in
-@@@LINK=pale in/by comparison
 </>
 pale in comparison
 @@@LINK=pale in/by comparison
@@ -23299,14 +21322,8 @@ passport to romance
 passport to success
 @@@LINK=passport to success/health/romance
 </>
-past description
-@@@LINK=be beyond/past description
-</>
 past redemption
 @@@LINK=past/beyond redemption
-</>
-past retrieval
-@@@LINK=be beyond/past retrieval
 </>
 pastures new
 @@@LINK=pastures new/greener pastures
@@ -23326,26 +21343,14 @@ paternal grandmother
 paternal uncle
 @@@LINK=paternal grandmother/uncle
 </>
-path for
-@@@LINK=smooth the way/path for
-</>
-path of least resistance
-@@@LINK=the line/path of least resistance
-</>
 pave the way
 @@@LINK=clear/pave/open/prepare the way for
-</>
-pay a blind bit of notice
-@@@LINK=not take/pay a blind bit of notice
 </>
 pay a visit
 @@@LINK=pay a call/visit
 </>
 pay an old score
 @@@LINK=pay/settle an old score
-</>
-pay attention
-@@@LINK=pay attention to
 </>
 pay court
 @@@LINK=pay court to
@@ -23467,9 +21472,6 @@ perfectly suited for
 perfectly suited to
 @@@LINK=best/well/ideally/perfectly suited to/for
 </>
-perfectly well
-@@@LINK=know full/perfectly well
-</>
 perform badly
 @@@LINK=perform well/badly
 </>
@@ -23539,12 +21541,6 @@ pick a quarrel
 pick a quarrel with
 @@@LINK=pick a quarrel/fight with
 </>
-pick a quarrel/fight
-@@@LINK=pick a quarrel/fight with
-</>
-pick of the bunch
-@@@LINK=the best/pick of the bunch
-</>
 pick up speed
 @@@LINK=pick up speed/steam
 </>
@@ -23555,9 +21551,6 @@ pick up the bill
 @@@LINK=pick up the bill/tab for
 </>
 pick up the bill for
-@@@LINK=pick up the bill/tab for
-</>
-pick up the bill/tab
 @@@LINK=pick up the bill/tab for
 </>
 pick up the gauntlet
@@ -23638,9 +21631,6 @@ pilot study
 pin your faith on
 @@@LINK=pin your hopes/faith on
 </>
-pin your hopes
-@@@LINK=pin your hopes/faith on
-</>
 pin your hopes on
 @@@LINK=pin your hopes/faith on
 </>
@@ -23680,9 +21670,6 @@ pirate radio
 pirate radio station
 @@@LINK=pirate radio/TV station
 </>
-pirate radio/TV
-@@@LINK=pirate radio/TV station
-</>
 pirate TV
 @@@LINK=pirate radio/TV station
 </>
@@ -23704,9 +21691,6 @@ pitying smile
 place a premium on
 @@@LINK=put/place a premium on
 </>
-place as any
-@@@LINK=as good a time/place as any
-</>
 place emphasis on
 @@@LINK=place value/importance/emphasis on
 </>
@@ -23720,9 +21704,6 @@ place value on
 @@@LINK=place value/importance/emphasis on
 </>
 plain Mr
-@@@LINK=just plain Mr/Mrs
-</>
-plain Mr/Mrs
 @@@LINK=just plain Mr/Mrs
 </>
 plain Mrs
@@ -23746,17 +21727,11 @@ plant an idea
 plant an idea in mind
 @@@LINK=plant an idea/doubt/suspicion in mind
 </>
-plant an idea/doubt/suspicion
-@@@LINK=plant an idea/doubt/suspicion in mind
-</>
 plastic-coated
 @@@LINK=metal-coated/plastic-coated
 </>
 play a game of cat and mouse
 @@@LINK=play a game of cat and mouse with
-</>
-play a hose
-@@@LINK=play a hose/light on
 </>
 play a hose on
 @@@LINK=play a hose/light on
@@ -23845,9 +21820,6 @@ plead the Fifth
 plead the Fifth Amendment
 @@@LINK=plead/take the Fifth Amendment
 </>
-plead/take the Fifth
-@@@LINK=plead/take the Fifth Amendment
-</>
 please Mrs Towers
 @@@LINK=please Sir/Mrs Towers
 </>
@@ -23860,14 +21832,8 @@ pleased isn't the word for it
 pleased to assist
 @@@LINK=pleased to help/assist
 </>
-pleased to do
-@@@LINK=be only too glad/pleased to do
-</>
 pleased to help
 @@@LINK=pleased to help/assist
-</>
-pleased to know that
-@@@LINK=you will be delighted/pleased to know that
 </>
 pleased to meet you
 @@@LINK=I'm pleased to meet you
@@ -23885,9 +21851,6 @@ plenty warm enough
 @@@LINK=plenty big/fast/warm enough
 </>
 plough a lone furrow
-@@@LINK=plough a lonely/lone furrow
-</>
-plough a lonely
 @@@LINK=plough a lonely/lone furrow
 </>
 plough a lonely furrow
@@ -23947,9 +21910,6 @@ pocket-size
 point a finger at
 @@@LINK=point the/a finger at
 </>
-point the
-@@@LINK=point the/a finger at
-</>
 point the finger at
 @@@LINK=point the/a finger at
 </>
@@ -23958,9 +21918,6 @@ polar extreme
 </>
 polar opposite
 @@@LINK=polar opposite/extreme
-</>
-poles apart
-@@@LINK=be worlds/poles apart
 </>
 police post
 @@@LINK=border/military/customs/police post
@@ -23995,9 +21952,6 @@ pool of light
 pool of water
 @@@LINK=pool of water/blood/light
 </>
-poor account of
-@@@LINK=give a good/poor account of
-</>
 poor devil
 @@@LINK=poor/lucky/handsome devil
 </>
@@ -24009,9 +21963,6 @@ poor old
 </>
 poor performer
 @@@LINK=good/top/poor performer
-</>
-poor repair
-@@@LINK=in good/poor repair
 </>
 poor seller
 @@@LINK=good/bad/poor seller
@@ -24199,9 +22150,6 @@ press the pedal to the metal
 press the right buttons
 @@@LINK=press/push all the right buttons
 </>
-press/push the right buttons
-@@@LINK=press/push all the right buttons
-</>
 presume on friendship
 @@@LINK=presume on/upon friendship/generosity
 </>
@@ -24219,9 +22167,6 @@ pretty much
 </>
 pretty well
 @@@LINK=pretty well/much
-</>
-price increases
-@@@LINK=punitive taxes/price increases
 </>
 price-wise
 @@@LINK=price-wise/time-wise
@@ -24258,9 +22203,6 @@ problem drinker
 </>
 problem family
 @@@LINK=problem child/family/drinker
-</>
-problem is
-@@@LINK=the only thing/problem is
 </>
 prodigal daughter
 @@@LINK=prodigal son/daughter
@@ -24325,9 +22267,6 @@ provide the foundations for
 Psychology 101
 @@@LINK=Psychology 101/Economics 101
 </>
-public interest
-@@@LINK=be in the national/public interest
-</>
 public spirit
 @@@LINK=team/community/public spirit
 </>
@@ -24384,9 +22323,6 @@ pull up your feet
 </>
 pull your finger out
 @@@LINK=pull/get your finger out
-</>
-pulling your hair out
-@@@LINK=be tearing/pulling your hair out
 </>
 punch holes in argument
 @@@LINK=punch holes in argument/idea/plans
@@ -24451,12 +22387,6 @@ push your luck
 push your way somewhere
 @@@LINK=push/grope/inch your way somewhere
 </>
-pushed from pillar to post
-@@@LINK=be driven/pushed from pillar to post
-</>
-put a clock
-@@@LINK=put a clock/watch back
-</>
 put a clock back
 @@@LINK=put a clock/watch back
 </>
@@ -24489,9 +22419,6 @@ put a premium on
 </>
 put a spanner in the works
 @@@LINK=put/throw a spanner in the works
-</>
-put a stop
-@@@LINK=put a stop/an end to
 </>
 put a toe in the water
 @@@LINK=put/dip a toe in the water
@@ -24619,9 +22546,6 @@ put that in your pipe and smoke it
 put the cat among the pigeons
 @@@LINK=put/set the cat among the pigeons
 </>
-put the clock back/forward
-@@@LINK=put the clocks back/forward
-</>
 put the clock forward
 @@@LINK=put the clocks back/forward
 </>
@@ -24697,9 +22621,6 @@ put up a case
 put up a fight
 @@@LINK=put up a fight/struggle/resistance
 </>
-put up a good
-@@@LINK=put up a good/poor show
-</>
 put up a good show
 @@@LINK=put up a good/poor show
 </>
@@ -24739,9 +22660,6 @@ put your confidence in
 put your faith in
 @@@LINK=put your faith/trust/confidence in
 </>
-put your feelings
-@@@LINK=put your feelings/thoughts into words
-</>
 put your feelings into words
 @@@LINK=put your feelings/thoughts into words
 </>
@@ -24750,9 +22668,6 @@ put your foot out
 </>
 put your hand out
 @@@LINK=put your hand/foot/arm out
-</>
-put your head
-@@@LINK=put your head/neck on the block
 </>
 put your head above the parapet
 @@@LINK=put/stick your head above the parapet
@@ -24790,12 +22705,6 @@ put your thoughts into words
 put your trust in
 @@@LINK=put your faith/trust/confidence in
 </>
-put/add the finishing touches
-@@@LINK=put/add the finishing touches to
-</>
-put/set/get your house in order
-@@@LINK=put/set/get your own house in order
-</>
 quality newspapers
 @@@LINK=quality newspapers/press
 </>
@@ -24816,9 +22725,6 @@ quench a fire
 </>
 quench a flames
 @@@LINK=quench a fire/flames
-</>
-quick on the uptake
-@@@LINK=be slow/quick on the uptake
 </>
 quick work
 @@@LINK=nice work/quick work
@@ -24850,9 +22756,6 @@ quite sth
 quite the contrary
 @@@LINK=on the contrary/quite the contrary
 </>
-quite the opposite
-@@@LINK=not just/quite the opposite
-</>
 quote chapter and verse
 @@@LINK=give/quote chapter and verse
 </>
@@ -24872,9 +22775,6 @@ rail link
 @@@LINK=rail/road/telephone link
 </>
 rain blows
-@@@LINK=rain down blows/blows rain down
-</>
-rain blows/blows rain down
 @@@LINK=rain down blows/blows rain down
 </>
 rain down blows
@@ -24910,9 +22810,6 @@ raise 4 to the power of 3
 raise 4 to the power of 4
 @@@LINK=raise 2/4/10 to the power of 2/3/4
 </>
-raise a finger
-@@@LINK=not lift/raise a finger
-</>
 raise an embargo
 @@@LINK=raise a siege/embargo
 </>
@@ -24929,9 +22826,6 @@ raise the tone
 @@@LINK=raise/lower the tone of
 </>
 raise the tone of
-@@@LINK=raise/lower the tone of
-</>
-raise/lower the tone
 @@@LINK=raise/lower the tone of
 </>
 rake over old coals
@@ -25003,14 +22897,8 @@ raving bonkers
 raving mad
 @@@LINK=stark raving mad/bonkers
 </>
-raving mad/bonkers
-@@@LINK=stark raving mad/bonkers
-</>
 raze to the ground
 @@@LINK=burn/raze to the ground
-</>
-razor's edge
-@@@LINK=be on a razor/razor's edge
 </>
 razor-thin margin
 @@@LINK=razor-thin victory/margin
@@ -25038,9 +22926,6 @@ read out loud
 </>
 read thoughts
 @@@LINK=read mind/thoughts
-</>
-read/shout out
-@@@LINK=read/shout out loud
 </>
 reading matter
 @@@LINK=reading/printed matter
@@ -25159,9 +23044,6 @@ rejoice in the name
 rejoice in the name of
 @@@LINK=rejoice in the name/title of
 </>
-rejoice in the name/title
-@@@LINK=rejoice in the name/title of
-</>
 rejoice in the title
 @@@LINK=rejoice in the name/title of
 </>
@@ -25191,9 +23073,6 @@ religious maniac
 </>
 religiously inspired
 @@@LINK=politically/religiously inspired
-</>
-remark at
-@@@LINK=throw a question/remark at
 </>
 remedial class
 @@@LINK=remedial course/class/teacher
@@ -25252,9 +23131,6 @@ reply in the affirmative
 repose your hope in
 @@@LINK=repose your trust/hope in
 </>
-repose your trust
-@@@LINK=repose your trust/hope in
-</>
 repose your trust in
 @@@LINK=repose your trust/hope in
 </>
@@ -25291,9 +23167,6 @@ resounding success
 resounding victory
 @@@LINK=resounding success/victory/defeat
 </>
-responsibility onto
-@@@LINK=shift the blame/responsibility onto
-</>
 responsible job
 @@@LINK=responsible job/position
 </>
@@ -25318,9 +23191,6 @@ restore to power
 restore to the throne
 @@@LINK=restore to power/the throne
 </>
-restrictions on
-@@@LINK=clamp sanctions/restrictions on
-</>
 resume your place
 @@@LINK=resume your seat/place/position
 </>
@@ -25341,9 +23211,6 @@ retrace your steps
 </>
 retreat in good order
 @@@LINK=withdraw/retreat in good order
-</>
-retreat into fantasy
-@@@LINK=retreat into your shell/fantasy
 </>
 retreat into your fantasy
 @@@LINK=retreat into your shell/fantasy
@@ -25399,9 +23266,6 @@ ride on shoulders
 ride side-saddle
 @@@LINK=ride/sit side-saddle
 </>
-riding the crest of a wave
-@@@LINK=be on/riding the crest of a wave
-</>
 right along
 @@@LINK=right along/through/around
 </>
@@ -25420,14 +23284,8 @@ right justified
 right on cue
 @@@LINK=right/as if on cue
 </>
-right side of the law
-@@@LINK=on the wrong/right side of the law
-</>
 right through
 @@@LINK=right along/through/around
-</>
-right up
-@@@LINK=right up/down alley
 </>
 right up alley
 @@@LINK=right up/down alley
@@ -25474,9 +23332,6 @@ roll off the tongue
 roll to a stop
 @@@LINK=come/roll/jerk/skid to a stop
 </>
-roll your sleeves
-@@@LINK=roll your sleeves/trousers up
-</>
 roll your trousers up
 @@@LINK=roll your sleeves/trousers up
 </>
@@ -25509,9 +23364,6 @@ rot in hell
 </>
 rot in jail
 @@@LINK=rot in hell/jail
-</>
-rotten excuse for
-@@@LINK=a poor/rotten excuse for
 </>
 round the corner
 @@@LINK=just around/round the corner
@@ -25585,9 +23437,6 @@ run away with the idea
 run away with the idea that
 @@@LINK=run away with the idea/impression that
 </>
-run away with the idea/impression
-@@@LINK=run away with the idea/impression that
-</>
 run away with the impression
 @@@LINK=run away with the idea/impression that
 </>
@@ -25645,9 +23494,6 @@ run like stink
 run like the clappers
 @@@LINK=run/go/drive like the clappers
 </>
-run off your feet
-@@@LINK=be rushed/run off your feet
-</>
 run on time
 @@@LINK=run late/early/on time
 </>
@@ -25687,23 +23533,11 @@ run your eyes along
 run your eyes over
 @@@LINK=run your eyes over/along
 </>
-run/extend the width of
-@@@LINK=run/extend the full width of
-</>
-run/stretch/walk the length of
-@@@LINK=run/stretch/walk the full length of
-</>
 running battle
 @@@LINK=running battle/joke
 </>
 running joke
 @@@LINK=running battle/joke
-</>
-running on all cylinders
-@@@LINK=be firing/running on all cylinders
-</>
-running order
-@@@LINK=be in good working/running order
 </>
 rush headlong into
 @@@LINK=rush/plunge headlong into
@@ -25716,9 +23550,6 @@ rush of excitement
 </>
 rush of gratitude
 @@@LINK=rush of anger/excitement/gratitude
-</>
-sadder and
-@@@LINK=sadder and/but wiser
 </>
 sadder and wiser
 @@@LINK=sadder and/but wiser
@@ -25747,9 +23578,6 @@ safari suit
 safe arrival
 @@@LINK=safe journey/arrival/return
 </>
-safe bet
-@@@LINK=a good/safe bet
-</>
 safe return
 @@@LINK=safe journey/arrival/return
 </>
@@ -25776,9 +23604,6 @@ sales pitch
 </>
 sales talk
 @@@LINK=sales pitch/talk
-</>
-salesman's hat
-@@@LINK=be wearing your teacher's/salesman's hat
 </>
 salmon steak
 @@@LINK=cod/salmon/tuna steak
@@ -25972,27 +23797,6 @@ sb's universe
 sb's words
 @@@LINK=somebody's words
 </>
-sb's/sth's day
-@@@LINK=somebody's/something's day
-</>
-sb's/sth's stablemate
-@@@LINK=somebody's/something's stablemate
-</>
-sb/sth apart
-@@@LINK=somebody/something apart
-</>
-sb/sth bites
-@@@LINK=somebody/something bites
-</>
-sb/sth excepted
-@@@LINK=somebody/something excepted
-</>
-sb/sth rocks
-@@@LINK=somebody/something rocks
-</>
-sb/sth rules
-@@@LINK=somebody/something rules
-</>
 scare out of their wits
 @@@LINK=frighten/scare/terrify out of their wits
 </>
@@ -26000,9 +23804,6 @@ scare silly
 @@@LINK=drink/laugh/scare silly
 </>
 scare the daylights out of
-@@@LINK=scare/frighten the living daylights out of
-</>
-scare/frighten the daylights out of
 @@@LINK=scare/frighten the living daylights out of
 </>
 scared of your own shadow
@@ -26036,9 +23837,6 @@ screw him
 @@@LINK=screw you/him
 </>
 screw up enough courage to do
-@@@LINK=screw up the/enough courage to do
-</>
-screw up the
 @@@LINK=screw up the/enough courage to do
 </>
 screw up the courage to do
@@ -26158,9 +23956,6 @@ second-degree burglary
 second-degree murder
 @@@LINK=second-degree murder/assault/burglary
 </>
-second/third/fourth hand
-@@@LINK=at second/third/fourth hand
-</>
 secondary education
 @@@LINK=secondary education/schooling/teaching
 </>
@@ -26209,12 +24004,6 @@ see your way clear
 see your way to doing
 @@@LINK=see your way clear to doing
 </>
-see/find out what is made of
-@@@LINK=see/find out what is really made of
-</>
-see/think fit
-@@@LINK=see/think fit to do
-</>
 seek advice
 @@@LINK=seek advice/help/assistance
 </>
@@ -26251,9 +24040,6 @@ seize the moral high ground
 sell your soul
 @@@LINK=sell your soul to the devil
 </>
-selling methods
-@@@LINK=high-pressure sales/selling methods
-</>
 send a message
 @@@LINK=send a message/signal
 </>
@@ -26275,16 +24061,10 @@ send flying
 send reeling
 @@@LINK=send flying/sprawling/reeling
 </>
-send shivers
-@@@LINK=send shivers/chills up and down your spine
-</>
 send shivers up and down your spine
 @@@LINK=send shivers/chills up and down your spine
 </>
 send shivers up your spine
-@@@LINK=send shivers/chills up and down your spine
-</>
-send shivers/chills up your spine
 @@@LINK=send shivers/chills up and down your spine
 </>
 send sprawling
@@ -26307,9 +24087,6 @@ send your regards wishes
 </>
 send your regrets
 @@@LINK=give/send your regrets
-</>
-send/give your love
-@@@LINK=send/give your love to
 </>
 sense of adventure
 @@@LINK=sense/spirit of adventure
@@ -26377,9 +24154,6 @@ serve two
 serve two people
 @@@LINK=serve two/three/four people
 </>
-serve two/three/four
-@@@LINK=serve two/three/four people
-</>
 service a debt
 @@@LINK=service a debt/loan
 </>
@@ -26407,9 +24181,6 @@ set eyes on
 set free
 @@@LINK=set free/loose
 </>
-set great
-@@@LINK=set great/considerable store by
-</>
 set great store by
 @@@LINK=set great/considerable store by
 </>
@@ -26423,9 +24194,6 @@ set mind at rest
 @@@LINK=put/set mind at rest
 </>
 set on doing
-@@@LINK=set on/upon/against doing
-</>
-set on/upon/against
 @@@LINK=set on/upon/against doing
 </>
 set onto
@@ -26492,9 +24260,6 @@ set upon doing
 @@@LINK=set on/upon/against doing
 </>
 set your heart on doing
-@@@LINK=set your heart/mind/sights on doing
-</>
-set your heart/mind/sights on
 @@@LINK=set your heart/mind/sights on doing
 </>
 set your house in order
@@ -26620,20 +24385,8 @@ shatter the silence
 she couldn't help herself
 @@@LINK=I couldn't help myself/she couldn't help herself
 </>
-she goes again
-@@@LINK=there you go/she goes again
-</>
 she had a good innings
 @@@LINK=he/she had a good innings
-</>
-she is
-@@@LINK=here he/she is
-</>
-she is doing
-@@@LINK=here he/she is doing
-</>
-she knew
-@@@LINK=the next thing I/she knew
 </>
 she won't bite
 @@@LINK=he/she won't bite
@@ -26672,9 +24425,6 @@ shift the blame
 @@@LINK=shift the blame/responsibility onto
 </>
 shift the blame onto
-@@@LINK=shift the blame/responsibility onto
-</>
-shift the blame/responsibility
 @@@LINK=shift the blame/responsibility onto
 </>
 shift the goalposts
@@ -26839,16 +24589,10 @@ show a trick or two
 show in a bad light
 @@@LINK=show in a good/bad light
 </>
-show in a good
-@@@LINK=show in a good/bad light
-</>
 show in a good light
 @@@LINK=show in a good/bad light
 </>
 show to advantage
-@@@LINK=show to good/great advantage
-</>
-show to good
 @@@LINK=show to good/great advantage
 </>
 show to good advantage
@@ -26871,9 +24615,6 @@ shut in the door
 </>
 shut in the drawer
 @@@LINK=shut in the door/drawer
-</>
-shut the door
-@@@LINK=shut the door/drawer on
 </>
 shut the door on
 @@@LINK=shut the door/drawer on
@@ -26929,9 +24670,6 @@ sidestep a question
 sidestep an issue
 @@@LINK=sidestep a problem/issue/question
 </>
-sights set on
-@@@LINK=have your heart/sights set on
-</>
 sign a bill into law
 @@@LINK=sign a bill/legislation/agreement into law
 </>
@@ -26952,9 +24690,6 @@ sign legislation into law
 </>
 signed and sealed
 @@@LINK=all signed and sealed
-</>
-significance to
-@@@LINK=attach importance/significance to
 </>
 silly old
 @@@LINK=good/poor/silly old
@@ -27094,9 +24829,6 @@ skip the country
 skip town
 @@@LINK=skip town/skip the country
 </>
-skips a beat
-@@@LINK=heart misses/skips a beat
-</>
 slab of cake
 @@@LINK=slab of cake/chocolate/meat
 </>
@@ -27139,9 +24871,6 @@ sleep six
 sleep two
 @@@LINK=sleep two/four/six
 </>
-slice of the action
-@@@LINK=a piece/slice of the action
-</>
 slice of the pie
 @@@LINK=slice/share/piece of the pie
 </>
@@ -27162,9 +24891,6 @@ slip your mind
 </>
 slow haul
 @@@LINK=long/slow haul
-</>
-slow walker
-@@@LINK=a fast/slow walker
 </>
 slum it
 @@@LINK=slum it/be slumming
@@ -27190,15 +24916,6 @@ small farmer
 small firm
 @@@LINK=small business/firm/farmer
 </>
-small matter of
-@@@LINK=the little/small matter of
-</>
-small pond
-@@@LINK=a big fish in a little/small pond
-</>
-small way
-@@@LINK=in a big/small way
-</>
 small wonder
 @@@LINK=it's no/small/little wonder that
 </>
@@ -27213,9 +24930,6 @@ small-time crook
 </>
 small-time gangster
 @@@LINK=small-time crook/gangster
-</>
-smart as the dickens
-@@@LINK=as pretty/smart as the dickens
 </>
 smart cookie
 @@@LINK=tough/smart cookie
@@ -27289,9 +25003,6 @@ smokeless fuel
 smooth the path for
 @@@LINK=smooth the way/path for
 </>
-smooth the way
-@@@LINK=smooth the way/path for
-</>
 smooth the way for
 @@@LINK=smooth the way/path for
 </>
@@ -27330,9 +25041,6 @@ snob value
 </>
 snooker table
 @@@LINK=snooker/billiard/ping-pong table
-</>
-snout in the trough
-@@@LINK=have your nose/snout in the trough
 </>
 snow-clad
 @@@LINK=snow-clad/ivy-clad
@@ -27385,14 +25093,8 @@ soak up the sun
 soak up the sunshine
 @@@LINK=soak up the sun/rays/sunshine
 </>
-social animal
-@@@LINK=a political/social animal
-</>
 social framework
 @@@LINK=social/legal/political framework
-</>
-social landscape
-@@@LINK=the political/social landscape
 </>
 social life
 @@@LINK=social/personal/sex life
@@ -27423,9 +25125,6 @@ solid as a rock
 </>
 solid matter
 @@@LINK=waste/solid/organic/vegetable matter
-</>
-solid/steady as a rock
-@@@LINK=as solid/steady as a rock
 </>
 some 500 50%
 @@@LINK=some 500 people/50%/£100
@@ -27529,9 +25228,6 @@ sore point
 sore point with
 @@@LINK=sore point/spot/subject with
 </>
-sore point/spot/subject
-@@@LINK=sore point/spot/subject with
-</>
 sore spot
 @@@LINK=sore point/spot/subject with
 </>
@@ -27543,9 +25239,6 @@ sore subject
 </>
 sore subject with
 @@@LINK=sore point/spot/subject with
-</>
-sorry pass
-@@@LINK=come to a pretty/sorry pass
 </>
 sorry to trouble you
 @@@LINK=may I trouble you/sorry to trouble you
@@ -27617,9 +25310,6 @@ spare the trouble
 @@@LINK=spare the trouble/difficulty/pain of doing
 </>
 spare the trouble of doing
-@@@LINK=spare the trouble/difficulty/pain of doing
-</>
-spare the trouble/difficulty/pain
 @@@LINK=spare the trouble/difficulty/pain of doing
 </>
 spare time
@@ -27718,17 +25408,11 @@ spirit of adventure
 split three ways
 @@@LINK=split two/three ways
 </>
-split two
-@@@LINK=split two/three ways
-</>
 split two ways
 @@@LINK=split two/three ways
 </>
 splutter into life
 @@@LINK=come to life/roar into life/splutter into life
-</>
-spoiled for choice
-@@@LINK=be spoilt/spoiled for choice
 </>
 spoken English
 @@@LINK=spoken English/language
@@ -27747,9 +25431,6 @@ sporting chance
 </>
 sports fiend
 @@@LINK=television/sports/fresh-air fiend
-</>
-sports junkie
-@@@LINK=a TV/sports junkie
 </>
 spout of blood
 @@@LINK=spout of water/blood
@@ -27862,9 +25543,6 @@ stand a chance
 stand a chance of doing
 @@@LINK=stand a chance/hope of doing
 </>
-stand a chance/hope
-@@@LINK=stand a chance/hope of doing
-</>
 stand a drink
 @@@LINK=stand a drink/meal
 </>
@@ -27888,9 +25566,6 @@ stand bolt upright
 </>
 stand fast
 @@@LINK=stand firm/stand fast
-</>
-stand guard
-@@@LINK=stand guard over
 </>
 stand head and shoulders above
 @@@LINK=be/stand head and shoulders above
@@ -27933,9 +25608,6 @@ stand your ground
 </>
 standard-setter
 @@@LINK=style-setter/trend-setter/standard-setter
-</>
-star billing
-@@@LINK=give top/star billing
 </>
 star opposite
 @@@LINK=play/star/appear opposite
@@ -28075,13 +25747,7 @@ steer clear
 step into shoes
 @@@LINK=step into/fill shoes
 </>
-stern eye of
-@@@LINK=under the watchful/stern eye of
-</>
 sth about sb
-@@@LINK=something about somebody/something
-</>
-sth about sb/sth
 @@@LINK=something about somebody/something
 </>
 sth about sth
@@ -28146,9 +25812,6 @@ stick the knife in
 </>
 stick the knife into
 @@@LINK=stick/put the knife in/into
-</>
-stick to the
-@@@LINK=stick to the/your knitting
 </>
 stick to the facts
 @@@LINK=stick to the point/subject/facts
@@ -28261,17 +25924,11 @@ stock remark
 stock size
 @@@LINK=stock item/size
 </>
-stocking feet
-@@@LINK=in your stockinged/stocking feet
-</>
 stoke up on
 @@@LINK=stoke up on/with
 </>
 stoke up with
 @@@LINK=stoke up on/with
-</>
-stomach lurches
-@@@LINK=your heart/stomach lurches
 </>
 stop dead in your tracks
 @@@LINK=stop/halt dead in your tracks
@@ -28287,9 +25944,6 @@ stop-go approach
 </>
 stop-go policies
 @@@LINK=stop-go approach/policies
-</>
-stop/halt in your tracks
-@@@LINK=stop/halt dead in your tracks
 </>
 store up problems
 @@@LINK=store up trouble/problems
@@ -28327,9 +25981,6 @@ straight from the horse's mouth
 straight-backed
 @@@LINK=high-backed/straight-backed/low-backed
 </>
-strange figure
-@@@LINK=cut a fine/strange figure
-</>
 strangely enough
 @@@LINK=strangely/oddly/curiously enough
 </>
@@ -28365,12 +26016,6 @@ streak of light
 </>
 streak of lightning
 @@@LINK=streak of lightning/fire/light
-</>
-streets ahead
-@@@LINK=streets ahead of
-</>
-stress on
-@@@LINK=lay emphasis/stress on
 </>
 stretch credulity
 @@@LINK=stretch patience/credulity
@@ -28435,9 +26080,6 @@ strike oil
 strike paydirt
 @@@LINK=hit/strike paydirt
 </>
-strike terror
-@@@LINK=strike terror/fear into heart
-</>
 strike the right note
 @@@LINK=hit/strike the right/wrong note
 </>
@@ -28456,9 +26098,6 @@ strike up a relationship
 strike-bound
 @@@LINK=snow-bound/strike-bound/tradition-bound
 </>
-strike/touch a chord
-@@@LINK=strike/touch a chord with
-</>
 string a sentence together
 @@@LINK=string words/a sentence together
 </>
@@ -28473,9 +26112,6 @@ string of pearls
 </>
 string section
 @@@LINK=brass/rhythm/woodwind/string section
-</>
-string words
-@@@LINK=string words/a sentence together
 </>
 string words together
 @@@LINK=string words/a sentence together
@@ -28657,9 +26293,6 @@ supply route
 supply ship
 @@@LINK=supply ship/convoy/route
 </>
-support to
-@@@LINK=lend weight/support to
-</>
 supporting actor
 @@@LINK=supporting part/role/actor
 </>
@@ -28764,12 +26397,6 @@ sympathetic character
 </>
 sympathetic figure
 @@@LINK=sympathetic figure/character
-</>
-sympathetic listener
-@@@LINK=a good/sympathetic listener
-</>
-tab for
-@@@LINK=pick up the bill/tab for
 </>
 table a bill
 @@@LINK=table a bill/measure/proposal
@@ -28906,9 +26533,6 @@ take it on to do
 take it out of you
 @@@LINK=take a lot out of you/take it out of you
 </>
-take it upon
-@@@LINK=take it upon/on to do
-</>
 take it upon to do
 @@@LINK=take it upon/on to do
 </>
@@ -28954,9 +26578,6 @@ take pride in your work
 take pride of place
 @@@LINK=have/take pride of place
 </>
-take second place
-@@@LINK=take second place to
-</>
 take stock
 @@@LINK=take stock of
 </>
@@ -28983,9 +26604,6 @@ take the moral high ground
 </>
 take the phone off the hook
 @@@LINK=leave/take the phone off the hook
-</>
-take the piss
-@@@LINK=take the piss out of
 </>
 take the rap
 @@@LINK=take the rap for
@@ -29020,9 +26638,6 @@ take umbrage
 take unawares
 @@@LINK=take/catch unawares
 </>
-take up the cudgels
-@@@LINK=take up the cudgels on behalf of
-</>
 take up the slack
 @@@LINK=take up/pick up the slack
 </>
@@ -29036,9 +26651,6 @@ take wear the mantle of
 @@@LINK=take on/assume/wear the mantle of
 </>
 take with a grain of salt
-@@@LINK=take with a pinch/grain of salt
-</>
-take with a pinch
 @@@LINK=take with a pinch/grain of salt
 </>
 take years off
@@ -29055,15 +26667,6 @@ take your medicine
 </>
 take your pound of flesh
 @@@LINK=get/take/demand your pound of flesh
-</>
-take/bring down a peg
-@@@LINK=take/bring down a peg or two
-</>
-take/go to pains to do
-@@@LINK=take/go to great pains to do
-</>
-take/put up with shit
-@@@LINK=take/put up with shit from
 </>
 talk about cheap
 @@@LINK=talk about lazy/cheap/hungry
@@ -29110,9 +26713,6 @@ talking jag
 talking of
 @@@LINK=talking of/about
 </>
-talking to you
-@@@LINK=it's been nice meeting/talking to you
-</>
 tall story
 @@@LINK=tall story/tale
 </>
@@ -29142,9 +26742,6 @@ tart reply
 </>
 taste freedom
 @@@LINK=taste success/freedom/victory
-</>
-taste of their own medicine
-@@@LINK=give a dose/taste of their own medicine
 </>
 taste success
 @@@LINK=taste success/freedom/victory
@@ -29206,9 +26803,6 @@ tear up an agreement
 tears spring into eyes
 @@@LINK=tears spring to/into eyes
 </>
-tears spring to
-@@@LINK=tears spring to/into eyes
-</>
 tears spring to eyes
 @@@LINK=tears spring to/into eyes
 </>
@@ -29263,14 +26857,8 @@ temperate climate
 temperate region
 @@@LINK=temperate climate/zone/region
 </>
-ten a penny
-@@@LINK=be two/ten a penny
-</>
 ten days hence
 @@@LINK=ten days hence/five months hence
-</>
-ten minutes' worth
-@@@LINK=ten minutes' worth/a week's worth of
 </>
 ten minutes' worth of
 @@@LINK=ten minutes' worth/a week's worth of
@@ -29281,9 +26869,6 @@ ten out of ten
 ten out of ten for
 @@@LINK=get ten out of ten for
 </>
-ten pounds' worth
-@@@LINK=ten pounds' worth/$500 worth of
-</>
 ten pounds' worth of
 @@@LINK=ten pounds' worth/$500 worth of
 </>
@@ -29292,15 +26877,6 @@ ten seconds flat
 </>
 ten times
 @@@LINK=five/ten/many times
-</>
-ten years
-@@@LINK=a good three miles/ten years
-</>
-ten years either way
-@@@LINK=within two feet/ten years either way
-</>
-ten years in the making
-@@@LINK=be a long time/ten years in the making
 </>
 ten-speed
 @@@LINK=five-speed/ten-speed
@@ -29331,9 +26907,6 @@ test the water
 </>
 test the waters
 @@@LINK=test the water/waters
-</>
-testimony to
-@@@LINK=bear witness/testimony to
 </>
 thank God
 @@@LINK=thank God/goodness/heavens
@@ -29368,9 +26941,6 @@ that is a load off mind
 that is a weight off mind
 @@@LINK=it/that is a load/weight off mind
 </>
-that kind
-@@@LINK=of the/that kind
-</>
 that leads me to
 @@@LINK=this/that leads me to
 </>
@@ -29380,28 +26950,16 @@ that leads to
 that little bit better
 @@@LINK=just that little bit better/easier
 </>
-that little bit better/easier
-@@@LINK=just that little bit better/easier
-</>
 that little bit easier
 @@@LINK=just that little bit better/easier
 </>
-that much for
-@@@LINK=I'll say this/that much for
-</>
 that puppy
 @@@LINK=this/that puppy
-</>
-that regard
-@@@LINK=in this/that regard
 </>
 that sums it up
 @@@LINK=that about sums it up
 </>
 that will never do
-@@@LINK=that would/will never do
-</>
-that would
 @@@LINK=that would/will never do
 </>
 that would never do
@@ -29482,16 +27040,10 @@ that's just the way goes
 that's just the way is
 @@@LINK=that's just the way is/that's just the way goes
 </>
-that's just the way is/that's the way goes
-@@@LINK=that's just the way is/that's just the way goes
-</>
 that's just what I didn't need
 @@@LINK=that's all I need/that's just what I didn't need
 </>
 that's life for you
-@@@LINK=that's life/men/politics for you
-</>
-that's life/men/politics
 @@@LINK=that's life/men/politics for you
 </>
 that's lookout
@@ -29517,9 +27069,6 @@ that's not good enough
 </>
 that's not my problem
 @@@LINK=it's/that's not my problem
-</>
-that's past
-@@@LINK=that's past/ancient history
 </>
 that's past history
 @@@LINK=that's past/ancient history
@@ -29551,26 +27100,14 @@ that's the way goes
 that's the way is
 @@@LINK=that's just the way is/that's just the way goes
 </>
-that's the way is/that's just the way goes
-@@@LINK=that's just the way is/that's just the way goes
-</>
-that's the way is/that's the way goes
-@@@LINK=that's just the way is/that's just the way goes
-</>
 that's tough
 @@@LINK=tough/that's tough
 </>
 that's what they think
 @@@LINK=that's what you/they think
 </>
-that's what you
-@@@LINK=that's what you/they think
-</>
 that's what you think
 @@@LINK=that's what you/they think
-</>
-that's your
-@@@LINK=that's your/his problem
 </>
 that's your problem
 @@@LINK=that's your/his problem
@@ -29701,9 +27238,6 @@ the bosom of the Church
 the bosom of the family
 @@@LINK=the bosom of the family/the Church
 </>
-the bottom drops
-@@@LINK=the bottom drops/falls out of the market
-</>
 the bottom drops out of the market
 @@@LINK=the bottom drops/falls out of the market
 </>
@@ -29803,9 +27337,6 @@ the depths of the ocean
 the devil finds work for idle hands
 @@@LINK=the devil makes/finds work for idle hands
 </>
-the devil makes
-@@@LINK=the devil makes/finds work for idle hands
-</>
 the devil makes work for idle hands
 @@@LINK=the devil makes/finds work for idle hands
 </>
@@ -29827,9 +27358,6 @@ the dole queue
 the dole queues
 @@@LINK=the dole queue/dole queues
 </>
-the dope
-@@@LINK=the dope on
-</>
 the dregs of humanity
 @@@LINK=the dregs of society/humanity
 </>
@@ -29849,9 +27377,6 @@ the dubious honour
 @@@LINK=the dubious honour/distinction/pleasure of doing
 </>
 the dubious honour of doing
-@@@LINK=the dubious honour/distinction/pleasure of doing
-</>
-the dubious honour/distinction/pleasure
 @@@LINK=the dubious honour/distinction/pleasure of doing
 </>
 the dubious pleasure
@@ -29889,9 +27414,6 @@ the exact colour
 </>
 the exact moment
 @@@LINK=the exact colour/moment/type
-</>
-the exact opposite
-@@@LINK=the exact opposite of
 </>
 the exact type
 @@@LINK=the exact colour/moment/type
@@ -30265,9 +27787,6 @@ the length and breadth of the country
 the length and breadth of the land
 @@@LINK=the length and breadth of the area/country/land
 </>
-the lid on
-@@@LINK=keep a/the lid on
-</>
 the line of least resistance
 @@@LINK=the line/path of least resistance
 </>
@@ -30279,9 +27798,6 @@ the little matter of
 </>
 the long and short of it
 @@@LINK=the long and the short of it
-</>
-the lowdown
-@@@LINK=the lowdown on
 </>
 the lower reaches of
 @@@LINK=the higher/lower reaches of
@@ -30340,9 +27856,6 @@ the mineral kingdom
 the minute does
 @@@LINK=the minute that does
 </>
-the mistress of
-@@@LINK=be a/the mistress of
-</>
 the moment does
 @@@LINK=the moment that does
 </>
@@ -30379,17 +27892,11 @@ the natural world
 the nearest equivalent to
 @@@LINK=the nearest thing/equivalent to
 </>
-the nearest thing
-@@@LINK=the nearest thing/equivalent to
-</>
 the nearest thing to
 @@@LINK=the nearest thing/equivalent to
 </>
 the next but two
 @@@LINK=the last but one/the next but two
-</>
-the next thing I
-@@@LINK=the next thing I/she knew
 </>
 the next thing I knew
 @@@LINK=the next thing I/she knew
@@ -30424,9 +27931,6 @@ the odd day
 the odd drink
 @@@LINK=the odd occasion/day/moment/drink
 </>
-the odd man
-@@@LINK=the odd man/one out
-</>
 the odd man out
 @@@LINK=the odd man/one out
 </>
@@ -30445,9 +27949,6 @@ the odds are loaded against
 the odds are stacked against
 @@@LINK=the odds/cards are stacked against
 </>
-the one who/that
-@@@LINK=the ones who/that
-</>
 the ones that
 @@@LINK=the ones who/that
 </>
@@ -30456,9 +27957,6 @@ the ones who
 </>
 the only problem is
 @@@LINK=the only problem is that
-</>
-the only thing
-@@@LINK=the only thing/problem is
 </>
 the only thing is
 @@@LINK=the only thing/problem is
@@ -30604,9 +28102,6 @@ the retiring president
 the roof caves in
 @@@LINK=the roof falls/caves in
 </>
-the roof falls
-@@@LINK=the roof falls/caves in
-</>
 the roof falls in
 @@@LINK=the roof falls/caves in
 </>
@@ -30715,9 +28210,6 @@ the strings
 the stuff of dreams
 @@@LINK=the very stuff of dreams/life/politics
 </>
-the stuff of dreams/life/politics
-@@@LINK=the very stuff of dreams/life/politics
-</>
 the stuff of life
 @@@LINK=the very stuff of dreams/life/politics
 </>
@@ -30796,9 +28288,6 @@ the truth of the matter is
 the truth of the matter is that
 @@@LINK=the truth/fact of the matter is that
 </>
-the truth/fact of the matter is
-@@@LINK=the truth/fact of the matter is that
-</>
 the turn of the century
 @@@LINK=the turn of the century/year
 </>
@@ -30819,9 +28308,6 @@ the unacknowledged leader
 </>
 the unconscious
 @@@LINK=the/somebody's unconscious
-</>
-the uncrowned king
-@@@LINK=the uncrowned king/queen of
 </>
 the uncrowned king of
 @@@LINK=the uncrowned king/queen of
@@ -30967,9 +28453,6 @@ the word guilt is not in vocabulary
 the world at large
 @@@LINK=the population/public/society/world at large
 </>
-the world of good
-@@@LINK=do a/the world of good
-</>
 the worst yet
 @@@LINK=the biggest/worst yet
 </>
@@ -31021,9 +28504,6 @@ there is
 there is a question mark over
 @@@LINK=there is a question mark over/a question mark hangs over
 </>
-there is little
-@@@LINK=there is little/nothing to choose between
-</>
 there is little to choose between
 @@@LINK=there is little/nothing to choose between
 </>
@@ -31054,9 +28534,6 @@ there they were
 there you go again
 @@@LINK=there you go/she goes again
 </>
-there you go/she goes
-@@@LINK=there you go/she goes again
-</>
 there's a clever dog
 @@@LINK=there's a good boy/clever dog
 </>
@@ -31074,9 +28551,6 @@ there's an idea
 </>
 there's in
 @@@LINK=there's in/to
-</>
-there's method in
-@@@LINK=there's method in/to madness
 </>
 there's method in madness
 @@@LINK=there's method in/to madness
@@ -31104,9 +28578,6 @@ there's no holding
 </>
 there's no need to do
 @@@LINK=there's no need for to do
-</>
-there's no such person
-@@@LINK=there's no such person/thing as
 </>
 there's no such person as
 @@@LINK=there's no such person/thing as
@@ -31138,23 +28609,11 @@ these shores
 they think
 @@@LINK=they say/think
 </>
-thick skin
-@@@LINK=have a thin/thick skin
-</>
 thickly populated
 @@@LINK=thickly populated/wooded
 </>
 thickly wooded
 @@@LINK=thickly populated/wooded
-</>
-thing as
-@@@LINK=there's no such person/thing as
-</>
-things even
-@@@LINK=call it/things even
-</>
-things fine
-@@@LINK=cut it/things fine
 </>
 think about doing
 @@@LINK=think of/about doing
@@ -31185,9 +28644,6 @@ think positive
 </>
 think positively
 @@@LINK=think positive/positively
-</>
-think the best
-@@@LINK=think the best/worst of
 </>
 think the best of
 @@@LINK=think the best/worst of
@@ -31246,9 +28702,6 @@ this once
 this puppy
 @@@LINK=this/that puppy
 </>
-this road
-@@@LINK=go down a/this road
-</>
 this side of Christmas
 @@@LINK=this side of Christmas/midnight
 </>
@@ -31257,18 +28710,6 @@ this side of midnight
 </>
 this vale of tears
 @@@LINK=a/the/this vale of tears
-</>
-this/that leads to
-@@@LINK=this/that leads me to
-</>
-those lines
-@@@LINK=along these/those lines
-</>
-thoughts go out to
-@@@LINK=your heart/thoughts go out to
-</>
-thoughts into words
-@@@LINK=put your feelings/thoughts into words
 </>
 thrash to within an inch of their life
 @@@LINK=beat/thrash to within an inch of their life
@@ -31300,14 +28741,8 @@ three doors down
 three doors up
 @@@LINK=two/three doors away/down/up
 </>
-three goals
-@@@LINK=three goals/£200 to the good
-</>
 three goals to the good
 @@@LINK=three goals/£200 to the good
-</>
-three minutes
-@@@LINK=three minutes/ten seconds flat
 </>
 three minutes flat
 @@@LINK=three minutes/ten seconds flat
@@ -31321,17 +28756,8 @@ three strikes against
 three times over
 @@@LINK=twice over/three times over
 </>
-three ways
-@@@LINK=split two/three ways
-</>
-three weeks
-@@@LINK=three weeks/two years now
-</>
 three weeks now
 @@@LINK=three weeks/two years now
-</>
-three years
-@@@LINK=three years/five times running
 </>
 three years running
 @@@LINK=three years/five times running
@@ -31356,9 +28782,6 @@ through force of circumstances
 </>
 through force of habit
 @@@LINK=by/through/out of force of habit
-</>
-through no fault of her
-@@@LINK=through no fault of her/my own
 </>
 through no fault of her own
 @@@LINK=through no fault of her/my own
@@ -31409,9 +28832,6 @@ throw a question
 @@@LINK=throw a question/remark at
 </>
 throw a question at
-@@@LINK=throw a question/remark at
-</>
-throw a question/remark
 @@@LINK=throw a question/remark at
 </>
 throw a remark
@@ -31576,9 +28996,6 @@ time and again
 time as
 @@@LINK=time in/at/as
 </>
-time hangs
-@@@LINK=time hangs/lies heavy on your hands
-</>
 time hangs heavy on your hands
 @@@LINK=time hangs/lies heavy on your hands
 </>
@@ -31642,9 +29059,6 @@ tip your hat
 tip your hat to
 @@@LINK=tip your hat/cap to
 </>
-tip your hat/cap
-@@@LINK=tip your hat/cap to
-</>
 tired of
 @@@LINK=tired of doing
 </>
@@ -31684,12 +29098,6 @@ to be going on with
 to be honest
 @@@LINK=to be honest with you
 </>
-to be said for
-@@@LINK=a lot/not much to be said for doing
-</>
-to be said for doing
-@@@LINK=a lot/not much to be said for doing
-</>
 to cap it all
 @@@LINK=to cap it all off
 </>
@@ -31711,29 +29119,17 @@ to great effect
 to her fingertips
 @@@LINK=to his/her fingertips
 </>
-to his
-@@@LINK=to his/her fingertips
-</>
 to his fingertips
 @@@LINK=to his/her fingertips
 </>
 to itself
 @@@LINK=all to itself
 </>
-to last
-@@@LINK=too good to be true/to last
-</>
-to madness
-@@@LINK=there's method in/to madness
-</>
 to mention but a few
 @@@LINK=to name/mention but a few
 </>
 to my mind
 @@@LINK=to/in my mind
-</>
-to name
-@@@LINK=to name/mention but a few
 </>
 to name but a handful
 @@@LINK=to name but a few/a handful/three
@@ -31783,9 +29179,6 @@ to the nearest hundred
 to the nearest £10
 @@@LINK=to the nearest £10/hundred
 </>
-to the top of the charts
-@@@LINK=shoot to number one/to the top of the charts
-</>
 to the tune of $1,000
 @@@LINK=to the tune of $1,000/£2 million
 </>
@@ -31798,9 +29191,6 @@ to the untrained ear
 to the untrained eye
 @@@LINK=to the untrained eye/ear
 </>
-to the world
-@@@LINK=a window on/to the world
-</>
 to themselves
 @@@LINK=all to themselves
 </>
@@ -31809,12 +29199,6 @@ to think
 </>
 to this effect
 @@@LINK=to this/that/the effect
-</>
-to throat
-@@@LINK=a lump in/to throat
-</>
-to your feet
-@@@LINK=pull up/to your feet
 </>
 toilet stall
 @@@LINK=bathroom/toilet/shower stall
@@ -31834,9 +29218,6 @@ too clever by half
 too clever for your own good
 @@@LINK=too nice/clever for your own good
 </>
-too close
-@@@LINK=too close/near for comfort
-</>
 too complicated for words
 @@@LINK=too silly/complicated/ridiculous for words
 </>
@@ -31849,17 +29230,11 @@ too good to be true
 too good to last
 @@@LINK=too good to be true/to last
 </>
-too many balls in the air
-@@@LINK=keep several/too many balls in the air
-</>
 too many cooks
 @@@LINK=too many cooks spoil the broth
 </>
 too near for comfort
 @@@LINK=too close/near for comfort
-</>
-too nice
-@@@LINK=too nice/clever for your own good
 </>
 too nice for your own good
 @@@LINK=too nice/clever for your own good
@@ -31912,9 +29287,6 @@ top performer
 top right
 @@@LINK=top left/right/centre
 </>
-torn to ribbons
-@@@LINK=be cut/torn to ribbons
-</>
 toss a coin
 @@@LINK=toss/flip a coin
 </>
@@ -31957,20 +29329,11 @@ touch on the raw
 touch your forelock
 @@@LINK=tug/touch your forelock
 </>
-touch/hit a nerve
-@@@LINK=touch/hit a raw nerve
-</>
 touchy question
 @@@LINK=touchy subject/question
 </>
 touchy subject
 @@@LINK=touchy subject/question
-</>
-tough act to follow
-@@@LINK=a hard/tough act to follow
-</>
-tough as nails
-@@@LINK=as hard/tough as nails
 </>
 tough cookie
 @@@LINK=tough/smart cookie
@@ -31981,20 +29344,8 @@ tough customer
 tough nut
 @@@LINK=tough/hard nut
 </>
-tough nut to crack
-@@@LINK=a hard/tough nut to crack
-</>
-tough row to hoe
-@@@LINK=a hard/tough row to hoe
-</>
-tough sell
-@@@LINK=a hard/tough sell
-</>
 tough-spirited
 @@@LINK=sweet-spirited/tough-spirited/rebellious-spirited
-</>
-tourist trade
-@@@LINK=the hotel/tourist trade
 </>
 town dweller
 @@@LINK=city/town/cave dweller
@@ -32039,9 +29390,6 @@ transfer power
 @@@LINK=transfer power/responsibility/control to
 </>
 transfer power to
-@@@LINK=transfer power/responsibility/control to
-</>
-transfer power/responsibility/control
 @@@LINK=transfer power/responsibility/control to
 </>
 transfer responsibility
@@ -32116,9 +29464,6 @@ tried and true
 tried and trusted
 @@@LINK=tried and tested/trusted/true
 </>
-trip down memory lane
-@@@LINK=a walk/trip down memory lane
-</>
 triple whammy
 @@@LINK=double/triple whammy
 </>
@@ -32136,12 +29481,6 @@ trophy client
 </>
 trophy property
 @@@LINK=trophy property/artwork/client
-</>
-trousers down
-@@@LINK=catch with their pants/trousers down
-</>
-trousers up
-@@@LINK=roll your sleeves/trousers up
 </>
 true to form
 @@@LINK=true to form/type
@@ -32179,9 +29518,6 @@ trust you
 trust you to do
 @@@LINK=trust you/him/them to do
 </>
-trust you/him/them
-@@@LINK=trust you/him/them to do
-</>
 try every trick in the book
 @@@LINK=use/try every trick in the book
 </>
@@ -32217,9 +29553,6 @@ turn a building inside out
 </>
 turn a deaf ear
 @@@LINK=turn a deaf ear to
-</>
-turn a room
-@@@LINK=turn a room/building inside out
 </>
 turn a room inside out
 @@@LINK=turn a room/building inside out
@@ -32281,9 +29614,6 @@ turn to your advantage
 turn up trumps
 @@@LINK=come/turn up trumps
 </>
-turn your back
-@@@LINK=turn your back on
-</>
 turn your hand to
 @@@LINK=turn your hand to doing
 </>
@@ -32295,9 +29625,6 @@ turn your nose up
 </>
 twice over
 @@@LINK=twice over/three times over
-</>
-twice removed
-@@@LINK=cousin once/twice removed
 </>
 twin bedroom
 @@@LINK=twin room/bedroom
@@ -32323,9 +29650,6 @@ twist your knee
 twist your wrist
 @@@LINK=twist your ankle/wrist/knee
 </>
-twist/turn the knife
-@@@LINK=twist/turn the knife in the wound
-</>
 two bits
 @@@LINK=two bits/four bits
 </>
@@ -32344,9 +29668,6 @@ two doors down
 two doors up
 @@@LINK=two/three doors away/down/up
 </>
-two hours
-@@@LINK=call it £10/two hours
-</>
 two in every hundred
 @@@LINK=one in every three/two in every hundred
 </>
@@ -32359,23 +29680,14 @@ two o'clock
 two of a kind
 @@@LINK=two/three of a kind
 </>
-two points
-@@@LINK=two points/five seconds adrift of
-</>
 two points adrift
 @@@LINK=two points/five seconds adrift of
 </>
 two points adrift of
 @@@LINK=two points/five seconds adrift of
 </>
-two points/five seconds adrift
-@@@LINK=two points/five seconds adrift of
-</>
 two strikes against
 @@@LINK=two/three strikes against
-</>
-two weeks
-@@@LINK=two weeks/a month short of
 </>
 two weeks short of
 @@@LINK=two weeks/a month short of
@@ -32452,9 +29764,6 @@ under a cloud
 under cover of darkness
 @@@LINK=under the cover of darkness/night
 </>
-under cover of darkness/night
-@@@LINK=under the cover of darkness/night
-</>
 under cover of night
 @@@LINK=under the cover of darkness/night
 </>
@@ -32466,9 +29775,6 @@ under one roof
 </>
 under pain of death
 @@@LINK=on/under pain of death
-</>
-under par
-@@@LINK=be below/under par
 </>
 under plain cover
 @@@LINK=under plain cover/under separate cover
@@ -32511,9 +29817,6 @@ under the stern eye of
 </>
 under the umbrella of
 @@@LINK=come/work under the umbrella of
-</>
-under the watchful
-@@@LINK=under the watchful/stern eye of
 </>
 under the watchful eye of
 @@@LINK=under the watchful/stern eye of
@@ -32569,14 +29872,8 @@ union-busting
 unlock the mysteries of
 @@@LINK=unlock the secrets/mysteries of
 </>
-unlock the secrets
-@@@LINK=unlock the secrets/mysteries of
-</>
 unlock the secrets of
 @@@LINK=unlock the secrets/mysteries of
-</>
-unlucky star
-@@@LINK=be born under a lucky/unlucky star
 </>
 unseasonably cold
 @@@LINK=unseasonably warm/cold/hot
@@ -32626,9 +29923,6 @@ up the wazoo
 up the workers
 @@@LINK=up the workers/up the reds
 </>
-up to the
-@@@LINK=up to the/your eyeballs in
-</>
 up to the eyeballs in
 @@@LINK=up to the/your eyeballs in
 </>
@@ -32637,9 +29931,6 @@ up to your eyeballs in
 </>
 up your street
 @@@LINK=right up your street
-</>
-upon doing
-@@@LINK=be intent on/upon doing
 </>
 upon my soul
 @@@LINK=bless my soul/upon my soul
@@ -32658,9 +29949,6 @@ upside the head
 </>
 urban centre
 @@@LINK=centre of population/urban centre
-</>
-us a favour
-@@@LINK=do me/us a favour
 </>
 US marshal
 @@@LINK=federal/US marshal
@@ -32722,9 +30010,6 @@ vanish from the face of the earth
 vanish into thin air
 @@@LINK=disappear/vanish into thin air
 </>
-vanishing act
-@@@LINK=do a disappearing/vanishing act
-</>
 vanishingly improbable
 @@@LINK=vanishingly small/improbable
 </>
@@ -32757,9 +30042,6 @@ veil of silence
 </>
 veil of smoke
 @@@LINK=veil of mist/cloud/smoke
-</>
-vengeance on
-@@@LINK=wreak revenge/vengeance on
 </>
 verbal gymnastics
 @@@LINK=verbal/linguistic gymnastics
@@ -32887,9 +30169,6 @@ walk abreast
 walk down the aisle
 @@@LINK=go/walk down the aisle
 </>
-walk off the
-@@@LINK=walk off the/your job
-</>
 walk off the job
 @@@LINK=walk off the/your job
 </>
@@ -32968,9 +30247,6 @@ want shot of
 want to bet
 @@@LINK=do you want to bet/wanna bet
 </>
-want to bet/wanna bet
-@@@LINK=do you want to bet/wanna bet
-</>
 warmest wishes
 @@@LINK=best/good/warmest wishes
 </>
@@ -32988,9 +30264,6 @@ was meant to happen
 </>
 was minding their own business
 @@@LINK=was just minding their own business
-</>
-was never meant for
-@@@LINK=was never meant for/to be
 </>
 was never meant for be
 @@@LINK=was never meant for/to be
@@ -33028,12 +30301,6 @@ wasting disease
 wasting illness
 @@@LINK=wasting disease/illness
 </>
-watch back
-@@@LINK=put a clock/watch back
-</>
-watch forward
-@@@LINK=put a clock/watch forward
-</>
 water on the brain
 @@@LINK=water on the brain/knee
 </>
@@ -33069,9 +30336,6 @@ we live in hope
 </>
 we ought to get moving
 @@@LINK=it's time I was moving/we ought to get moving
-</>
-we say
-@@@LINK=shall I/we say
 </>
 we shall
 @@@LINK=I/we shall
@@ -33112,9 +30376,6 @@ weak spots
 weak syllable
 @@@LINK=weak consonant/syllable
 </>
-weakest link
-@@@LINK=the weak/weakest link
-</>
 weave a spell
 @@@LINK=weave your magic/weave a spell
 </>
@@ -33132,15 +30393,6 @@ wedge shut
 </>
 Wednesday through Friday
 @@@LINK=May through June/Wednesday through Friday
-</>
-week after next
-@@@LINK=the day/week after next
-</>
-week ending
-@@@LINK=the year/week ending
-</>
-weeks on end
-@@@LINK=for days/weeks on end
 </>
 weeks yet
 @@@LINK=months/weeks/ages yet
@@ -33181,9 +30433,6 @@ well-trodden track
 were to do
 @@@LINK=was/were to do
 </>
-weren't for
-@@@LINK=if it wasn't/weren't for
-</>
 wet through
 @@@LINK=wet through/cooked through
 </>
@@ -33198,9 +30447,6 @@ what a shame
 </>
 what a star
 @@@LINK=you're a star/what a star
-</>
-what can
-@@@LINK=what can/do you expect
 </>
 what can you expect
 @@@LINK=what can/do you expect
@@ -33268,17 +30514,11 @@ what the dickens
 what's all the hurry
 @@@LINK=what's all the hurry/why all the hurry
 </>
-what's all the hurry/why the hurry
-@@@LINK=what's all the hurry/why all the hurry
-</>
 what's biting her
 @@@LINK=what's biting you/her
 </>
 what's biting you
 @@@LINK=what's biting you/her
-</>
-what's her
-@@@LINK=what's her/your game
 </>
 what's her face
 @@@LINK=what's his face/what's her face
@@ -33319,12 +30559,6 @@ what's the good of
 what's the hurry
 @@@LINK=what's all the hurry/why all the hurry
 </>
-what's the hurry/why all the hurry
-@@@LINK=what's all the hurry/why all the hurry
-</>
-what's the hurry/why the hurry
-@@@LINK=what's all the hurry/why all the hurry
-</>
 what's the matter
 @@@LINK=what's the matter/something's the matter/nothing's the matter
 </>
@@ -33333,9 +30567,6 @@ what's the use
 </>
 what's this
 @@@LINK=what's all this
-</>
-What's your
-@@@LINK=What's your/his problem
 </>
 what's your game
 @@@LINK=what's her/your game
@@ -33390,9 +30621,6 @@ where the dickens
 </>
 where the hell
 @@@LINK=what/how/why/where the hell
-</>
-where to get off
-@@@LINK=tell where to go/where to get off
 </>
 wherever that is
 @@@LINK=wherever that is/may be
@@ -33460,9 +30688,6 @@ who the devil
 who the dickens
 @@@LINK=what/who/where the dickens
 </>
-whoever he
-@@@LINK=whoever he/she is
-</>
 whoever he is
 @@@LINK=whoever he/she is
 </>
@@ -33517,9 +30742,6 @@ wield the big stick
 wild horses could not
 @@@LINK=wild horses would/could not
 </>
-wild horses would
-@@@LINK=wild horses would/could not
-</>
 wild horses would not
 @@@LINK=wild horses would/could not
 </>
@@ -33541,9 +30763,6 @@ will have none of
 will it heck
 @@@LINK=did he heck/will it heck
 </>
-will never do
-@@@LINK=that would/will never do
-</>
 will not be doing in a hurry
 @@@LINK=will not be doing again in a hurry
 </>
@@ -33551,9 +30770,6 @@ will stop at nothing
 @@@LINK=will/would stop at nothing to do
 </>
 will stop at nothing to do
-@@@LINK=will/would stop at nothing to do
-</>
-will/would stop at nothing
 @@@LINK=will/would stop at nothing to do
 </>
 willing helper
@@ -33610,9 +30826,6 @@ wine lake
 wine merchant
 @@@LINK=wine/coal/timber merchant
 </>
-wing its
-@@@LINK=wing its/their way
-</>
 wing its way
 @@@LINK=wing its/their way
 </>
@@ -33634,9 +30847,6 @@ wipe off the map
 wipe the grin off face
 @@@LINK=wipe the smile/grin off face
 </>
-wipe the smile
-@@@LINK=wipe the smile/grin off face
-</>
 wipe the smile off face
 @@@LINK=wipe the smile/grin off face
 </>
@@ -33646,17 +30856,11 @@ wise old bird
 wish luck
 @@@LINK=wish the best of luck
 </>
-wishing to do
-@@@LINK=without wanting/wishing to do
-</>
 with a bad grace
 @@@LINK=with a good/bad grace
 </>
 with a bit of luck
 @@@LINK=with any luck/with a bit of luck
-</>
-with a good
-@@@LINK=with a good/bad grace
 </>
 with a good grace
 @@@LINK=with a good/bad grace
@@ -33676,9 +30880,6 @@ with any luck
 with bad grace
 @@@LINK=with a good/bad grace
 </>
-with calf
-@@@LINK=be in/with calf
-</>
 with clockwork accuracy
 @@@LINK=with clockwork precision/accuracy
 </>
@@ -33694,22 +30895,13 @@ with effect from
 with good grace
 @@@LINK=with a good/bad grace
 </>
-with good/bad grace
-@@@LINK=with a good/bad grace
-</>
 with immediate effect
 @@@LINK=with immediate effect/with effect from
 </>
 with knobs on
 @@@LINK=with brass knobs on
 </>
-with light
-@@@LINK=drenched in/with light
-</>
 with luck
-@@@LINK=with any luck/with a bit of luck
-</>
-with luck/with a bit of luck
 @@@LINK=with any luck/with a bit of luck
 </>
 with our compliments
@@ -33720,12 +30912,6 @@ with reference to
 </>
 with regard to
 @@@LINK=with/in regard to
-</>
-with respect/with all due respect
-@@@LINK=with the greatest respect/with all due respect
-</>
-with respect/with due respect
-@@@LINK=with the greatest respect/with all due respect
 </>
 with the benefit of experience
 @@@LINK=with the benefit of hindsight/experience
@@ -33742,9 +30928,6 @@ with the compliments of
 with the greatest respect
 @@@LINK=with the greatest respect/with all due respect
 </>
-with the greatest respect/with due respect
-@@@LINK=with the greatest respect/with all due respect
-</>
 with the touch of a key
 @@@LINK=with/at the touch of a button/key
 </>
@@ -33758,9 +30941,6 @@ with tongue in your cheek
 @@@LINK=with your tongue in your cheek
 </>
 with your dying breath
-@@@LINK=with your last/dying breath
-</>
-with your last
 @@@LINK=with your last/dying breath
 </>
 with your last breath
@@ -33793,9 +30973,6 @@ within the purview of
 within the space of
 @@@LINK=in/within the space of
 </>
-within two feet
-@@@LINK=within two feet/ten years either way
-</>
 within two feet either way
 @@@LINK=within two feet/ten years either way
 </>
@@ -33814,9 +30991,6 @@ without compare
 without further ado
 @@@LINK=without more/further ado
 </>
-without more
-@@@LINK=without more/further ado
-</>
 without more ado
 @@@LINK=without more/further ado
 </>
@@ -33832,9 +31006,6 @@ without remedy
 without so much as
 @@@LINK=not/without so much as
 </>
-without wanting
-@@@LINK=without wanting/wishing to do
-</>
 without wanting to do
 @@@LINK=without wanting/wishing to do
 </>
@@ -33844,17 +31015,8 @@ without wishing to do
 witness sth
 @@@LINK=witness something
 </>
-woman after my own heart
-@@@LINK=a man/woman after my own heart
-</>
-woman in the street
-@@@LINK=the man/woman in the street
-</>
 woman of easy virtue
 @@@LINK=woman/lady/girl of easy virtue
-</>
-woman of few words
-@@@LINK=a man/woman of few words
 </>
 woman of independent means
 @@@LINK=woman/man of independent means
@@ -33864,9 +31026,6 @@ woman of many parts
 </>
 woman of substance
 @@@LINK=man/woman of substance
-</>
-woman of the world
-@@@LINK=be a man/woman of the world
 </>
 woman with a mission
 @@@LINK=woman/man with a mission
@@ -34039,9 +31198,6 @@ working week
 works for me
 @@@LINK=it works for me/you
 </>
-works for me/you
-@@@LINK=it works for me/you
-</>
 works for you
 @@@LINK=it works for me/you
 </>
@@ -34055,9 +31211,6 @@ worldly possessions
 @@@LINK=worldly goods/possessions
 </>
 worm into
-@@@LINK=worm your way into/through
-</>
-worm into/through
 @@@LINK=worm your way into/through
 </>
 worm through
@@ -34087,28 +31240,13 @@ worried stiff
 worse still
 @@@LINK=better/harder/worse still
 </>
-worst in
-@@@LINK=bring out the best/worst in
-</>
-worst of
-@@@LINK=think the best/worst of
-</>
-worst yet
-@@@LINK=the biggest/worst yet
-</>
 worth her salt
-@@@LINK=worth his/her salt
-</>
-worth his
 @@@LINK=worth his/her salt
 </>
 worth his salt
 @@@LINK=worth his/her salt
 </>
 worth its weight in gold
-@@@LINK=worth your/its weight in gold
-</>
-worth your
 @@@LINK=worth your/its weight in gold
 </>
 worth your weight in gold
@@ -34119,9 +31257,6 @@ worthy of note
 </>
 would as soon
 @@@LINK=would just as soon
-</>
-would be as well
-@@@LINK=it might/would be as well
 </>
 would give a lot for
 @@@LINK=would give anything/a lot/your right arm for
@@ -34135,9 +31270,6 @@ would give your right arm for
 would go far
 @@@LINK=will/would/should go far
 </>
-would go for
-@@@LINK=I could/would go for
-</>
 would have none of
 @@@LINK=will/would have none of
 </>
@@ -34146,9 +31278,6 @@ would it be possible to do
 </>
 would kill for
 @@@LINK=would/could kill for
-</>
-would not come
-@@@LINK=would not come/go amiss
 </>
 would not come amiss
 @@@LINK=would not come/go amiss
@@ -34167,9 +31296,6 @@ would stop at nothing
 </>
 would stop at nothing to do
 @@@LINK=will/would stop at nothing to do
-</>
-would you be good
-@@@LINK=would you be good/kind enough to do
 </>
 would you be so kind as to do
 @@@LINK=would you be kind enough to do/be so kind as to do
@@ -34192,14 +31318,8 @@ wouldn't harm a fly
 wouldn't hear of it
 @@@LINK=won't/wouldn't hear of it
 </>
-wouldn't hurt
-@@@LINK=wouldn't hurt/harm a fly
-</>
 wouldn't hurt a fly
 @@@LINK=wouldn't hurt/harm a fly
-</>
-wouldn't kill to do
-@@@LINK=it won't/wouldn't kill to do
 </>
 wouldn't wish on
 @@@LINK=wouldn't wish on/upon
@@ -34228,9 +31348,6 @@ wreak havoc
 wreak havoc on
 @@@LINK=wreak havoc/mayhem/destruction on
 </>
-wreak havoc/mayhem/destruction
-@@@LINK=wreak havoc/mayhem/destruction on
-</>
 wreak mayhem
 @@@LINK=wreak havoc/mayhem/destruction on
 </>
@@ -34241,9 +31358,6 @@ wreak revenge
 @@@LINK=wreak revenge/vengeance on
 </>
 wreak revenge on
-@@@LINK=wreak revenge/vengeance on
-</>
-wreak revenge/vengeance
 @@@LINK=wreak revenge/vengeance on
 </>
 wreak vengeance
@@ -34266,9 +31380,6 @@ written exam
 </>
 written test
 @@@LINK=written test/exam
-</>
-wrong track
-@@@LINK=be on the right/wrong track
 </>
 wrongful arrest
 @@@LINK=wrongful arrest/conviction/imprisonment/dismissal
@@ -34300,9 +31411,6 @@ yawning gap
 yawning gap between
 @@@LINK=yawning gap/gulf/chasm between
 </>
-yawning gap/gulf/chasm
-@@@LINK=yawning gap/gulf/chasm between
-</>
 yawning gulf
 @@@LINK=yawning gap/gulf/chasm between
 </>
@@ -34311,9 +31419,6 @@ yawning gulf between
 </>
 year in, year out
 @@@LINK=year after year/year in, year out
-</>
-year is out
-@@@LINK=before the day/year is out
 </>
 yell bloody murder
 @@@LINK=scream/yell bloody murder
@@ -34342,12 +31447,6 @@ you bet your bottom dollar
 you bet your life
 @@@LINK=you can bet your life/your bottom dollar
 </>
-you bet your life/your bottom dollar
-@@@LINK=you can bet your life/your bottom dollar
-</>
-you can
-@@@LINK=you can/can't imagine
-</>
 you can bet your bottom dollar
 @@@LINK=you can bet your life/your bottom dollar
 </>
@@ -34370,9 +31469,6 @@ you can never tell
 @@@LINK=you never can tell/you can never tell
 </>
 you can tell her from me
-@@@LINK=you can tell him/her from me
-</>
-you can tell him
 @@@LINK=you can tell him/her from me
 </>
 you can tell him from me
@@ -34459,22 +31555,13 @@ you should have heard
 you should have seen
 @@@LINK=you should have seen/heard
 </>
-you sick
-@@@LINK=make me/you sick
-</>
 you wait
 @@@LINK=just you wait
-</>
-you will be delighted
-@@@LINK=you will be delighted/pleased to know that
 </>
 you will be delighted to know
 @@@LINK=you will be delighted/pleased to know that
 </>
 you will be delighted to know that
-@@@LINK=you will be delighted/pleased to know that
-</>
-you will be delighted/pleased to know
 @@@LINK=you will be delighted/pleased to know that
 </>
 you will be pleased to know
@@ -34484,9 +31571,6 @@ you will be pleased to know that
 @@@LINK=you will be delighted/pleased to know that
 </>
 you would be ill advised to do
-@@@LINK=you would be well/ill advised to do
-</>
-you would be well
 @@@LINK=you would be well/ill advised to do
 </>
 you would have thought
@@ -34509,9 +31593,6 @@ you'll never guess who
 </>
 you're a star
 @@@LINK=you're a star/what a star
-</>
-you're at it
-@@@LINK=while I'm/you're at it
 </>
 you're close
 @@@LINK=close/you're close/that's close
@@ -34552,16 +31633,10 @@ young ones
 your better half
 @@@LINK=your better half/other half
 </>
-your bottom dollar
-@@@LINK=you can bet your life/your bottom dollar
-</>
 your courage fails
 @@@LINK=your courage/will/nerve fails you
 </>
 your courage fails you
-@@@LINK=your courage/will/nerve fails you
-</>
-your courage/will/nerve fails
 @@@LINK=your courage/will/nerve fails you
 </>
 your daddy
@@ -34575,9 +31650,6 @@ Your Eminence
 </>
 Your Excellency
 @@@LINK=Your/His/Her Excellency
-</>
-your eyeballs in
-@@@LINK=up to the/your eyeballs in
 </>
 your friend
 @@@LINK=our/your friend
@@ -34605,9 +31677,6 @@ Your Holiness
 </>
 Your Honour
 @@@LINK=Your/His/Her Honour
-</>
-your house painted
-@@@LINK=have your hair cut/your house painted
 </>
 your ladyship
 @@@LINK=your/her ladyship
@@ -34648,9 +31717,6 @@ your stomach lurches
 your thoughts go out to
 @@@LINK=your heart/thoughts go out to
 </>
-your way out
-@@@LINK=be on the/your way out
-</>
 your will fails
 @@@LINK=your courage/will/nerve fails you
 </>
@@ -34671,9 +31737,6 @@ zip it
 </>
 zip your lip
 @@@LINK=zip it/zip your lip
-</>
-£2 million
-@@@LINK=to the tune of $1,000/£2 million
 </>
 £200 to the good
 @@@LINK=three goals/£200 to the good
