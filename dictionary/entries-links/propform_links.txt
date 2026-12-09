@@ -1297,9 +1297,6 @@ buzz in
 buzz out
 @@@LINK=buzz in/out
 </>
-by calculations
-@@@LINK=by some/many calculations
-</>
 by contrast
 @@@LINK=by contrast to/with
 </>
@@ -1872,9 +1869,6 @@ decide who
 </>
 dedicate for
 @@@LINK=dedicate to/for
-</>
-dedicate life to
-@@@LINK=dedicate your life to
 </>
 defend from
 @@@LINK=defend against/from

@@ -41,6 +41,17 @@ class PropformsOutputTests(unittest.TestCase):
             links[key] = body[len('@@@LINK='):].strip()
         return links
 
+    def test_independent_short_forms_still_open_their_jump_cards(self):
+        # These are complete query forms, not a prefix of the canonical card key.
+        cards, links = self._parse_cards(), self._parse_links()
+        for alias, target in {
+            'it is rare to do': 'it is rare for to do',
+            'transmit to': 'transmit from to',
+        }.items():
+            with self.subTest(alias=alias):
+                self.assertEqual(links.get(alias), target)
+                self.assertIn(target, cards)
+
     def test_card_and_link_counts(self):
         cards = self._parse_cards()
         links = self._parse_links()
