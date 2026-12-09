@@ -6,10 +6,13 @@ import re
 from pathlib import Path
 import subprocess
 import sys
-from time import perf_counter
+from time import perf_counter, sleep
 from tools.build_version import read_version
 
 ROOT = Path(__file__).resolve().parent
+TTS_MAX_SECTIONS = 100
+TTS_BATCH_SIZE = 10
+TTS_BATCH_PAUSE_SECONDS = 60
 
 def input_path(value):
     """Accept Git Bash drive paths even when MSYS argument conversion is disabled."""
@@ -17,6 +20,20 @@ def input_path(value):
     if os.name == 'nt' and match:
         value = f"{match[1]}:/{match[2] or ''}"
     return Path(value)
+
+def section_range(value):
+    """Parse an inclusive range of 1-based LLA source lines."""
+    match = re.fullmatch(r'([0-9]+)(?:-([0-9]+))?', value)
+    if not match:
+        raise argparse.ArgumentTypeError('expected a positive line number (N) or range (START-END)')
+    start = int(match[1])
+    end = int(match[2]) if match[2] is not None else start
+    if start < 1 or end < start:
+        raise argparse.ArgumentTypeError('section numbers must be positive and in ascending order')
+    if end - start + 1 > TTS_MAX_SECTIONS:
+        raise argparse.ArgumentTypeError(f'a section range may contain at most {TTS_MAX_SECTIONS} sections')
+    return range(start, end + 1)
+
 
 def get_default_reference():
     """Load versioned text header settings, without requiring the original MDX."""
@@ -82,7 +99,6 @@ def main():
             sys.path.insert(0, str(ROOT / 'tools'))
             from extract_lla import main as extract_main
             return extract_main(sys.argv[2:])
-
     parser = argparse.ArgumentParser(
         description='LDOCE6 dictionary maintenance and packaging.',
         epilog='Maintenance: run.py check|lookup|extract-lla --help'
@@ -91,11 +107,17 @@ def main():
     actions.add_argument('--build', action='store_true', help='Merge current dictionary shards, pack and verify MDX')
     actions.add_argument('--setup', action='store_true', help='Create/check the locked environment offline')
     actions.add_argument('--eudic-test', action='store_true', help='Test lookup and link navigation in the locally installed Eudic')
+    actions.add_argument('--gen-tts', type=input_path, metavar='LLA_TXT', help='Generate and check LLA V1 MP3 and LRC per section')
     actions.add_argument('--pack', action='store_true', help=argparse.SUPPRESS)
     actions.add_argument('--unpack', action='store_true', help=argparse.SUPPRESS)
     actions.add_argument('--verify', action='store_true', help=argparse.SUPPRESS)
     parser.add_argument('--test', action='store_true', help='Run all test suites before building if --build is also given')
     parser.add_argument('--eudic-exe', type=input_path, help='Override the Eudic executable for --eudic-test')
+    parser.add_argument('--section', type=section_range, metavar='N|START-END',
+                        help=f'1-based line number or inclusive range (up to {TTS_MAX_SECTIONS}) for --gen-tts')
+
+    parser.add_argument('--batch-break', type=int, metavar='SECONDS',
+                        help=f'Seconds between TTS batches (default: {TTS_BATCH_PAUSE_SECONDS}, 0 disables)')
 
     parser.add_argument('input', nargs='?', type=input_path, help=argparse.SUPPRESS)
     parser.add_argument('--file', type=input_path, help=argparse.SUPPRESS)
@@ -108,14 +130,48 @@ def main():
         parser.error('--update-md5 requires --build')
     if args.eudic_exe is not None and not args.eudic_test:
         parser.error('--eudic-exe requires --eudic-test')
-    other_action = args.setup or args.pack or args.unpack or args.verify or args.eudic_test
+    if args.section is not None and args.gen_tts is None:
+        parser.error('--section requires --gen-tts')
+    if args.batch_break is not None:
+        if args.gen_tts is None:
+            parser.error('--batch-break requires --gen-tts')
+        if args.batch_break < 0:
+            parser.error('--batch-break must be a nonnegative number of seconds')
+    other_action = args.setup or args.pack or args.unpack or args.verify or args.eudic_test or args.gen_tts is not None
     if args.test and other_action:
         parser.error('--test can only be combined with --build')
     if not (args.test or args.build or other_action):
-        parser.error('Specify an action: --test, --build, --setup, or --eudic-test')
+        parser.error('Specify an action: --test, --build, --setup, --eudic-test, or --gen-tts')
     if args.reference is not None and args.no_reference:
         parser.error('--reference and --no-reference cannot be combined')
     is_build = args.build or args.pack
+
+    if args.gen_tts is not None:
+        if args.section is None:
+            parser.error('--gen-tts requires --section N or START-END')
+        if (args.file is not None or args.output is not None or args.input is not None
+                or args.reference is not None or args.no_reference):
+            parser.error('--gen-tts does not accept dictionary build options')
+        sys.path.insert(0, str(ROOT / 'tools'))
+        sys.path.insert(0, str(ROOT / 'tools/lla_tts'))
+        from generate_lla_tts import generate_v1_section
+
+        batch_break = TTS_BATCH_PAUSE_SECONDS if args.batch_break is None else args.batch_break
+        range_label = f'{args.section.start:04d}-{args.section.stop - 1:04d}' if len(args.section) > 1 else None
+        for index, section in enumerate(args.section, start=1):
+            try:
+                if range_label is not None:
+                    generate_v1_section(args.gen_tts, section, ROOT / 'build/LLA', range_label=range_label)
+                else:
+                    generate_v1_section(args.gen_tts, section, ROOT / 'build/LLA')
+            except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as error:
+                print(f'--gen-tts: section {section} failed: {error}', file=sys.stderr)
+                return 1
+            if batch_break and index % TTS_BATCH_SIZE == 0 and index < len(args.section):
+                print(f'Finished {index}/{len(args.section)} sections; '
+                      f'waiting {batch_break} seconds before the next batch.', flush=True)
+                sleep(batch_break)
+        return 0
 
     if args.eudic_test:
         if (args.file is not None or args.output is not None or args.input is not None

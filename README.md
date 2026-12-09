@@ -25,7 +25,10 @@ cd /c/code/LDOCE6EnEn
 python run.py --setup
 python run.py --test
 python run.py --build                                 # merge -> pack -> read-back
-python run.py --test --build                          # tests -> merge -> pack -> read-back
+python run.py --test --build --update-md5             # tests -> merge -> pack -> read-back
+python run.py --eudic-test
+python run.py extract-lla
+python run.py --gen-tts "build/LLA/extracted_lla.txt" --section 100
 ```
 
 打包保持自动回读校验和拒绝覆盖. 创建日期读取 root 下的 version.txt, 其他支持的头字段和索引加密模式沿用原版. 不保证原版 MD5 复现.
@@ -40,6 +43,22 @@ python run.py lookup --help
 原版 MDX 基准: MD5 `01f052e6ce6c8a94b47f79550bb2411a`, 见 [config/baseline.json](config/baseline.json). 已从选定的 MDX 导入 dictionary/, 并通过 full-corpus validation. 详细结果见 docs/import-validation.json.
 
 说明: [打包解包](docs/PACKAGING.md) | [分片维护约定及完整流程](docs/MAINTENANCE.md) | [本次验证](docs/VALIDATION.md) | [shard 命名及行长规则](docs/FORMATTING.md).
+
+## 生成 LLA section 的音频
+
+```bash
+python -m pip install --upgrade edge-tts
+python run.py --gen-tts "build/LLA/extracted_lla.txt" --section 100
+python run.py --gen-tts "build/LLA/extracted_lla.txt" --section 902-911
+```
+
+需要在线 Edge TTS 和 PATH 中的 FFmpeg. 输入文件是 `extracted_lla.txt`. `--section` 可指定从 1 开始的单个文件行号, 或包含两端且最多 100 节的连续范围. 按顺序生成, 每节校验通过才继续; 失败立即停止并返回非零退出码. 每处理 10 个行号且还有下一组时默认等待 60 秒; 用 `--batch-break 100` 改为等待 100 秒, `--batch-break 0` 不等待, 最后一组不等待. 只有标题的 section 仍会跳过.
+
+同名 MP3 和 LRC 放在 `build/LLA/TTS/<输入文件名去掉 .txt>/` (传入包含多节的 `--section` 范围时, 放在该目录下的四位编号范围子目录, 例如 `0902-0911/`). 文件名使用 `编号-标题`, 比如 `0167-to answer the telephone the door.mp3`. 标题里的 `/` 换成空格. 朗读稿, SRT 和停顿报告放在 `build/LLA/segmented-mp3/` 下对应的子目录. 每次生成都会回读 MP3, 核对音频, 字幕和停顿. 过长停顿会提示, 成品照常保存.
+
+验收会完整解码 MP3, 并核对解码样本数和拼接时的样本数. 报告记录各段有声部分的 RMS、峰值和达到 PCM 上下限的样本数. 音量偏低、偏高或疑似削波会提示, 成品照常保存.
+
+朗读文本, 停顿和本地静音缓存的细节见 [TTS 生成规则](docs/LLA_TTS.md#tts-生成规则).
 
 ## 测试
 
