@@ -381,12 +381,15 @@ def build_span_cards_and_links(
             ):
                 card_items[canonical].append(item)
 
+    coverage = existing.get('phrasal_coverage')
     cards = {}
     for canonical, items in sorted(card_items.items()):
         lines = ['<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">']
         for item in items:
             host = item['host']
             anchor = item['anchor']
+            if coverage and coverage.covers(canonical, host, anchor):
+                continue
             raw_text = item['raw_text']
             labels_html = item['labels_html']
             gloss_html = item['gloss_html']
@@ -402,6 +405,8 @@ def build_span_cards_and_links(
                 f'<span class="neutral"> at </span><span class="refhwd">{host}</span></a></span>'
                 f'{gloss_suffix}</div>'
             )
+        if len(lines) == 1:
+            continue
         lines.append('</div></div>')
         cards[canonical] = '\n'.join(lines)
 

@@ -3,18 +3,16 @@
     "name": "get off navigation",
     "steps": [
       {
-        "comment": "短语动词. 查 get off, 确认跳转卡显示三个指向 get 的链接以及后两条链接的释义.",
+        "comment": "短语动词. 查 get off, 确认短语动词和独立句型跳转都还在.",
         "action": "search",
         "text": "get off",
         "entry": "get off",
         "visible": [
           "get off phrasal verb at get",
-          "get something off somebody spoken informal at get",
-          "get off something at get"
+          "get something off somebody spoken informal at get"
         ],
         "visibleText": [
-          "to receive something that someone gives you or sends you",
-          "to leave a place, or to help someone to leave a place"
+          "to receive something that someone gives you or sends you"
         ]
       },
       {
@@ -169,8 +167,7 @@
         "entry": "bring on/upon",
         "alternateEntry": "bring upon",
         "visible": [
-          "bring something on/upon somebody phrasal verb at bring",
-          "bring something on/upon yourself at bring"
+          "bring something on/upon somebody phrasal verb at bring"
         ]
       },
       {
@@ -244,6 +241,39 @@
         "visibleText": [
           "to hit a part of your body, or something you are carrying, against something by accident"
         ]
+      }
+    ]
+  },
+  {
+    "name": "Feature 3 overlap: wait up",
+    "steps": [
+      {
+        "action": "search",
+        "text": "wait up",
+        "entry": "wait up",
+        "visible": "wait up phrasal verb at wait"
+      }
+    ]
+  },
+  {
+    "name": "Feature 4 overlap: look out for",
+    "steps": [
+      {
+        "action": "search",
+        "text": "look out for",
+        "entry": "look out for",
+        "visible": "look out for somebody/something phrasal verb at look"
+      }
+    ]
+  },
+  {
+    "name": "Feature 6 overlap: build on",
+    "steps": [
+      {
+        "action": "search",
+        "text": "build on",
+        "entry": "build on",
+        "visible": "build on phrasal verb at build"
       }
     ]
   }

@@ -12,6 +12,7 @@ import re
 
 import generate_lexical_units as glu
 from lookup_keys import lookup_key
+from phrasal_coverage import PhrasalCoverage, drop_newly_covered_rows
 
 LINK_FILES = {
     'phrasal_verbs.txt': 'phrasal_verb_links.txt',
@@ -215,6 +216,8 @@ def plan(project):
     links = {p.name: read_records(p) for p in sorted((project / 'entries-links').glob('*.txt'))}
     manifest = json.loads((project / 'manifest.json').read_text(encoding='utf-8'))
     base = {r['key'].casefold() for chunk in manifest['chunks'] for r in chunk['records']}
+    original_jumps = {name: records.copy() for name, records in jumps.items()}
+    coverage = PhrasalCoverage(project, manifest)
     rows = references(jumps)
     moved = separate_shared_aliases(jumps, links, rows)
     support = defaultdict(set)
@@ -291,6 +294,7 @@ def plan(project):
             added.append(dict(file=filename, alias=alias, target=row['card']))
 
     merged.extend(merge_shared_redirects(jumps, links, rows, reviewed))
+    drop_newly_covered_rows(jumps, original_jumps, coverage)
     removed.extend(settle_redirect_collisions(jumps, links, base))
 
     inventory = []

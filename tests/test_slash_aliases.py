@@ -61,9 +61,12 @@ class SlashAliasTests(unittest.TestCase):
         from repair_slash_aliases import read_records
         cards = read_records(ROOT / 'dictionary/entries-jumps/collocations.txt')
         self.assertIn('call a doctor/the police/a cab', cards['call a cab'])
-        self.assertIn('look out for yourself/number one', cards['look out for'])
+        phrase = 'look out for yourself/number one'
+        self.assertNotIn(phrase, cards.get('look out for', ''))
+        self.assertIn(phrase, cards['look out for number one'])
+        self.assertIn(phrase, cards['look out for/number one'])
         pv_cards = read_records(ROOT / 'dictionary/entries-jumps/phrasal_verbs.txt')
-        self.assertNotIn('look out for yourself/number one', pv_cards['look out for'])
+        self.assertIn('look_1_s91', pv_cards['look out for'])
 
     def test_output_lookup_paths(self):
         links = {}
