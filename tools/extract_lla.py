@@ -95,7 +95,19 @@ def _parse_lla_block(block: str) -> list:
                             p2 = m3.group(2).strip()
                             clean_form = f'{p1}@@VARIANT@@{p2}'
                 if clean_form:
-                    current_exp['items'].append(('form', clean_form))
+                    items = current_exp['items']
+                    if items and items[-1][0] == 'form':
+                        # Two thespropform spans split only by a British/American
+                        # registerlab (e.g. 'defence lawyer' British : 'defense lawyer'
+                        # American) are one pattern with an Also variant, not two
+                        # patterns. The registerlab itself is not captured, so the
+                        # merge is detected here: a form directly following a form.
+                        # Full-book check 2026-12-06: only 3 such pairs exist
+                        # (902 defence/defense lawyer, 2957 trade/labor union,
+                        # 3629 be at/be in college).
+                        items[-1] = ('form', f"{items[-1][1]}@@VARIANT@@{clean_form}")
+                    else:
+                        items.append(('form', clean_form))
             elif capture_type == 'gloss':
                 clean_gloss = text
                 if clean_gloss.startswith('(=') and clean_gloss.endswith(')'):
@@ -295,7 +307,15 @@ class SequentialLLAParser(HTMLParser):
                                 p2 = m_paren.group(2).strip()
                                 clean_form = f"{p1}@@VARIANT@@{p2}"
                     if clean_form:
-                        self._current_exp["items"].append(("form", clean_form))
+                        items = self._current_exp["items"]
+                        if items and items[-1][0] == "form":
+                            # Two thespropform spans split only by a British/American
+                            # registerlab are one pattern with an Also variant, not
+                            # two patterns (see _parse_lla_block; full-book check
+                            # 2026-12-06 found only 3 such pairs).
+                            items[-1] = ("form", f"{items[-1][1]}@@VARIANT@@{clean_form}")
+                        else:
+                            items.append(("form", clean_form))
                 elif self._capture_type == "gloss":
                     clean_gloss = text
                     if clean_gloss.startswith("(=") and clean_gloss.endswith(")"):

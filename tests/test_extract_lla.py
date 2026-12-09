@@ -12,7 +12,7 @@ from unittest.mock import patch
 WORKSPACE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WORKSPACE / "tools"))
 
-from extract_lla import format_statistics, main, run_extract, _parse_lla_block
+from extract_lla import format_statistics, format_tag_line, main, run_extract, _parse_lla_block
 
 
 class ExtractLLATests(unittest.TestCase):
@@ -203,6 +203,56 @@ class ExtractLLATests(unittest.TestCase):
         self.assertEqual(len(examples), 1)
         self.assertEqual(examples[0], 'test sentence (=clarification note).')
         self.assertNotIn('(=clarification note )', examples[0])
+
+    def test_split_british_american_thespropform_merges_into_variant(self):
+        # Two thespropform spans split only by a British/American registerlab
+        # (section 902, 'lawyer') are one pattern with an Also variant, not
+        # two patterns. The audio used to read them as Pattern one/two even
+        # though defence/defense sound identical.
+        sample = (
+            '<span class="popheader popthes">Longman Language Activator</span>'
+            '<span class="section"><span class="secheading">the people in the legal process</span>'
+            '<span class="exponent"><span class="exp">lawyer</span>'
+            '<span class="def"> someone who is trained in the law and who represents people in court</span>'
+            '<span class="example"><span class="neutral">· </span>He refused to answer any questions until his lawyer came.</span>'
+            '<span class="thespropform">defence lawyer</span><span class="neutral"> </span><span class="registerlab">British</span>'
+            '<span class="thespropform"><span class="neutral">: </span>defense lawyer</span><span class="neutral"> </span><span class="registerlab">American</span>'
+            '<span class="gloss"><span class="neutral"> (=</span>a lawyer who tries to prove that a person is not guilty of a crime<span class="neutral">)</span></span>'
+            '<span class="example"><span class="neutral">· </span>Defense lawyer Charles Grieshammer said he was not surprised by the verdict.</span>'
+            '</span></span>'
+        )
+        sections = _parse_lla_block(sample)
+        self.assertEqual(len(sections), 1)
+        forms = [val for kind, val in sections[0]['phrases'][0]['items'] if kind == 'form']
+        self.assertEqual(forms, ['defence lawyer@@VARIANT@@defense lawyer'])
+        line = format_tag_line(sections[0])
+        self.assertIn('THESPROPFORM0@@defence lawyer@@VARIANT@@defense lawyer', line)
+        self.assertNotIn('THESPROPFORM1', line)
+        self.assertIn('GLOSS@@a lawyer who tries to prove that a person is not guilty of a crime', line)
+        self.assertIn('EXAMPLE0@@Defense lawyer Charles Grieshammer said he was not surprised by the verdict.', line)
+
+    def test_merged_thespropform_renumbers_following_forms(self):
+        # Section 3629 shape: a form before the split pair and a form after
+        # it. Merging the pair must shift the following form down by one.
+        sample = (
+            '<span class="popheader popthes">Longman Language Activator</span>'
+            '<span class="section"><span class="secheading">a place where people over 18 can study</span>'
+            '<span class="exponent"><span class="exp">college</span>'
+            '<span class="thespropform">go to college</span>'
+            '<span class="example"><span class="neutral">· </span>My brother never went to college.</span>'
+            '<span class="thespropform">be at college</span><span class="neutral"> </span><span class="registerlab">British</span>'
+            '<span class="thespropform"><span class="neutral">: </span>be in college</span><span class="neutral"> </span><span class="registerlab">American</span>'
+            '<span class="example"><span class="neutral">· </span>Our youngest daughter is in college now.</span>'
+            '<span class="thespropform">graduate from college</span>'
+            '<span class="example"><span class="neutral">· </span>We had not seen each other since we graduated from college.</span>'
+            '</span></span>'
+        )
+        sections = _parse_lla_block(sample)
+        line = format_tag_line(sections[0])
+        self.assertIn('THESPROPFORM0@@go to college', line)
+        self.assertIn('THESPROPFORM1@@be at college@@VARIANT@@be in college', line)
+        self.assertIn('THESPROPFORM2@@graduate from college', line)
+        self.assertNotIn('THESPROPFORM3', line)
 
 
 if __name__ == "__main__":
