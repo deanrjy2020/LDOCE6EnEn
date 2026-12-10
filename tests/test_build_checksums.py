@@ -7,7 +7,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/'tools'))
 from build_checksums import verify_md5
-from build_dictionary import build_dictionary
+from build_dictionary import _format_build_git_info, build_dictionary
 from dictionary_tools import split_dictionary
 
 
@@ -87,3 +87,27 @@ class ChecksumTests(unittest.TestCase):
             build_dictionary(project, self.root/'out'/'Book.mdx', None,
                              pack_runner=fail, md5_file=self.snapshot, update_md5=True)
         self.assertEqual(self.snapshot.read_bytes(), original)
+
+    def test_output_md5_appends_git_commit_and_diff_info(self):
+        source = self.root / 'source.txt'
+        project = self.root / 'dictionary'
+        source.write_bytes(b'apple\n<p>body</p>\n</>\n')
+        split_dictionary(source, project)
+        def pack(txt, target, reference):
+            target.write_bytes(b'packed bytes')
+        with patch('build_dictionary._run_git', side_effect=['abc1234 Test commit', '']):
+            build_dictionary(project, self.root / 'v1' / 'Book.mdx', None, pack_runner=pack,
+                             md5_file=self.snapshot, update_md5=True)
+        out_md5 = (self.root / 'v1' / 'md5.txt').read_text(encoding='utf-8')
+        self.assertIn('abc1234 Test commit', out_md5)
+        self.assertIn('Clean (no uncommitted changes).', out_md5)
+        self.assertNotIn('Build info', self.snapshot.read_text(encoding='utf-8'))
+
+        dirty = (
+            ' tools/build_dictionary.py | 10 ++++++++++\n'
+            ' 1 file changed, 10 insertions(+)'
+        )
+        with patch('build_dictionary._run_git', side_effect=['abc1234 Test commit', dirty]):
+            info = _format_build_git_info(self.root)
+        self.assertIn('abc1234 Test commit', info)
+        self.assertIn('tools/build_dictionary.py | 10 ++++++++++', info)

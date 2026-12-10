@@ -518,7 +518,12 @@ class JumpBuildTests(unittest.TestCase):
                              pack_runner=lambda source, target, reference: target.write_bytes(b'mdx'))
             names = [line.split(' *', 1)[1] for line in snapshot.read_text(encoding='utf-8').splitlines()]
             self.assertEqual(names, ['LDOCE6EnEn.css', 'LDOCE6EnEn.mdd', 'LDOCE6EnEn.mdx', 'LDOCE6EnEn.txt'])
-            self.assertEqual((output / snapshot.name).read_bytes(), snapshot.read_bytes())
+            output_snapshot_bytes = (output / snapshot.name).read_bytes()
+            snapshot_bytes = snapshot.read_bytes()
+            self.assertTrue(output_snapshot_bytes.startswith(snapshot_bytes))
+            suffix = output_snapshot_bytes[len(snapshot_bytes):].decode('utf-8')
+            if suffix:
+                self.assertTrue(suffix.startswith('\n# Build info\n'))
             self.assertEqual((output / notes.name).read_bytes(), notes.read_bytes())
             self.assertTrue((output / features.name).is_file())
             self.assertTrue((output / 'readme.txt').is_file())

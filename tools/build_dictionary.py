@@ -34,6 +34,53 @@ def print_md5s(directory):
         checksums[path.relative_to(directory).as_posix()] = digest
     return checksums
 
+
+def _run_git(args, repo_root=ROOT):
+    """Run a git command in repo_root and return stripped stdout, or None on error."""
+    try:
+        result = subprocess.run(
+            ['git', *args],
+            cwd=repo_root,
+            capture_output=True,
+            text=True,
+            encoding='utf-8',
+            errors='replace',
+            check=True,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return result.stdout.strip('\r\n')
+
+
+def _format_build_git_info(repo_root=ROOT):
+    """Format top commit and git diff --stat summary for the output md5.txt."""
+    commit = _run_git(['log', '-1', '--oneline'], repo_root=repo_root)
+    if not commit:
+        return ''
+    diff_stat = _run_git(['diff', 'HEAD', '--stat'], repo_root=repo_root)
+    lines = [
+        '',
+        '# Build info',
+        '# Built from commit:',
+        commit,
+        '',
+        '# Working tree diff (git diff --stat):',
+    ]
+    if diff_stat:
+        lines.extend(diff_stat.splitlines())
+    else:
+        lines.append('Clean (no uncommitted changes).')
+    return '\n'.join(lines) + '\n'
+
+
+def _append_build_git_info(output_snapshot, repo_root=ROOT):
+    """Append human-readable git commit and diff summary to output md5.txt."""
+    info = _format_build_git_info(repo_root=repo_root)
+    if not info:
+        return
+    with Path(output_snapshot).open('a', encoding='utf-8', newline='\n') as stream:
+        stream.write(info)
+
 def plan_resources(resources, target):
     """Return (source, destination) pairs: every file keeps its relative path next to the MDX."""
     resources = Path(resources)
@@ -194,6 +241,8 @@ def build_dictionary(project, target, reference, pack_runner=None, resources=Non
         verify_md5(checksums, md5_file, update=update_md5)
         if not update_md5:
             shutil.copyfile(md5_file, output_snapshot)
+        if output_snapshot.resolve() != Path(md5_file).resolve():
+            _append_build_git_info(output_snapshot)
 
 
 if __name__ == '__main__':
