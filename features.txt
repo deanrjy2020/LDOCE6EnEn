@@ -40,10 +40,10 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   自动聚合展示多行跳转链接.
 
 【当前实测规模汇总】(2026-12-12 严格口径审查及后续纠错后的实测)
-- 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,436 条记录
-  (打包按不区分大小写合并后为 35,664 个词头, 含 39,595 条跳转行)
-- 重定向 (`dictionary/entries-links/*.txt`): 共 29,437 条
-  (F1 拼写变体 787 条 + F2-F6 短语/搭配 28,650 条)
+- 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,699 条记录
+  (打包按不区分大小写合并后为 35,892 个词头, 含 39,890 条跳转行)
+- 重定向 (`dictionary/entries-links/*.txt`): 共 30,453 条
+  (F1 变体 1,817 条 + F2-F6 短语/搭配 28,636 条)
 - 上述规模来自当前源文件. 发布前须跑全量 `--build --update-md5`
   并核对 `md5.txt` diff.
 
@@ -55,11 +55,11 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   entries-jumps/prep_collocations.txt               6,663  义项内介词搭配卡片 (F5)
   entries-jumps/propforms.txt                       5,195  义项内句型搭配卡片 (F6)
   entries-jumps/lookup_collisions.txt                 774  冲突转卡与多义项汇总查询卡
-  entries-jumps/spelling_variants.txt                   6  拼写变体独立卡片 (F1)
-  entries-links/spelling_variant_links.txt            787  拼写变体重定向 (F1)
+  entries-jumps/spelling_variants.txt                 269  变体卡片 (F1)
+  entries-links/spelling_variant_links.txt          1,817  变体重定向 (F1)
   entries-links/phrasal_verb_links.txt                294  短语动词变体重定向 (F2)
-  entries-links/lexical_unit_links.txt             10,650  词汇单元变体重定向 (F3)
-  entries-links/collocation_links.txt              13,526  固定搭配变体重定向 (F4)
+  entries-links/lexical_unit_links.txt             10,646  词汇单元变体重定向 (F3)
+  entries-links/collocation_links.txt              13,516  固定搭配变体重定向 (F4)
   entries-links/prep_collocation_links.txt          1,921  介词搭配变体重定向 (F5)
   entries-links/propform_links.txt                  2,259  句型搭配变体重定向 (F6)
 
@@ -81,15 +81,30 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
 同类例子: 查 `theater` -> `theatre`; 查 `carbonise` -> `carbonize`.
 
 【这是什么 / 规则】
-原版词典常仅收录英式或某一特定标准拼写, 本功能提取全库
-`<span class="entryhead">` 内的官方正字法变体 (`<span class="orthvar">`),
-自动跳转或引导至目标词条.
+Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源包括
+拼写变体 (`<span class="orthvar">`) 和词汇变体 (`<span class="lexvar">`).
+例如 `aluminum` 重定向到 `aluminium`. 查 `ladybug` 会打开直达卡片,
+点击后定位到 `ladybird` 的昆虫词条. 词头 orthvar 残漏已补
+(例如 `misbehavior` -> `misbehaviour`, `the Olympics` -> `Olympic Games`;
+后缀简写 `-yse`/`-lyse` 的展开形已有入口, 倒置人名逗号形不单立入口);
+义项内英美变体 (amevariant/brevariant 下的 lexvar/orthvar) 也已收,
+例如查 `coin purse` 打开卡片定位到 `purse` 的对应义项, 查 `studio flat`
+定位到 `studio` 的公寓义项. 查 `air out` 会显示 `air` 动词的两条义项跳转.
+其中 `get ready`/`get set` 只收完整短语
+`get ready, get set, go!`, 不单立入口, 避免劫持普通义. 派生词和短语
+动词块内的变体仍按各自功能的规则处理.
+
+单一且无冲突的目标使用重定向. 查询键已存在正文词条时, 保留该词条.
+已有同键卡片时, 构建时合并跳转行. 已有重定向指向另一目标时, 将入口转为
+卡片并保留原目标. 多个目标或需区分同名词条时, 卡片链接定位到相应词头锚点.
+同一正文记录也可能包含多个词头块. 例如 `fur up` 链接到 `fur` 的动词块
+锚点. 变体适用于目标记录的全部词头块时, 可继续直接重定向到该记录.
 
 【产物与规模】
-- `dictionary/entries-links/spelling_variant_links.txt`: 787 条 `@@@LINK=` 重定向
-- `dictionary/entries-jumps/spelling_variants.txt`: 6 张独立卡片
-  (`A-Z`, `-log`, `oct-`, `tee-shirt`, `the Qur'an`, `the Quran`).
-  成因分三类: `A-Z`、`-log` 去标点后分别与已有词条 `AZ`、`log` 同键,
+- `dictionary/entries-links/spelling_variant_links.txt`: 1,817 条 `@@@LINK=` 重定向
+- `dictionary/entries-jumps/spelling_variants.txt`: 269 条卡片记录
+  早期实例包括 `A-Z`, `-log`, `oct-`, `tee-shirt`, `the Qur'an`, `the Quran`.
+  `A-Z` 和 `-log` 去标点后分别与已有词条 `AZ` 和 `log` 同键,
   若做重定向会劫持原词条, 故转独立卡 (分别指向 `A to Z`、`-logue`);
   `the Qur'an` 与 `the Quran` 去标点后彼此同键 (`thequran`), 两条
   重定向无法共存, 故各做独立卡 -- 但两卡目标不一致 (`the Qur'an`
@@ -101,11 +116,19 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   无需单立重定向; `across the board`, `for ever`, `out of the way`, `stitch up`
   共 4 组与短语/词汇单元重名的变体已并入对应直达卡片.
 
+- 词汇变体补收包括美式, 英式及通用词头别名. 已有同键卡片时, 例如
+  `public transportation`, 增加的 Feature 1 跳转行会和原搭配合并显示.
+  `measuring cup` 保留原搭配的跳转行, 同时可直接前往 `measuring jug`.
+
 【清洗与过滤规则】
 1. 覆盖英美拼写 (`-ise/-ize`, `-or/-our`, `-er/-re` 等)、词尾简写还原 (结合宿主词头
    还原如 `-lyse -> breathalyse`, `-yse -> psychoanalyse`) 与变音符规整 (`crêpe`,
    `résumé`, `débâcle` 等).
-2. 剥离音节分隔符 (`‧`/`•`)、重音符 (`ˈ`/`ˌ`) 与语法括号.
+2. 剥离音节分隔符 (`‧`/`•`/`·`), 重音符 (`ˈ`/`ˌ`) 与语法括号.
+   原文明确并列多个写法时, 分别建立入口.
+   短语查询键按第 9 节的共用规则剥离占位词, 并保留规则要求的必要槽位.
+   例如 `model yourself after somebody` 的查询键为 `model after`,
+   卡片仍显示原文. 已有规范入口覆盖同一词块时, 复用该入口.
 3. 严格过滤 `manifest.json` 中已存在的独立词条 (初始过滤 361 条, 见附录 8),
    并校验所有重定向目标 100% 存在、无中转、无死链.
 
@@ -203,7 +226,7 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   快速菜单后, 实际带锚点释义区 16,860 处).
 - `dictionary/entries-jumps/lexical_units.txt`: 14,786 张直达卡片 (15,330 条跳转行,
   其中 15,312 条带释义或 gloss)
-- `dictionary/entries-links/lexical_unit_links.txt`: 10,650 条重定向别名
+- `dictionary/entries-links/lexical_unit_links.txt`: 10,646 条重定向别名
 
 【核心设计】
 - 采用“先清洗做卡片词头, 再展开括号/斜杠/简写做 `@@@LINK=` 别名”的架构:
@@ -245,7 +268,7 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
 - 提取工具: `tools/generate_collocations.py`
 - `dictionary/entries-jumps/collocations.txt`: 6,706 张直达卡片 (全部 6,869 条跳转行
   均附带释义或 gloss)
-- `dictionary/entries-links/collocation_links.txt`: 13,526 条重定向别名
+- `dictionary/entries-links/collocation_links.txt`: 13,516 条重定向别名
 
 【提取与过滤规则】
 1. 剥离内嵌与紧邻的标签 span, 修复孤立的未配对括号, 定位最近前置 sense anchor.

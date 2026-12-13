@@ -11695,9 +11695,6 @@ full-timer
 fun-loving
 @@@LINK=peace-loving/fun-loving/home-loving
 </>
-funeral parlour
-@@@LINK=ice-cream/funeral/tattoo parlour
-</>
 funny old bird
 @@@LINK=wise/wily/funny/weird old bird
 </>
@@ -13041,9 +13038,6 @@ good girl
 </>
 good God almighty
 @@@LINK=God/oh my God/good God almighty
-</>
-good heavens
-@@@LINK=good grief/God/Lord/heavens/gracious
 </>
 good idea
 @@@LINK=that's a good idea/point/question
@@ -22012,9 +22006,6 @@ poach on preserve
 poach on territory
 @@@LINK=poach on territory/preserve
 </>
-pocket-size
-@@@LINK=large-sized/medium-sized/pocket-size
-</>
 point a finger at
 @@@LINK=point the/a finger at
 </>
@@ -27747,9 +27738,6 @@ the hell
 </>
 the higher reaches of
 @@@LINK=the higher/lower reaches of
-</>
-the Holy Trinity
-@@@LINK=the Trinity
 </>
 the home stretch
 @@@LINK=the home/final stretch

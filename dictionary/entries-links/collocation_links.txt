@@ -5887,9 +5887,6 @@ bus ride
 bus route
 @@@LINK=bus/air/shipping route
 </>
-bus terminal
-@@@LINK=ferry/bus terminal
-</>
 bus trip
 @@@LINK=coach/boat/bus trip
 </>
@@ -7275,9 +7272,6 @@ closely guarded
 </>
 closely interwoven
 @@@LINK=closely/inextricably/tightly interwoven
-</>
-closely knit
-@@@LINK=closely/tightly knit
 </>
 closely monitored
 @@@LINK=closely controlled/guarded/monitored
@@ -12687,9 +12681,6 @@ fairly simple
 </>
 fairly straightforward
 @@@LINK=relatively/quite/fairly straightforward
-</>
-fairy story
-@@@LINK=fairy/ghost/love story
 </>
 fake fur
 @@@LINK=imitation/fake/artificial fur
@@ -20506,9 +20497,6 @@ kitchen surface
 kitchen tap
 @@@LINK=kitchen/bath/garden tap
 </>
-kitchen towel
-@@@LINK=bath/beach/kitchen towel
-</>
 kitchen wall
 @@@LINK=bedroom/kitchen wall
 </>
@@ -23325,9 +23313,6 @@ means of transportation
 </>
 measure in terms of
 @@@LINK=describe/measure/evaluate in terms of
-</>
-measuring cup
-@@@LINK=measuring jug/cup/tape
 </>
 meat ration
 @@@LINK=food/clothes/meat ration
@@ -30625,9 +30610,6 @@ satanic rite
 satanic ritual
 @@@LINK=satanic ritual/cult/rite
 </>
-satellite TV
-@@@LINK=cable/satellite TV
-</>
 satisfactory answer
 @@@LINK=satisfactory explanation/answer
 </>
@@ -30894,9 +30876,6 @@ scientific writing
 </>
 scientifically unsound
 @@@LINK=ideologically/scientifically/ecologically unsound
-</>
-scorching hot
-@@@LINK=scorching/baking/roasting hot
 </>
 score a goal
 @@@LINK=score a goal/point/run
@@ -32698,9 +32677,6 @@ so tired
 so would Peter
 @@@LINK=so do I/so is he/so would Peter
 </>
-soaking wet
-@@@LINK=soaking/dripping/sopping wet
-</>
 social awareness
 @@@LINK=environmental/political/social awareness
 </>
@@ -32931,9 +32907,6 @@ somewhere different
 </>
 somewhere safe
 @@@LINK=somewhere safe/different
-</>
-sopping wet
-@@@LINK=soaking/dripping/sopping wet
 </>
 sordid affair
 @@@LINK=sordid business/affair/story
@@ -39576,9 +39549,6 @@ weather holds
 </>
 weather holds out
 @@@LINK=weather/luck holds out
-</>
-wedding gown
-@@@LINK=wedding/evening/ball gown
 </>
 wedding guests
 @@@LINK=dinner/wedding guests

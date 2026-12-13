@@ -8,6 +8,9 @@ import sys
 sys.path.insert(0, str(ROOT / 'tools'))
 from dictionary_tools import split_dictionary
 from build_dictionary import build_dictionary
+from content_test_source import source_for
+from generate_lexical_units import PLACEHOLDER_RE, to_canonical_key
+from lookup_keys import auxiliary_records
 
 class VariantsLookupTests(unittest.TestCase):
     def setUp(self):
@@ -46,7 +49,13 @@ class VariantsLookupTests(unittest.TestCase):
             'blank check': 'blank cheque',
             'labor camp': 'labour camp',
             'façade': 'facade',
-            'résumé': 'resume',
+            'aluminum': 'aluminium',
+            'immobilise': 'immobilize',
+            '800 line': '800 number',
+            'toll-free number': '800 number',
+            "Brewer's Dictionary of Phrase and Fable": "Brewer's",
+            'misbehavior': 'misbehaviour',
+            'the Olympics': 'Olympic Games',
         }
         for var, tgt in expected.items():
             self.assertIn(var, mapping, f'Missing expected variant: {var}')
@@ -55,6 +64,110 @@ class VariantsLookupTests(unittest.TestCase):
         self.assertEqual(lookup_key('cell phone'), lookup_key('cellphone'))
         self.assertIn('cellphone', self.all_keys)
         self.assertNotIn('cell phone', mapping)
+
+    def test_ladybug_opens_the_insect_entry(self):
+        project = self.manifest_path.parent
+        cards = dict(auxiliary_records(project / 'entries-jumps/spelling_variants.txt'))
+        anchor = '6504937708254a64972bf4d4ccdfcc9d_ladybird'
+        self.assertIn('ladybug', cards)
+        self.assertIn(f'entry://ladybird#{anchor}"', cards['ladybug'])
+        self.assertEqual(cards['ladybug'].count('<div class="refline">'), 1)
+        trademark, insect = source_for(project).bodies('ladybird')
+        self.assertIn(' trademark</span>', trademark)
+        self.assertNotIn(f'name="{anchor}"', trademark)
+        self.assertIn(f'name="{anchor}"', insect)
+        self.assertIn('<span class="lexvar">la‧dy‧bug</span>', insect)
+
+    def test_sense_geo_variants_open_the_sense(self):
+        project = self.manifest_path.parent
+        cards = dict(auxiliary_records(project / 'entries-jumps/spelling_variants.txt'))
+        for key, host, anchor in (
+            ('air out', 'air',
+             '6504937708254a64972bf4d4ccdfcc9d_air_2_s3'),
+            ('air out', 'air',
+             '6504937708254a64972bf4d4ccdfcc9d_air_2_s4'),
+            ('be of two minds', 'two',
+             '6504937708254a64972bf4d4ccdfcc9d_two_s17'),
+            ('coin purse', 'purse',
+             '6504937708254a64972bf4d4ccdfcc9d_purse_1_s1'),
+            ('studio flat', 'studio',
+             '6504937708254a64972bf4d4ccdfcc9d_studio_s5'),
+            ('studio apartment', 'studio',
+             '6504937708254a64972bf4d4ccdfcc9d_studio_s5'),
+        ):
+            self.assertIn(key, cards)
+            self.assertIn(f'entry://{host}#{anchor}"', cards[key])
+            bodies = source_for(project).bodies(host)
+            self.assertTrue(any(f'name="{anchor}"' in b for b in bodies),
+                            f'anchor {anchor} missing from {host} body')
+        self.assertNotIn('air something out', cards)
+        self.assertNotIn('be of two minds (about something)', cards)
+
+    def test_variants_open_their_homograph_blocks(self):
+        project = self.manifest_path.parent
+        cards = dict(auxiliary_records(project / 'entries-jumps/spelling_variants.txt'))
+        redirects = self.parse_variants()
+        for alias, target, block, field in (
+            ('fur up', 'fur', 'fur_2', '<span class="lexvar"> fur up</span>'),
+            ('auction off', 'auction', 'auction_2', '<span class="lexvar"> auction off</span>'),
+            ('résumé', 'resume', 'resume_2', '<span class="orthvar">résumé</span>'),
+            ('louver', 'louvre', 'louvre', '<span class="orthvar">louver</span>'),
+        ):
+            with self.subTest(alias=alias):
+                anchor = f'6504937708254a64972bf4d4ccdfcc9d_{block}'
+                self.assertNotIn(alias, redirects)
+                self.assertIn(f'entry://{target}#{anchor}"', cards.get(alias, ''))
+                heads = [
+                    body.split(f'name="{anchor}"', 1)[1].split('<span class="buttons">', 1)[0]
+                    for body in source_for(project).bodies(target)
+                    if f'name="{anchor}"' in body
+                ]
+                self.assertTrue(any(field in head for head in heads))
+
+        self.assertEqual(redirects.get('ax'), 'axe')
+
+    def test_feature_one_uses_normalized_placeholder_keys(self):
+        project = self.manifest_path.parent
+        cards = dict(auxiliary_records(project / 'entries-jumps/spelling_variants.txt'))
+        redirects = self.parse_variants()
+        for key in cards.keys() | redirects.keys():
+            if PLACEHOLDER_RE.search(key):
+                self.assertEqual(key, to_canonical_key(key))
+
+        self.assertIn('entry://model#', cards.get('model after', ''))
+        self.assertIn('model yourself after somebody', cards['model after'])
+        self.assertIn('entry://rub#', cards.get('rub elbows with', ''))
+        self.assertEqual(redirects.get('rub elbows'), 'rub elbows with')
+
+        modal = 'entry://have#6504937708254a64972bf4d4ccdfcc9d_LDOCE6_have_3'
+        collisions = dict(auxiliary_records(project / 'entries-jumps/lookup_collisions.txt'))
+        lexical_cards = dict(auxiliary_records(project / 'entries-jumps/lexical_units.txt'))
+        lexical_links = dict(auxiliary_records(project / 'entries-links/lexical_unit_links.txt'))
+        self.assertIn(modal, collisions['have to do'])
+        self.assertIn(modal, lexical_cards['have to'])
+        self.assertEqual(lexical_links['have got to do'], '@@@LINK=have to')
+
+    def test_lexical_variant_collisions_preserve_both_destinations(self):
+        project = self.manifest_path.parent
+        variants = dict(auxiliary_records(project / 'entries-jumps/spelling_variants.txt'))
+        collocations = dict(auxiliary_records(project / 'entries-jumps/collocations.txt'))
+        self.assertIn('public transportation', collocations)
+        self.assertIn('entry://public#', collocations['public transportation'])
+        self.assertIn('public transportation', variants)
+        self.assertIn('entry://public transport#', variants['public transportation'])
+
+        self.assertIn('measuring cup', variants)
+        cup = variants['measuring cup']
+        self.assertIn('entry://measuring jug#', cup)
+        for line in collocations['measuring jug/cup/tape'].splitlines():
+            if line.startswith('<div class="refline">'):
+                self.assertIn(line, cup)
+        links = dict(auxiliary_records(project / 'entries-links/collocation_links.txt'))
+        self.assertNotIn('measuring cup', links)
+
+        self.assertIn('the Met', variants)
+        self.assertIn('entry://Metropolitan Museum of Art#', variants['the Met'])
+        self.assertIn('entry://Metropolitan Opera#', variants['the Met'])
 
     def test_all_targets_exist_in_manifest(self):
         mapping = self.parse_variants()

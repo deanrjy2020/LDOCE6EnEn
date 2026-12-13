@@ -28,6 +28,8 @@ sys.path.insert(0, str(ROOT / 'tools'))
 
 import generate_collocations as gc
 import generate_lexical_units as glu
+from content_test_source import source_for
+from lookup_keys import auxiliary_records
 
 
 def _strip_tags(html):
@@ -484,20 +486,23 @@ class TopCommitFileContentTests(unittest.TestCase):
         for key in self.links:
             self.assertNotIn('&amp;', key, f'Raw entity left in link key: {key!r}')
 
-    def test_class_e_aliases_removed(self):
-        variant = {}
-        for rec in (ROOT / 'dictionary/entries-links' / 'spelling_variant_links.txt').read_text(
-                encoding='utf-8').split('</>\n'):
-            if rec.strip():
-                key, body = rec.split('\n', 1)
-                variant[key.strip()] = body.strip()
-        # Class E: confirmed not spelling variants — the alias word is absent
-        # from the target entry (narky/irritable vs narked; non-unionized vs
-        # non-union; unchanged only as the opposite of 'changed' in the
-        # unchanging Word Family box).
-        for alias in ('narky', 'non-unionized', 'unchanged'):
+    def test_class_e_aliases_have_headword_orthvar_evidence(self):
+        project = ROOT / 'dictionary'
+        variants = dict(auxiliary_records(project / 'entries-links/spelling_variant_links.txt'))
+        for alias, target, orthvar in (
+            ('narky', 'narked', ' nark‧y'),
+            ('non-unionized', 'non-union', ' ˌnon-ˈunionized'),
+            ('unchanged', 'unchanging', ' un‧changed'),
+        ):
             with self.subTest(alias=alias):
-                self.assertTrue(alias not in variant, f'Alias still in spelling_variant_links.txt: {alias!r}')
+                self.assertEqual(variants.get(alias), f'@@@LINK={target}')
+                headings = (
+                    head.split('<span class="buttons">', 1)[0]
+                    for body in source_for(project).bodies(target)
+                    for head in body.split('<span class="entryhead">')[1:]
+                )
+                self.assertTrue(any(f'<span class="orthvar">{orthvar}</span>' in head
+                                    for head in headings))
 
     def test_suspect_f1_aliases_kept_as_listed_orthvars(self):
         # S-9–S-16 overturned on evidence: each alias word IS listed in the
@@ -520,12 +525,19 @@ class TopCommitFileContentTests(unittest.TestCase):
             if rec.strip():
                 key, body = rec.split('\n', 1)
                 variant[key.strip()] = body.strip()
-        for alias in ('pedigreed', 'whitening', 'discontentment', 'fanfiction',
-                      'Colonel Blimp', 'pleasure craft', 'streetlamp',
+        for alias in ('whitening', 'discontentment', 'fanfiction',
+                      'pleasure craft', 'streetlamp',
                       'teething problems'):
             with self.subTest(alias=alias):
                 self.assertTrue(alias in variant,
                                 f'Listed orthvar alias missing from spelling_variant_links.txt: {alias!r}')
+        cards = dict(auxiliary_records(ROOT / 'dictionary/entries-jumps/spelling_variants.txt'))
+        for alias, href in (
+            ('pedigreed', 'entry://pedigree#6504937708254a64972bf4d4ccdfcc9d_pedigree_2'),
+            ('Colonel Blimp', 'entry://Blimp#6504937708254a64972bf4d4ccdfcc9d_blimp_1'),
+        ):
+            self.assertNotIn(alias, variant)
+            self.assertIn(f'{href}"', cards.get(alias, ''))
 
     def test_class_f_branches_reachable(self):
         for branch in ('10-denier', '15-denier', '20-denier',

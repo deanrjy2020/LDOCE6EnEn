@@ -1,32 +1,86 @@
+-cracy
+@@@LINK=-ocracy
+</>
 -ency
 @@@LINK=-ancy
+</>
+-ry
+@@@LINK=-ery
 </>
 11-plus
 @@@LINK=eleven-plus
 </>
+12-step
+@@@LINK=Twelve Step
+</>
+12-step program
+@@@LINK=Twelve Step
+</>
 20/20
 @@@LINK=twenty-twenty
+</>
+2000 Guineas
+@@@LINK=Two Thousand Guineas
+</>
+2004 Indian Ocean Earthquake
+@@@LINK=Asian Tsunami
+</>
+24–7
+@@@LINK=twenty-four seven
+</>
+527 group
+@@@LINK=527
 </>
 5th Avenue
 @@@LINK=Fifth Avenue
 </>
+800 line
+@@@LINK=800 number
+</>
+abbrev.
+@@@LINK=abbr.
+</>
+about-turn
+@@@LINK=about-face
+</>
 absinthe
 @@@LINK=absinth
+</>
+abut on
+@@@LINK=abut
+</>
+acai
+@@@LINK=acai berry
 </>
 accessorise
 @@@LINK=accessorize
 </>
+acclimate
+@@@LINK=acclimatize
+</>
 acclimatise
 @@@LINK=acclimatize
+</>
+accouterments
+@@@LINK=accoutrements
 </>
 acknowledgment
 @@@LINK=acknowledgement
 </>
+active duty
+@@@LINK=active service
+</>
 actualise
 @@@LINK=actualize
 </>
+adaption
+@@@LINK=adaptation
+</>
 adaptor
 @@@LINK=adapter
+</>
+Addis Abeba
+@@@LINK=Addis Ababa
 </>
 adrenaline
 @@@LINK=adrenalin
@@ -40,6 +94,12 @@ adz
 aerogram
 @@@LINK=aerogramme
 </>
+aforesaid
+@@@LINK=aforementioned
+</>
+afterward
+@@@LINK=afterwards
+</>
 aggrandisement
 @@@LINK=aggrandizement
 </>
@@ -49,14 +109,23 @@ agonise
 agonised
 @@@LINK=agonized
 </>
-agonising
-@@@LINK=agonizing
-</>
 agrotourism
 @@@LINK=agritourism
 </>
 al-Qaida
 @@@LINK=al-Qaeda
+</>
+Alice's Adventures in Wonderland
+@@@LINK=Alice in Wonderland
+</>
+all-terrain board
+@@@LINK=mountain board
+</>
+Allhallowmas
+@@@LINK=All Hallows' Day
+</>
+Allhallows
+@@@LINK=All Hallows' Day
 </>
 Alma-Ata
 @@@LINK=Almaty
@@ -64,8 +133,26 @@ Alma-Ata
 almanack
 @@@LINK=almanac
 </>
+alphabetic
+@@@LINK=alphabetical
+</>
 alphabetise
 @@@LINK=alphabetize
+</>
+alphanumerical
+@@@LINK=alphanumeric
+</>
+aluminum
+@@@LINK=aluminium
+</>
+Alzheimer's
+@@@LINK=Alzheimer's disease
+</>
+Americanise
+@@@LINK=Americanize
+</>
+amongst
+@@@LINK=among
 </>
 amortise
 @@@LINK=amortize
@@ -76,14 +163,32 @@ amphitheater
 ampule
 @@@LINK=ampoule
 </>
+anaesthetise
+@@@LINK=anaesthetize
+</>
 analog
 @@@LINK=analogue
+</>
+analytic
+@@@LINK=analytical
+</>
+anchorman
+@@@LINK=anchorperson
+</>
+anchorwoman
+@@@LINK=anchorperson
 </>
 aneurism
 @@@LINK=aneurysm
 </>
+Anglepoise lamp
+@@@LINK=Anglepoise
+</>
 anglicise
 @@@LINK=anglicize
+</>
+Animal, Vegetable or Mineral
+@@@LINK=twenty questions
 </>
 annualised
 @@@LINK=annualized
@@ -91,11 +196,29 @@ annualised
 anonymise
 @@@LINK=anonymize
 </>
+anorexia nervosa
+@@@LINK=anorexia
+</>
+answerphone
+@@@LINK=answering machine
+</>
 antagonise
 @@@LINK=antagonize
 </>
 anti-globalisation
 @@@LINK=anti-globalization
+</>
+anti-virus program
+@@@LINK=anti-virus software
+</>
+antithetic
+@@@LINK=antithetical
+</>
+apartment building
+@@@LINK=apartment block
+</>
+apartment house
+@@@LINK=apartment block
 </>
 apologise
 @@@LINK=apologize
@@ -108,6 +231,9 @@ appetiser
 </>
 appetising
 @@@LINK=appetizing
+</>
+Aran sweater
+@@@LINK=Aran jumper
 </>
 arbor
 @@@LINK=arbour
@@ -130,6 +256,12 @@ armorer
 armory
 @@@LINK=armoury
 </>
+artsy
+@@@LINK=arty
+</>
+artsy-fartsy
+@@@LINK=arty-farty
+</>
 ascendency
 @@@LINK=ascendancy
 </>
@@ -139,8 +271,23 @@ ascendent
 Ashgabad
 @@@LINK=Ashgabat
 </>
+Asperger's
+@@@LINK=Asperger's syndrome
+</>
+associate degree
+@@@LINK=Associate of Arts
+</>
 assuming that
 @@@LINK=assuming
+</>
+asymmetric
+@@@LINK=asymmetrical
+</>
+Athene
+@@@LINK=Athena
+</>
+atom bomb
+@@@LINK=atomic bomb
 </>
 atomise
 @@@LINK=atomize
@@ -148,8 +295,11 @@ atomise
 atomiser
 @@@LINK=atomizer
 </>
-aunty
-@@@LINK=auntie
+attention-deficit syndrome
+@@@LINK=attention-deficit hyperactivity disorder
+</>
+Attila the Hun
+@@@LINK=Attila
 </>
 Aurungzeb
 @@@LINK=Aurangzeb
@@ -163,8 +313,20 @@ authorisation
 authorise
 @@@LINK=authorize
 </>
+autodialer
+@@@LINK=autodialler
+</>
 Avallon
 @@@LINK=Avalon
+</>
+avian influenza
+@@@LINK=avian flu
+</>
+aviators
+@@@LINK=aviator sunglasses
+</>
+avocado pear
+@@@LINK=avocado
 </>
 ax
 @@@LINK=axe
@@ -172,20 +334,38 @@ ax
 B & B
 @@@LINK=B and B
 </>
+baby father
+@@@LINK=baby daddy
+</>
 babyccino
 @@@LINK=babycino
 </>
 baddy
 @@@LINK=baddie
 </>
+baggage claim
+@@@LINK=baggage reclaim
+</>
 Bahrein
 @@@LINK=Bahrain
+</>
+Bailey's Irish Cream
+@@@LINK=Bailey's
+</>
+Baja
+@@@LINK=Baja California
 </>
 Baky
 @@@LINK=Baku
 </>
+balaclava helmet
+@@@LINK=balaclava
+</>
 balkanisation
 @@@LINK=balkanization
+</>
+ballpoint pen
+@@@LINK=ballpoint
 </>
 bandana
 @@@LINK=bandanna
@@ -193,26 +373,83 @@ bandana
 banoffee pie
 @@@LINK=banoffi pie
 </>
+banquet room
+@@@LINK=banqueting hall
+</>
 baptise
 @@@LINK=baptize
 </>
 barbeque
 @@@LINK=barbecue
 </>
+Barbour jacket
+@@@LINK=Barbour
+</>
+Barclays
+@@@LINK=Barclays Bank
+</>
+bare-arsed
+@@@LINK=bare-assed
+</>
+bare-footed
+@@@LINK=barefoot
+</>
+bargaining counter
+@@@LINK=bargaining chip
+</>
+bargeman
+@@@LINK=bargee
+</>
+barkeep
+@@@LINK=barkeeper
+</>
+barking
+@@@LINK=barking mad
+</>
+basketwork
+@@@LINK=basketry
+</>
+basset hound
+@@@LINK=basset
+</>
 bastardise
 @@@LINK=bastardize
+</>
+battle fatigues
+@@@LINK=battledress
 </>
 battleax
 @@@LINK=battleaxe
 </>
+battleground
+@@@LINK=battlefield
+</>
 battleship gray
 @@@LINK=battleship grey
+</>
+beauty shop
+@@@LINK=beauty salon
+</>
+bedroom suburb
+@@@LINK=bedroom community
+</>
+bedsitter
+@@@LINK=bedsit
+</>
+bedsitting room
+@@@LINK=bedsit
+</>
+beer gut
+@@@LINK=beer belly
 </>
 behavior
 @@@LINK=behaviour
 </>
 behaviorism
 @@@LINK=behaviourism
+</>
+behoove
+@@@LINK=behove
 </>
 bejeweled
 @@@LINK=bejewelled
@@ -226,29 +463,119 @@ Bermudas
 Berne
 @@@LINK=Bern
 </>
+Beyoncé
+@@@LINK=Knowles, Beyonce
+</>
 bhajee
 @@@LINK=bhaji
+</>
+biassed
+@@@LINK=biased
+</>
+bicarb
+@@@LINK=bicarbonate of soda
+</>
+bicarbonate
+@@@LINK=bicarbonate of soda
+</>
+billycan
+@@@LINK=billy
+</>
+biodiversity prospecting
+@@@LINK=bioprospecting
+</>
+biotech
+@@@LINK=biotechnology
 </>
 bitching
 @@@LINK=bitchin
 </>
+bite-size
+@@@LINK=bite-sized
+</>
+Black Forest Cake
+@@@LINK=Black Forest Gateau
+</>
+black swan event
+@@@LINK=black swan
+</>
+black-eyed pea
+@@@LINK=black-eyed bean
+</>
 blank check
 @@@LINK=blank cheque
+</>
+blare out
+@@@LINK=blare
+</>
+bleary-eyed
+@@@LINK=bleary
+</>
+bleeding heart liberal
+@@@LINK=bleeding heart
+</>
+bling bling
+@@@LINK=bling
 </>
 blokeish
 @@@LINK=blokish
 </>
+blood relative
+@@@LINK=blood relation
+</>
+blub
+@@@LINK=blubber
+</>
+blue riband
+@@@LINK=blue ribbon
+</>
 bobby sox
 @@@LINK=bobby socks
+</>
+bobsled
+@@@LINK=bobsleigh
+</>
+bodge up
+@@@LINK=bodge
+</>
+body dysmorphia
+@@@LINK=body dysmorphic disorder
+</>
+Bognor
+@@@LINK=Bognor Regis
 </>
 bolshy
 @@@LINK=bolshie
 </>
+bolster up
+@@@LINK=bolster
+</>
+bon viveur
+@@@LINK=bon vivant
+</>
+bongo drums
+@@@LINK=bongos
+</>
+booster chair
+@@@LINK=booster seat
+</>
+booster cushion
+@@@LINK=booster seat
+</>
 bootie
 @@@LINK=bootee
 </>
+Bosnia-Herzegovina
+@@@LINK=Bosnia and Herzegovina
+</>
 bowdlerise
 @@@LINK=bowdlerize
+</>
+Brahmin
+@@@LINK=Brahman
+</>
+breakdown lorry
+@@@LINK=breakdown truck
 </>
 breathalyse
 @@@LINK=breathalyze
@@ -256,14 +583,65 @@ breathalyse
 Breathalyser
 @@@LINK=Breathalyzer
 </>
+breathing room
+@@@LINK=breathing space
+</>
+breech delivery
+@@@LINK=breech birth
+</>
+Brewer's Dictionary of Phrase and Fable
+@@@LINK=Brewer's
+</>
+brickie
+@@@LINK=bricklayer
+</>
+bridge loan
+@@@LINK=bridging loan
+</>
+bridleway
+@@@LINK=bridle path
+</>
+brinksmanship
+@@@LINK=brinkmanship
+</>
+Brown decision
+@@@LINK=Brown v. Board of Education of Topeka
+</>
+Brown vs Board
+@@@LINK=Brown v. Board of Education of Topeka
+</>
+Brownie Guides
+@@@LINK=Brownies
+</>
 Brueghel
 @@@LINK=Bruegel, Pieter
 </>
 brutalise
 @@@LINK=brutalize
 </>
+bubble pack
+@@@LINK=bubble wrap
+</>
+bulgar wheat
+@@@LINK=bulgur wheat
+</>
+bull mastiff
+@@@LINK=mastiff
+</>
+bunny rabbit
+@@@LINK=bunny
+</>
 buret
 @@@LINK=burette
+</>
+burkini
+@@@LINK=Burqini
+</>
+buy to let
+@@@LINK=buy to rent
+</>
+bye-election
+@@@LINK=by-election
 </>
 Bâle
 @@@LINK=Basel
@@ -277,8 +655,14 @@ cable TV
 Caernarvon
 @@@LINK=Caernarfon
 </>
+caesarean section
+@@@LINK=caesarean
+</>
 call center
 @@@LINK=call centre
+</>
+caller ID
+@@@LINK=caller display
 </>
 Cameroun
 @@@LINK=Cameroon
@@ -286,8 +670,17 @@ Cameroun
 canalise
 @@@LINK=canalize
 </>
+candelabrum
+@@@LINK=candelabra
+</>
+candidature
+@@@LINK=candidacy
+</>
 candor
 @@@LINK=candour
+</>
+canker sore
+@@@LINK=mouth ulcer
 </>
 cannibalise
 @@@LINK=cannibalize
@@ -297,6 +690,9 @@ canonise
 </>
 cantaloupe
 @@@LINK=cantaloup
+</>
+canyoneering
+@@@LINK=canyoning
 </>
 capitalise
 @@@LINK=capitalize
@@ -310,6 +706,21 @@ carbonise
 carburetor
 @@@LINK=carburettor
 </>
+cardigan sweater
+@@@LINK=cardigan
+</>
+cardsharp
+@@@LINK=cardshark
+</>
+careers adviser
+@@@LINK=careers officer
+</>
+Carry On movie
+@@@LINK=Carry On film
+</>
+casement window
+@@@LINK=casement
+</>
 casualisation
 @@@LINK=casualization
 </>
@@ -322,11 +733,29 @@ catastrophise
 categorise
 @@@LINK=categorize
 </>
+Catherine II
+@@@LINK=Catherine the Great
+</>
+cattle auction
+@@@LINK=cattle market
+</>
+cattle guard
+@@@LINK=cattle grid
+</>
+Caucasia
+@@@LINK=Caucasus
+</>
 cauterise
 @@@LINK=cauterize
 </>
 caviare
 @@@LINK=caviar
+</>
+celiac disease
+@@@LINK=coeliac disease
+</>
+centennial
+@@@LINK=centenary
 </>
 center forward
 @@@LINK=centre forward
@@ -352,8 +781,23 @@ centimeter
 centralise
 @@@LINK=centralize
 </>
+cerulean blue
+@@@LINK=cerulean
+</>
+cha-cha-cha
+@@@LINK=cha-cha
+</>
+Chairman Mao
+@@@LINK=Mao Zedong
+</>
+channel hopping
+@@@LINK=channel surfing
+</>
 channeling
 @@@LINK=channelling
+</>
+chantry chapel
+@@@LINK=chantry
 </>
 chaperon
 @@@LINK=chaperone
@@ -361,11 +805,29 @@ chaperon
 characterisation
 @@@LINK=characterization
 </>
+Charles de Gaulle
+@@@LINK=Charles de Gaulle Airport
+</>
+cheque guarantee card
+@@@LINK=cheque card
+</>
+chesspiece
+@@@LINK=chessman
+</>
 chili powder
 @@@LINK=chilli powder
 </>
+chillout
+@@@LINK=chillout music
+</>
+chillout room
+@@@LINK=chill room
+</>
 chiminea
 @@@LINK=chimenea
+</>
+chimp
+@@@LINK=chimpanzee
 </>
 Chinese checkers
 @@@LINK=Chinese chequers
@@ -373,8 +835,20 @@ Chinese checkers
 Chinky
 @@@LINK=Chinkie
 </>
+chippie
+@@@LINK=chip shop
+</>
+chippy
+@@@LINK=chip shop
+</>
 chiseled
 @@@LINK=chiselled
+</>
+chitlings
+@@@LINK=chitterlings
+</>
+chitlins
+@@@LINK=chitterlings
 </>
 chivy
 @@@LINK=chivvy
@@ -382,8 +856,20 @@ chivy
 Chlöe
 @@@LINK=Chloe
 </>
+choke collar
+@@@LINK=choke chain
+</>
 choosey
 @@@LINK=choosy
+</>
+chopping block
+@@@LINK=chopping board
+</>
+cigarette end
+@@@LINK=cigarette butt
+</>
+Citi
+@@@LINK=Citigroup
 </>
 civic center
 @@@LINK=civic centre
@@ -393,6 +879,9 @@ civies
 </>
 civil defense
 @@@LINK=civil defence
+</>
+civil liberties
+@@@LINK=civil liberty
 </>
 civilisation
 @@@LINK=civilization
@@ -409,20 +898,50 @@ clamor
 clangor
 @@@LINK=clangour
 </>
+class war
+@@@LINK=class struggle
+</>
+clinging
+@@@LINK=clingy
+</>
+cliquish
+@@@LINK=cliquey
+</>
+clog up
+@@@LINK=clog
+</>
+closed mouthed
+@@@LINK=close-mouthed
+</>
+clued-in
+@@@LINK=clued-up
+</>
+clutter up
+@@@LINK=clutter
+</>
+clutz
+@@@LINK=klutz
+</>
+coal pit
+@@@LINK=coal mine
+</>
 cognisance
 @@@LINK=cognizance
 </>
 cognisant
 @@@LINK=cognizant
 </>
+coherency
+@@@LINK=coherence
+</>
+coil up
+@@@LINK=coil
+</>
 collectible
 @@@LINK=collectable
 </>
 collectivise
 @@@LINK=collectivize
-</>
-Colonel Blimp
-@@@LINK=Blimp
 </>
 colonise
 @@@LINK=colonize
@@ -478,6 +997,12 @@ community center
 compartmentalise
 @@@LINK=compartmentalize
 </>
+compliments slip
+@@@LINK=compliment slip
+</>
+compost pile
+@@@LINK=compost heap
+</>
 computerise
 @@@LINK=computerize
 </>
@@ -487,17 +1012,41 @@ conceptualise
 coney
 @@@LINK=cony
 </>
+conflict diamond
+@@@LINK=blood diamond
+</>
 conjuror
 @@@LINK=conjurer
 </>
+conniption fit
+@@@LINK=conniption
+</>
+Constantine I
+@@@LINK=Constantine the Great
+</>
 contextualise
 @@@LINK=contextualize
+</>
+convalescent hospital
+@@@LINK=convalescent home
+</>
+convector heater
+@@@LINK=convector
 </>
 convertor
 @@@LINK=converter
 </>
 conveyer
 @@@LINK=conveyor
+</>
+Cornell University
+@@@LINK=Cornell
+</>
+cough medicine
+@@@LINK=cough mixture
+</>
+cough syrup
+@@@LINK=cough mixture
 </>
 councilor
 @@@LINK=councillor
@@ -508,14 +1057,38 @@ counseling
 counselor
 @@@LINK=counsellor
 </>
+county seat
+@@@LINK=county town
+</>
+cowardliness
+@@@LINK=cowardice
+</>
+crabways
+@@@LINK=crabwise
+</>
+cradle-snatcher
+@@@LINK=cradle-robber
+</>
+crematory
+@@@LINK=crematorium
+</>
+Cresseid
+@@@LINK=Cressida
+</>
 criminalise
 @@@LINK=criminalize
+</>
+crinkle up
+@@@LINK=crinkle
 </>
 criticise
 @@@LINK=criticize
 </>
 cross-fertilise
 @@@LINK=cross-fertilize
+</>
+crossword puzzle
+@@@LINK=crossword
 </>
 crystallise
 @@@LINK=crystallize
@@ -532,6 +1105,12 @@ crêpe
 cult of personality
 @@@LINK=personality cult
 </>
+curb crawler
+@@@LINK=kerb crawler
+</>
+curling iron
+@@@LINK=curling tongs
+</>
 curtsey
 @@@LINK=curtsy
 </>
@@ -541,14 +1120,50 @@ customisable
 customise
 @@@LINK=customize
 </>
+cut-rate
+@@@LINK=cut-price
+</>
+cyclical
+@@@LINK=cyclic
+</>
 czarism
 @@@LINK=tsarism
+</>
+Dada
+@@@LINK=Dadaism
+</>
+Dail Éireann
+@@@LINK=Dail
+</>
+Dakota
+@@@LINK=Sioux
+</>
+Dallas-Fort Worth International
+@@@LINK=Dallas-Fort Worth
+</>
+danger pay
+@@@LINK=danger money
+</>
+danse macabre
+@@@LINK=Dance of Death
 </>
 Daphnis and Chloë
 @@@LINK=Daphnis and Chloe
 </>
 dapple-gray
 @@@LINK=dapple-grey
+</>
+dating service
+@@@LINK=dating agency
+</>
+daylight savings
+@@@LINK=daylight saving time
+</>
+debit receipt
+@@@LINK=debit note
+</>
+Debrett
+@@@LINK=Debrett's
 </>
 decaff
 @@@LINK=decaf
@@ -564,6 +1179,9 @@ decolonise
 </>
 decriminalise
 @@@LINK=decriminalize
+</>
+deeply rooted
+@@@LINK=deep-rooted
 </>
 defense mechanism
 @@@LINK=defence mechanism
@@ -589,6 +1207,9 @@ demobilise
 democratise
 @@@LINK=democratize
 </>
+demoniac
+@@@LINK=demoniacal
+</>
 demoralise
 @@@LINK=demoralize
 </>
@@ -604,6 +1225,9 @@ departmentalise
 depoliticise
 @@@LINK=depoliticize
 </>
+deprecatory
+@@@LINK=deprecating
+</>
 deputise
 @@@LINK=deputize
 </>
@@ -616,8 +1240,17 @@ destabilise
 detention center
 @@@LINK=detention centre
 </>
+deviancy
+@@@LINK=deviance
+</>
 deviled
 @@@LINK=devilled
+</>
+devilry
+@@@LINK=devilment
+</>
+dialectics
+@@@LINK=dialectic
 </>
 dialog
 @@@LINK=dialogue
@@ -628,11 +1261,32 @@ dialog box
 diarrhea
 @@@LINK=diarrhoea
 </>
+diddlysquat
+@@@LINK=diddly
+</>
+diesel oil
+@@@LINK=diesel fuel
+</>
 dietitian
 @@@LINK=dietician
 </>
 digitise
 @@@LINK=digitize
+</>
+diminished capacity
+@@@LINK=diminished responsibility
+</>
+dimmer switch
+@@@LINK=dimmer
+</>
+dingbat
+@@@LINK=ding-a-ling
+</>
+dinner set
+@@@LINK=dinner service
+</>
+directory assistance
+@@@LINK=directory enquiries
 </>
 discontentment
 @@@LINK=discontent
@@ -652,14 +1306,47 @@ dishonorable
 dishonorable discharge
 @@@LINK=dishonourable discharge
 </>
+disjuncture
+@@@LINK=disjunction
+</>
 disorganised
 @@@LINK=disorganized
+</>
+disorientated
+@@@LINK=disoriented
+</>
+disorientating
+@@@LINK=disorienting
 </>
 distil
 @@@LINK=distill
 </>
+distressful
+@@@LINK=distressing
+</>
+Divali
+@@@LINK=Diwali
+</>
+DNA fingerprinting
+@@@LINK=DNA profiling
+</>
+Dogme 95
+@@@LINK=Dogma 95
+</>
 dolor
 @@@LINK=dolour
+</>
+doodad
+@@@LINK=doodah
+</>
+doodlebug
+@@@LINK=V-1
+</>
+doorstopper
+@@@LINK=doorstop
+</>
+dormer window
+@@@LINK=dormer
 </>
 Dostoevsky
 @@@LINK=Dostoyevsky, Fyodor
@@ -667,14 +1354,29 @@ Dostoevsky
 double-barreled
 @@@LINK=double-barrelled
 </>
+dovecote
+@@@LINK=dovecot
+</>
+Dr Faustus
+@@@LINK=Faust, Johann
+</>
 draftsmanship
 @@@LINK=draughtsmanship
 </>
 dramatise
 @@@LINK=dramatize
 </>
+drear
+@@@LINK=dreary
+</>
 drive-thru
 @@@LINK=drive-through
+</>
+driver's ed
+@@@LINK=driver's education
+</>
+drug rehab
+@@@LINK=drug rehabilitation
 </>
 Druse, the
 @@@LINK=Druze
@@ -694,17 +1396,68 @@ e-résumé
 economise
 @@@LINK=economize
 </>
+edgewise
+@@@LINK=edgeways
+</>
+Edinburgh International Festival of Music and Drama
+@@@LINK=Edinburgh Festival
+</>
 editorialise
 @@@LINK=editorialize
 </>
+educationist
+@@@LINK=educationalist
+</>
+Eire
+@@@LINK=Republic of Ireland
+</>
+ejection seat
+@@@LINK=ejector seat
+</>
+El Escurial
+@@@LINK=Escorial
+</>
+electoral roll
+@@@LINK=electoral register
+</>
+electric storm
+@@@LINK=electrical storm
+</>
+electronic fatigue
+@@@LINK=e-fatigue
+</>
+elevated railroad
+@@@LINK=elevated railway
+</>
+elliptic
+@@@LINK=elliptical
+</>
+Elstree Studios
+@@@LINK=Elstree
+</>
+embedded reporter
+@@@LINK=embedded journalist
+</>
 Emmental
 @@@LINK=Emmenthal
+</>
+Emmentaler
+@@@LINK=Emmenthal
+</>
+Emmenthaler
+@@@LINK=Emmenthal
+</>
+Emmy Award
+@@@LINK=Emmy
 </>
 empathise
 @@@LINK=empathize
 </>
 emphasise
 @@@LINK=emphasize
+</>
+Empire State
+@@@LINK=Empire State Building
 </>
 enamored
 @@@LINK=enamoured
@@ -733,6 +1486,9 @@ enrollment
 enthrall
 @@@LINK=enthral
 </>
+environment friendly
+@@@LINK=environmentally friendly
+</>
 epaulet
 @@@LINK=epaulette
 </>
@@ -745,38 +1501,74 @@ epilog
 epitomise
 @@@LINK=epitomize
 </>
+equal sign
+@@@LINK=equals sign
+</>
 equalise
 @@@LINK=equalize
 </>
 equaliser
 @@@LINK=equalizer
 </>
+Eriksson
+@@@LINK=Ericsson, Leif
+</>
 erode away
 @@@LINK=erode
+</>
+Escurial
+@@@LINK=Escorial
 </>
 Escurial, El
 @@@LINK=Escorial
 </>
+Ethelred the Unready
+@@@LINK=Ethelred II
+</>
 ethical audit
 @@@LINK=social audit
+</>
+Eton College
+@@@LINK=Eton
 </>
 eulogise
 @@@LINK=eulogize
 </>
+European Social Chapter
+@@@LINK=Social Chapter
+</>
+euthanase
+@@@LINK=euthanize
+</>
 evangelise
 @@@LINK=evangelize
+</>
+exclamation point
+@@@LINK=exclamation mark
 </>
 exorcise
 @@@LINK=exorcize
 </>
+expedience
+@@@LINK=expediency
+</>
 extemporise
 @@@LINK=extemporize
+</>
+extension cord
+@@@LINK=extension lead
 </>
 externalise
 @@@LINK=externalize
 </>
+extractor fan
+@@@LINK=extractor
+</>
 eyry
 @@@LINK=eyrie
+</>
+fabric conditioner
+@@@LINK=fabric softener
 </>
 faerie
 @@@LINK=faery
@@ -784,17 +1576,35 @@ faerie
 falling-off
 @@@LINK=fall-off
 </>
+fancy-schmancy
+@@@LINK=schmancy
+</>
 fanfiction
 @@@LINK=fanfic
 </>
 fantasise
 @@@LINK=fantasize
 </>
+fast breeder
+@@@LINK=fast breeder reactor
+</>
+fastening
+@@@LINK=fastener
+</>
 façade
 @@@LINK=facade
 </>
+feel like death warmed over
+@@@LINK=look like death warmed over
+</>
 fellow traveler
 @@@LINK=fellow traveller
+</>
+felt-tip
+@@@LINK=felt-tip pen
+</>
+felt-tipped pen
+@@@LINK=felt-tip pen
 </>
 feminise
 @@@LINK=feminize
@@ -805,23 +1615,56 @@ fertilise
 fervor
 @@@LINK=fervour
 </>
+feta
+@@@LINK=feta cheese
+</>
 fiber optics
 @@@LINK=fibre optics
 </>
 fictionalise
 @@@LINK=fictionalize
 </>
+figure eight
+@@@LINK=figure of eight
+</>
+filo pastry
+@@@LINK=filo
+</>
 finalise
 @@@LINK=finalize
+</>
+finance house
+@@@LINK=finance company
+</>
+finish line
+@@@LINK=finishing line
+</>
+fishing pole
+@@@LINK=fishing rod
+</>
+fishnet tights
+@@@LINK=fishnet stockings
+</>
+fishnets
+@@@LINK=fishnet stockings
+</>
+fist pound
+@@@LINK=fist bump
+</>
+five-and-dime
+@@@LINK=five-and-ten
+</>
+flambéed
+@@@LINK=flambe
+</>
+flame resistant
+@@@LINK=flameproof
 </>
 flavor
 @@@LINK=flavour
 </>
 flavored
 @@@LINK=flavoured
-</>
-flavorful
-@@@LINK=flavourful
 </>
 flavoring
 @@@LINK=flavouring
@@ -832,8 +1675,20 @@ fledgeling
 flesh-colored
 @@@LINK=flesh-coloured
 </>
+flextime
+@@@LINK=flexitime
+</>
+flinch away
+@@@LINK=flinch
+</>
+Flodden Field
+@@@LINK=Flodden
+</>
 floozie
 @@@LINK=floozy
+</>
+flow diagram
+@@@LINK=flow chart
 </>
 flunky
 @@@LINK=flunkey
@@ -841,23 +1696,59 @@ flunky
 focused
 @@@LINK=focussed
 </>
+fog light
+@@@LINK=fog lamp
+</>
 fogy
 @@@LINK=fogey
+</>
+follow-the-leader
+@@@LINK=follow-my-leader
+</>
+Folsom
+@@@LINK=Folsom Prison
 </>
 fool about
 @@@LINK=fool around
 </>
+foos
+@@@LINK=foosball
+</>
 forced labor
 @@@LINK=forced labour
+</>
+fork-lift
+@@@LINK=fork-lift truck
 </>
 fossilise
 @@@LINK=fossilize
 </>
+four-leaved clover
+@@@LINK=four-leaf clover
+</>
+four-poster
+@@@LINK=four-poster bed
+</>
 franchiser
 @@@LINK=franchisor
 </>
+Frankenstein foods
+@@@LINK=frankenfood
+</>
 fraternise
 @@@LINK=fraternize
+</>
+freebirthing
+@@@LINK=freebirth
+</>
+frumpish
+@@@LINK=frumpy
+</>
+FTSE 100
+@@@LINK=FTSE Index
+</>
+Fujiyama
+@@@LINK=Fuji, Mount
 </>
 fulfill
 @@@LINK=fulfil
@@ -868,17 +1759,41 @@ fulfillment
 full-color
 @@@LINK=full-colour
 </>
+furor
+@@@LINK=furore
+</>
+fussbudget
+@@@LINK=fusspot
+</>
 gallows humor
 @@@LINK=gallows humour
 </>
 galvanised
 @@@LINK=galvanized
 </>
+game console
+@@@LINK=games console
+</>
+game preserve
+@@@LINK=game reserve
+</>
 gaolbreak
 @@@LINK=jailbreak
 </>
+garbanzo bean
+@@@LINK=garbanzo
+</>
+Gatwick
+@@@LINK=Gatwick Airport
+</>
+geisha girl
+@@@LINK=geisha
+</>
 gelatine
 @@@LINK=gelatin
+</>
+general anesthetic
+@@@LINK=general anaesthetic
 </>
 generalisation
 @@@LINK=generalization
@@ -886,8 +1801,26 @@ generalisation
 generalised
 @@@LINK=generalized
 </>
+genetically engineered
+@@@LINK=genetically modified
+</>
+genitalia
+@@@LINK=genitals
+</>
 geographic
 @@@LINK=geographical
+</>
+geometrical
+@@@LINK=geometric
+</>
+ghettoise
+@@@LINK=ghettoize
+</>
+gift voucher
+@@@LINK=gift token
+</>
+ginger snap
+@@@LINK=ginger nut
 </>
 glamorise
 @@@LINK=glamorize
@@ -897,6 +1830,12 @@ globalisation
 </>
 globalise
 @@@LINK=globalize
+</>
+gloop
+@@@LINK=glop
+</>
+glove box
+@@@LINK=glove compartment
 </>
 glycaemic index
 @@@LINK=glycemic index
@@ -913,14 +1852,47 @@ God damn it
 goddam
 @@@LINK=goddamn
 </>
+goddamned
+@@@LINK=goddamn
+</>
+goldbricker
+@@@LINK=goldbrick
+</>
+GOM
+@@@LINK=Grand Old Man
+</>
 gonorrhoea
 @@@LINK=gonorrhea
+</>
+goody-two-shoes
+@@@LINK=goody-goody
+</>
+goof up
+@@@LINK=goof
+</>
+goofy foot
+@@@LINK=goofy footed
 </>
 gooly
 @@@LINK=goolie
 </>
+goosebumps
+@@@LINK=goose pimples
+</>
+gooseflesh
+@@@LINK=goose pimples
+</>
+Gotham City
+@@@LINK=Gotham
+</>
 grannie
 @@@LINK=granny
+</>
+graphics adapter
+@@@LINK=graphics card
+</>
+grappling hook
+@@@LINK=grappling iron
 </>
 gray market
 @@@LINK=grey market
@@ -934,6 +1906,15 @@ graying
 grayish
 @@@LINK=greyish
 </>
+greeting card
+@@@LINK=greetings card
+</>
+grizzly
+@@@LINK=grizzly bear
+</>
+ground troops
+@@@LINK=ground forces
+</>
 Groznyi
 @@@LINK=Grozny
 </>
@@ -946,17 +1927,53 @@ grueling
 Gujerati
 @@@LINK=Gujarati
 </>
+gushy
+@@@LINK=gushing
+</>
+Guy's Hospital
+@@@LINK=Guy's
+</>
 gynecology
 @@@LINK=gynaecology
+</>
+Hail Mary play
+@@@LINK=Hail Mary pass
 </>
 hairdrier
 @@@LINK=hairdryer
 </>
+hairpin turn
+@@@LINK=hairpin bend
+</>
 hajj
 @@@LINK=haj
 </>
+half cock
+@@@LINK=half cocked
+</>
+half-assed
+@@@LINK=half-arsed
+</>
+ham-handed
+@@@LINK=ham-fisted
+</>
+Hampton Court Palace
+@@@LINK=Hampton Court
+</>
+handlebar
+@@@LINK=handlebars
+</>
+handmaid
+@@@LINK=handmaiden
+</>
 hanky
 @@@LINK=hankie
+</>
+Hans Holbein the Younger
+@@@LINK=Holbein, Hans
+</>
+hansom cab
+@@@LINK=hansom
 </>
 harbor
 @@@LINK=harbour
@@ -964,32 +1981,116 @@ harbor
 hard labor
 @@@LINK=hard labour
 </>
+harem trousers
+@@@LINK=harem pants
+</>
+haricot bean
+@@@LINK=haricot
+</>
 harmonise
 @@@LINK=harmonize
+</>
+Harvard University
+@@@LINK=Harvard
+</>
+hauler
+@@@LINK=haulier
+</>
+HDL
+@@@LINK=good cholesterol
 </>
 health center
 @@@LINK=health centre
 </>
+heaping
+@@@LINK=heaped
+</>
+Heathrow
+@@@LINK=Heathrow Airport
+</>
+Heavens above!
+@@@LINK=Heavens!
+</>
+heavenwards
+@@@LINK=heavenward
+</>
+Heisman Memorial Trophy
+@@@LINK=Heisman Trophy
+</>
+helipad
+@@@LINK=helicopter pad
+</>
 helpmeet
 @@@LINK=helpmate
+</>
+henceforward
+@@@LINK=henceforth
+</>
+Henley
+@@@LINK=Henley Regatta
 </>
 Heracles
 @@@LINK=Herakles
 </>
+Hernando
+@@@LINK=Cortes, Hernan
+</>
+hesitance
+@@@LINK=hesitancy
+</>
+heterogenous
+@@@LINK=heterogeneous
+</>
+hex wrench
+@@@LINK=hex key
+</>
 hiccough
 @@@LINK=hiccup
+</>
+hide-and-go-seek
+@@@LINK=hide-and-seek
+</>
+Higgs particle
+@@@LINK=Higgs boson
 </>
 high flyer
 @@@LINK=high-flier
 </>
-hmm
-@@@LINK=hm
+Highland Gathering
+@@@LINK=Highland Games
+</>
+Himalaya
+@@@LINK=Himalayas
+</>
+hit-or-miss
+@@@LINK=hit-and-miss
+</>
+HMS Bounty
+@@@LINK=Bounty, The
+</>
+hobnail
+@@@LINK=hobnailed
+</>
+hoick up
+@@@LINK=hoick
+</>
+hoist up
+@@@LINK=hoist
+</>
+hollandaise sauce
+@@@LINK=hollandaise
+</>
+Holyrood House
+@@@LINK=Holyrood Palace
 </>
 homogenise
 @@@LINK=homogenize
 </>
 homogenised
 @@@LINK=homogenized
+</>
+homogenous
+@@@LINK=homogeneous
 </>
 honkie
 @@@LINK=honky
@@ -1000,14 +2101,26 @@ honor killing
 honorable mention
 @@@LINK=honourable mention
 </>
+horror film
+@@@LINK=horror movie
+</>
+horror-stricken
+@@@LINK=horror-struck
+</>
 horsy
 @@@LINK=horsey
 </>
 hospitalise
 @@@LINK=hospitalize
 </>
+hot flash
+@@@LINK=hot flush
+</>
 houmus
 @@@LINK=houmous
+</>
+housing development
+@@@LINK=housing estate
 </>
 humanise
 @@@LINK=humanize
@@ -1018,6 +2131,9 @@ humor
 humorless
 @@@LINK=humourless
 </>
+humpback bridge
+@@@LINK=hump-backed bridge
+</>
 humungous
 @@@LINK=humongous
 </>
@@ -1027,23 +2143,71 @@ hurrah
 hybridise
 @@@LINK=hybridize
 </>
+hymnal
+@@@LINK=hymn book
+</>
 hypothesise
 @@@LINK=hypothesize
+</>
+iambus
+@@@LINK=iamb
+</>
+ibidem
+@@@LINK=ibid
+</>
+identity fraud
+@@@LINK=identity theft
+</>
+ideograph
+@@@LINK=ideogram
+</>
+ideologist
+@@@LINK=ideologue
 </>
 idolise
 @@@LINK=idolize
 </>
+illegal alien
+@@@LINK=illegal immigrant
+</>
+illusive
+@@@LINK=illusory
+</>
+immobilise
+@@@LINK=immobilize
+</>
+immobiliser
+@@@LINK=immobilizer
+</>
+immortalise
+@@@LINK=immortalize
+</>
+imposter
+@@@LINK=impostor
+</>
 in-yer-face
 @@@LINK=in-your-face
 </>
+incentivise
+@@@LINK=incentivize
+</>
 individualised
 @@@LINK=individualized
+</>
+industrial park
+@@@LINK=industrial estate
 </>
 industrialisation
 @@@LINK=industrialization
 </>
 industrialised
 @@@LINK=industrialized
+</>
+ingrown
+@@@LINK=ingrowing
+</>
+insider dealing
+@@@LINK=insider trading
 </>
 installment
 @@@LINK=instalment
@@ -1057,8 +2221,17 @@ institutionalise
 institutionalised
 @@@LINK=institutionalized
 </>
+insurance agent
+@@@LINK=insurance broker
+</>
 intellectualise
 @@@LINK=intellectualize
+</>
+interdependency
+@@@LINK=interdependence
+</>
+Internal Revenue
+@@@LINK=Internal Revenue Service
 </>
 internalise
 @@@LINK=internalize
@@ -1066,14 +2239,26 @@ internalise
 internationalise
 @@@LINK=internationalize
 </>
+interrelation
+@@@LINK=interrelationship
+</>
 ionise
 @@@LINK=ionize
 </>
 ioniser
 @@@LINK=ionizer
 </>
+IP telephony
+@@@LINK=VoIP
+</>
 iron-gray
 @@@LINK=iron-grey
+</>
+ironical
+@@@LINK=ironic
+</>
+irrelevancy
+@@@LINK=irrelevance
 </>
 italicise
 @@@LINK=italicize
@@ -1081,8 +2266,20 @@ italicise
 itemise
 @@@LINK=itemize
 </>
+itty-bitty
+@@@LINK=itsy-bitsy
+</>
+Jack the Giant-killer
+@@@LINK=Jack and the Beanstalk
+</>
+Jackie Kennedy Onassis
+@@@LINK=Kennedy, Jackie
+</>
 Jafaikan
 @@@LINK=Jafaican
+</>
+jeopardise
+@@@LINK=jeopardize
 </>
 jeweled
 @@@LINK=jewelled
@@ -1092,6 +2289,24 @@ jeweler
 </>
 jewelry
 @@@LINK=jewellery
+</>
+Jiddah
+@@@LINK=Jedda
+</>
+jiff
+@@@LINK=jiffy
+</>
+jihadist
+@@@LINK=jihadi
+</>
+John Q. Public
+@@@LINK=Joe Public
+</>
+joky
+@@@LINK=jokey
+</>
+jollities
+@@@LINK=jollity
 </>
 JPG
 @@@LINK=JPEG
@@ -1105,17 +2320,41 @@ Judgement Day
 judgemental
 @@@LINK=judgmental
 </>
-karzi
-@@@LINK=karzy
+junior high
+@@@LINK=junior high school
+</>
+jury duty
+@@@LINK=jury service
+</>
+jut out
+@@@LINK=jut
 </>
 Katmandu
 @@@LINK=Kathmandu
 </>
+keg party
+@@@LINK=kegger
+</>
+Kennedy, Bobby
+@@@LINK=Kennedy, Robert Francis
+</>
+Kensington and Chelsea
+@@@LINK=Kensington
+</>
 kerosine
 @@@LINK=kerosene
 </>
+kewpie
+@@@LINK=kewpie doll
+</>
+kickflares
+@@@LINK=kickflare trousers
+</>
 kiddy
 @@@LINK=kiddie
+</>
+killer application
+@@@LINK=killer app
 </>
 kilogramme
 @@@LINK=kilogram
@@ -1123,8 +2362,32 @@ kilogramme
 kilometer
 @@@LINK=kilometre
 </>
+king-sized
+@@@LINK=king-size
+</>
+kitty litter
+@@@LINK=cat litter
+</>
+klepto
+@@@LINK=kleptomaniac
+</>
+knacker's
+@@@LINK=knackers' yard
+</>
+kneel down
+@@@LINK=kneel
+</>
+knobby
+@@@LINK=knobbly
+</>
+koala bear
+@@@LINK=koala
+</>
 Krakatua
 @@@LINK=Krakatoa
+</>
+Kronos
+@@@LINK=Cronus
 </>
 labor camp
 @@@LINK=labour camp
@@ -1134,6 +2397,12 @@ labor force
 </>
 labor market
 @@@LINK=labour market
+</>
+labor movement
+@@@LINK=labour movement
+</>
+labor relations
+@@@LINK=labour relations
 </>
 labor-intensive
 @@@LINK=labour-intensive
@@ -1150,6 +2419,9 @@ lackluster
 laddy
 @@@LINK=laddie
 </>
+Lady Di
+@@@LINK=Diana, Princess of Wales
+</>
 laisser-faire
 @@@LINK=laissez-faire
 </>
@@ -1159,14 +2431,38 @@ lambaste
 Lao-Tse
 @@@LINK=Lao-Tsu
 </>
+laptop computer
+@@@LINK=laptop
+</>
 largess
 @@@LINK=largesse
 </>
 lasagna
 @@@LINK=lasagne
 </>
+latticed window
+@@@LINK=lattice window
+</>
+laundrette
+@@@LINK=launderette
+</>
+Laundromat
+@@@LINK=launderette
+</>
+LDL
+@@@LINK=bad cholesterol
+</>
+leach out
+@@@LINK=leach
+</>
 leaf mold
 @@@LINK=leaf mould
+</>
+leastwise
+@@@LINK=leastways
+</>
+leavening
+@@@LINK=leaven
 </>
 left-of-center
 @@@LINK=left-of-centre
@@ -1177,11 +2473,20 @@ legitimise
 leitmotiv
 @@@LINK=leitmotif
 </>
+lengthways
+@@@LINK=lengthwise
+</>
+Les Miz
+@@@LINK=Les Miserables
+</>
 leukaemia
 @@@LINK=leukemia
 </>
 leveler
 @@@LINK=leveller
+</>
+ley line
+@@@LINK=ley
 </>
 libelous
 @@@LINK=libellous
@@ -1194,6 +2499,18 @@ licenced
 </>
 lichgate
 @@@LINK=lychgate
+</>
+life-sized
+@@@LINK=life-size
+</>
+light rail
+@@@LINK=light railway
+</>
+limited liability company
+@@@LINK=limited company
+</>
+link verb
+@@@LINK=linking verb
 </>
 lionise
 @@@LINK=lionize
@@ -1210,8 +2527,35 @@ lissome
 litchi
 @@@LINK=lychee
 </>
+litter basket
+@@@LINK=litter bin
+</>
+litter lout
+@@@LINK=litterbug
+</>
+Little Thumb
+@@@LINK=Hop o' My Thumb
+</>
+liverwurst
+@@@LINK=liver sausage
+</>
+Llanfair PG
+@@@LINK=Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch
+</>
+Lloyd's of London
+@@@LINK=Lloyd's
+</>
+Lloyd's Register of Shipping
+@@@LINK=Lloyd's Register
+</>
+loading dock
+@@@LINK=loading bay
+</>
 loadstone
 @@@LINK=lodestone
+</>
+Lobby journalist
+@@@LINK=Lobby correspondent
 </>
 local color
 @@@LINK=local colour
@@ -1222,20 +2566,41 @@ localise
 localised
 @@@LINK=localized
 </>
-lour
-@@@LINK=lower
+logistical
+@@@LINK=logistic
 </>
-louver
-@@@LINK=louvre
+lollipop man
+@@@LINK=lollipop lady
+</>
+long-drawn
+@@@LINK=long-drawn-out
+</>
+lop off
+@@@LINK=lop
+</>
+lope off
+@@@LINK=lope
 </>
 loveable
 @@@LINK=lovable
 </>
+Lower Chamber
+@@@LINK=Lower House
+</>
+LP gas
+@@@LINK=LPG
+</>
 Luxemburg
 @@@LINK=Luxembourg
 </>
+lymph gland
+@@@LINK=lymph node
+</>
 Macau
 @@@LINK=Macao
+</>
+machine language
+@@@LINK=machine code
 </>
 madrassa
 @@@LINK=madrasa
@@ -1255,20 +2620,47 @@ mahjongg
 maid of honor
 @@@LINK=maid of honour
 </>
+malted milk
+@@@LINK=malted
+</>
+man-o'-war
+@@@LINK=man-of-war
+</>
+man-size
+@@@LINK=man-sized
+</>
 mandoline
 @@@LINK=mandolin
 </>
-manilla
-@@@LINK=manila
+Manolos
+@@@LINK=Manolo Blahniks
+</>
+mansard roof
+@@@LINK=mansard
+</>
+mantel
+@@@LINK=mantelpiece
+</>
+mantelshelf
+@@@LINK=mantelpiece
 </>
 marabout
 @@@LINK=marabou
 </>
+marathon runner
+@@@LINK=marathoner
+</>
 marginalise
 @@@LINK=marginalize
 </>
+marketer
+@@@LINK=marketeer
+</>
 Marrakech
 @@@LINK=Marrakesh
+</>
+marriage counseling
+@@@LINK=marriage guidance
 </>
 marriage license
 @@@LINK=marriage licence
@@ -1276,14 +2668,32 @@ marriage license
 marvelous
 @@@LINK=marvellous
 </>
+Mary Stuart
+@@@LINK=Mary Queen of Scots
+</>
+Mary Tudor
+@@@LINK=Mary I, Queen
+</>
 massage parlor
 @@@LINK=massage parlour
+</>
+materialise
+@@@LINK=materialize
+</>
+matron of honor
+@@@LINK=matron of honour
 </>
 matte
 @@@LINK=matt
 </>
 matzoh
 @@@LINK=matzo
+</>
+maximise
+@@@LINK=maximize
+</>
+Mayan
+@@@LINK=Maya
 </>
 meager
 @@@LINK=meagre
@@ -1294,8 +2704,14 @@ mechanised
 medalist
 @@@LINK=medallist
 </>
-medical examination
-@@@LINK=medical
+medicine woman
+@@@LINK=medicine man
+</>
+medium-size
+@@@LINK=medium-sized
+</>
+Meissen ware
+@@@LINK=Meissen
 </>
 memorialise
 @@@LINK=memorialize
@@ -1303,8 +2719,17 @@ memorialise
 memorise
 @@@LINK=memorize
 </>
+Mercator's projection
+@@@LINK=Mercator projection
+</>
+Mercedes Benz
+@@@LINK=Mercedes
+</>
 mercerised
 @@@LINK=mercerized cotton
+</>
+merchant marine
+@@@LINK=merchant navy
 </>
 Merrie England
 @@@LINK=Merry England
@@ -1318,6 +2743,18 @@ mesmerise
 metabolise
 @@@LINK=metabolize
 </>
+Michelin
+@@@LINK=Michelin Guide
+</>
+micron
+@@@LINK=micrometre
+</>
+Midsummer's Day
+@@@LINK=Midsummer Day
+</>
+militarised
+@@@LINK=militarized
+</>
 milking parlor
 @@@LINK=milking parlour
 </>
@@ -1330,26 +2767,44 @@ milliliter
 millimeter
 @@@LINK=millimetre
 </>
+minestrone soup
+@@@LINK=minestrone
+</>
 miniaturise
 @@@LINK=miniaturize
 </>
 minimise
 @@@LINK=minimize
 </>
+misanthrope
+@@@LINK=misanthropist
+</>
+misbehavior
+@@@LINK=misbehaviour
+</>
 misdemeanor
 @@@LINK=misdemeanour
 </>
+MMO
+@@@LINK=MMOG
+</>
+Mobil Oil Company
+@@@LINK=Mobil
+</>
+mobilise
+@@@LINK=mobilize
+</>
 modeling
 @@@LINK=modelling
+</>
+modernise
+@@@LINK=modernize
 </>
 Mogadiscio
 @@@LINK=Mogadishu
 </>
 moggie
 @@@LINK=moggy
-</>
-Moghul
-@@@LINK=Mogul
 </>
 moisturise
 @@@LINK=moisturize
@@ -1363,32 +2818,83 @@ mollusk
 monetise
 @@@LINK=monetize
 </>
+moneygrubbing
+@@@LINK=moneygrabbing
+</>
 moneys
 @@@LINK=monies
 </>
 monolog
 @@@LINK=monologue
 </>
+monopolise
+@@@LINK=monopolize
+</>
+Monty Python's Flying Circus
+@@@LINK=Monty Python
+</>
+Moody's
+@@@LINK=Moody's Investors Service
+</>
 moolah
 @@@LINK=moola
+</>
+moorlands
+@@@LINK=moorland
+</>
+moralise
+@@@LINK=moralize
 </>
 mortice
 @@@LINK=mortise
 </>
+MOT test
+@@@LINK=MOT
+</>
+motorised
+@@@LINK=motorized
+</>
+moulder away
+@@@LINK=moulder
+</>
 Mount Rushmore National Memorial
 @@@LINK=Rushmore, Mount
+</>
+mouse pad
+@@@LINK=mouse mat
 </>
 mousey
 @@@LINK=mousy
 </>
-Mughal
-@@@LINK=Mogul
+mouth-to-mouth
+@@@LINK=mouth-to-mouth resuscitation
+</>
+Mr Plod
+@@@LINK=Plod, P.C.
+</>
+Mr Scott
+@@@LINK=Scotty
+</>
+Mullah Mohammed Omar
+@@@LINK=Mullah Omar
+</>
+multicelled
+@@@LINK=multicellular
 </>
 multicolored
 @@@LINK=multicoloured
 </>
+multifunctional
+@@@LINK=multifunction
+</>
+multiplex cinema
+@@@LINK=multiplex
+</>
 Muqdisho
 @@@LINK=Mogadishu
+</>
+muss up
+@@@LINK=muss
 </>
 Mussorgsky
 @@@LINK=Moussorgsky, Modest
@@ -1396,11 +2902,35 @@ Mussorgsky
 mustached
 @@@LINK=moustached
 </>
+mynah
+@@@LINK=mynah bird
+</>
+mâitre d'hôtel
+@@@LINK=maitre d'
+</>
 n00b
 @@@LINK=noob
 </>
+nail varnish
+@@@LINK=nail polish
+</>
+nanite
+@@@LINK=nanomachine
+</>
 nanna
 @@@LINK=nan
+</>
+naphtha
+@@@LINK=naphthalene
+</>
+Napoleon Bonaparte
+@@@LINK=Napoleon
+</>
+narky
+@@@LINK=narked
+</>
+naturalise
+@@@LINK=naturalize
 </>
 neighbor
 @@@LINK=neighbour
@@ -1414,8 +2944,17 @@ neighborhood watch
 neighboring
 @@@LINK=neighbouring
 </>
+neighborly
+@@@LINK=neighbourly
+</>
 nellie
 @@@LINK=nelly
+</>
+neocon
+@@@LINK=neoconservative
+</>
+nerve center
+@@@LINK=nerve centre
 </>
 nerve-wracking
 @@@LINK=nerve-racking
@@ -1426,6 +2965,12 @@ netrepreneur
 network adaptor
 @@@LINK=network adapter
 </>
+neur-
+@@@LINK=neuro-
+</>
+neural net
+@@@LINK=neural network
+</>
 neurone
 @@@LINK=neuron
 </>
@@ -1435,20 +2980,50 @@ neutralise
 New Year's resolution
 @@@LINK=New Year resolution
 </>
+Newgate prison
+@@@LINK=Newgate
+</>
 nitroglycerin
 @@@LINK=nitroglycerine
+</>
+non-domicile
+@@@LINK=non-dom
 </>
 non-judgemental
 @@@LINK=non-judgmental
 </>
+non-profitmaking
+@@@LINK=non-profit
+</>
+non-unionized
+@@@LINK=non-union
+</>
+nonplused
+@@@LINK=nonplussed
+</>
 nooky
 @@@LINK=nookie
+</>
+normalcy
+@@@LINK=normality
+</>
+normalise
+@@@LINK=normalize
 </>
 notarised
 @@@LINK=notarized
 </>
+notary public
+@@@LINK=notary
+</>
 novelisation
 @@@LINK=novelization
+</>
+noviciate
+@@@LINK=novitiate
+</>
+Nuestra Señora de la Asunción
+@@@LINK=Asuncion
 </>
 numptie
 @@@LINK=numpty
@@ -1456,8 +3031,26 @@ numptie
 numskull
 @@@LINK=numbskull
 </>
+nutcrackers
+@@@LINK=nutcracker
+</>
+nuzzle up
+@@@LINK=nuzzle
+</>
+nympho
+@@@LINK=nymphomaniac
+</>
+O'Hare International Airport
+@@@LINK=O'Hare
+</>
 ocher
 @@@LINK=ochre
+</>
+odds and sods
+@@@LINK=odds and ends
+</>
+off the grid
+@@@LINK=off-grid
 </>
 off-center
 @@@LINK=off-centre
@@ -1468,14 +3061,26 @@ off-color
 office block
 @@@LINK=office building
 </>
-Ojibway
-@@@LINK=Ojibwa
+Office of Telecommunications
+@@@LINK=Oftel
 </>
-okay
-@@@LINK=OK
+oil platform
+@@@LINK=oil rig
+</>
+okey-dokey
+@@@LINK=okey-doke
+</>
+old folks
+@@@LINK=old folk
 </>
 omelet
 @@@LINK=omelette
+</>
+open-face sandwich
+@@@LINK=open-faced sandwich
+</>
+operations research
+@@@LINK=operational research
 </>
 optical fiber
 @@@LINK=optical fibre
@@ -1513,14 +3118,26 @@ orthopaedics
 orthopaedist
 @@@LINK=orthopedist
 </>
+orthorexia nervosa
+@@@LINK=orthorexia
+</>
 ostracise
 @@@LINK=ostracize
+</>
+outcropping
+@@@LINK=outcrop
 </>
 outmaneuver
 @@@LINK=outmanoeuvre
 </>
+outsized
+@@@LINK=outsize
+</>
 overemphasise
 @@@LINK=overemphasize
+</>
+oversize
+@@@LINK=oversized
 </>
 oxidise
 @@@LINK=oxidize
@@ -1528,8 +3145,20 @@ oxidise
 P'yông-yang
 @@@LINK=Pyongyang
 </>
+Pac Ten
+@@@LINK=Pac 10
+</>
+paddle boat
+@@@LINK=paddle steamer
+</>
+palace coup
+@@@LINK=palace revolution
+</>
 Paleozoic
 @@@LINK=Palaeozoic
+</>
+panel game
+@@@LINK=panel show
 </>
 paneled
 @@@LINK=panelled
@@ -1537,14 +3166,44 @@ paneled
 paneling
 @@@LINK=panelling
 </>
+panelist
+@@@LINK=panellist
+</>
+paper route
+@@@LINK=paper round
+</>
+paper-mâché
+@@@LINK=papier mache
+</>
+Paralympic Games
+@@@LINK=Paralympics
+</>
 paralyzed
 @@@LINK=paralysed
+</>
+parasitical
+@@@LINK=parasitic
+</>
+parenthetic
+@@@LINK=parenthetical
+</>
+Parkhurst
+@@@LINK=Parkhurst prison
+</>
+Parkinson's
+@@@LINK=Parkinson's disease
 </>
 parlor
 @@@LINK=parlour
 </>
+Parmesan cheese
+@@@LINK=Parmesan
+</>
 Parsi
 @@@LINK=Parsee
+</>
+participative
+@@@LINK=participatory
 </>
 particularise
 @@@LINK=particularize
@@ -1561,6 +3220,15 @@ patronise
 patronising
 @@@LINK=patronizing
 </>
+paving slab
+@@@LINK=paving stone
+</>
+pay raise
+@@@LINK=pay rise
+</>
+pay stub
+@@@LINK=payslip
+</>
 pay television
 @@@LINK=pay TV
 </>
@@ -1570,11 +3238,14 @@ paycheck
 pedagogic
 @@@LINK=pedagogical
 </>
+pedal steel guitar
+@@@LINK=steel guitar
+</>
+pedestrian mall
+@@@LINK=pedestrian precinct
+</>
 pedestrianise
 @@@LINK=pedestrianize
-</>
-pedigreed
-@@@LINK=pedigree
 </>
 Pekingese
 @@@LINK=Pekinese
@@ -1582,8 +3253,44 @@ Pekingese
 penalise
 @@@LINK=penalize
 </>
+pencil box
+@@@LINK=pencil case
+</>
+Penney's
+@@@LINK=Penney, J C
+</>
+Pentonville prison
+@@@LINK=Pentonville
+</>
+people mover
+@@@LINK=people carrier
+</>
+pepper shaker
+@@@LINK=pepper pot
+</>
+Pepsi Cola
+@@@LINK=Pepsi
+</>
+peregrine
+@@@LINK=peregrine falcon
+</>
 personalise
 @@@LINK=personalize
+</>
+pestilent
+@@@LINK=pestilential
+</>
+Peter I
+@@@LINK=Peter the Great
+</>
+pH value
+@@@LINK=pH
+</>
+phat-ass
+@@@LINK=phat
+</>
+philosophic
+@@@LINK=philosophical
 </>
 philosophise
 @@@LINK=philosophize
@@ -1597,11 +3304,26 @@ photosensitise
 pickax
 @@@LINK=pickaxe
 </>
+piggyback ride
+@@@LINK=piggyback
+</>
 pilaf
 @@@LINK=pilaff
 </>
 pimiento
 @@@LINK=pimento
+</>
+Pinkerton's National Detective Agency
+@@@LINK=Pinkerton's
+</>
+pinking scissors
+@@@LINK=pinking shears
+</>
+pit bull
+@@@LINK=pit bull terrier
+</>
+pituitary gland
+@@@LINK=pituitary
 </>
 pixellated
 @@@LINK=pixelated
@@ -1618,11 +3340,26 @@ pleasure craft
 plexiglass
 @@@LINK=Plexiglas
 </>
+Plimsoll mark
+@@@LINK=Plimsoll line
+</>
 plowshare
 @@@LINK=ploughshare
 </>
+plummet down
+@@@LINK=plummet
+</>
+po' boy
+@@@LINK=poor boy
+</>
 poetic license
 @@@LINK=poetic licence
+</>
+poetical
+@@@LINK=poetic
+</>
+point of purchase
+@@@LINK=point of sale
 </>
 pointes
 @@@LINK=pointe
@@ -1630,14 +3367,35 @@ pointes
 Polak
 @@@LINK=Polack
 </>
+police wagon
+@@@LINK=Black Maria
+</>
+poliomyelitis
+@@@LINK=polio
+</>
 politicise
 @@@LINK=politicize
 </>
-pommie
-@@@LINK=pommy
+polling place
+@@@LINK=polling station
+</>
+polymorphic
+@@@LINK=polymorphous
+</>
+pompon
+@@@LINK=pompom
 </>
 poncey
 @@@LINK=poncy
+</>
+Ponzi scheme
+@@@LINK=pyramid scheme
+</>
+poofter
+@@@LINK=poof
+</>
+pooped out
+@@@LINK=pooped
 </>
 poppadum
 @@@LINK=poppadom
@@ -1651,6 +3409,9 @@ porta-potty
 Post-it note
 @@@LINK=Post-it
 </>
+potato chip
+@@@LINK=potato crisp
+</>
 pouf
 @@@LINK=pouffe
 </>
@@ -1660,8 +3421,20 @@ practiced
 practicing
 @@@LINK=practising
 </>
+prayer rug
+@@@LINK=prayer mat
+</>
+pre-nup
+@@@LINK=prenuptial agreement
+</>
+predictive texting
+@@@LINK=predictive text
+</>
 première
 @@@LINK=premiere
+</>
+press clipping
+@@@LINK=press cutting
 </>
 pressurise
 @@@LINK=pressurize
@@ -1672,8 +3445,23 @@ pressurised
 preterit
 @@@LINK=preterite
 </>
+Primus stove
+@@@LINK=Primus
+</>
+Princess Di
+@@@LINK=Diana, Princess of Wales
+</>
+printing machine
+@@@LINK=printing press
+</>
 prioritise
 @@@LINK=prioritize
+</>
+prison warder
+@@@LINK=warder
+</>
+private viewing
+@@@LINK=private view
 </>
 privatisation
 @@@LINK=privatization
@@ -1681,14 +3469,35 @@ privatisation
 privatise
 @@@LINK=privatize
 </>
+pro tempore
+@@@LINK=pro tem
+</>
 problematise
 @@@LINK=problematize
+</>
+proconsulship
+@@@LINK=proconsulate
+</>
+programmed instruction
+@@@LINK=programmed learning
+</>
+progressive rock
+@@@LINK=prog rock
 </>
 Prop 13
 @@@LINK=Proposition 13
 </>
+proper name
+@@@LINK=proper noun
+</>
 proselytise
 @@@LINK=proselytize
+</>
+Proserpine
+@@@LINK=Proserpina
+</>
+prostate gland
+@@@LINK=prostate
 </>
 protestor
 @@@LINK=protester
@@ -1696,11 +3505,23 @@ protestor
 protozoon
 @@@LINK=protozoan
 </>
+provided that
+@@@LINK=provided
+</>
+providing that
+@@@LINK=providing
+</>
 psychoanalyse
 @@@LINK=psychoanalyze
 </>
 publicise
 @@@LINK=publicize
+</>
+pucker up
+@@@LINK=pucker
+</>
+puke up
+@@@LINK=puke
 </>
 pukha
 @@@LINK=pukka
@@ -1711,8 +3532,26 @@ puky
 pulverise
 @@@LINK=pulverize
 </>
+pumice stone
+@@@LINK=pumice
+</>
+pumped up
+@@@LINK=pumped
+</>
+punch card
+@@@LINK=punched card
+</>
+punching bag
+@@@LINK=punchbag
+</>
 purée
 @@@LINK=puree
+</>
+pussyfoot about
+@@@LINK=pussyfoot
+</>
+pussyfoot around
+@@@LINK=pussyfoot
 </>
 Qaddafi, Colonel Moamor al
 @@@LINK=Gaddafi, Colonel Muammar al
@@ -1725,6 +3564,9 @@ Qandahar
 </>
 qiblah
 @@@LINK=kiblah
+</>
+quantum jump
+@@@LINK=quantum leap
 </>
 radial tire
 @@@LINK=radial tyre
@@ -1741,8 +3583,23 @@ rancor
 randomise
 @@@LINK=randomize
 </>
+rapid transit
+@@@LINK=rapid transit system
+</>
+rat-a-tat-tat
+@@@LINK=rat-a-tat
+</>
 rationalise
 @@@LINK=rationalize
+</>
+razzamatazz
+@@@LINK=razzmatazz
+</>
+razzle-dazzle
+@@@LINK=razzmatazz
+</>
+RBS
+@@@LINK=Royal Bank of Scotland
 </>
 realisable
 @@@LINK=realizable
@@ -1759,17 +3616,56 @@ recognise
 reconnoiter
 @@@LINK=reconnoitre
 </>
+red corpuscle
+@@@LINK=red blood cell
+</>
+refresher
+@@@LINK=refresher course
+</>
 regularise
 @@@LINK=regularize
+</>
+rejigger
+@@@LINK=rejig
+</>
+rejoicings
+@@@LINK=rejoicing
+</>
+relevancy
+@@@LINK=relevance
+</>
+Remembrance Sunday
+@@@LINK=Remembrance Day
+</>
+Renaissance woman
+@@@LINK=Renaissance man
 </>
 reorganise
 @@@LINK=reorganize
 </>
-repellant
-@@@LINK=repellent
+requiem mass
+@@@LINK=requiem
+</>
+residential treatment center
+@@@LINK=residential treatment facility
+</>
+resiliency
+@@@LINK=resilience
+</>
+restauranteur
+@@@LINK=restaurateur
+</>
+restrictive relative clause
+@@@LINK=restrictive clause
 </>
 reveler
 @@@LINK=reveller
+</>
+revelries
+@@@LINK=revelry
+</>
+revenues
+@@@LINK=revenue
 </>
 revitalise
 @@@LINK=revitalize
@@ -1780,11 +3676,35 @@ revolutionise
 rhapsodise
 @@@LINK=rhapsodize
 </>
+rhythmical
+@@@LINK=rhythmic
+</>
+riffle through
+@@@LINK=riffle
+</>
+right oh
+@@@LINK=righto
+</>
 Rio
 @@@LINK=Rio de Janeiro
 </>
+roll-on deodorant
+@@@LINK=roll-on
+</>
 romanticise
 @@@LINK=romanticize
+</>
+rooibos tea
+@@@LINK=rooibos
+</>
+rootle about
+@@@LINK=rootle
+</>
+rootle around
+@@@LINK=rootle
+</>
+roots rock reggae
+@@@LINK=roots reggae
 </>
 ropy
 @@@LINK=ropey
@@ -1795,6 +3715,15 @@ rose-colored
 Roumania
 @@@LINK=Romania
 </>
+Rowan and Martin's Laugh-In
+@@@LINK=Laugh-In, The
+</>
+rub elbows
+@@@LINK=rub elbows with
+</>
+Rubik Cube
+@@@LINK=Rubik's Cube
+</>
 rumor
 @@@LINK=rumour
 </>
@@ -1804,8 +3733,14 @@ rumored
 rumormonger
 @@@LINK=rumourmonger
 </>
-résumé
-@@@LINK=resume
+sacking
+@@@LINK=sackcloth
+</>
+sales rep
+@@@LINK=sales representative
+</>
+salt-and-pepper
+@@@LINK=pepper-and-salt
 </>
 saltpeter
 @@@LINK=saltpetre
@@ -1813,20 +3748,53 @@ saltpeter
 Sana'a
 @@@LINK=Sana
 </>
+sanding machine
+@@@LINK=sander
+</>
+Sandringham House
+@@@LINK=Sandringham
+</>
+sanitary napkin
+@@@LINK=sanitary pad
+</>
+sanitary towel
+@@@LINK=sanitary pad
+</>
+sanitise
+@@@LINK=sanitize
+</>
+Santa
+@@@LINK=Santa Claus
+</>
+Santa Fé de Bogotá
+@@@LINK=Bogota
+</>
 satirise
 @@@LINK=satirize
 </>
 savannah
 @@@LINK=savanna
 </>
-savior
-@@@LINK=saviour
+sawed-off shotgun
+@@@LINK=sawn-off shotgun
+</>
+sax
+@@@LINK=saxophone
 </>
 scandalise
 @@@LINK=scandalize
 </>
+scarab beetle
+@@@LINK=scarab
+</>
+scarlatina
+@@@LINK=scarlet fever
+</>
 schematise
 @@@LINK=schematize
+</>
+Schröder
+@@@LINK=Schroeder, Gerhard
 </>
 Schröder, Gerhard
 @@@LINK=Schroeder, Gerhard
@@ -1834,11 +3802,26 @@ Schröder, Gerhard
 schtoom
 @@@LINK=schtum
 </>
+scoop neckline
+@@@LINK=scoop neck
+</>
+scouring pad
+@@@LINK=scourer
+</>
+screen capture
+@@@LINK=screenshot
+</>
+scrub brush
+@@@LINK=scrubbing brush
+</>
 scrunchie
 @@@LINK=scrunchy
 </>
 scrutinise
 @@@LINK=scrutinize
+</>
+Sears Roebuck & Co.
+@@@LINK=Sears
 </>
 secularise
 @@@LINK=secularize
@@ -1852,8 +3835,20 @@ self-centered
 self-defense
 @@@LINK=self-defence
 </>
+self-regulating
+@@@LINK=self-regulatory
+</>
 selvage
 @@@LINK=selvedge
+</>
+semi-pro
+@@@LINK=semi-professional
+</>
+semiology
+@@@LINK=semiotics
+</>
+senior high
+@@@LINK=senior high school
 </>
 sensationalise
 @@@LINK=sensationalize
@@ -1870,14 +3865,38 @@ septicemia
 sepulcher
 @@@LINK=sepulchre
 </>
+Serbo-Croat
+@@@LINK=Serbo-Croatian
+</>
 serialise
 @@@LINK=serialize
 </>
 sermonise
 @@@LINK=sermonize
 </>
+sewage farm
+@@@LINK=sewage works
+</>
+sewage plant
+@@@LINK=sewage works
+</>
 sexualise
 @@@LINK=sexualize
+</>
+shagged out
+@@@LINK=shagged
+</>
+shaken up
+@@@LINK=shaken
+</>
+shammy leather
+@@@LINK=shammy
+</>
+shaving foam
+@@@LINK=shaving cream
+</>
+sheep shearer
+@@@LINK=shearer
 </>
 sheik
 @@@LINK=sheikh
@@ -1885,8 +3904,20 @@ sheik
 sheikdom
 @@@LINK=sheikhdom
 </>
+sheriff's court
+@@@LINK=sheriff court
+</>
+Shetland
+@@@LINK=Shetland Islands
+</>
 Shiah
 @@@LINK=Shia
+</>
+Shintoism
+@@@LINK=Shinto
+</>
+shock therapy
+@@@LINK=shock treatment
 </>
 shopping center
 @@@LINK=shopping centre
@@ -1894,11 +3925,32 @@ shopping center
 show home
 @@@LINK=show house
 </>
+shrivel up
+@@@LINK=shrivel
+</>
 sickle-cell anemia
 @@@LINK=sickle-cell anaemia
 </>
+significant digit
+@@@LINK=significant figure
+</>
+sirloin steak
+@@@LINK=sirloin
+</>
+sitting target
+@@@LINK=sitting duck
+</>
+sketchbook
+@@@LINK=sketchpad
+</>
 skim milk
 @@@LINK=skimmed milk
+</>
+skirting
+@@@LINK=skirting board
+</>
+skive off
+@@@LINK=skive
 </>
 Skoplje
 @@@LINK=Skopje
@@ -1909,26 +3961,56 @@ slave labor
 slipped disk
 @@@LINK=slipped disc
 </>
+Sloane
+@@@LINK=Sloane Ranger
+</>
 smart aleck
 @@@LINK=smart alec
 </>
 smart ass
 @@@LINK=smart arse
 </>
+smidge
+@@@LINK=smidgin
+</>
 smidgen
 @@@LINK=smidgin
+</>
+Smith's
+@@@LINK=WHSmith
+</>
+smoking lounge
+@@@LINK=smoking room
+</>
+snarf down
+@@@LINK=snarf
+</>
+snobby
+@@@LINK=snobbish
+</>
+snooze alarm
+@@@LINK=snooze button
 </>
 snorkeling
 @@@LINK=snorkelling
 </>
+snot-nosed
+@@@LINK=snotty-nosed
+</>
 snow plow
 @@@LINK=snow plough
+</>
+social networking website
+@@@LINK=social networking site
 </>
 socialisation
 @@@LINK=socialization
 </>
 socialise
 @@@LINK=socialize
+</>
+software synthesizer
+@@@LINK=soft synth
 </>
 soignée
 @@@LINK=soigne
@@ -1941,6 +4023,18 @@ solemnise
 </>
 somber
 @@@LINK=sombre
+</>
+soured cream
+@@@LINK=sour cream
+</>
+soy
+@@@LINK=soya
+</>
+soya sauce
+@@@LINK=soy sauce
+</>
+soybean
+@@@LINK=soya bean
 </>
 spare tire
 @@@LINK=spare tyre
@@ -1957,8 +4051,20 @@ specialised
 speech synthesiser
 @@@LINK=speech synthesizer
 </>
+speed hump
+@@@LINK=speed bump
+</>
+speedo
+@@@LINK=speedometer
+</>
+sphagnum moss
+@@@LINK=sphagnum
+</>
 spic and span
 @@@LINK=spick and span
+</>
+splay out
+@@@LINK=splay
 </>
 splendor
 @@@LINK=splendour
@@ -1966,11 +4072,29 @@ splendor
 sports center
 @@@LINK=sports centre
 </>
+sprawl out
+@@@LINK=sprawl
+</>
 squaddie
 @@@LINK=squaddy
 </>
 squirrely
 @@@LINK=squirrelly
+</>
+St Augustine of Hippo
+@@@LINK=Augustine, St
+</>
+St Bernadette of Lourdes
+@@@LINK=Bernadette, Saint
+</>
+St Ignatius Loyola
+@@@LINK=Ignatius of Loyola, St
+</>
+St Joan
+@@@LINK=Joan of Arc
+</>
+St John's Ambulance
+@@@LINK=St John Ambulance
 </>
 stabilise
 @@@LINK=stabilize
@@ -1978,8 +4102,17 @@ stabilise
 stabiliser
 @@@LINK=stabilizer
 </>
+stableman
+@@@LINK=stable boy
+</>
+stand-up paddleboarding
+@@@LINK=paddleboarding
+</>
 standardise
 @@@LINK=standardize
+</>
+starter kit
+@@@LINK=starter pack
 </>
 sterilise
 @@@LINK=sterilize
@@ -1987,11 +4120,50 @@ sterilise
 stigmatise
 @@@LINK=stigmatize
 </>
+stipendiary
+@@@LINK=stipendiary magistrate
+</>
+stocking stuffer
+@@@LINK=stocking filler
+</>
+Stockton
+@@@LINK=Stockton-on-Tees
+</>
+stooping
+@@@LINK=stooped
+</>
+stoplights
+@@@LINK=stoplight
+</>
+Strad
+@@@LINK=Stradivarius
+</>
+strategical
+@@@LINK=strategic
+</>
+street credibility
+@@@LINK=street cred
+</>
 streetlamp
 @@@LINK=streetlight
 </>
+strobe
+@@@LINK=strobe light
+</>
+student council
+@@@LINK=student government
+</>
+students' union
+@@@LINK=student union
+</>
+stuffed toy
+@@@LINK=stuffed animal
+</>
 stylised
 @@@LINK=stylized
+</>
+subcontract out
+@@@LINK=subcontract
 </>
 subsidise
 @@@LINK=subsidize
@@ -2005,11 +4177,29 @@ succot
 summarise
 @@@LINK=summarize
 </>
+sumo wrestling
+@@@LINK=sumo
+</>
 sunburnt
 @@@LINK=sunburned
 </>
+Sunday dinner
+@@@LINK=Sunday lunch
+</>
 Sunnah
 @@@LINK=Sunna
+</>
+suntan oil
+@@@LINK=suntan lotion
+</>
+Surinam
+@@@LINK=Suriname
+</>
+suss out
+@@@LINK=suss
+</>
+swath
+@@@LINK=swathe
 </>
 sweated labor
 @@@LINK=sweated labour
@@ -2017,11 +4207,23 @@ sweated labor
 sweepstakes
 @@@LINK=sweepstake
 </>
+Swiss cheese
+@@@LINK=Emmenthal
+</>
 Swithun
 @@@LINK=Swithin, Saint
 </>
+swivel around
+@@@LINK=swivel
+</>
+swivel round
+@@@LINK=swivel
+</>
 symbolise
 @@@LINK=symbolize
+</>
+symmetric
+@@@LINK=symmetrical
 </>
 sympathise
 @@@LINK=sympathize
@@ -2044,11 +4246,38 @@ synthesiser
 systematise
 @@@LINK=systematize
 </>
+tab stop
+@@@LINK=tab key
+</>
+Tabasco sauce
+@@@LINK=Tabasco
+</>
+tablelands
+@@@LINK=tableland
+</>
+tabloid newspaper
+@@@LINK=tabloid
+</>
 tajine
 @@@LINK=tagine
 </>
 Taleban, the
 @@@LINK=Taliban
+</>
+talent-spotter
+@@@LINK=talent scout
+</>
+tamp down
+@@@LINK=tamp
+</>
+tangled up
+@@@LINK=tangled
+</>
+tanked
+@@@LINK=tanked up
+</>
+tannic acid
+@@@LINK=tannin
 </>
 tantalise
 @@@LINK=tantalize
@@ -2056,14 +4285,41 @@ tantalise
 tantalising
 @@@LINK=tantalizing
 </>
+tarp
+@@@LINK=tarpaulin
+</>
+tattoo artist
+@@@LINK=tattooist
+</>
 tattoo parlor
 @@@LINK=tattoo parlour
+</>
+taxi stand
+@@@LINK=taxi rank
+</>
+tbs
+@@@LINK=tbsp
 </>
 teazle
 @@@LINK=teazel
 </>
 tech support
 @@@LINK=technical support
+</>
+Ted
+@@@LINK=Kennedy, Edward
+</>
+teddy
+@@@LINK=teddy bear
+</>
+Teenage Mutant Hero Turtles
+@@@LINK=Teenage Mutant Ninja Turtles
+</>
+teenaged
+@@@LINK=teenage
+</>
+teensy weensy
+@@@LINK=teeny weeny
 </>
 Teesside
 @@@LINK=Teeside
@@ -2086,17 +4342,140 @@ tenderiser
 terrorise
 @@@LINK=terrorize
 </>
+terry
+@@@LINK=terrycloth
+</>
+Tesco's
+@@@LINK=Tesco
+</>
+the Alleghenies
+@@@LINK=Allegheny Mountains
+</>
+the American Declaration of Independence
+@@@LINK=Declaration of Independence
+</>
+the American Revolution
+@@@LINK=American Revolutionary War
+</>
+the American War of Independence
+@@@LINK=American Revolutionary War
+</>
+the Appalachian Mountains
+@@@LINK=Appalachians
+</>
+the Arabian Peninsula
+@@@LINK=Arabia
+</>
+the Ashmolean
+@@@LINK=Ashmolean Museum
+</>
+the Athenaeum
+@@@LINK=Athenaeum Club
+</>
+the Balearics
+@@@LINK=Balearic Islands
+</>
+the Balkan States
+@@@LINK=Balkans
+</>
+the Ballet Rambert
+@@@LINK=Rambert Dance Company
+</>
+the Barbican Centre
+@@@LINK=Barbican
+</>
 the Big 10
 @@@LINK=Big Ten
+</>
+the black arts
+@@@LINK=black art
+</>
+the Black Panther Party
+@@@LINK=Black Panthers
+</>
+the Blue Ridge
+@@@LINK=Blue Ridge Mountains
+</>
+the BNP
+@@@LINK=British National Party
+</>
+the Bosphorus
+@@@LINK=Bosporus
+</>
+the Brits
+@@@LINK=Brit Awards
+</>
+the Butler Review
+@@@LINK=Butler Report
+</>
+the Canaries
+@@@LINK=Canary Islands
+</>
+the Caribbean
+@@@LINK=Caribbean Sea
+</>
+the Cascades
+@@@LINK=Cascade Range
+</>
+the Catskills
+@@@LINK=Catskill Mountains
+</>
+the Cheviots
+@@@LINK=Cheviot Hills
 </>
 the Coliseum
 @@@LINK=Colosseum
 </>
+the Commission
+@@@LINK=European Commission
+</>
+the DAR
+@@@LINK=Daughters of the American Revolution
+</>
+the Dayton Agreements
+@@@LINK=Dayton Accords
+</>
+the Dayton Peace Accords
+@@@LINK=Dayton Accords
+</>
+the Dewey Decimal Classification
+@@@LINK=Dewey decimal system
+</>
+the District of Columbia
+@@@LINK=Washington, D.C.
+</>
+the DNB
+@@@LINK=Dictionary of National Biography, The
+</>
 The Doomsday Book
 @@@LINK=Domesday Book, The
 </>
+the Dred Scott Decision
+@@@LINK=Dred Scott Case
+</>
+the Druse
+@@@LINK=Druze
+</>
+the Duke of Edinburgh's
+@@@LINK=Duke of Edinburgh's Award
+</>
+the East Side
+@@@LINK=Lower East Side
+</>
+the Eastern bloc
+@@@LINK=Communist bloc
+</>
+the Elysian Fields
+@@@LINK=Elysium
+</>
+the EPA
+@@@LINK=Environmental Protection Agency
+</>
 the Faeroes
 @@@LINK=Faeroe Islands
+</>
+the Falkland Islands
+@@@LINK=Falklands
 </>
 the Faroe Islands
 @@@LINK=Faeroe Islands
@@ -2104,32 +4483,407 @@ the Faroe Islands
 the Faroes
 @@@LINK=Faroe Islands
 </>
+the FCO
+@@@LINK=FO
+</>
+the Feast of Corpus Christi
+@@@LINK=Corpus Christi
+</>
+the Federal Republic of Germany
+@@@LINK=West Germany
+</>
+the Fonz
+@@@LINK=Fonz
+</>
+the Footsie
+@@@LINK=FT 100 Share Index
+</>
+the Foreign and Commonwealth Office
+@@@LINK=Foreign Office
+</>
+the FRB
+@@@LINK=Federal Reserve Bank
+</>
+the FRY
+@@@LINK=Federal Republic of Yugoslavia
+</>
+the FTSE 100
+@@@LINK=FT 100 Share Index
+</>
+the Garden of Eden
+@@@LINK=Eden
+</>
+the Garrick
+@@@LINK=Garrick Club
+</>
+the German Democratic Republic
+@@@LINK=East Germany
+</>
+the Gobi
+@@@LINK=Gobi Desert
+</>
+the Golden Gate
+@@@LINK=Golden Gate Bridge
+</>
+the Grampian Mountains
+@@@LINK=Grampians
+</>
+the Great Bear
+@@@LINK=Ursa Major
+</>
+the Great Sichuan Earthquake
+@@@LINK=Sichuan Earthquake
+</>
+the Great Smokies
+@@@LINK=Great Smoky Mountains
+</>
+the Green Jackets
+@@@LINK=Royal Green Jackets
+</>
+the Guggenheim
+@@@LINK=Guggenheim Museum
+</>
+the Helsinki Agreement
+@@@LINK=Helsinki Accords
+</>
+The Herald
+@@@LINK=Glasgow Herald, The
+</>
+The Herald Tribune
+@@@LINK=International Herald Tribune, The
+</>
+the Hillsborough Disaster
+@@@LINK=Hillsborough
+</>
+the Hilton Hotel
+@@@LINK=Hilton
+</>
+the Hirshhorn
+@@@LINK=Hirshhorn Museum and Sculpture Garden
+</>
+the Hirshorn Museum and Sculpture Garden
+@@@LINK=Hirshorn
+</>
+the ICC
+@@@LINK=International Criminal Court
+</>
+the INS
+@@@LINK=Immigration and Naturalization Service
+</>
+the Iran-Contra Affair
+@@@LINK=Irangate
+</>
+the Irish Republic
+@@@LINK=Republic of Ireland
+</>
+the Isle of Skye
+@@@LINK=Skye
+</>
+the Isles of Scilly
+@@@LINK=Scilly Isles
+</>
+the Jacobite Rebellion
+@@@LINK=Jacobite Rising
+</>
+the John F. Kennedy Center for the Performing Arts
+@@@LINK=Kennedy Center
+</>
+the Kalahari
+@@@LINK=Kalahari Desert
+</>
+the Kellogg-Briand Pact
+@@@LINK=Kellogg Pact
+</>
+the King James Version
+@@@LINK=King James Bible
+</>
+the King's Bench Division
+@@@LINK=King's Bench
+</>
+the Knights of the Temple of Solomon
+@@@LINK=Knights Templars
+</>
 the Koran
 @@@LINK=Quran
+</>
+the Law of Moses
+@@@LINK=Mosaic Law
+</>
+the League of Women Voters of the United States
+@@@LINK=League of Women Voters
+</>
+the Lebanon
+@@@LINK=Lebanon
+</>
+the Lincoln Center for the Performing Arts
+@@@LINK=Lincoln Center
+</>
+the Louisiana Territory
+@@@LINK=Louisiana Purchase
+</>
+the LPO
+@@@LINK=London Philharmonic Orchestra
+</>
+the LSE
+@@@LINK=London School of Economics
+</>
+the LSO
+@@@LINK=London Symphony Orchestra
+</>
+the M'Naghten Rules
+@@@LINK=McNaughten Rules
+</>
+the Magic Kingdom park
+@@@LINK=Magic Kingdom
+</>
+The Mail
+@@@LINK=Daily Mail, The
+</>
+the Malverns
+@@@LINK=Malvern Hills
 </>
 the Masorah
 @@@LINK=Masora
 </>
-the Plow
-@@@LINK=Plough
+the Maze
+@@@LINK=Maze Prison
+</>
+the MDA
+@@@LINK=Muscular Dystrophy Association
+</>
+the measles
+@@@LINK=measles
+</>
+the Medal of Honor
+@@@LINK=Congressional Medal of Honor
+</>
+the Mendips
+@@@LINK=Mendip Hills
+</>
+the Mexican-American War
+@@@LINK=Mexican War
+</>
+The Mirror
+@@@LINK=Daily Mirror, The
+</>
+the Mirror Group
+@@@LINK=Mirror Group Newspapers
+</>
+the Monkey Trial
+@@@LINK=Scopes Trial
+</>
+the mumps
+@@@LINK=mumps
+</>
+The Muppet Show
+@@@LINK=Muppets, The
+</>
+the Negro Leagues
+@@@LINK=National Negro Leagues
+</>
+the Niagara Falls
+@@@LINK=Niagara Falls
+</>
+the Nielsens
+@@@LINK=Nielsen Ratings
+</>
+the Nikkei
+@@@LINK=Nikkei index
+</>
+the Nikkei Average
+@@@LINK=Nikkei index
+</>
+the Old Economy
+@@@LINK=old economy
+</>
+the Olympics
+@@@LINK=Olympic Games
+</>
+the Open
+@@@LINK=British Open
+</>
+the Orkney Islands
+@@@LINK=Orkney
+</>
+the Orkneys
+@@@LINK=Orkney
+</>
+the Pacific
+@@@LINK=Pacific Ocean
+</>
+the Pacific Rim countries
+@@@LINK=Pacific Rim
+</>
+the Palestine National Authority
+@@@LINK=Palestinian National Authority
+</>
+the Passover
+@@@LINK=Passover
+</>
+the physical sciences
+@@@LINK=physical science
+</>
+the Pocono Mountains
+@@@LINK=Poconos
+</>
+the Profumo Affair
+@@@LINK=Profumo Scandal
+</>
+the Quantock Hills
+@@@LINK=Quantocks
+</>
+the Queen's Bench Division
+@@@LINK=Queen's Bench
 </>
 the R and A
 @@@LINK=Royal and Ancient
 </>
+the RCA
+@@@LINK=Royal College of Art
+</>
+the RCM
+@@@LINK=Royal College of Music
+</>
+the Republic of South Africa
+@@@LINK=South Africa
+</>
+the Republic of Yugoslavia
+@@@LINK=Federal Republic of Yugoslavia
+</>
 the Rhondda Valley
 @@@LINK=Rhondda
+</>
+the Riviera
+@@@LINK=French Riviera
+</>
+the Royal Academy of Arts
+@@@LINK=Royal Academy
+</>
+the Royal British Legion
+@@@LINK=British Legion
+</>
+the Royal Court Theatre
+@@@LINK=Royal Court
+</>
+the Royal Festival Hall
+@@@LINK=Festival Hall
+</>
+the Royal National Theatre
+@@@LINK=National Theatre
+</>
+the Royal Philharmonic
+@@@LINK=Royal Philharmonic Orchestra
+</>
+the Royal Variety Show
+@@@LINK=Royal Variety Performance
+</>
+the Sahara Desert
+@@@LINK=Sahara
+</>
+The Scrubs
+@@@LINK=Wormwood Scrubs
+</>
+the SDLP
+@@@LINK=Social Democrat and Labour Party
+</>
+the SDP
+@@@LINK=Social Democratic Party
+</>
+the Season
+@@@LINK=London Season
+</>
+the Second Advent
+@@@LINK=Second Coming
+</>
+the Second World War
+@@@LINK=World War II
+</>
+the Shetlands
+@@@LINK=Shetland Islands
+</>
+the Smithsonian
+@@@LINK=Smithsonian Institution
+</>
+the Smokies
+@@@LINK=Great Smoky Mountains
+</>
+the South African War
+@@@LINK=Boer War
+</>
+The Standard
+@@@LINK=Evening Standard, The
+</>
+the steppes
+@@@LINK=steppe
+</>
+The Stones
+@@@LINK=Rolling Stones, The
+</>
+the Sudan
+@@@LINK=Sudan
 </>
 the Swanee
 @@@LINK=Suwannee
 </>
+the Taleban
+@@@LINK=Taliban
+</>
+The Telegraph
+@@@LINK=Daily Telegraph, The
+</>
+the Thousand and One Nights
+@@@LINK=Arabian Nights
+</>
+The Three Graces
+@@@LINK=Graces, The
+</>
+the Three Kings
+@@@LINK=Three Wise Men
+</>
+the Tower
+@@@LINK=Tower of London
+</>
+the Transkei
+@@@LINK=Transkei
+</>
 the U.K.
 @@@LINK=UK
+</>
+the U.S.A.
+@@@LINK=USA
+</>
+the United States
+@@@LINK=United States of America
+</>
+the University of London
+@@@LINK=London University
+</>
+the Ural Mountains
+@@@LINK=Urals
+</>
+the US Postal Service
+@@@LINK=Postal Service
 </>
 the Vietcong
 @@@LINK=Viet Cong
 </>
+The Village Voice Off-Broadway Award
+@@@LINK=Obie Award
+</>
 the Voice
 @@@LINK=Village Voice, The
+</>
+the Watergate Affair
+@@@LINK=Watergate
+</>
+the Wenchuan Earthquake
+@@@LINK=Sichuan Earthquake
+</>
+the Western Isles
+@@@LINK=Outer Hebrides
+</>
+the Yorkshire Dales
+@@@LINK=Dales
 </>
 the Zambesi
 @@@LINK=Zambezi
@@ -2140,8 +4894,38 @@ theater
 theatergoer
 @@@LINK=theatregoer
 </>
+thenceforward
+@@@LINK=thenceforth
+</>
+theological seminary
+@@@LINK=theological college
+</>
+theoretic
+@@@LINK=theoretical
+</>
+theoretician
+@@@LINK=theorist
+</>
 theorise
 @@@LINK=theorize
+</>
+thereabout
+@@@LINK=thereabouts
+</>
+Thermos flask
+@@@LINK=Thermos
+</>
+thiamine
+@@@LINK=thiamin
+</>
+thickening
+@@@LINK=thickener
+</>
+thingama-bob
+@@@LINK=thingamajig
+</>
+thingy
+@@@LINK=thingamajig
 </>
 thralldom
 @@@LINK=thraldom
@@ -2152,20 +4936,68 @@ three-D
 three-day eventing
 @@@LINK=eventing
 </>
+thyroid gland
+@@@LINK=thyroid
+</>
 tick-tack-toe
 @@@LINK=tic-tac-toe
+</>
+ticky-tack
+@@@LINK=ticky-tacky
 </>
 time-honored
 @@@LINK=time-honoured
 </>
-tone up
-@@@LINK=tone
+tizz
+@@@LINK=tizzy
+</>
+toll-free number
+@@@LINK=800 number
+</>
+top-of-the-line
+@@@LINK=top-of-the-range
 </>
 Toshkent
 @@@LINK=Tashkent
 </>
+toughen up
+@@@LINK=toughen
+</>
+Tourette's
+@@@LINK=Tourette's syndrome
+</>
+tourist information office
+@@@LINK=tourist office
+</>
+toward
+@@@LINK=towards
+</>
+towel rack
+@@@LINK=towel rail
+</>
+townsfolk
+@@@LINK=townspeople
+</>
 toxemia
 @@@LINK=toxaemia
+</>
+trad jazz
+@@@LINK=trad
+</>
+trades union
+@@@LINK=trade union
+</>
+trailer court
+@@@LINK=trailer park
+</>
+tramcar
+@@@LINK=tram
+</>
+tranquilize
+@@@LINK=tranquillize
+</>
+tranquilizer
+@@@LINK=tranquillizer
 </>
 tranquillise
 @@@LINK=tranquillize
@@ -2194,8 +5026,23 @@ travelog
 tricolor
 @@@LINK=tricolour
 </>
+trigger off
+@@@LINK=trigger
+</>
+trigger-ready
+@@@LINK=trigger-happy
+</>
+trilby hat
+@@@LINK=trilby
+</>
 trivialise
 @@@LINK=trivialize
+</>
+Trotskyist
+@@@LINK=Trotskyite
+</>
+truth serum
+@@@LINK=truth drug
 </>
 tumble-drier
 @@@LINK=tumble dryer
@@ -2206,17 +5053,68 @@ tumor
 tuppenny
 @@@LINK=tuppeny
 </>
+turning radius
+@@@LINK=turning circle
+</>
 Tutankhamon
 @@@LINK=Tutankhamen
 </>
+tux
+@@@LINK=tuxedo
+</>
+Twelve Step program
+@@@LINK=Twelve Step
+</>
+twisted up
+@@@LINK=twisted
+</>
+typhoid fever
+@@@LINK=typhoid
+</>
 tyrannise
 @@@LINK=tyrannize
+</>
+tyrannosaurus rex
+@@@LINK=tyrannosaurus
 </>
 ukelele
 @@@LINK=ukulele
 </>
 unappetising
 @@@LINK=unappetizing
+</>
+unauthorised
+@@@LINK=unauthorized
+</>
+unbeknownst
+@@@LINK=unbeknown
+</>
+unchanged
+@@@LINK=unchanging
+</>
+uncivilised
+@@@LINK=uncivilized
+</>
+under-clothing
+@@@LINK=underclothes
+</>
+undercapitalised
+@@@LINK=undercapitalized
+</>
+underhanded
+@@@LINK=underhand
+</>
+undersize
+@@@LINK=undersized
+</>
+undreamt-of
+@@@LINK=undreamed-of
+</>
+unemployment benefits
+@@@LINK=unemployment benefit
+</>
+unemployment compensation
+@@@LINK=unemployment benefit
 </>
 unequaled
 @@@LINK=unequalled
@@ -2227,11 +5125,23 @@ unfavorable
 unfocussed
 @@@LINK=unfocused
 </>
+unionise
+@@@LINK=unionize
+</>
 unmistakeable
 @@@LINK=unmistakable
 </>
+unorganised
+@@@LINK=unorganized
+</>
 unrealised
 @@@LINK=unrealized
+</>
+unrecognisable
+@@@LINK=unrecognizable
+</>
+unrecognised
+@@@LINK=unrecognized
 </>
 unrivaled
 @@@LINK=unrivalled
@@ -2242,14 +5152,50 @@ unsavory
 unshakable
 @@@LINK=unshakeable
 </>
+unspoilt
+@@@LINK=unspoiled
+</>
 untrammeled
 @@@LINK=untrammelled
+</>
+uppish
+@@@LINK=uppity
+</>
+Ur of the Chaldees
+@@@LINK=Ur
+</>
+urban legend
+@@@LINK=urban myth
+</>
+urban regeneration
+@@@LINK=urban renewal
+</>
+urbanised
+@@@LINK=urbanized
+</>
+US Masters
+@@@LINK=Masters Tournament
+</>
+user ID
+@@@LINK=user name
+</>
+utilise
+@@@LINK=utilize
 </>
 valency
 @@@LINK=valence
 </>
 valet service
 @@@LINK=valet parking
+</>
+valor
+@@@LINK=valour
+</>
+vandalise
+@@@LINK=vandalize
+</>
+vanity publisher
+@@@LINK=vanity press
 </>
 vantage
 @@@LINK=vantage point
@@ -2259,6 +5205,9 @@ vapor trail
 </>
 vaporise
 @@@LINK=vaporize
+</>
+Vassar
+@@@LINK=Vassar College
 </>
 veld
 @@@LINK=veldt
@@ -2272,7 +5221,22 @@ verbalise
 vermillion
 @@@LINK=vermilion
 </>
+vicious cycle
+@@@LINK=vicious circle
+</>
+victimise
+@@@LINK=victimize
+</>
+videodisk
+@@@LINK=videodisc
+</>
+viselike
+@@@LINK=vice-like
+</>
 visitor center
+@@@LINK=visitor centre
+</>
+visitors centre
 @@@LINK=visitor centre
 </>
 visualise
@@ -2284,17 +5248,38 @@ vocal chords
 vocalise
 @@@LINK=vocalize
 </>
+vortal
+@@@LINK=vertical portal
+</>
 vulcanise
 @@@LINK=vulcanize
 </>
 vulgarise
 @@@LINK=vulgarize
 </>
+W-2 form
+@@@LINK=W-2
+</>
 waggon
 @@@LINK=wagon
 </>
+waken up
+@@@LINK=waken
+</>
 walla
 @@@LINK=wallah
+</>
+War on Terror
+@@@LINK=War on Terrorism
+</>
+warehouse club
+@@@LINK=warehouse store
+</>
+Warsaw Treaty Organization
+@@@LINK=Warsaw Pact
+</>
+washer-drier
+@@@LINK=washer-dryer
 </>
 water vapor
 @@@LINK=water vapour
@@ -2302,11 +5287,35 @@ water vapor
 watercolor
 @@@LINK=watercolour
 </>
+wax paper
+@@@LINK=waxed paper
+</>
+wedding band
+@@@LINK=wedding ring
+</>
+weensie
+@@@LINK=weeny
+</>
+well-ordered
+@@@LINK=ordered
+</>
+Welsh rabbit
+@@@LINK=Welsh rarebit
+</>
 westernise
 @@@LINK=westernize
 </>
 westernised
 @@@LINK=westernized
+</>
+westwards
+@@@LINK=westward
+</>
+WH Smith's
+@@@LINK=WHSmith
+</>
+whiskey
+@@@LINK=whisky
 </>
 whitening
 @@@LINK=whitener
@@ -2323,11 +5332,44 @@ whodunnit
 wienie
 @@@LINK=wiener
 </>
+Wimpy Bar
+@@@LINK=Wimpy
+</>
+windcheater
+@@@LINK=wind breaker
+</>
+window ledge
+@@@LINK=windowsill
+</>
+winnow down
+@@@LINK=winnow
+</>
 wintery
 @@@LINK=wintry
 </>
+wire mesh
+@@@LINK=wire netting
+</>
+Wisden's Cricketers' Almanack
+@@@LINK=Wisden
+</>
+wither away
+@@@LINK=wither
+</>
+witness stand
+@@@LINK=witness box
+</>
+witter on
+@@@LINK=witter
+</>
 womaniser
 @@@LINK=womanizer
+</>
+women's liberation
+@@@LINK=women's lib
+</>
+woodlands
+@@@LINK=woodland
 </>
 woolen
 @@@LINK=woollen
@@ -2338,24 +5380,72 @@ woolens
 wooly
 @@@LINK=woolly
 </>
+Worcestershire sauce
+@@@LINK=Worcester sauce
+</>
+working classes
+@@@LINK=working class
+</>
+worktop
+@@@LINK=work-surface
+</>
+wraparound childcare
+@@@LINK=wraparound care
+</>
 WW1
 @@@LINK=WWI
 </>
 WW2
 @@@LINK=WWII
 </>
+Y-Indian Guide
+@@@LINK=Indian Guide
+</>
 yadda yadda yadda
 @@@LINK=yada yada yada
+</>
+yah-boo sucks
+@@@LINK=Yah-boo
+</>
+yammer on
+@@@LINK=yammer
+</>
+yellow sticky
+@@@LINK=sticky note
 </>
 yeshivah
 @@@LINK=yeshiva
 </>
+yobbo
+@@@LINK=yob
+</>
 yoghurt
 @@@LINK=yogurt
+</>
+yon
+@@@LINK=yonder
+</>
+Yorkshirewoman
+@@@LINK=Yorkshireman
 </>
 yuppy
 @@@LINK=yuppie
 </>
 zee
 @@@LINK=zed
+</>
+Zen Buddhism
+@@@LINK=Zen
+</>
+zip line
+@@@LINK=zip wire
+</>
+zipped file
+@@@LINK=zip file
+</>
+zoned out
+@@@LINK=zoned
+</>
+zonked out
+@@@LINK=zonked
 </>
