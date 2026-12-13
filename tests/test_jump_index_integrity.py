@@ -29,6 +29,32 @@ class JumpIndexTests(unittest.TestCase):
     def test_global_redirect_constraints(self):
         validate_redirects(self.project, self.cards, self.link_files)
 
+    def test_placeholder_review_keeps_required_reflexives_without_added_complements(self):
+        for original, expanded in (
+            ('congratulate yourself', 'congratulate yourself on'),
+            ('cover yourself', 'cover yourself against'),
+            ('discipline yourself', 'discipline yourself to do'),
+            ('disentangle yourself', 'disentangle yourself from'),
+            ('distance yourself', 'distance yourself from'),
+            ('fancy yourself something', 'fancy yourself as'),
+            ('help yourself', 'help yourself to'),
+            ('ingratiate yourself', 'ingratiate yourself with'),
+            ('unburden yourself', 'unburden yourself to'),
+        ):
+            with self.subTest(query=original):
+                self.assertIn(original, self.cards)
+                self.assertNotIn(expanded, self.cards)
+                self.assertNotIn(expanded, self.redirects)
+
+    def test_understanding_of_keeps_knowledge_and_interpretation_senses(self):
+        for query, anchors in (
+            ('understanding of', ('understanding_1_s1', 'understanding_1_s5')),
+            ("somebody's understanding", ('understanding_1_s5',)),
+        ):
+            with self.subTest(query=query):
+                for anchor in anchors:
+                    self.assertIn(f'{anchor}"', self.cards[query])
+
     def test_reviewed_slash_branches_keep_exact_redirects(self):
         for query in ("if I'm dead", "if you're dead", "you're dead"):
             with self.subTest(query=query):

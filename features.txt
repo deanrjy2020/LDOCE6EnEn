@@ -530,14 +530,24 @@ Feature 2 通过 `clean_hwd_to_keys()` 调用; Feature 3-6 直接调用:
    something`); 这类完整形不新建卡片、不新建别名, 规范形以剥离
    占位词为准. 例外只有清洗规范 2c-2h 明列的回退/必需槽位 (剥离后
    不足 2 词如 `be something`、`somebody's elders`, 不定式前必需宾语
-   如 `call for somebody to do`). 计数口径: 以 jumps+links 全部键
+   如 `call for somebody to do`).
+   **现有查询入口补录**: 保留现有带占位词的卡片和别名. 以当前索引键
+   为起点, 按清洗规范 2 只删除键中已有的占位词或可整体省略的成分,
+   如 `explain to somebody why` 可缩成 `explain why`. 原文用于核对
+   义项和必需槽位. 原文中只出现在标签或例句里的词不补入查询键.
+   保留真实斜杠分支及不足 2 词的回退. 剥离形能准确查到同一义项时,
+   只补缺失的查询路径.
+   剥离后变成残段或与其他结构混淆时, 不补入口. 已覆盖对应义项时,
+   沿用现有入口. 空闲键唯一落点用别名. 同键卡片缺义项时, 只补对应
+   refline. 与主词条或已有别名发生 StripKey 冲突时, 逐项核对.
+   **2026-12-12 审查计数**: 以 jumps+links 全部键
    为范围, `somebody`/`something` (含所有格) 与 `yourself` 分开计.
    本次新建含 `somebody`/`something` 的键 7 个, 均属 2c 回退
    (如 `be something`、`somebody's hand`); 另新建仅含 `yourself`
    的反身键 13 个 (如 `help yourself`、`collect yourself`), 不计入
-   上述 7 个. 已有例外 (如 `call for somebody to do something`
-   别名、`it's time somebody did something`) 保持不动, 例外类别
-   不扩大. 存量含占位词的键按此口径实测: 含 `somebody`/
+   上述 7 个. 已有例外包括 `call for somebody to do something`
+   和 `it's time somebody did something` 别名.
+   当时含占位词的键按此口径实测: 含 `somebody`/
    `something` 的 155 个, 含 `yourself` 的 95 个 (其中 7 个两者
    都含), 合计 243 个; 另含 `someone`/`oneself` 的 1 个, 若再算
    简写 `sb`/`sth` 则共 350 个. 多为上述例外, 不是完整形入口已清零.
