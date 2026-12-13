@@ -53,8 +53,8 @@ LDOCE6 Enhanced Features Guide (增强检索功能说明)
 --------------------------------------------------------------------------------
 - 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,702 条记录
   (打包按不区分大小写合并后为 35,895 个词头, 含 39,904 条跳转行)
-- 重定向 (`dictionary/entries-links/*.txt`): 共 30,496 条
-  (F1 变体 1,817 条 + F2-F6 短语/搭配 28,679 条)
+- 重定向 (`dictionary/entries-links/*.txt`): 共 30,577 条
+  (F1 变体 1,817 条 + F2-F6 短语/搭配 28,760 条)
 - 上述规模来自当前源文件. 发布前须跑全量 `--build --update-md5`
   并核对 `md5.txt` diff.
 
@@ -65,13 +65,13 @@ LDOCE6 Enhanced Features Guide (增强检索功能说明)
   entries-jumps/phrasal_verbs.txt                   2,306  短语动词卡片 (F2)
   entries-links/phrasal_verb_links.txt                294  短语动词变体重定向 (F2)
   entries-jumps/lexical_units.txt                  14,786  词汇单元卡片 (F3)
-  entries-links/lexical_unit_links.txt             10,657  词汇单元变体重定向 (F3)
+  entries-links/lexical_unit_links.txt             10,698  词汇单元变体重定向 (F3)
   entries-jumps/collocations.txt                    6,706  义项内固定搭配卡片 (F4)
-  entries-links/collocation_links.txt              13,520  固定搭配变体重定向 (F4)
+  entries-links/collocation_links.txt              13,527  固定搭配变体重定向 (F4)
   entries-jumps/prep_collocations.txt               6,663  义项内介词搭配卡片 (F5)
   entries-links/prep_collocation_links.txt          1,921  介词搭配变体重定向 (F5)
   entries-jumps/propforms.txt                       5,195  义项内句型搭配卡片 (F6)
-  entries-links/propform_links.txt                  2,287  句型搭配变体重定向 (F6)
+  entries-links/propform_links.txt                  2,320  句型搭配变体重定向 (F6)
   entries-jumps/lookup_collisions.txt                 777  冲突转卡与多义项汇总查询卡
 
 ================================================================================
@@ -506,9 +506,9 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体, 来源�
 1) **基本清洗与回退**:
    - **a) 连字符保护**: `(?<!-)\b` 避免破坏 `thirty-something`.
    - **b) 双斜线合并**: 中间段剥离后出现的 `//` 自动合并为 `/`.
-   - **c) 回退条件**: 剥离后不足 2 词 (含斜线段整体剥离后仅剩 1 词, 如
-     `the/somebody's Saviour`), 或产生 `'` 开头残段 (如 `something's the matter`),
-     则跳过第二步, 保留第一步结果.
+   - **c) 回退条件**: 剥离后不足 2 词时, 保留第一步结果. 例如 `be something`、
+     `somebody's elders`, 以及剥离整个斜杠分支后只剩 1 词的 `the/somebody's Saviour`.
+     剥离后产生 `'` 开头的残段时也同样回退.
 
 2) **特定句型与槽位保留规则**:
    - **d) 避免撞词**: `have (got) something/somebody (all) to yourself` 保留
@@ -524,19 +524,32 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体, 来源�
      - `beckon (to) somebody`, `signal (to) somebody` 展开可选 `to` 并保留 `somebody`.
    - **g) 显式分支与数字等价写法**:
      - 明列为可检索分支的 `something` / `something's` / `yourself` 保留.
+       例如 `what's the matter/something's the matter/nothing's the matter`
+       整组保留, 其中 `something's the matter` 与 `sth's the matter` 都指向该卡片.
      - 数字后括号等价写法单独索引 (`5 percent` 和 `5%`).
    - **h) 可整组省略的介词短语与 `of` 后宾语**:
      - `explain (to somebody) why/how/what` 里的 `to somebody` 可以整组省略,
        `explain to somebody why` 和 `explain why` 可同时索引同一义项.
      - `no amount of something can/will do` 保留 `of` 后宾语.
 
-3) **人工维护与短搜法对齐原则**:
-   - 保留现有带占位词的查询入口, 并逐项检查去占位词后的短搜法.
-   - 能作为检索键的短搜法必须覆盖原义项; 同键已有其他义项时, 保留已有义项,
-     把缺失的跳转行加入同一张卡片.
-   - 短搜法用于检索, 卡片仍显示原句型和必需槽位.
-   - 省略造成 `to to do` 等残段时, 适用本步的保留和回退规则.
-   - 新建完整形仍按 8.4 节判据 6 处理.
+3) **人工维护: 完整形、简写与短搜法**:
+   - **完整形**保留原短语的全部占位词槽位. 已有入口继续保留. 新增入口时,
+     按本步的回退和必需槽位规则清洗. 只有回退、必需槽位要求保留完整形,
+     或需给已有简写补全写时, 才新增完整形入口.
+   - **简写**保留槽位, 只替换写法. 保留占位词的查询入口必须配齐全写和简写.
+     四组固定对应为
+     `somebody` / `sb`, `something` / `sth`, `somebody's` / `sb's`,
+     `something's` / `sth's`. 两种写法必须覆盖同一组义项.
+     一个键含多个占位词时, 分别提供全部全写和全部简写的入口.
+     例如 `wait for somebody to do` 与 `wait for sb to do` 指向同一张卡片.
+   - **短搜法**从已有查询键中删除占位词或可整组省略的成分. 按原文核对义项,
+     保留原文支持的斜杠分支. 原文中只出现在标签或例句里的词不补入短搜法.
+     省略造成 `to to do` 等残段时沿用本步的回退规则. 能作为检索键的短搜法
+     必须覆盖原义项. 空闲键只有一个目标时用别名. 同键已有其他义项时, 保留
+     已有结果并补齐跳转行, 按 8.2 节处理 StripKey 冲突.
+     卡片仍显示原句型和必需槽位.
+     例如 `have to say` 可以查到 `have something to say` 的卡片,
+     原有的 `have something to say` 和 `have sth to say` 搜法也保留.
 
 4) **句型查询规则**:
    - 保留现有 `for to do` / `from to` 卡片和别名, 只补原文支持且尚未覆盖的查询:
@@ -551,7 +564,8 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体, 来源�
   `entries-links/` 所有词头不得含 `(` 或 `)`).
 - `generate_aliases()` 结合 `tools/slash_expansions.tsv` (1,214 条人工复核规则,
   详见 `docs/SLASH_ALIAS_REVIEW.md` 与 `docs/JUMP_INDEX_INTEGRITY.md`) 展开括号,
-  多词斜杠短语, 配对代词 (`his/her ... him/her`) 及 `sb`/`sth` 简写别名.
+  多词斜杠短语, 配对代词 (`his/her ... him/her`) 及 `sb`/`sth` 简写候选.
+  索引中的全写和简写配对按第二步第 3 项核对.
 
 --------------------------------------------------------------------------------
 8.4 2026-12-12 严格口径审查判据 (共 1,766 个动作)
@@ -626,21 +640,9 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体, 来源�
      `plant an idea/doubt/suspicion` (旧目标
      `plant an idea/doubt/suspicion in mind` 已换键); 改指不删, 查询入口保住.
 
-6. **完整形不建入口 (严格口径)**
-   - "完整形"指保留全部占位词槽位的写法 (如 `laugh in somebody's face`,
-     `call for somebody to do something`); 这类完整形不新建卡片, 不新建别名,
-     规范形以剥离占位词为准.
-   - **唯一例外**: 8.3 节清洗规范 2c-2h 明列的回退/必需槽位 (剥离后不足 2 词如
-     `be something`, `somebody's elders`; 不定式前必需宾语如
-     `call for somebody to do`).
-   - **现有查询入口处理**:
-     - 保留现有带占位词的卡片和别名. 以当前索引键为起点, 按清洗规范 2 只删除
-       键中已有的占位词或可整体省略的成分, 如 `explain to somebody why`
-       可缩成 `explain why`.
-     - 原文用于核对义项和必需槽位; 原文中只出现在标签或例句里的词不补入查询键.
-     - 保留真实斜杠分支及不足 2 词的回退. 短搜法按 8.3 节第二步核对, 必须补齐
-       缺失的查询路径: 空闲键唯一落点用别名, 同键卡片缺义项时只补对应 refline,
-       与主词条或已有别名发生 StripKey 冲突时逐项核对.
+6. **占位词入口的审查记录**
+   - 当时按完整形原则和回退例外筛选新增入口. 现行的完整形、简写和短搜法
+     规则集中在 8.3 节第二步第 3 项.
    - **2026-12-12 审查计数**:
      - 以 jumps+links 全部键为范围, `somebody`/`something` (含所有格) 与
        `yourself` 分开计.
@@ -703,6 +705,13 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体, 来源�
 --------------------------------------------------------------------------------
 8.5 开发准则与质量红线
 --------------------------------------------------------------------------------
+【规则维护】
+- 词头清洗、别名补录与义项归属以本文件的现行规则和已裁决例外为准. 生成器输出
+  用于找候选, 旧审查清单和附录用于溯源. 复核时沿用现有裁决.
+- 调整口径时, 在原规则处写清适用条件和例外, 用实际查询和目标义项说明结果,
+  并同步会受影响的回归用例. 同一处维护规则, 其他章节引用该处.
+
+【质量红线】
 1. 不可侵入主干: 绝不修改 `dictionary/entries/part-*.txt` 正文与分片结构.
 2. 零 Key 冲突: `@@@LINK=` 严禁与正常词条, 跳转卡片或其他重定向在 `StripKey` 下冲突.
 3. 零死链: 所有 `@@@LINK=` 目标必须直接存在于 `manifest.json` 或 `entries-jumps/*.txt`.

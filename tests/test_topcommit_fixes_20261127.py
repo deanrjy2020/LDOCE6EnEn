@@ -453,7 +453,7 @@ class TopCommitFileContentTests(unittest.TestCase):
             'do your', 'do hair', 'do nails', 'do make-up', 'blow your',
             'say about', 'do all right herself', 'stoop to level',
             'your mind doing', 'your life to', 'put one', 'put over on',
-            'have to say', 'talk to face to face', 'there is sinister about',
+            'talk to face to face', 'there is sinister about',
             'there is wrong', 'Elvis left the building', 'has left the building',
             'in neck of the woods', 'in this', 'few days', 'few weeks',
             'into head',

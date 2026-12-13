@@ -193,6 +193,9 @@ and their ilk
 answer in the negative
 @@@LINK=answer/reply in the negative
 </>
+anxious for sb to do
+@@@LINK=anxious for to do
+</>
 anxious for somebody to do
 @@@LINK=anxious for to do
 </>
@@ -234,6 +237,9 @@ around the coastline
 </>
 around your wrist
 @@@LINK=on/around your wrist
+</>
+arrange for sb to do
+@@@LINK=arrange for to do
 </>
 arrange for somebody to do
 @@@LINK=arrange for to do
@@ -1360,6 +1366,9 @@ call across
 call for sb to do
 @@@LINK=call for somebody to do
 </>
+call for sb to do sth
+@@@LINK=call for somebody to do
+</>
 call for somebody to do something
 @@@LINK=call for somebody to do
 </>
@@ -2116,6 +2125,9 @@ dream of
 drift from something to
 @@@LINK=drift from to
 </>
+drift from sth to
+@@@LINK=drift from to
+</>
 dump into
 @@@LINK=dump in/into
 </>
@@ -2293,6 +2305,9 @@ explain to sb what
 explain to sb why
 @@@LINK=explain to somebody why/how/what
 </>
+explain to sb why/how/what
+@@@LINK=explain to somebody why/how/what
+</>
 explain to somebody how
 @@@LINK=explain to somebody why/how/what
 </>
@@ -2428,10 +2443,16 @@ fit to
 five minutes before
 @@@LINK=five minutes/two hours before
 </>
+fix for sb to do
+@@@LINK=fix it for to do
+</>
 fix for somebody to do
 @@@LINK=fix it for to do
 </>
 fix for to do
+@@@LINK=fix it for to do
+</>
+fix it for sb to do
 @@@LINK=fix it for to do
 </>
 fix it for somebody to do
@@ -2491,10 +2512,16 @@ for joy
 for months
 @@@LINK=for/in months
 </>
+for sb to do
+@@@LINK=for to do
+</>
 for somebody to do
 @@@LINK=for to do
 </>
 for something to do
+@@@LINK=for to do
+</>
+for sth to do
 @@@LINK=for to do
 </>
 for the duration
@@ -2548,6 +2575,9 @@ from habit
 from something to
 @@@LINK=from to
 </>
+from sth to
+@@@LINK=from to
+</>
 from the east
 @@@LINK=from/towards the east
 </>
@@ -2589,6 +2619,9 @@ galvanize into
 </>
 gear up to do
 @@@LINK=gear up/be geared up to do
+</>
+gesture for sb to do
+@@@LINK=gesture for to do
 </>
 gesture for somebody to do
 @@@LINK=gesture for to do
@@ -2690,6 +2723,9 @@ go out of production
 @@@LINK=go into/out of production
 </>
 go up from something to
+@@@LINK=go up from to
+</>
+go up from sth to
 @@@LINK=go up from to
 </>
 goad into
@@ -2973,6 +3009,9 @@ immediately below
 </>
 immediately in front of
 @@@LINK=immediately behind/above/below/in front of
+</>
+impatient for sb to do
+@@@LINK=impatient for to do
 </>
 impatient for somebody to do
 @@@LINK=impatient for to do
@@ -3622,6 +3661,9 @@ it is considerate of
 it is customary to do
 @@@LINK=it is customary for to do
 </>
+it is dangerous for sb to do
+@@@LINK=it is dangerous for to do
+</>
 it is dangerous for somebody to do
 @@@LINK=it is dangerous for to do
 </>
@@ -3704,6 +3746,9 @@ it is not often
 @@@LINK=it is not often that
 </>
 it is obligatory for
+@@@LINK=it is obligatory for to do
+</>
+it is obligatory for sb to do
 @@@LINK=it is obligatory for to do
 </>
 it is obligatory for somebody to do
@@ -3919,6 +3964,9 @@ it worries that
 it worries when
 @@@LINK=it worries that/how/when
 </>
+it would be unthinkable for sb to do
+@@@LINK=it would be unthinkable for to do
+</>
 it would be unthinkable for somebody to do
 @@@LINK=it would be unthinkable for to do
 </>
@@ -3940,6 +3988,9 @@ it's ages since
 it's ages until
 @@@LINK=it's ages since/before/until
 </>
+it's common for sb to do
+@@@LINK=it's common for to do
+</>
 it's common for somebody to do
 @@@LINK=it's common for to do
 </>
@@ -3956,6 +4007,9 @@ it's odds on
 @@@LINK=it's odds on that
 </>
 it's time sb did
+@@@LINK=it's time somebody did
+</>
+it's time sb did sth
 @@@LINK=it's time somebody did
 </>
 it's time somebody did something
@@ -3986,6 +4040,9 @@ jump from
 @@@LINK=jump from/out of/onto
 </>
 jump from something to
+@@@LINK=jump from to
+</>
+jump from sth to
 @@@LINK=jump from to
 </>
 jump out of
@@ -4126,6 +4183,9 @@ long after
 long before
 @@@LINK=long before/after
 </>
+long for sb to do
+@@@LINK=long for to do
+</>
 long for somebody to do
 @@@LINK=long for to do
 </>
@@ -4237,6 +4297,9 @@ mass in
 master at
 @@@LINK=master at doing
 </>
+mean for sb to do
+@@@LINK=mean for to do
+</>
 mean for somebody to do
 @@@LINK=mean for to do
 </>
@@ -4281,6 +4344,9 @@ monitor what
 </>
 motion away
 @@@LINK=motion forward/away
+</>
+motion for sb to do
+@@@LINK=motion for to do
 </>
 motion for somebody to do
 @@@LINK=motion for to do
@@ -4900,6 +4966,9 @@ pluck out of
 plummet from something to
 @@@LINK=plummet from to
 </>
+plummet from sth to
+@@@LINK=plummet from to
+</>
 plunk in
 @@@LINK=plunk in/on
 </>
@@ -5150,6 +5219,9 @@ rake over
 @@@LINK=rake over/up
 </>
 range from something to
+@@@LINK=range from to
+</>
+range from sth to
 @@@LINK=range from to
 </>
 reach as far as
@@ -5539,6 +5611,9 @@ shunt aside
 shunt off
 @@@LINK=shunt off/around/aside
 </>
+sign for sb to do
+@@@LINK=sign for somebody to do
+</>
 sign to do
 @@@LINK=sign for to do
 </>
@@ -5752,6 +5827,9 @@ squirt through
 stagger from something to
 @@@LINK=stagger from to
 </>
+stagger from sth to
+@@@LINK=stagger from to
+</>
 start off by doing
 @@@LINK=start off with/by doing
 </>
@@ -5893,7 +5971,13 @@ swill out
 swing from something to
 @@@LINK=swing from to
 </>
+swing from sth to
+@@@LINK=swing from to
+</>
 switch from something to
+@@@LINK=switch from to
+</>
+switch from sth to
 @@@LINK=switch from to
 </>
 system for doing
@@ -6274,10 +6358,19 @@ transformation from something into
 transformation from something to
 @@@LINK=transformation from to/into
 </>
+transformation from sth into
+@@@LINK=transformation from to/into
+</>
+transformation from sth to
+@@@LINK=transformation from to/into
+</>
 transformation from to
 @@@LINK=transformation from to/into
 </>
 transition from something to
+@@@LINK=transition from to
+</>
+transition from sth to
 @@@LINK=transition from to
 </>
 transmit to
@@ -6556,10 +6649,16 @@ visualize how
 visualize what
 @@@LINK=visualize how/what
 </>
+wait for sb to do
+@@@LINK=wait for to do
+</>
 wait for somebody to do
 @@@LINK=wait for to do
 </>
 wait for something to do
+@@@LINK=wait for to do
+</>
+wait for sth to do
 @@@LINK=wait for to do
 </>
 warn to do

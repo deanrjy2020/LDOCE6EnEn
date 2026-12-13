@@ -2233,6 +2233,9 @@ ankle socks
 announce sb
 @@@LINK=announce somebody/yourself
 </>
+announce sb/yourself
+@@@LINK=announce somebody/yourself
+</>
 announce somebody
 @@@LINK=announce somebody/yourself
 </>
@@ -4444,6 +4447,9 @@ be in your 40s
 be in/within power to do
 @@@LINK=be in/within somebody's power to do
 </>
+be in/within sb's power to do
+@@@LINK=be in/within somebody's power to do
+</>
 be inclined
 @@@LINK=be/feel inclined to do
 </>
@@ -5419,6 +5425,9 @@ be steeped in politics
 be steeped in tradition
 @@@LINK=be steeped in history/tradition/politics
 </>
+be sth
+@@@LINK=be something
+</>
 be stirring
 @@@LINK=be stirring it
 </>
@@ -5913,6 +5922,9 @@ bear witness to
 </>
 bear-baiting
 @@@LINK=bear-baiting/badger-baiting
+</>
+beard sb
+@@@LINK=beard somebody
 </>
 beast of prey
 @@@LINK=bird/beast of prey
@@ -7453,6 +7465,9 @@ champagne drinker
 chance your luck
 @@@LINK=try/chance your luck
 </>
+change from sth to
+@@@LINK=change from something to
+</>
 change of clothes
 @@@LINK=change of clothes/underwear
 </>
@@ -8058,6 +8073,9 @@ come to mind
 </>
 come to no harm
 @@@LINK=come to no harm/not come to any harm
+</>
+come to sb's rescue
+@@@LINK=come to the rescue
 </>
 come to somebody's rescue
 @@@LINK=come to the rescue
@@ -10428,6 +10446,9 @@ fan a fire
 </>
 fan a flame
 @@@LINK=fan a fire/flame
+</>
+fancy yourself sth
+@@@LINK=fancy yourself something
 </>
 far afield
 @@@LINK=far/further/farthest afield
@@ -15286,10 +15307,16 @@ I'd better be moseying along
 I'd better mosey along
 @@@LINK=I'd better mosey along/be moseying along
 </>
+I'd hate for sb to do
+@@@LINK=I'd hate for to do
+</>
 I'd hate for somebody to do
 @@@LINK=I'd hate for to do
 </>
 I'd hate for something to do
+@@@LINK=I'd hate for to do
+</>
+I'd hate for sth to do
 @@@LINK=I'd hate for to do
 </>
 I'd hate to do
@@ -16426,6 +16453,9 @@ it is careless of
 it is careless of to do
 @@@LINK=it is kind/stupid/careless of to do
 </>
+it is for sb to do
+@@@LINK=it is not for to do
+</>
 it is for somebody to do
 @@@LINK=it is not for to do
 </>
@@ -16446,6 +16476,9 @@ it is kind of to do
 </>
 it is light
 @@@LINK=it is/gets light
+</>
+it is not for sb to do
+@@@LINK=it is not for to do
 </>
 it is not for somebody to do
 @@@LINK=it is not for to do
@@ -17191,6 +17224,9 @@ knock off their perch
 knock some sense into head
 @@@LINK=knock some sense into somebody's head
 </>
+knock some sense into sb's head
+@@@LINK=knock some sense into somebody's head
+</>
 knock the daylights out of
 @@@LINK=beat/knock the living daylights out of
 </>
@@ -17477,6 +17513,9 @@ learned works
 @@@LINK=learned books/works
 </>
 leave a lot to be desired
+@@@LINK=leave a lot/something/much to be desired
+</>
+leave a lot/sth/much to be desired
 @@@LINK=leave a lot/something/much to be desired
 </>
 leave a wife
@@ -19691,6 +19730,9 @@ no amount of something will do
 @@@LINK=no amount of something can/will do
 </>
 no amount of sth can do
+@@@LINK=no amount of something can/will do
+</>
+no amount of sth can/will do
 @@@LINK=no amount of something can/will do
 </>
 no amount of sth will do
@@ -22876,6 +22918,9 @@ quite some
 quite some time
 @@@LINK=quite a/some time
 </>
+quite sth
+@@@LINK=quite something
+</>
 quite the contrary
 @@@LINK=on the contrary/quite the contrary
 </>
@@ -23824,6 +23869,9 @@ sb's doppelganger
 sb's double
 @@@LINK=somebody's double
 </>
+sb's elders
+@@@LINK=somebody's elders
+</>
 sb's energies
 @@@LINK=somebody's energies
 </>
@@ -23833,6 +23881,9 @@ sb's fellows
 sb's game
 @@@LINK=somebody's game
 </>
+sb's hand
+@@@LINK=somebody's hand
+</>
 sb's handiwork
 @@@LINK=somebody's handiwork
 </>
@@ -23840,6 +23891,9 @@ sb's hide
 @@@LINK=somebody's hide
 </>
 sb's inside
+@@@LINK=somebody's inside/insides
+</>
+sb's inside/insides
 @@@LINK=somebody's inside/insides
 </>
 sb's insides
@@ -23911,17 +23965,44 @@ sb's susceptibilities
 sb's system
 @@@LINK=somebody's system
 </>
+sb's take
+@@@LINK=somebody's take
+</>
 sb's temperature
 @@@LINK=somebody's temperature
 </>
 sb's unconscious
 @@@LINK=the/somebody's unconscious
 </>
+sb's understanding
+@@@LINK=somebody's understanding
+</>
 sb's universe
 @@@LINK=somebody's universe
 </>
 sb's words
 @@@LINK=somebody's words
+</>
+sb's/sth's day
+@@@LINK=somebody's/something's day
+</>
+sb's/sth's stablemate
+@@@LINK=somebody's/something's stablemate
+</>
+sb/sth apart
+@@@LINK=somebody/something apart
+</>
+sb/sth bites
+@@@LINK=somebody/something bites
+</>
+sb/sth excepted
+@@@LINK=somebody/something excepted
+</>
+sb/sth rocks
+@@@LINK=somebody/something rocks
+</>
+sb/sth rules
+@@@LINK=somebody/something rules
 </>
 scare out of their wits
 @@@LINK=frighten/scare/terrify out of their wits
@@ -24913,6 +24994,12 @@ six-footer
 sixty something
 @@@LINK=sixty something/John something
 </>
+sixty sth
+@@@LINK=sixty something/John something
+</>
+sixty sth/John sth
+@@@LINK=sixty something/John something
+</>
 skeleton crew
 @@@LINK=skeleton staff/crew/service
 </>
@@ -25780,6 +25867,12 @@ start off on the wrong foot
 start something
 @@@LINK=start something/anything
 </>
+start sth
+@@@LINK=start something/anything
+</>
+start sth/anything
+@@@LINK=start something/anything
+</>
 start the ball rolling
 @@@LINK=set/start/keep the ball rolling
 </>
@@ -25882,6 +25975,9 @@ step into shoes
 sth about sb
 @@@LINK=something about somebody/something
 </>
+sth about sb/sth
+@@@LINK=something about somebody/something
+</>
 sth about sth
 @@@LINK=something about somebody/something
 </>
@@ -25894,14 +25990,23 @@ sth bites
 sth excepted
 @@@LINK=somebody/something excepted
 </>
+sth fierce
+@@@LINK=something fierce
+</>
 sth happens to
 @@@LINK=something/anything/what happens to
+</>
+sth like
+@@@LINK=something like
 </>
 sth rocks
 @@@LINK=somebody/something rocks
 </>
 sth rules
 @@@LINK=somebody/something rules
+</>
+sth sucks
+@@@LINK=something sucks
 </>
 sth's day
 @@@LINK=somebody's/something's day
@@ -25911,6 +26016,9 @@ sth's stablemate
 </>
 sth's the matter
 @@@LINK=what's the matter/something's the matter/nothing's the matter
+</>
+sth/anything/what happens to
+@@@LINK=something/anything/what happens to
 </>
 stick in gullet
 @@@LINK=stick in throat/gullet
@@ -27216,6 +27324,9 @@ that's rich coming from him
 </>
 that's rich coming from you
 @@@LINK=that's rich coming from him/you
+</>
+that's sth
+@@@LINK=that's something
 </>
 that's the way it goes
 @@@LINK=that's just the way is/that's just the way goes
@@ -28620,6 +28731,12 @@ the year before last
 </>
 the year ending
 @@@LINK=the year/week ending
+</>
+the/sb's Saviour
+@@@LINK=the/somebody's Saviour
+</>
+the/sb's unconscious
+@@@LINK=the/somebody's unconscious
 </>
 their differences
 @@@LINK=our/your/their differences
@@ -30193,6 +30310,9 @@ vanishingly small
 vary from something to
 @@@LINK=vary/change from to
 </>
+vary from sth to
+@@@LINK=vary/change from to
+</>
 vary from to
 @@@LINK=vary/change from to
 </>
@@ -30752,6 +30872,9 @@ what's the hurry
 @@@LINK=what's all the hurry/why all the hurry
 </>
 what's the matter
+@@@LINK=what's the matter/something's the matter/nothing's the matter
+</>
+what's the matter/sth's the matter/nothing's the matter
 @@@LINK=what's the matter/something's the matter/nothing's the matter
 </>
 what's the use

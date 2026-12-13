@@ -4831,6 +4831,9 @@ be under police guard
 be under pressure from
 @@@LINK=be/come under pressure from to do
 </>
+be under pressure from sb to do
+@@@LINK=be/come under pressure from to do
+</>
 be under pressure from somebody to do
 @@@LINK=be/come under pressure from to do
 </>
@@ -7670,6 +7673,9 @@ come under a spell
 @@@LINK=fall/come/be under a spell
 </>
 come under pressure from
+@@@LINK=be/come under pressure from to do
+</>
+come under pressure from sb to do
 @@@LINK=be/come under pressure from to do
 </>
 come under pressure from somebody to do
@@ -17095,6 +17101,9 @@ have time on your side
 have time to kill
 @@@LINK=have time on your hands/time to kill
 </>
+have to say
+@@@LINK=have anything/nothing to say
+</>
 have too much to lose
 @@@LINK=have a lot/too much to lose
 </>
@@ -19893,6 +19902,9 @@ it is naive to suppose
 </>
 it is naive to think
 @@@LINK=it is naive to think/suppose/assume
+</>
+it is not uncommon for sb to do
+@@@LINK=it is not uncommon for to do
 </>
 it is not uncommon for somebody to do
 @@@LINK=it is not uncommon for to do
@@ -33757,6 +33769,9 @@ stern warning
 sth happens
 @@@LINK=nothing/anything happens
 </>
+sth is wrong
+@@@LINK=there is something wrong
+</>
 sth special
 @@@LINK=anything/nothing special
 </>
@@ -36788,6 +36803,12 @@ there is something sinister about
 @@@LINK=there is something/nothing sinister about
 </>
 there is sth sinister about
+@@@LINK=there is something/nothing sinister about
+</>
+there is sth wrong
+@@@LINK=there is something wrong
+</>
+there is sth/nothing sinister about
 @@@LINK=there is something/nothing sinister about
 </>
 there is unusual about

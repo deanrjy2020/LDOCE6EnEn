@@ -1,3 +1,4 @@
+from collections import defaultdict
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import re
@@ -10,7 +11,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 from build_dictionary import build_dictionary, validate_redirects
 from content_test_source import source_for
 from dictionary_tools import split_dictionary
-from lookup_keys import auxiliary_records
+from lookup_keys import auxiliary_records, lookup_key
 from repair_slash_aliases import plan
 
 
@@ -29,6 +30,31 @@ class JumpIndexTests(unittest.TestCase):
 
     def test_global_redirect_constraints(self):
         validate_redirects(self.project, self.cards, self.link_files)
+
+    def test_full_and_abbreviated_placeholder_queries_reach_the_same_senses(self):
+        full_to_short = {'somebody': 'sb', 'something': 'sth'}
+        short_to_full = {'sb': 'somebody', 'sth': 'something'}
+        # Treat the possessive suffix as part of the lookup, and protect hyphenated words.
+        placeholder = re.compile(r'(?<![\w-])(somebody|something|sb|sth)(?![\w-])')
+        anchors_by_card = {
+            key: set(re.findall(r'href="entry://([^\"]+)"', body))
+            for key, body in self.cards.items()
+        }
+        anchors_by_lookup = defaultdict(set)
+        keys = self.cards.keys() | self.redirects.keys()
+        for key in keys:
+            target = self.redirects.get(key, key).casefold()
+            anchors_by_lookup[lookup_key(key)].update(anchors_by_card.get(target, {target}))
+
+        families = {
+            placeholder.sub(lambda match: short_to_full.get(match[0], match[0]), key)
+            for key in keys if placeholder.search(key)
+        }
+        for full in sorted(families):
+            short = placeholder.sub(lambda match: full_to_short[match[0]], full)
+            with self.subTest(full=full, short=short):
+                self.assertTrue(anchors_by_lookup[lookup_key(full)])
+                self.assertEqual(anchors_by_lookup[lookup_key(full)], anchors_by_lookup[lookup_key(short)])
 
     def test_slot_queries_preserve_legacy_lookups_and_matching_senses(self):
         for query, expected in (
@@ -419,6 +445,9 @@ class JumpIndexTests(unittest.TestCase):
             'happens to': ('happen_s3',),
             'is wrong': ('wrong_1_s4',),
             'leave to be desired': ('leave_1_s21',),
+            'have something to say': ('say_1_s1',),
+            'have sth to say': ('say_1_s1',),
+            'have to say': ('say_1_s1',),
             'bound up': ('bound_3_s1',),
             'football boots': ('football_s1',),
             'right there': ('right_2_s1',),
