@@ -4831,6 +4831,9 @@ be under police guard
 be under pressure from
 @@@LINK=be/come under pressure from to do
 </>
+be under pressure from somebody to do
+@@@LINK=be/come under pressure from to do
+</>
 be under pressure from to do
 @@@LINK=be/come under pressure from to do
 </>
@@ -7667,6 +7670,9 @@ come under a spell
 @@@LINK=fall/come/be under a spell
 </>
 come under pressure from
+@@@LINK=be/come under pressure from to do
+</>
+come under pressure from somebody to do
 @@@LINK=be/come under pressure from to do
 </>
 come under pressure from to do
@@ -19884,6 +19890,9 @@ it is naive to suppose
 </>
 it is naive to think
 @@@LINK=it is naive to think/suppose/assume
+</>
+it is not uncommon for somebody to do
+@@@LINK=it is not uncommon for to do
 </>
 it is reasonable to assume
 @@@LINK=it seems/is reasonable to assume that

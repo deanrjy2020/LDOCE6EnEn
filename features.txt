@@ -39,11 +39,11 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   直接滚动定位到宿主词条内的对应义项锚点; 若同一查询命中多个义项, 卡片会
   自动聚合展示多行跳转链接.
 
-【当前实测规模汇总】(2026-12-12 严格口径审查及后续纠错后的实测)
-- 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,699 条记录
-  (打包按不区分大小写合并后为 35,892 个词头, 含 39,890 条跳转行)
-- 重定向 (`dictionary/entries-links/*.txt`): 共 30,453 条
-  (F1 变体 1,817 条 + F2-F6 短语/搭配 28,636 条)
+【当前实测规模汇总】(2026-12-13 句型查询补录后的实测)
+- 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,701 条记录
+  (打包按不区分大小写合并后为 35,894 个词头, 含 39,899 条跳转行)
+- 重定向 (`dictionary/entries-links/*.txt`): 共 30,490 条
+  (F1 变体 1,817 条 + F2-F6 短语/搭配 28,673 条)
 - 上述规模来自当前源文件. 发布前须跑全量 `--build --update-md5`
   并核对 `md5.txt` diff.
 
@@ -54,14 +54,14 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   entries-jumps/collocations.txt                    6,706  义项内固定搭配卡片 (F4)
   entries-jumps/prep_collocations.txt               6,663  义项内介词搭配卡片 (F5)
   entries-jumps/propforms.txt                       5,195  义项内句型搭配卡片 (F6)
-  entries-jumps/lookup_collisions.txt                 774  冲突转卡与多义项汇总查询卡
+  entries-jumps/lookup_collisions.txt                 776  冲突转卡与多义项汇总查询卡
   entries-jumps/spelling_variants.txt                 269  变体卡片 (F1)
   entries-links/spelling_variant_links.txt          1,817  变体重定向 (F1)
   entries-links/phrasal_verb_links.txt                294  短语动词变体重定向 (F2)
-  entries-links/lexical_unit_links.txt             10,646  词汇单元变体重定向 (F3)
-  entries-links/collocation_links.txt              13,516  固定搭配变体重定向 (F4)
+  entries-links/lexical_unit_links.txt             10,651  词汇单元变体重定向 (F3)
+  entries-links/collocation_links.txt              13,519  固定搭配变体重定向 (F4)
   entries-links/prep_collocation_links.txt          1,921  介词搭配变体重定向 (F5)
-  entries-links/propform_links.txt                  2,259  句型搭配变体重定向 (F6)
+  entries-links/propform_links.txt                  2,288  句型搭配变体重定向 (F6)
 
 ================================================================================
 2. Feature 1: 拼写变体索引 (Spelling Variants)
@@ -226,7 +226,7 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
   快速菜单后, 实际带锚点释义区 16,860 处).
 - `dictionary/entries-jumps/lexical_units.txt`: 14,786 张直达卡片 (15,330 条跳转行,
   其中 15,312 条带释义或 gloss)
-- `dictionary/entries-links/lexical_unit_links.txt`: 10,646 条重定向别名
+- `dictionary/entries-links/lexical_unit_links.txt`: 10,651 条重定向别名
 
 【核心设计】
 - 采用“先清洗做卡片词头, 再展开括号/斜杠/简写做 `@@@LINK=` 别名”的架构:
@@ -268,7 +268,7 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
 - 提取工具: `tools/generate_collocations.py`
 - `dictionary/entries-jumps/collocations.txt`: 6,706 张直达卡片 (全部 6,869 条跳转行
   均附带释义或 gloss)
-- `dictionary/entries-links/collocation_links.txt`: 13,516 条重定向别名
+- `dictionary/entries-links/collocation_links.txt`: 13,519 条重定向别名
 
 【提取与过滤规则】
 1. 剥离内嵌与紧邻的标签 span, 修复孤立的未配对括号, 定位最近前置 sense anchor.
@@ -315,8 +315,8 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
 
 【产物与规模】
 - 提取工具: `tools/generate_prep_collocations.py` (复用 Feature 4 与 Feature 3)
-- `dictionary/entries-jumps/prep_collocations.txt`: 6,663 张直达卡片 (8,038 条跳转行,
-  其中 8,024 条带释义或 gloss)
+- `dictionary/entries-jumps/prep_collocations.txt`: 6,663 张直达卡片 (8,039 条跳转行,
+  其中 8,025 条带释义或 gloss)
 - `dictionary/entries-links/prep_collocation_links.txt`: 1,921 条重定向别名
 - CSS 约定: `LDOCE6EnEn.css` 中 `.propformprep` 默认为 `display:block`, 在 `.phrvbref`
   卡片内通过 `.phrvbref .propform,.phrvbref .propformprep{display:inline}` 设为行内显示.
@@ -361,7 +361,7 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
 - 提取工具: `tools/generate_propforms.py` (复用 Feature 4 与 Feature 3)
 - `dictionary/entries-jumps/propforms.txt`: 5,195 张直达卡片 (5,825 条跳转行,
   其中 5,822 条带释义或 gloss)
-- `dictionary/entries-links/propform_links.txt`: 2,259 条重定向别名
+- `dictionary/entries-links/propform_links.txt`: 2,288 条重定向别名
 - 噪音过滤: 过滤不足 2 词条目 (如 `duties`, `+for`)、含占位词且总词数 <= 3 的
   纯框架短语及以标点/`+` 开头的残段.
 - CSS 约定: `.phrvbref .propform,.phrvbref .propformprep{display:inline}`.
@@ -408,7 +408,7 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
   `ahead` 本身).
 - **卡片规则**: 普通卡片允许与原词条或其他卡片共存, 查词时阅读器会一并列出.
 - **解决方式**: 由修复工具 `tools/repair_slash_aliases.py` 将冲突重定向及需汇总多源
-  引用的短查询转为独立查询卡片, 放入 `lookup_collisions.txt` (774 张) 或
+  引用的短查询转为独立查询卡片, 放入 `lookup_collisions.txt` (776 张) 或
   `spelling_variants.txt` (6 张). 两文件不是生成器产物, 重跑生成器不会覆盖;
   本次审查也直接往 `lookup_collisions.txt` 增改卡片. 注意: 修复工具对当前
   数据**不幂等** -- 实测重跑会改 4 个文件 (删别名 `you're dead`、加回 5 个
@@ -597,6 +597,14 @@ Feature 2 通过 `clean_hwd_to_keys()` 调用; Feature 3-6 直接调用:
    已裁决恢复 3 个旧别名: `if I'm dead`、`if you're dead` 指向
    `if I'm dead/you're dead`, `out of force of habit` 指向
    `by/through/out of force of habit`.
+
+【2026-12-13 句型查询补录】
+保留现有 `for to do` / `from to` 卡片和别名. 只补原文支持且尚未覆盖的查询:
+如 `wait for somebody to do` 和 `wait for something to do` 保留不定式前的
+两个原文分支, 都指向原卡片的两个义项.
+`it is rare to do` 和 `transmit to` 已覆盖省略可选成分的写法, 沿用现有入口.
+需要聚合多个义项时, 只复制对应跳转行, 如 `sign for somebody to do` 同时索引
+名词的"信号"和动词的"用手势示意"两个义项.
 
 【开发准则与质量红线】
 1. 不可侵入主干: 绝不修改 `dictionary/entries/part-*.txt` 正文与分片结构.

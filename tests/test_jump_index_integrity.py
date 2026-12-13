@@ -1,5 +1,6 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import re
 import sys
 import unittest
 
@@ -28,6 +29,27 @@ class JumpIndexTests(unittest.TestCase):
 
     def test_global_redirect_constraints(self):
         validate_redirects(self.project, self.cards, self.link_files)
+
+    def test_slot_queries_preserve_legacy_lookups_and_matching_senses(self):
+        for query, expected in (
+            ('wait for to do', ('wait_1_s1', 'wait_1_s2')),
+            ('wait for somebody to do', ('wait_1_s1', 'wait_1_s2')),
+            ('wait for something to do', ('wait_1_s1', 'wait_1_s2')),
+            ('for something to do', ('for_1_s19',)),
+            ("I'd hate for something to do", ('hate_1_s4',)),
+            ('arrange for somebody to do', ('arrange_s2',)),
+            ('it is rare to do', ('rare_s1',)),
+            ('it is rare for to do', ('rare_s1',)),
+            ('transmit to', ('transmit_s2',)),
+            ('transmit from to', ('transmit_s2',)),
+            ('range from something to', ('range_2_s1',)),
+            ('sign for somebody to do', ('sign_1_s3', 'sign_2_s11')),
+        ):
+            with self.subTest(query=query):
+                target = self.redirects.get(query, query).casefold()
+                anchors = set(re.findall(r'href="entry://[^"#]+#[0-9a-f]+_([^"]+)"',
+                                         self.cards.get(target, '')))
+                self.assertEqual(anchors, set(expected))
 
     def test_placeholder_review_keeps_required_reflexives_without_added_complements(self):
         for original, expanded in (

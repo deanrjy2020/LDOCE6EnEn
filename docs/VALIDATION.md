@@ -557,6 +557,14 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - The two added regressions fail on `9e6a66f` and pass with the repaired indexes. The phrasal-verb test checks the senses reached by `coax out of` and `coax from`. Git checkout filters with `core.autocrlf=true` retained LF for all six redirect files and both build documents.
 - A fresh `--build --update-md5` passed 357 unit tests, smoke and reference tests. MDX read-back verified all 118,380 records. Output is `build/review-top3-fixed-20261128/LDOCE6EnEn.mdx`. MDX MD5 is `04e98b1f055dc0d812e3fa6bfe1b212e`. Eudic verification remains pending user review.
 
+## Sentence-pattern lookup compatibility (2026-12-13)
+
+- Added 34 redirects and 2 query cards. Added the disease-transmission reference to `transfer to`. All 8 added reference lines come from existing cards. Existing lookup routes and original dictionary records were preserved.
+- Verified 86 distinct source targets from the reviewed sentence-pattern cards. The auxiliary indexes contain 36,701 source cards, 35,894 merged card keys, 39,899 reference lines, and 30,487 redirects. File order and the global redirect validator passed.
+- The focused regression in `tests/test_jump_index_integrity.py` failed for four missing lookups before the fix and passed afterward. It checks the exact sense set reached by both old and new queries, including both `wait` senses and both `sign` senses.
+- The combined test and build command was stopped at the user's request during unit tests. Full-suite results, the new MDX, and Eudic verification are pending.
+- The follow-up adds three `something` alternatives for the existing `wait`, `for`, and `I'd hate` cards. The redirect validator passed for all 30,490 redirects, and the new keys retain their existing sense anchors. The expanded regression tests and build are pending user verification.
+
 ## Wrong-sense cross-references (558d0e0)
 
 - Corrected 36 cross-references in 28 records. Each reference now targets the anchor for the intended phrase and displays the sense number at that anchor. For example, `join/combine forces` targets `force` sense 9, `exhaust pipe` targets the noun `exhaust` sense 1, and `cut up rough` targets `cut up` sense 4.
