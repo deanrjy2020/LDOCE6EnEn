@@ -564,6 +564,7 @@ Not performed: reader display of the title, css, js, cover, navigation, and audi
 - The focused regression in `tests/test_jump_index_integrity.py` failed for four missing lookups before the fix and passed afterward. It checks the exact sense set reached by both old and new queries, including both `wait` senses and both `sign` senses.
 - The combined test and build command was stopped at the user's request during unit tests. Full-suite results, the new MDX, and Eudic verification are pending.
 - The follow-up adds three `something` alternatives for the existing `wait`, `for`, and `I'd hate` cards. The redirect validator passed for all 30,490 redirects, and the new keys retain their existing sense anchors. The expanded regression tests and build are pending user verification.
+- The required short-query pass adds seven redirects, converts `be in power` from a redirect to a card with three senses, and adds one matching sense each to `retreat into` and `signal to do`. The full redirect validator passed for 30,496 redirects. The source has 36,702 cards, 35,895 merged card keys, and 39,904 reference lines. The regression tests and MDX build remain pending.
 
 ## Wrong-sense cross-references (558d0e0)
 

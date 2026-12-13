@@ -334,6 +334,13 @@ be honour bound to do
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://honour#6504937708254a64972bf4d4ccdfcc9d_honour_1_s24"><span class="lexunit">be/feel honour bound to do something</span><span class="registerlab"> formal</span><span class="neutral"> at </span><span class="refhwd">honour</span></a></span><span class="neutral"> — </span><span class="def"> to feel that it is your moral duty to do something</span></div>
 </div></div>
 </>
+be in power
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://power#6504937708254a64972bf4d4ccdfcc9d_power_1_s2"><span class="propform">in power</span><span class="neutral"> at </span><span class="refhwd">power</span></a></span><span class="neutral"> — </span><span class="def"> the position of having political control of a country or government</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://power#6504937708254a64972bf4d4ccdfcc9d_power_1_s19"><span class="lexunit">be in somebody's power</span><span class="registerlab"> literary</span><span class="neutral"> at </span><span class="refhwd">power</span></a></span><span class="neutral"> — </span><span class="def"> to be in a situation in which someone has complete control over you</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://power#6504937708254a64972bf4d4ccdfcc9d_power_1_s15"><span class="lexunit">be in/within somebody's power (to do something)</span><span class="neutral"> at </span><span class="refhwd">power</span></a></span><span class="neutral"> — </span><span class="def"> if it is in someone's power to do something, they have the authority or ability to do it</span></div>
+</div></div>
+</>
 be in the same boat
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://boat#6504937708254a64972bf4d4ccdfcc9d_boat_s4"><span class="lexunit">be in the same boat (as somebody)</span><span class="neutral"> at </span><span class="refhwd">boat</span></a></span><span class="neutral"> — </span><span class="def"> to be in the same unpleasant situation as someone else</span></div>
@@ -2937,6 +2944,7 @@ retreat into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://retreat#6504937708254a64972bf4d4ccdfcc9d_retreat_1_s2"><span class="propformprep">retreat to/from/into etc</span><span class="neutral"> at </span><span class="refhwd">retreat</span></a></span><span class="neutral"> — </span><span class="def">to move away from someone or something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://retreat#6504937708254a64972bf4d4ccdfcc9d_retreat_1_s4"><span class="propformprep">retreat from/into/to</span><span class="neutral"> at </span><span class="refhwd">retreat</span></a></span><span class="neutral"> — </span><span class="def"> to go away to a place that is quiet or safe</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://retreat#6504937708254a64972bf4d4ccdfcc9d_retreat_1_s6"><span class="lexunit">retreat into yourself/your shell/fantasy etc</span><span class="neutral"> at </span><span class="refhwd">retreat</span></a></span><span class="neutral"> — </span><span class="def"> to ignore what is happening around you and give all your attention to your private thoughts</span></div>
 </div></div>
 </>
 retreat to
@@ -3265,6 +3273,7 @@ sign for somebody to do
 signal to do
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://signal#6504937708254a64972bf4d4ccdfcc9d_signal_1_s1"><span class="propform">signal (for somebody) to do something</span><span class="neutral"> at </span><span class="refhwd">signal</span></a></span><span class="neutral"> — </span><span class="def">a sound or an action that you make in order to give information to someone or tell them to do something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://signal#6504937708254a64972bf4d4ccdfcc9d_signal_2_s1"><span class="propform">signal (to) somebody to do something</span><span class="neutral"> at </span><span class="refhwd">signal</span></a></span><span class="neutral"> — </span><span class="def"> to make a sound or an action in order to give information or tell someone to do something</span></div>
 </div></div>
 </>
 silence falls

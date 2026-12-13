@@ -331,9 +331,12 @@ class JumpIndexTests(unittest.TestCase):
         self.assertEqual(self.redirects.get('have got to yourself'), 'have got all to yourself')
 
     def test_power_and_leave_queries_preserve_required_people(self):
-        self.assertEqual(self.redirects.get('be in power'), 'in power')
+        self.assertNotIn('be in power', self.redirects)
         self.assertIn('power_1_s2"', self.cards['in power'])
-        self.assertNotIn('be in power', self.cards)
+        self.assertEqual(
+            set(re.findall(r'href="entry://power#[0-9a-f]+_([^"]+)"', self.cards['be in power'])),
+            {'power_1_s2', 'power_1_s15', 'power_1_s19'},
+        )
         personal = self.cards.get("be in somebody's power", '')
         self.assertIn('power_1_s19"', personal)
         self.assertIn('power_1_s15"', personal)
@@ -367,7 +370,7 @@ class JumpIndexTests(unittest.TestCase):
             'motion to somebody to do': ('motion_2_s1',),
             'sign to somebody to do': ('sign_2_s11',),
             'signal to somebody to do': ('signal_2_s1',),
-            'signal to do': ('signal_1_s1',),
+            'signal to do': ('signal_1_s1', 'signal_2_s1'),
         }.items():
             with self.subTest(key=key):
                 body = self.cards.get(key, '')
@@ -408,7 +411,14 @@ class JumpIndexTests(unittest.TestCase):
         for query, anchors in {
             'for fear': ('fear_1_s3',),
             'glance at': ('glance_1_s1', 'glance_1_s2'),
-            'retreat into': ('retreat_1_s2', 'retreat_1_s4'),
+            'retreat into': ('retreat_1_s2', 'retreat_1_s4', 'retreat_1_s6'),
+            'be in power to do': ('power_1_s15',),
+            'be in/within power to do': ('power_1_s15',),
+            'be within power': ('power_1_s15',),
+            'be within power to do': ('power_1_s15',),
+            'happens to': ('happen_s3',),
+            'is wrong': ('wrong_1_s4',),
+            'leave to be desired': ('leave_1_s21',),
             'bound up': ('bound_3_s1',),
             'football boots': ('football_s1',),
             'right there': ('right_2_s1',),

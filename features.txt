@@ -2,11 +2,10 @@
 LDOCE6 Enhanced Features Guide (增强检索功能说明)
 ================================================================================
 
-本文档说明 LDOCE6 (朗文当代高级英语辞典第 6 版) 增强检索功能的设计目标、
-使用方式、数据规模、清洗规则与维护规范, 兼顾读者查阅与开发者/AI 维护.
-第 2-8 节每节先给通俗例子 (原词典里藏在哪 -> 用户查什么 -> 查到什么),
-再讲规则; 例子均为执行后数据文件中的真实词头、重定向与锚点 (Feature 7
-尚未实现, 其例子为设想, 已注明).
+本文档说明 LDOCE6 (朗文当代高级英语辞典第 6 版) 增强检索功能的设计目标,
+使用方式, 数据规模, 清洗规则与维护规范, 兼顾读者查阅与开发者/AI 维护.
+第 2-7 节每节先给通俗例子 (原词典里藏在哪 -> 用户查什么 -> 查到什么),
+再讲规则; 例子均为执行后数据文件中的真实词头, 重定向与锚点.
 
 --------------------------------------------------------------------------------
 目录
@@ -18,59 +17,73 @@ LDOCE6 Enhanced Features Guide (增强检索功能说明)
 5. Feature 4: 义项内固定搭配索引 (Collocations)
 6. Feature 5: 义项内介词搭配索引 (Preposition Collocations)
 7. Feature 6: 义项内句型搭配索引 (Propforms)
-8. Feature 7: Word Sets (主题词汇分类集) [规划中, 未实现]
-9. 底层架构、词头清洗规范与开发红线 (维护者参考)
-附录 1-11. 初始生成器回退、跳过、合并与冲突原始清单
+8. 底层架构, 词头清洗规范与开发红线 (维护者参考)
+   8.1 文件布局, 排序与标签范围
+   8.2 StripKey 冲突机制与打包合并
+   8.3 共用词头清洗规范
+   8.4 2026-12-12 严格口径审查判据 (共 1,766 个动作)
+   8.5 开发准则与质量红线
+附录 1-11. 初始生成器回退, 跳过, 合并与冲突原始清单
 
 ================================================================================
 1. 功能总览与数据规模
 ================================================================================
 
-Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语动词块均已确认时，
-省略被 Feature 2 覆盖的跳转行。保留独立检索键和原有别名生成候选。
-
+--------------------------------------------------------------------------------
+1.1 工作机制
+--------------------------------------------------------------------------------
 在不改动原版词典 565 个正文分片 (`dictionary/entries/part-*.txt`) 的前提下,
-本项目通过“独立直达卡片 (Jump Cards) + 别名重定向 (@@@LINK=)”为全库高频
-拼写变体、短语动词、习语、固定搭配、介词搭配与句型搭建直接检索入口.
+本项目通过"独立直达卡片 (Jump Cards) + 别名重定向 (@@@LINK=)"为全库高频
+拼写变体, 短语动词, 习语, 固定搭配, 介词搭配与句型搭建直接检索入口.
 
 读者在查词软件中输入短语或变体时:
 - **别名重定向 (`@@@LINK=`)**: 自动跳转至对应的标准词条或直达卡片.
-- **独立直达卡片**: 展示匹配的短语、语法/文体标签及释义摘要, 点击 `➔` 链接
+- **独立直达卡片**: 展示匹配的短语, 语法/文体标签及释义摘要, 点击 `➔` 链接
   直接滚动定位到宿主词条内的对应义项锚点; 若同一查询命中多个义项, 卡片会
   自动聚合展示多行跳转链接.
 
-【当前实测规模汇总】(2026-12-13 句型查询补录后的实测)
-- 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,701 条记录
-  (打包按不区分大小写合并后为 35,894 个词头, 含 39,899 条跳转行)
-- 重定向 (`dictionary/entries-links/*.txt`): 共 30,490 条
-  (F1 变体 1,817 条 + F2-F6 短语/搭配 28,673 条)
+--------------------------------------------------------------------------------
+1.2 跨 Feature 去重与保留原则
+--------------------------------------------------------------------------------
+- Feature 3-6 只在同一检索键 (casefold), 同一宿主和同一短语动词块均已确认时,
+  省略被 Feature 2 覆盖的跳转行; 保留独立检索键和原有别名生成候选.
+
+--------------------------------------------------------------------------------
+1.3 当前实测规模汇总
+--------------------------------------------------------------------------------
+- 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,702 条记录
+  (打包按不区分大小写合并后为 35,895 个词头, 含 39,904 条跳转行)
+- 重定向 (`dictionary/entries-links/*.txt`): 共 30,496 条
+  (F1 变体 1,817 条 + F2-F6 短语/搭配 28,679 条)
 - 上述规模来自当前源文件. 发布前须跑全量 `--build --update-md5`
   并核对 `md5.txt` diff.
 
   文件                                           记录数    说明
   ---------------------------------------------  --------  ------------------------------
-  entries-jumps/phrasal_verbs.txt                   2,306  短语动词卡片 (F2)
-  entries-jumps/lexical_units.txt                  14,786  词汇单元卡片 (F3)
-  entries-jumps/collocations.txt                    6,706  义项内固定搭配卡片 (F4)
-  entries-jumps/prep_collocations.txt               6,663  义项内介词搭配卡片 (F5)
-  entries-jumps/propforms.txt                       5,195  义项内句型搭配卡片 (F6)
-  entries-jumps/lookup_collisions.txt                 776  冲突转卡与多义项汇总查询卡
   entries-jumps/spelling_variants.txt                 269  变体卡片 (F1)
   entries-links/spelling_variant_links.txt          1,817  变体重定向 (F1)
+  entries-jumps/phrasal_verbs.txt                   2,306  短语动词卡片 (F2)
   entries-links/phrasal_verb_links.txt                294  短语动词变体重定向 (F2)
-  entries-links/lexical_unit_links.txt             10,651  词汇单元变体重定向 (F3)
-  entries-links/collocation_links.txt              13,519  固定搭配变体重定向 (F4)
+  entries-jumps/lexical_units.txt                  14,786  词汇单元卡片 (F3)
+  entries-links/lexical_unit_links.txt             10,657  词汇单元变体重定向 (F3)
+  entries-jumps/collocations.txt                    6,706  义项内固定搭配卡片 (F4)
+  entries-links/collocation_links.txt              13,520  固定搭配变体重定向 (F4)
+  entries-jumps/prep_collocations.txt               6,663  义项内介词搭配卡片 (F5)
   entries-links/prep_collocation_links.txt          1,921  介词搭配变体重定向 (F5)
-  entries-links/propform_links.txt                  2,288  句型搭配变体重定向 (F6)
+  entries-jumps/propforms.txt                       5,195  义项内句型搭配卡片 (F6)
+  entries-links/propform_links.txt                  2,287  句型搭配变体重定向 (F6)
+  entries-jumps/lookup_collisions.txt                 777  冲突转卡与多义项汇总查询卡
 
 ================================================================================
 2. Feature 1: 拼写变体索引 (Spelling Variants)
 ================================================================================
 
-【先看例子】
+--------------------------------------------------------------------------------
+2.1 例子
+--------------------------------------------------------------------------------
 例 1: `judgement`
   ① 原词典里藏在哪: `judgment` 词条把 `judgement` 列为拼写变体, 但
-     `judgement` 本身不是独立词头, 直接查容易“查无此词”.
+     `judgement` 本身不是独立词头, 直接查容易"查无此词".
   ② 用户查什么: 输入 `judgement`.
   ③ 查到什么: 自动重定向到 `judgment` 词条, 不用自己猜标准拼写.
 例 2: `façade`
@@ -80,66 +93,81 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   ③ 查到什么: 自动重定向到 `facade` 词条.
 同类例子: 查 `theater` -> `theatre`; 查 `carbonise` -> `carbonize`.
 
-【这是什么 / 规则】
-Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源包括
-拼写变体 (`<span class="orthvar">`) 和词汇变体 (`<span class="lexvar">`).
-例如 `aluminum` 重定向到 `aluminium`. 查 `ladybug` 会打开直达卡片,
-点击后定位到 `ladybird` 的昆虫词条. 词头 orthvar 残漏已补
-(例如 `misbehavior` -> `misbehaviour`, `the Olympics` -> `Olympic Games`;
-后缀简写 `-yse`/`-lyse` 的展开形已有入口, 倒置人名逗号形不单立入口);
-义项内英美变体 (amevariant/brevariant 下的 lexvar/orthvar) 也已收,
-例如查 `coin purse` 打开卡片定位到 `purse` 的对应义项, 查 `studio flat`
-定位到 `studio` 的公寓义项. 查 `air out` 会显示 `air` 动词的两条义项跳转.
-其中 `get ready`/`get set` 只收完整短语
-`get ready, get set, go!`, 不单立入口, 避免劫持普通义. 派生词和短语
-动词块内的变体仍按各自功能的规则处理.
+--------------------------------------------------------------------------------
+2.2 索引范围与规则
+--------------------------------------------------------------------------------
+Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体, 来源包括
+拼写变体 (`<span class="orthvar">`) 和词汇变体 (`<span class="lexvar">`):
 
-单一且无冲突的目标使用重定向. 查询键已存在正文词条时, 保留该词条.
-已有同键卡片时, 构建时合并跳转行. 已有重定向指向另一目标时, 将入口转为
-卡片并保留原目标. 多个目标或需区分同名词条时, 卡片链接定位到相应词头锚点.
-同一正文记录也可能包含多个词头块. 例如 `fur up` 链接到 `fur` 的动词块
-锚点. 变体适用于目标记录的全部词头块时, 可继续直接重定向到该记录.
+【索引范围】
+- 词头变体: 如 `aluminum` 重定向到 `aluminium`, `ladybug` 打开直达卡片
+  定位到 `ladybird` 的昆虫词条; 亦包含 `misbehavior` -> `misbehaviour`,
+  `the Olympics` -> `Olympic Games`, 以及后缀简写 `-yse`/`-lyse` 的展开形;
+  倒置人名逗号形不单立入口.
+- 义项内英美变体 (`amevariant`/`brevariant` 下的 `lexvar`/`orthvar`):
+  如查 `coin purse` 打开卡片定位到 `purse` 对应义项, 查 `studio flat`
+  定位到 `studio` 公寓义项, 查 `air out` 显示 `air` 动词的两条义项跳转.
+  其中 `get ready`/`get set` 只收完整短语 `get ready, get set, go!`,
+  不单立入口, 避免劫持普通义.
+- 派生词和短语动词块内的变体仍按各自功能的规则处理.
 
-【产物与规模】
-- `dictionary/entries-links/spelling_variant_links.txt`: 1,817 条 `@@@LINK=` 重定向
-- `dictionary/entries-jumps/spelling_variants.txt`: 269 条卡片记录
-  早期实例包括 `A-Z`, `-log`, `oct-`, `tee-shirt`, `the Qur'an`, `the Quran`.
-  `A-Z` 和 `-log` 去标点后分别与已有词条 `AZ` 和 `log` 同键,
-  若做重定向会劫持原词条, 故转独立卡 (分别指向 `A to Z`、`-logue`);
-  `the Qur'an` 与 `the Quran` 去标点后彼此同键 (`thequran`), 两条
-  重定向无法共存, 故各做独立卡 -- 但两卡目标不一致 (`the Qur'an`
-  指向 `Quran`, `the Quran` 指向 `Koran`), 现状保留、未统一;
-  `oct-` (指向 `octo-`) 与 `tee-shirt` (指向 `T-shirt`) 去标点后
-  无冲突对象, 只是变体独立卡, 不是冲突转卡. 原生后缀 `-ise` 靠
-  正文词条 `-ise` 本身命中, jumps/links 无此键.
-- 另有 268 条变体在去标点、去大小写后与目标词条同 key, 查词时可直接命中,
-  无需单立重定向; `across the board`, `for ever`, `out of the way`, `stitch up`
-  共 4 组与短语/词汇单元重名的变体已并入对应直达卡片.
+【路由与冲突解决】
+- 单一且无冲突的目标: 使用 `@@@LINK=` 重定向.
+- 查询键已存在正文词条: 保留该词条.
+- 已有同键卡片: 构建时自动合并跳转行. 例如 `public transportation`
+  的变体跳转行会和原搭配合并显示; `measuring cup` 保留原搭配的跳转行,
+  同时可直接前往 `measuring jug`.
+- 已有重定向指向另一目标: 将入口转为卡片并保留原目标.
+- 多个目标或需区分同名词条: 卡片链接定位到相应词头锚点. 同一正文记录
+  包含多个词头块时 (如 `fur up` 链接到 `fur` 的动词块锚点), 按块定位;
+  变体适用于目标记录的全部词头块时, 可继续直接重定向到该记录.
 
-- 词汇变体补收包括美式, 英式及通用词头别名. 已有同键卡片时, 例如
-  `public transportation`, 增加的 Feature 1 跳转行会和原搭配合并显示.
-  `measuring cup` 保留原搭配的跳转行, 同时可直接前往 `measuring jug`.
+--------------------------------------------------------------------------------
+2.3 产物文件与特例说明
+--------------------------------------------------------------------------------
+- 数据文件: `dictionary/entries-links/spelling_variant_links.txt` (重定向),
+  `dictionary/entries-jumps/spelling_variants.txt` (变体卡片).
+- 冲突转卡与独立卡实例:
+  - `A-Z` 和 `-log` 去标点后分别与已有词条 `AZ` 和 `log` 同键,
+    若做重定向会劫持原词条, 故转独立卡 (分别指向 `A to Z`, `-logue`).
+  - `the Qur'an` 与 `the Quran` 去标点后彼此同键 (`thequran`), 两条
+    重定向无法共存, 故各做独立卡 -- 但两卡目标不一致 (`the Qur'an`
+    指向 `Quran`, `the Quran` 指向 `Koran`), 现状保留, 未统一.
+  - `oct-` (指向 `octo-`) 与 `tee-shirt` (指向 `T-shirt`) 去标点后
+    无冲突对象, 只是变体独立卡, 不是冲突转卡.
+  - 原生后缀 `-ise` 靠正文词条 `-ise` 本身命中, jumps/links 无此键.
+- 同键合并与直接命中:
+  - 去标点, 去大小写后与目标词条同 key 的变体, 查词时可直接命中,
+    无需单立重定向.
+  - `across the board`, `for ever`, `out of the way`, `stitch up` 等
+    与短语/词汇单元重名的变体并入对应直达卡片.
 
-【清洗与过滤规则】
-1. 覆盖英美拼写 (`-ise/-ize`, `-or/-our`, `-er/-re` 等)、词尾简写还原 (结合宿主词头
-   还原如 `-lyse -> breathalyse`, `-yse -> psychoanalyse`) 与变音符规整 (`crêpe`,
-   `résumé`, `débâcle` 等).
+--------------------------------------------------------------------------------
+2.4 清洗与过滤规则
+--------------------------------------------------------------------------------
+1. 覆盖英美拼写 (`-ise/-ize`, `-or/-our`, `-er/-re` 等), 词尾简写还原
+   (结合宿主词头还原如 `-lyse -> breathalyse`, `-yse -> psychoanalyse`)
+   与变音符规整 (`crêpe`, `résumé`, `débâcle` 等).
 2. 剥离音节分隔符 (`‧`/`•`/`·`), 重音符 (`ˈ`/`ˌ`) 与语法括号.
-   原文明确并列多个写法时, 分别建立入口.
-   短语查询键按第 9 节的共用规则剥离占位词, 并保留规则要求的必要槽位.
-   例如 `model yourself after somebody` 的查询键为 `model after`,
-   卡片仍显示原文. 已有规范入口覆盖同一词块时, 复用该入口.
+   - 原文明确并列多个写法时, 分别建立入口.
+   - 短语查询键按第 8.3 节的共用规则剥离占位词, 并保留规则要求的必要槽位.
+     例如 `model yourself after somebody` 的查询键为 `model after`,
+     卡片仍显示原文. 已有规范入口覆盖同一词块时, 复用该入口.
 3. 严格过滤 `manifest.json` 中已存在的独立词条 (初始过滤 361 条, 见附录 8),
-   并校验所有重定向目标 100% 存在、无中转、无死链.
+   并校验所有重定向目标 100% 存在, 无中转, 无死链.
 
-【测试保障】
+--------------------------------------------------------------------------------
+2.5 测试保障
+--------------------------------------------------------------------------------
 - `tests/test_variants.py`
 
 ================================================================================
 3. Feature 2: 短语动词索引 (Phrasal Verbs)
 ================================================================================
 
-【先看例子】
+--------------------------------------------------------------------------------
+3.1 例子
+--------------------------------------------------------------------------------
 例 1: `get off`
   ① 原词典里藏在哪: `get off` 没有自己的词条, 它埋在动词 `get` 词条
      深处的一个义项里, 靠翻 `get` 很难找到.
@@ -162,18 +190,25 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
   ③ 查到什么: 一张卡片聚合两行跳转, 分别点进 `bring` 的两个义项
      (锚点 `bring_s73` 与 `bring_s79`), 不用自己分辨.
 
-【这是什么 / 规则】
+--------------------------------------------------------------------------------
+3.2 规则与范围
+--------------------------------------------------------------------------------
 朗文的短语动词全部内嵌在动词原形词条内部. 本功能提取全库 2,392 个
 `<span class="phrvbentry">` 区块 (分布于 1,081 个动词原形下),
 生成独立轻量直达卡片.
 
-【产物与规模】
+--------------------------------------------------------------------------------
+3.3 产物文件
+--------------------------------------------------------------------------------
 - 提取工具: `tools/generate_phrasal_verbs.py`
-- `dictionary/entries-jumps/phrasal_verbs.txt`: 2,306 张直达卡片 (2,327 条跳转行)
-- `dictionary/entries-links/phrasal_verb_links.txt`: 294 条斜杠/可选小品词重定向
-  (含 `bring round -> bring around/round` 等词典内部拼法重定向)
+- 卡片文件: `dictionary/entries-jumps/phrasal_verbs.txt` (直达卡片)
+- 重定向文件: `dictionary/entries-links/phrasal_verb_links.txt`
+  (斜杠/可选小品词重定向, 含 `bring round -> bring around/round` 等词典内部
+  拼法重定向)
 
-【核心设计与特例处理】
+--------------------------------------------------------------------------------
+3.4 核心设计与特例处理
+--------------------------------------------------------------------------------
 1. **词头归一**: 剥离 `somebody`/`something`/`yourself` 等占位符与 `↔`, 使
    `get off something` 与 `get somebody off` 自然归一到 `get off`.
 2. **嵌套标签提取 (Tag Depth Counter)**: 使用深度平衡算法完整提取含嵌套
@@ -184,20 +219,26 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
    仅含交叉引用, 转为 `@@@LINK=bring around/round`.
 5. **纯 CSS 样式**: 卡片 HTML 禁止内联 `style=`, 统一使用 `.phrvbref` 与 `.refline`.
 
-【卡片 HTML 规范】
+--------------------------------------------------------------------------------
+3.5 卡片 HTML 规范
+--------------------------------------------------------------------------------
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://get#anchor_id"><span class="entryhead"><span class="phrvbhwd">get off</span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">get</span></a></span></div>
 </div></div>
 </>
 
-【测试保障】
+--------------------------------------------------------------------------------
+3.6 测试保障
+--------------------------------------------------------------------------------
 - `tests/test_phrasal_verbs.py`
 
 ================================================================================
 4. Feature 3: 词汇单元索引 (Lexical Units)
 ================================================================================
 
-【先看例子】
+--------------------------------------------------------------------------------
+4.1 例子
+--------------------------------------------------------------------------------
 例 1: `take advantage of`
   ① 原词典里藏在哪: 这个习语埋在名词 `advantage` 词条的一个义项里,
      原文写作 `take advantage of somebody`, 没有自己的词头.
@@ -215,35 +256,44 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
   ③ 查到什么: 重定向到卡片 `have to`, 点进去直接落到第 3 个 `have`
      词条 (锚点 `LDOCE6_have_3`), 不用在几个 `have` 之间找.
 
-【这是什么 / 规则】
-为全库带锚点的固定搭配、习语与成语建立直达入口 (如 `make sense of`,
-`keep an eye on`, `on the other hand`), 卡片保留原短语、
+--------------------------------------------------------------------------------
+4.2 规则与范围
+--------------------------------------------------------------------------------
+为全库带锚点的固定搭配, 习语与成语建立直达入口 (如 `make sense of`,
+`keep an eye on`, `on the other hand`), 卡片保留原短语,
 标签 (`geo`/`registerlab`/`variant` 等) 及释义摘要.
 
-【产物与规模】
+--------------------------------------------------------------------------------
+4.3 产物文件
+--------------------------------------------------------------------------------
 - 提取工具: `tools/generate_lexical_units.py`
 - 语料扫描: 全库 23,148 处 `<span class="lexunit">` (排除顶部 6,288 处 `menuitem`
   快速菜单后, 实际带锚点释义区 16,860 处).
-- `dictionary/entries-jumps/lexical_units.txt`: 14,786 张直达卡片 (15,330 条跳转行,
-  其中 15,312 条带释义或 gloss)
-- `dictionary/entries-links/lexical_unit_links.txt`: 10,651 条重定向别名
+- 卡片文件: `dictionary/entries-jumps/lexical_units.txt` (直达卡片, 绝大部分带释义或 gloss)
+- 重定向文件: `dictionary/entries-links/lexical_unit_links.txt` (重定向别名)
 
-【核心设计】
-- 采用“先清洗做卡片词头, 再展开括号/斜杠/简写做 `@@@LINK=` 别名”的架构:
+--------------------------------------------------------------------------------
+4.4 核心设计
+--------------------------------------------------------------------------------
+- 采用"先清洗做卡片词头, 再展开括号/斜杠/简写做 `@@@LINK=` 别名"的架构:
   1. 多条清洗后同词头的释义可在同一张卡片内聚合展示多条 `➔` 链接.
   2. 实体卡片允许与 `manifest.json` 或 `phrasal_verbs.txt` 同 key 共存/合并,
      避免高频短语因冲突过滤而丢失检索入口.
 - 位于 `<span class="phrvbentry">` 内部的重复短语动词自动跳过 (附录 2); 外部
   同词头卡片在打包时自动合并 (附录 3).
 
-【测试保障】
+--------------------------------------------------------------------------------
+4.5 测试保障
+--------------------------------------------------------------------------------
 - `tests/test_lexical_units.py`
 
 ================================================================================
 5. Feature 4: 义项内固定搭配索引 (Collocations)
 ================================================================================
 
-【先看例子】
+--------------------------------------------------------------------------------
+5.1 例子
+--------------------------------------------------------------------------------
 例 1: `fall into abeyance`
   ① 原词典里藏在哪: 这个搭配只是 `abeyance` 词条义项里的一行例句式
      搭配, 原版没有给它词头.
@@ -259,33 +309,42 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
      带释义摘要 `a journey in a vehicle, when you are not driving`,
      点进去落到 `ride` 的对应义项 (锚点 `ride_2_s1`).
 
-【这是什么 / 规则】
+--------------------------------------------------------------------------------
+5.2 规则与范围
+--------------------------------------------------------------------------------
 索引正文中嵌在义项内部的 7,712 处 `<span class="collo">` 高频搭配
 (不索引无独立锚点的 2,225 个蓝框 `collobox` 及 `popcollo` 弹窗词库,
 避免产生低信噪比词头).
 
-【产物与规模】
+--------------------------------------------------------------------------------
+5.3 产物文件
+--------------------------------------------------------------------------------
 - 提取工具: `tools/generate_collocations.py`
-- `dictionary/entries-jumps/collocations.txt`: 6,706 张直达卡片 (全部 6,869 条跳转行
-  均附带释义或 gloss)
-- `dictionary/entries-links/collocation_links.txt`: 13,519 条重定向别名
+- 卡片文件: `dictionary/entries-jumps/collocations.txt` (直达卡片, 全部跳转行均附带释义或 gloss)
+- 重定向文件: `dictionary/entries-links/collocation_links.txt` (重定向别名)
 
-【提取与过滤规则】
+--------------------------------------------------------------------------------
+5.4 提取与过滤规则
+--------------------------------------------------------------------------------
 1. 剥离内嵌与紧邻的标签 span, 修复孤立的未配对括号, 定位最近前置 sense anchor.
 2. 释义提取优先级: 先取紧随其后的专属 `<span class="gloss">` / `<span class="def">`;
    若无, 则回退提取所属最内层 `subsense` / `sense` / `phrvbentry` 的直接 `def`
    (遇 `collobox` / `thesbox` / `usagebox` / `grambox` / `f2nbox` 边界停止).
-3. 噪音过滤: 过滤清洗后不足 2 词的碎片、含占位词且总词数 <= 3 的短框架, 以及
+3. 噪音过滤: 过滤清洗后不足 2 词的碎片, 含占位词且总词数 <= 3 的短框架, 以及
    标点/引号开头的残段.
 
-【测试保障】
+--------------------------------------------------------------------------------
+5.5 测试保障
+--------------------------------------------------------------------------------
 - `tests/test_collocations.py`
 
 ================================================================================
 6. Feature 5: 义项内介词搭配索引 (Preposition Collocations)
 ================================================================================
 
-【先看例子】
+--------------------------------------------------------------------------------
+6.1 例子
+--------------------------------------------------------------------------------
 例 1: `interested in`
   ① 原词典里藏在哪: `interested` 词条的义项里标着它后面接介词 `in`,
      但词典没有 `interested in` 这个词头, 不确定介词时无从查起.
@@ -308,27 +367,34 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
   ③ 查到什么: 卡片聚合两行跳转 (锚点 `nip_1_s2` 与 `nip_1_s6`),
      按释义摘要选一行点进去.
 
-【这是什么 / 规则】
+--------------------------------------------------------------------------------
+6.2 规则与范围
+--------------------------------------------------------------------------------
 全量索引正文中 8,417 处 `<span class="propformprep">` 语法介词搭配
 (不索引 137,822 处 Thesaurus 专栏重复示例 `<span class="thespropform">`).
 说白了: 哪个词后面固定接哪个介词, 都能直接查到.
 
-【产物与规模】
+--------------------------------------------------------------------------------
+6.3 产物文件
+--------------------------------------------------------------------------------
 - 提取工具: `tools/generate_prep_collocations.py` (复用 Feature 4 与 Feature 3)
-- `dictionary/entries-jumps/prep_collocations.txt`: 6,663 张直达卡片 (8,039 条跳转行,
-  其中 8,025 条带释义或 gloss)
-- `dictionary/entries-links/prep_collocation_links.txt`: 1,921 条重定向别名
+- 卡片文件: `dictionary/entries-jumps/prep_collocations.txt` (直达卡片, 绝大部分带释义或 gloss)
+- 重定向文件: `dictionary/entries-links/prep_collocation_links.txt` (重定向别名)
 - CSS 约定: `LDOCE6EnEn.css` 中 `.propformprep` 默认为 `display:block`, 在 `.phrvbref`
   卡片内通过 `.phrvbref .propform,.phrvbref .propformprep{display:inline}` 设为行内显示.
 
-【测试保障】
+--------------------------------------------------------------------------------
+6.4 测试保障
+--------------------------------------------------------------------------------
 - `tests/test_prep_collocations.py`
 
 ================================================================================
 7. Feature 6: 义项内句型搭配索引 (Propforms)
 ================================================================================
 
-【先看例子】
+--------------------------------------------------------------------------------
+7.1 例子
+--------------------------------------------------------------------------------
 例 1: `ability to do`
   ① 原词典里藏在哪: `ability` 词条义项里标着句型 `ability to do
      something`, 说明它后面接不定式, 但没有这个句型的词头.
@@ -339,7 +405,7 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
 例 2: `call for sb to do`
   ① 原词典里藏在哪: `call` 词条里原文句型是 `call for somebody to
      do something`; 卡片词头按规范形写作 `call for somebody to do`
-     (末尾 `something` 剥离, 见第 9 节).
+     (末尾 `something` 剥离, 见第 8.3 节).
   ② 用户查什么: 输入简写 `call for sb to do`.
   ③ 查到什么: 重定向到卡片 `call for somebody to do`, 点进去落到
      `call` 的对应义项 (锚点 `call_2_s6`).
@@ -351,269 +417,300 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体. 来源�
      abbreviate` 及释义摘要, 点进去落到 `abbreviate` 的对应义项
      (锚点 `abbreviate_s1`).
 
-【这是什么 / 规则】
+--------------------------------------------------------------------------------
+7.2 规则与范围
+--------------------------------------------------------------------------------
 索引正文中 6,728 处 `<span class="propform">` 句型搭配 (原文如
 `be abbreviated to something`, `ability to do something`,
-`call for somebody to do something`). 说白了: 哪个词后面接不定式、
+`call for somebody to do something`). 说白了: 哪个词后面接不定式,
 接 `somebody to do` 这类句型框架, 都能直接查到.
 
-【产物与规模】
+--------------------------------------------------------------------------------
+7.3 产物文件
+--------------------------------------------------------------------------------
 - 提取工具: `tools/generate_propforms.py` (复用 Feature 4 与 Feature 3)
-- `dictionary/entries-jumps/propforms.txt`: 5,195 张直达卡片 (5,825 条跳转行,
-  其中 5,822 条带释义或 gloss)
-- `dictionary/entries-links/propform_links.txt`: 2,288 条重定向别名
-- 噪音过滤: 过滤不足 2 词条目 (如 `duties`, `+for`)、含占位词且总词数 <= 3 的
+- 卡片文件: `dictionary/entries-jumps/propforms.txt` (直达卡片, 绝大部分带释义或 gloss)
+- 重定向文件: `dictionary/entries-links/propform_links.txt` (重定向别名)
+- 噪音过滤: 过滤不足 2 词条目 (如 `duties`, `+for`), 含占位词且总词数 <= 3 的
   纯框架短语及以标点/`+` 开头的残段.
 - CSS 约定: `.phrvbref .propform,.phrvbref .propformprep{display:inline}`.
 
-【测试保障】
+--------------------------------------------------------------------------------
+7.4 测试保障
+--------------------------------------------------------------------------------
 - `tests/test_propforms.py`
 
 ================================================================================
-8. Feature 7: Word Sets (主题词汇联想与分类集) [规划中, 未实现]
+8. 底层架构, 词头清洗规范与开发红线 (维护者参考)
 ================================================================================
 
-【状态】本功能尚未实现: 现在查 `Word Set: Fruit` 查不到任何东西,
-下面只是设想的样子, 不是现有数据.
-
-【设想例子】
-例 (设想): `Word Set: Fruit`
-  ① 原词典里藏在哪: 朗文内置主题词汇分类体系 (如 Animals, Medical,
-     Food, Business 等), 主题标记散落在各个单词词条里, 没有汇总入口.
-  ② 用户查什么 (设想): 输入 `Word Set: Fruit`.
-  ③ 查到什么 (设想): 一张主题导航聚合卡片, 列出该主题下的核心单词,
-     点击直达对应单词清单或核心图解.
-
-- 规划方案: 提取全库主题分类标记, 生成主题导航聚合卡片 (如 `Word Set: Fruit`),
-  点击直达对应单词清单或核心图解.
-
-================================================================================
-9. 底层架构、词头清洗规范与开发红线 (维护者参考)
-================================================================================
-
-【文件布局与排序约定】
+--------------------------------------------------------------------------------
+8.1 文件布局, 排序与标签范围
+--------------------------------------------------------------------------------
 - `dictionary/entries-jumps/*.txt`: 存放直达卡片.
 - `dictionary/entries-links/*.txt`: 存放 `@@@LINK=` 重定向.
-- 所有文件均按 `key.casefold()` 升序排列 (`python tools/check_sort.py` 校验),
-  手动增改记录时必须保持该排序.
-- 卡片标签范围 (Features 2-6): 保留抽取片段自身及紧邻标签, 不向上继承词条顶部
+- **排序约定**: 所有文件均按 `key.casefold()` 升序排列 (`python tools/check_sort.py`
+  校验), 手动增改记录时必须保持该排序.
+- **卡片标签范围 (Features 2-6)**: 保留抽取片段自身及紧邻标签, 不向上继承词条顶部
   `entryhead` 标签 (如 `fuck`/`shit` 顶部的 `taboo`/`spoken` 不补入短语卡片).
 
+--------------------------------------------------------------------------------
+8.2 StripKey 冲突机制与打包合并
+--------------------------------------------------------------------------------
 【为什么会有 `lookup_collisions.txt` 与 `spelling_variants.txt`】
 - **查词等价折算 (`StripKey=Yes`)**: MDX 在查词前会把词头转小写并去掉全部 ASCII
   标点和空格. 因此 `a head` 等价于 `ahead`, `air base` 等价于 `airbase`,
   `A-Z` 等价于 `AZ`, `-log` 等价于 `log`.
-- **重定向规则**: `@@@LINK=` 折算后全库只能有一条, 不能与任何正常词条、卡片或
-  其他重定向冲突; 否则阅读器会“劫持”原词条 (例如查 `ahead` 直接跳走, 打不开
+- **重定向规则**: `@@@LINK=` 折算后全库只能有一条, 不能与任何正常词条, 卡片或
+  其他重定向冲突; 否则阅读器会"劫持"原词条 (例如查 `ahead` 直接跳走, 打不开
   `ahead` 本身).
 - **卡片规则**: 普通卡片允许与原词条或其他卡片共存, 查词时阅读器会一并列出.
 - **解决方式**: 由修复工具 `tools/repair_slash_aliases.py` 将冲突重定向及需汇总多源
-  引用的短查询转为独立查询卡片, 放入 `lookup_collisions.txt` (776 张) 或
-  `spelling_variants.txt` (6 张). 两文件不是生成器产物, 重跑生成器不会覆盖;
-  本次审查也直接往 `lookup_collisions.txt` 增改卡片. 注意: 修复工具对当前
-  数据**不幂等** -- 实测重跑会改 4 个文件 (删别名 `you're dead`、加回 5 个
-  别名、给 5 个查询补义项行), 与本次审查的分歧见下文判据第 8 条, 不要
-  擅自重跑它来“消除”分歧.
+  引用的短查询转为独立查询卡片, 放入 `lookup_collisions.txt` (777 张) 或
+  `spelling_variants.txt` (6 张).
+  - 两文件不是生成器产物, 重跑生成器不会覆盖; 2026-12-12 审查也直接往
+    `lookup_collisions.txt` 增改卡片.
+  - **注意 (不幂等)**: 修复工具对当前数据**不幂等** -- 实测重跑会改 4 个文件
+    (删别名 `you're dead`, 加回 5 个别名, 给 5 个查询补义项行), 与审查结果的分歧见
+    8.4 节判据 8, 不要擅自重跑它来"消除"分歧.
 
 【打包校验与同名卡片合并 (`tools/build_dictionary.py`)】
-- `validate_redirects()` 在合并与打包前校验所有 `@@@LINK=` 键在 `StripKey` 下
+- `validate_redirects()`: 在合并与打包前校验所有 `@@@LINK=` 键在 `StripKey` 下
   全局唯一, 且目标 100% 直接存在于 `manifest.json` 或 `entries-jumps/*.txt`.
-- `_merge_jump_files()` 自动把 `entries-jumps/` 下 `key.casefold()` 相同的卡片
+- `_merge_jump_files()`: 自动把 `entries-jumps/` 下 `key.casefold()` 相同的卡片
   合并为一张, 去重拼接 `<div class="refline">` 行, 显示词头优先取 `phrasal_verbs.txt`.
-- 合并只看 `casefold()`, 不看去标点后的 key. 例: `first hand` 卡片
-  (`lookup_collisions.txt`, 锚点 `first_1_s14`、`hand_1_s26`) 与正文
-  词条 `first-hand` (manifest 中只有此形, 无 `firsthand` 词条) 折算
-  去标点后同为 `firsthand`, 但 `casefold()` 不同, 打包时保持为两条
-  独立记录共存.
+- **合并只看 `casefold()`, 不看去标点后的 key**: 例如 `first hand` 卡片
+  (`lookup_collisions.txt`, 锚点 `first_1_s14`, `hand_1_s26`) 与正文词条
+  `first-hand` (`manifest` 中只有此形, 无 `firsthand` 词条) 折算去标点后同为
+  `firsthand`, 但 `casefold()` 不同, 打包时保持为两条独立记录共存.
 - 构建时自动复制 `features.txt` 与 `release_notes.txt` 至输出目录并纳入 `md5.txt`.
 
-【共用词头清洗规范 (`tools/generate_lexical_units.py`)】
-Feature 2 通过 `clean_hwd_to_keys()` 调用; Feature 3-6 直接调用:
-  `normalize_without_placeholders(text)` -- 第一步 + 第二步, 保留 `()` 供展开.
-  `to_canonical_key(text)`               -- 在上述基础上去掉 `()` 本身并保留括号内词.
+--------------------------------------------------------------------------------
+8.3 共用词头清洗规范 (`tools/generate_lexical_units.py`)
+--------------------------------------------------------------------------------
+【调用入口】
+- Feature 2 通过 `clean_hwd_to_keys()` 调用.
+- Feature 3-6 直接调用:
+  - `normalize_without_placeholders(text)`: 执行第一步 + 第二步, 保留 `()` 供展开.
+  - `to_canonical_key(text)`: 在上述基础上去掉 `()` 本身并保留括号内词.
 
-1. **第一步 -- 无条件清除**:
-   清除 `↔`、`...`、`etc` (整词, 不区分大小写)、`!`、`?`, 规整 `/` 两侧空格,
-   去除首尾多余空格与 `/` 及尾随逗号 (`As if! -> As if`). 卡片正文仍保留原文.
-2. **第二步 -- 条件剥离占位词**:
-   剥离 `somebody`/`something`/`someone`/`yourself`/`oneself`/`sb`/`sth` 及所有格:
-   a) 连字符保护: `(?<!-)\b` 避免破坏 `thirty-something`.
-   b) 双斜线合并: 中间段剥离后出现的 `//` 自动合并为 `/`.
-   c) 回退条件: 剥离后不足 2 词 (含斜线段整体剥离后仅剩 1 词, 如
-      `the/somebody's Saviour`), 或产生 `'` 开头残段 (如 `something's the matter`),
-      则跳过第二步保留第一步结果.
-   d) `have (got) something/somebody (all) to yourself` 保留 `yourself`, 避免撞 `have to`.
-   e) `be in/within somebody's power` 保留 `somebody's`; `leave it (up) to somebody`
-      保留 `somebody`, 避免连续两个 `to`.
-   f) `owe it to somebody/yourself`, `appeal to somebody`, `call for somebody to do something`
-      等句型保留不定式前必需宾语; `it's time somebody did something` 保留主语槽位;
-      `beckon (to) somebody`, `signal (to) somebody` 展开可选 `to` 并保留 `somebody`.
-   g) 明列为可检索分支的 `something` / `something's` / `yourself` 保留; 数字后括号
-      等价写法单独索引 (`5 percent` 和 `5%`).
-   h) `explain (to somebody) why/how/what` 省略时整体省略 `to somebody`;
-      `no amount of something can/will do` 保留 `of` 后宾语.
-3. **第三步 -- 卡片词头与别名展开**:
-   - `to_canonical_key()` 去掉 `()` 并保留括号内词 (`entries-jumps/` 与 `entries-links/`
-     所有词头不得含 `(` 或 `)`).
-   - `generate_aliases()` 结合 `tools/slash_expansions.tsv` (1,214 条人工复核规则,
-     详见 `docs/SLASH_ALIAS_REVIEW.md` 与 `docs/JUMP_INDEX_INTEGRITY.md`) 展开括号、
-     多词斜杠短语、配对代词 (`his/her ... him/her`) 及 `sb`/`sth` 简写别名.
+【第一步: 无条件清除】
+- 清除 `↔`, `...`, `etc` (整词, 不区分大小写), `!`, `?`.
+- 规整 `/` 两侧空格, 去除首尾多余空格, `/` 及尾随逗号 (`As if! -> As if`).
+- 卡片正文仍保留原文.
 
-【2026-12-12 严格口径审查判据 (本次执行 1,766 个动作)】
-本次按“严格按照本文件规则”的口径审查 jumps/links, 执行 1,766 个动作
-(新增 431 / 删除 86 / 换键 614 / 补义项行 516 / 改目标 119; 其中第一批
-清单 1,727 个动作中剔出 17 个、noop 10 个, 后续补执行词头变体标签
-明示支持的新增 62 个动作, 再补充新增 4 个动作). 以下判据为本次明文口径, 后续手工增改
-照此执行, 每条后跟一个真实例子:
-1. **手工增改合法**: 数据文件允许手工增改 (不限于生成器产物), 但必须
-   保持 `key.casefold()` 排序, 并通过死链/StripKey 冲突校验. 施工工具
-   为 `tools/apply_jump_actions.py`: 它只执行外部审查清单 (TSV, 不进
-   仓库) 里的动作; 卡片行优先逐字复制现成行, 无现成行时按锚点从
-   正文义项合成 refline (adjust 类动作还会填 gloss、加标签、改
-   typo), 不是完全不生成正文. 默认 dry-run, `--apply` 才写文件.
-   作用域: 只有 pure_delete 严格限于动作的 target_file 与匹配锚点;
-   删旧键、升级同键重定向、adjust 等动作会跨文件查找同键记录.
-   该工具是一次性清单执行器: 内含 2026-12-12 清单专属硬编码 (如
-   `SEMANTIC_DROPS` 的两条 action_id、按 notes 子串触发的一次性
-   修改、`LANE_JUMP_FILE`), 复用前必须先清理/核对这些硬编码,
-   不得当通用工具直接套新清单.
-   **红线: 禁止对已执行数据重跑同一清单.** 执行器第二遍本应 noop,
-   但清单里的 J 行号引用依赖基线行号, 数据执行后行号已漂移, 重跑
-   原清单可能把行号解析到别的卡; 部分写盘后也不得靠重跑原清单恢复.
-   例: `you're dead` 是手工补充的别名, 与恢复的 `if I'm dead`、
-   `if you're dead` 共同指向 `if I'm dead/you're dead` (见判据 8).
-   **红线: 禁止整文件重跑生成器** (`tools/generate_*.py` 默认直接覆盖
-   `entries-jumps/`/`entries-links/` 数据文件). 数据文件已含本次 1,766 个
-   手工动作, 重跑任一生成器都会丢失该文件内的手工动作, 且施工清单不进
-   仓库、无从恢复. 例: 重跑 `generate_lexical_units.py` 会覆盖
-   `lexical_units.txt`, 本次补的 `assume the mantle of` 卡片随之消失.
-   要用生成器只能输出到临时路径做对照, 不得写回数据文件.
-2. **源标签变体/斜杠分支可手工补入口**: 原文标签里的变体写法、斜杠
-   分支 (如 `a smooth/comfortable/bumpy ride` 的 `a smooth ride`)
-   即使生成器没展开, 也可手工补卡片或别名入口.
-   落点形式: 分支与分组卡同锚点、且分组卡已聚合该义时, 优先建别名
-   指向分组卡 (如 `take on the mantle of`); 分支需独立显示原文/释义或
-   分组卡未聚合该义时建卡. 两者不得同键并存.
-   例: 查 `assume the mantle of` -> 本次新补的卡片显示原文
-   `take on/assume/wear the mantle of something at mantle`, 点进去
-   落到 `mantle` 的对应义项 (锚点 `mantle_1_s2`); 原来只有斜杠
-   并列写法, 这个分支没有入口. **落点形式例外 (注明, 不改数据)**:
-   按上文优先规则它本应是别名 -- 同组 `take on the mantle of`
-   基线已有别名、`wear the mantle of` 本次换键成别名, 两者都指向
-   分组卡; 但本次清单规格把 `assume` 分支定为 jumps 新卡
-   (pure_add), 执行结果即独立卡, 与分组卡同锚点、正文逐字相同.
-   这是清单规格的既成例外, 不是规则要求; 查得到、落点对, 故保留
-   卡片现状, 后续同类分支仍按优先建别名执行.
-3. **换键纠错允许**: 截短的键、裸形键、误展的键可换键纠正 (一个动作 =
-   删旧键 + 加新键), 新键必须是规范形 (按上文清洗规范剥离占位词后的
-   形式, 如 `call for somebody to do`; 剥离后不足 2 词时按清洗规范
-   2c 回退保留占位词, 如 `be something`、`somebody's hand`).
-   例: 旧截短键 `done for` 已删除, 查 `be done for` -> 卡片聚合
-   两行 (`done` 的锚点 `done_2_s4` 与 `done_2_s14`); 换键后查
-   规范形才有入口, 截短形不再占位.
-4. **畸形别名删除**: 语法残缺、展开错误的别名 (如 `that's just the
-   way goes`、`stick from` 这类残段) 直接删除, 不保留入口.
-   例: 查 `that's just the way goes` -> 没有这个入口. 卡片原文是
-   `that's (just) the way something/somebody is/that's (just) the way
-   something goes`, 剥离占位词 `something` 后动词缺主语, 是残段不是
-   真实说法, 所以删别名入口; 分组卡键
-   `that's just the way is/that's just the way goes` 本身保留未改键,
-   正确别名 `that's just the way it goes` 指向它.
-5. **入站别名优先改指**: 删除/换键一张卡时, 指向它的入站别名优先改指
-   到后继卡, 而不是跟着同删; 只有无后继可指时才同删.
-   例: 查 `plant a doubt` -> 别名还在, 只是改指到后继卡
-   `plant an idea/doubt/suspicion` (旧目标
-   `plant an idea/doubt/suspicion in mind` 已换键); 改指不删,
-   查询入口保住.
-6. **完整形不建入口 (严格口径)**: “完整形”指保留全部占位词槽位的
-   写法 (如 `laugh in somebody's face`、`call for somebody to do
-   something`); 这类完整形不新建卡片、不新建别名, 规范形以剥离
-   占位词为准. 例外只有清洗规范 2c-2h 明列的回退/必需槽位 (剥离后
-   不足 2 词如 `be something`、`somebody's elders`, 不定式前必需宾语
-   如 `call for somebody to do`).
-   **现有查询入口补录**: 保留现有带占位词的卡片和别名. 以当前索引键
-   为起点, 按清洗规范 2 只删除键中已有的占位词或可整体省略的成分,
-   如 `explain to somebody why` 可缩成 `explain why`. 原文用于核对
-   义项和必需槽位. 原文中只出现在标签或例句里的词不补入查询键.
-   保留真实斜杠分支及不足 2 词的回退. 剥离形能准确查到同一义项时,
-   只补缺失的查询路径.
-   剥离后变成残段或与其他结构混淆时, 不补入口. 已覆盖对应义项时,
-   沿用现有入口. 空闲键唯一落点用别名. 同键卡片缺义项时, 只补对应
-   refline. 与主词条或已有别名发生 StripKey 冲突时, 逐项核对.
-   **2026-12-12 审查计数**: 以 jumps+links 全部键
-   为范围, `somebody`/`something` (含所有格) 与 `yourself` 分开计.
-   本次新建含 `somebody`/`something` 的键 7 个, 均属 2c 回退
-   (如 `be something`、`somebody's hand`); 另新建仅含 `yourself`
-   的反身键 13 个 (如 `help yourself`、`collect yourself`), 不计入
-   上述 7 个. 已有例外包括 `call for somebody to do something`
-   和 `it's time somebody did something` 别名.
-   当时含占位词的键按此口径实测: 含 `somebody`/
-   `something` 的 155 个, 含 `yourself` 的 95 个 (其中 7 个两者
-   都含), 合计 243 个; 另含 `someone`/`oneself` 的 1 个, 若再算
-   简写 `sb`/`sth` 则共 350 个. 多为上述例外, 不是完整形入口已清零.
-   例: 查 `laugh in somebody's face` -> 不建这个完整形入口;
-   查规范形 `laugh in face` -> 卡片显示原文
-   `laugh in somebody's face at laugh`, 点进去落到 `laugh` 的
-   对应义项 (锚点 `laugh_1_s20`).
-7. **扩围分级、已裁决**: 拼写镜像与语义补入口原剔出 292 个动作
-   单列, 分四组裁决: 第一组词头变体标签明示支持的 62 个动作已执行
-   (与判据 2 同类); 第二组近形变体 144 个动作已裁决不做; 第三组
-   仅例句/正文出现的 16 个动作、第四组原词典无出处类推的 70 个动作
-   不做. 三组均为已裁决不做, 改判须重新裁决. 分组按源支持层划分
-   (词头变体标签明示 / 近形变体 / 仅例句正文 / 无出处类推), 不是按
-   拼写镜像与否划分. 例外一处: `under false pretenses` 同键两个动作
-   分属两组 -- 补 `pretence_s3` 行的动作在执行清单内已执行, 补
-   `false_s8` 行的动作属第二组不做; 所以该美式入口已存在, 是拆分
-   分级的结果, 不是第二组扩围.
-   例 (已执行): 查 `bargain on` -> 本次新补的别名重定向到卡片
-   `bargain for` (词头变体标签明示 `bargain on`); 原来只有
-   `bargain for` 一个入口. `bargain for` 另有同键介词搭配卡
-   (锚点 `bargain_2_s1`), 打包时一并合并显示.
-   例 (第二组不做): 不建 `play it by ear` 入口. 没理由搜
-   `play it by ear` 搜到 `play something by ear`; 按本文件规则,
-   占位词剥掉, 搜规范形 `play by ear` 能搜到即可 -- 该卡已存在,
-   里面 2 个 jump 都是 `play something by ear` (一行 at `ear`,
-   一行 at `play`). 代词替换形 (`it`/`this`/`that`...) 不逐个开
-   入口, 否则没完没了.
-   例 (第二组不做): 查美式拼写 `in labor` -> 没有这个入口; 查英式
-   `in labour` -> 卡片落到 `labour` 的对应义项 (锚点
-   `labour_1_s3`). 镜像入口不补, 除非改判.
-8. **与 `repair_slash_aliases.py` 的分歧 (现状记录, 未裁决)**: 本次审查
-   结果与修复工具的推导不一致, 分歧已 pin 在
-   `tests/test_jump_index_integrity.py::test_reviewed_repair_divergence_is_pinned`
-   中, 任何新增分歧仍会让测试失败. 现状是: 修复工具想删别名
-   `you're dead`; 想加回判据 4 判为畸形的 5 个别名
-   (`that's just the way goes`, `that's just the way is`,
-   `that's the way goes`, `that's the way is`, `stick from`);
-   还想给 5 个查询
-   (`look out for`, `back into`, `finish off`, `reverse into`,
-   `reverse out of`) 在 `lookup_collisions.txt` 补义项行 (新建或补行,
-   不是合并已有重复行; 该文件无重复键). 本次数据保留单行去重口径.
-   按审查口径落地, 修复工具未改; 哪边为准待裁决, 不要擅自改任一边
-   来“消除”分歧.
-   例: 查 `you're dead` -> 现在能重定向到卡片
-   `if I'm dead/you're dead` (审查口径保留); 若按修复工具重跑,
-   这条别名会被删掉. 现状以数据文件为准, 分歧等裁决.
-   已裁决恢复 3 个旧别名: `if I'm dead`、`if you're dead` 指向
-   `if I'm dead/you're dead`, `out of force of habit` 指向
-   `by/through/out of force of habit`.
+【第二步: 条件剥离占位词】
+本步清洗 `somebody` / `something` / `someone` / `yourself` / `oneself` /
+`sb` / `sth` 及所有格.
 
-【2026-12-13 句型查询补录】
-保留现有 `for to do` / `from to` 卡片和别名. 只补原文支持且尚未覆盖的查询:
-如 `wait for somebody to do` 和 `wait for something to do` 保留不定式前的
-两个原文分支, 都指向原卡片的两个义项.
-`it is rare to do` 和 `transmit to` 已覆盖省略可选成分的写法, 沿用现有入口.
-需要聚合多个义项时, 只复制对应跳转行, 如 `sign for somebody to do` 同时索引
-名词的"信号"和动词的"用手势示意"两个义项.
+1) **基本清洗与回退**:
+   - **a) 连字符保护**: `(?<!-)\b` 避免破坏 `thirty-something`.
+   - **b) 双斜线合并**: 中间段剥离后出现的 `//` 自动合并为 `/`.
+   - **c) 回退条件**: 剥离后不足 2 词 (含斜线段整体剥离后仅剩 1 词, 如
+     `the/somebody's Saviour`), 或产生 `'` 开头残段 (如 `something's the matter`),
+     则跳过第二步, 保留第一步结果.
 
-【开发准则与质量红线】
+2) **特定句型与槽位保留规则**:
+   - **d) 避免撞词**: `have (got) something/somebody (all) to yourself` 保留
+     `yourself`, 避免撞 `have to`.
+   - **e) 所有格与双 `to` 保护**:
+     - `be in/within somebody's power` 保留 `somebody's`; 短搜法 `be in power`
+       聚合原有"执政"义和带所有格的义项.
+     - `leave it (up) to somebody` 保留 `somebody`, 避免连续两个 `to`.
+   - **f) 不定式与从句必需槽位**:
+     - `owe it to somebody/yourself`, `appeal to somebody`,
+       `call for somebody to do something` 等句型保留不定式前必需宾语.
+     - `it's time somebody did something` 保留主语槽位.
+     - `beckon (to) somebody`, `signal (to) somebody` 展开可选 `to` 并保留 `somebody`.
+   - **g) 显式分支与数字等价写法**:
+     - 明列为可检索分支的 `something` / `something's` / `yourself` 保留.
+     - 数字后括号等价写法单独索引 (`5 percent` 和 `5%`).
+   - **h) 可整组省略的介词短语与 `of` 后宾语**:
+     - `explain (to somebody) why/how/what` 里的 `to somebody` 可以整组省略,
+       `explain to somebody why` 和 `explain why` 可同时索引同一义项.
+     - `no amount of something can/will do` 保留 `of` 后宾语.
+
+3) **人工维护与短搜法对齐原则**:
+   - 保留现有带占位词的查询入口, 并逐项检查去占位词后的短搜法.
+   - 能作为检索键的短搜法必须覆盖原义项; 同键已有其他义项时, 保留已有义项,
+     把缺失的跳转行加入同一张卡片.
+   - 短搜法用于检索, 卡片仍显示原句型和必需槽位.
+   - 省略造成 `to to do` 等残段时, 适用本步的保留和回退规则.
+   - 新建完整形仍按 8.4 节判据 6 处理.
+
+4) **句型查询规则**:
+   - 保留现有 `for to do` / `from to` 卡片和别名, 只补原文支持且尚未覆盖的查询:
+     如 `wait for somebody to do` 和 `wait for something to do` 保留不定式前的
+     两个原文分支, 都指向原卡片的两个义项.
+   - `it is rare to do` 和 `transmit to` 已覆盖省略可选成分的写法, 沿用现有入口.
+   - 需要聚合多个义项时, 只复制对应跳转行, 如 `sign for somebody to do` 同时索引
+     名词的"信号"和动词的"用手势示意"两个义项.
+
+【第三步: 卡片词头与别名展开】
+- `to_canonical_key()` 去掉 `()` 并保留括号内词 (`entries-jumps/` 与
+  `entries-links/` 所有词头不得含 `(` 或 `)`).
+- `generate_aliases()` 结合 `tools/slash_expansions.tsv` (1,214 条人工复核规则,
+  详见 `docs/SLASH_ALIAS_REVIEW.md` 与 `docs/JUMP_INDEX_INTEGRITY.md`) 展开括号,
+  多词斜杠短语, 配对代词 (`his/her ... him/her`) 及 `sb`/`sth` 简写别名.
+
+--------------------------------------------------------------------------------
+8.4 2026-12-12 严格口径审查判据 (共 1,766 个动作)
+--------------------------------------------------------------------------------
+本次按"严格按照本文件规则"的口径审查 jumps/links, 执行 1,766 个动作
+(新增 431 / 删除 86 / 换键 614 / 补义项行 516 / 改目标 119; 其中第一批清单
+1,727 个动作中剔出 17 个, noop 10 个, 后续补执行词头变体标签明示支持的新增
+62 个动作, 再补充新增 4 个动作). 以下判据为明文口径, 后续手工增改照此执行:
+
+1. **手工增改合法 (附施工工具与重跑红线)**
+   - 数据文件允许手工增改 (不限于生成器产物), 但必须保持 `key.casefold()` 排序,
+     并通过死链 / StripKey 冲突校验.
+   - **施工工具 (`tools/apply_jump_actions.py`)**:
+     - 只执行外部审查清单 (TSV, 不进仓库) 里的动作; 卡片行优先逐字复制现成行,
+       无现成行时按锚点从正文义项合成 refline (adjust 类动作还会填 gloss,
+       加标签, 改 typo). 默认 dry-run, `--apply` 才写文件.
+     - 作用域: 只有 `pure_delete` 严格限于动作的 `target_file` 与匹配锚点;
+       删旧键, 升级同键重定向, adjust 等动作会跨文件查找同键记录.
+     - **一次性硬编码警告**: 内含 2026-12-12 清单专属硬编码 (如 `SEMANTIC_DROPS`
+       的两条 action_id, 按 notes 子串触发的一次性修改, `LANE_JUMP_FILE`),
+       复用前必须先清理/核对, 不得当通用工具直接套新清单.
+   - **红线 A (禁止重跑同一清单)**: 禁止对已执行数据重跑同一清单. 执行器第二遍
+     本应 noop, 但清单里的 J 行号引用依赖基线行号, 数据执行后行号已漂移, 重跑
+     原清单可能把行号解析到别的卡; 部分写盘后也不得靠重跑原清单恢复.
+   - **红线 B (禁止整文件重跑生成器)**: `tools/generate_*.py` 默认直接覆盖
+     `entries-jumps/` / `entries-links/` 数据文件. 重跑任一生成器都会丢失上述
+     1,766 个手工动作, 且施工清单不进仓库, 无从恢复. 要用生成器只能输出到临时
+     路径做对照, 不得写回数据文件.
+   - *例*: `you're dead` 是手工补充的别名, 与恢复的 `if I'm dead`,
+     `if you're dead` 共同指向 `if I'm dead/you're dead` (见判据 8); 重跑
+     `generate_lexical_units.py` 会覆盖 `lexical_units.txt`, 本次补的
+     `assume the mantle of` 卡片也会随之消失.
+
+2. **源标签变体 / 斜杠分支可手工补入口**
+   - 原文标签里的变体写法, 斜杠分支 (如 `a smooth/comfortable/bumpy ride` 的
+     `a smooth ride`) 即使生成器没展开, 也可手工补卡片或别名入口.
+   - **落点形式**: 分支与分组卡同锚点, 且分组卡已聚合该义时, 优先建别名指向
+     分组卡 (如 `take on the mantle of`); 分支需独立显示原文/释义或分组卡
+     未聚合该义时建卡. 两者不得同键并存.
+   - *例*: 查 `assume the mantle of` -> 本次新补的卡片显示原文
+     `take on/assume/wear the mantle of something at mantle`, 点进去落到
+     `mantle` 的对应义项 (锚点 `mantle_1_s2`); 原来只有斜杠并列写法, 这个分支
+     没有入口.
+   - *落点形式例外 (注明, 不改数据)*: 按上文优先规则它本应是别名 -- 同组
+     `take on the mantle of` 基线已有别名, `wear the mantle of` 本次换键成别名,
+     两者都指向分组卡; 但本次清单规格把 `assume` 分支定为 jumps 新卡 (`pure_add`),
+     执行结果即独立卡, 与分组卡同锚点, 正文逐字相同. 这是清单规格的既成例外,
+     不是规则要求; 查得到, 落点对, 故保留卡片现状, 后续同类分支仍按优先建别名执行.
+
+3. **换键纠错允许**
+   - 截短的键, 裸形键, 误展的键可换键纠正 (一个动作 = 删旧键 + 加新键).
+   - 新键必须是规范形 (按 8.3 节清洗规范剥离占位词后的形式, 如
+     `call for somebody to do`; 剥离后不足 2 词时按 2c 回退保留占位词,
+     如 `be something`, `somebody's hand`).
+   - *例*: 旧截短键 `done for` 已删除, 查 `be done for` -> 卡片聚合两行
+     (`done` 的锚点 `done_2_s4` 与 `done_2_s14`); 换键后查规范形才有入口,
+     截短形不再占位.
+
+4. **畸形别名删除**
+   - 语法残缺, 展开错误的别名 (如 `that's just the way goes`, `stick from`
+     这类残段) 直接删除, 不保留入口.
+   - *例*: 查 `that's just the way goes` -> 没有这个入口. 卡片原文是
+     `that's (just) the way something/somebody is/that's (just) the way
+     something goes`, 剥离占位词 `something` 后动词缺主语, 是残段不是真实说法,
+     所以删别名入口; 分组卡键 `that's just the way is/that's just the way goes`
+     本身保留未改键, 正确别名 `that's just the way it goes` 指向它.
+
+5. **入站别名优先改指**
+   - 删除/换键一张卡时, 指向它的入站别名优先改指到后继卡, 而不是跟着同删;
+     只有无后继可指时才同删.
+   - *例*: 查 `plant a doubt` -> 别名还在, 只是改指到后继卡
+     `plant an idea/doubt/suspicion` (旧目标
+     `plant an idea/doubt/suspicion in mind` 已换键); 改指不删, 查询入口保住.
+
+6. **完整形不建入口 (严格口径)**
+   - "完整形"指保留全部占位词槽位的写法 (如 `laugh in somebody's face`,
+     `call for somebody to do something`); 这类完整形不新建卡片, 不新建别名,
+     规范形以剥离占位词为准.
+   - **唯一例外**: 8.3 节清洗规范 2c-2h 明列的回退/必需槽位 (剥离后不足 2 词如
+     `be something`, `somebody's elders`; 不定式前必需宾语如
+     `call for somebody to do`).
+   - **现有查询入口处理**:
+     - 保留现有带占位词的卡片和别名. 以当前索引键为起点, 按清洗规范 2 只删除
+       键中已有的占位词或可整体省略的成分, 如 `explain to somebody why`
+       可缩成 `explain why`.
+     - 原文用于核对义项和必需槽位; 原文中只出现在标签或例句里的词不补入查询键.
+     - 保留真实斜杠分支及不足 2 词的回退. 短搜法按 8.3 节第二步核对, 必须补齐
+       缺失的查询路径: 空闲键唯一落点用别名, 同键卡片缺义项时只补对应 refline,
+       与主词条或已有别名发生 StripKey 冲突时逐项核对.
+   - **2026-12-12 审查计数**:
+     - 以 jumps+links 全部键为范围, `somebody`/`something` (含所有格) 与
+       `yourself` 分开计.
+     - 本次新建含 `somebody`/`something` 的键 7 个, 均属 2c 回退
+       (如 `be something`, `somebody's hand`); 另新建仅含 `yourself` 的反身键
+       13 个 (如 `help yourself`, `collect yourself`), 不计入上述 7 个.
+       已有例外包括 `call for somebody to do something` 和
+       `it's time somebody did something` 别名.
+     - 当时含占位词的键按此口径实测: 含 `somebody`/`something` 的 155 个,
+       含 `yourself` 的 95 个 (其中 7 个两者都含), 合计 243 个; 另含
+       `someone`/`oneself` 的 1 个, 若再算简写 `sb`/`sth` 则共 350 个.
+       多为上述例外, 不是完整形入口已清零.
+   - *例*: 查 `laugh in somebody's face` -> 不建这个完整形入口; 查规范形
+     `laugh in face` -> 卡片显示原文 `laugh in somebody's face at laugh`,
+     点进去落到 `laugh` 的对应义项 (锚点 `laugh_1_s20`).
+
+7. **扩围分级, 已裁决**
+   - 拼写镜像与语义补入口原剔出 292 个动作单列, 按源支持层分四组裁决
+     (不是按拼写镜像与否划分):
+     - 第一组 (词头变体标签明示支持, 62 个动作): **已执行** (与判据 2 同类).
+     - 第二组 (近形变体, 144 个动作): **已裁决不做**.
+     - 第三组 (仅例句/正文出现, 16 个动作): **已裁决不做**.
+     - 第四组 (原词典无出处类推, 70 个动作): **已裁决不做**.
+     - 后三组均为已裁决不做, 改判须重新裁决.
+   - **拆分分级例外**: `under false pretenses` 同键两个动作分属两组 --
+     补 `pretence_s3` 行的动作在执行清单内已执行, 补 `false_s8` 行的动作属第二组
+     不做; 所以该美式入口已存在, 是拆分分级的结果, 不是第二组扩围.
+   - *例 (已执行)*: 查 `bargain on` -> 本次新补的别名重定向到卡片 `bargain for`
+     (词头变体标签明示 `bargain on`); 原来只有 `bargain for` 一个入口.
+     `bargain for` 另有同键介词搭配卡 (锚点 `bargain_2_s1`), 打包时一并合并显示.
+   - *例 (第二组不做)*: 不建 `play it by ear` 入口. 没理由搜 `play it by ear`
+     搜到 `play something by ear`; 按本文件规则剥掉占位词, 搜规范形 `play by ear`
+     能搜到即可 -- 该卡已存在, 里面 2 个 jump 都是 `play something by ear`
+     (一行 at `ear`, 一行 at `play`). 代词替换形 (`it`/`this`/`that`...)
+     不逐个开入口, 否则没完没了.
+   - *例 (第二组不做)*: 查美式拼写 `in labor` -> 没有这个入口; 查英式
+     `in labour` -> 卡片落到 `labour` 的对应义项 (锚点 `labour_1_s3`).
+     镜像入口不补, 除非改判.
+
+8. **与 `repair_slash_aliases.py` 的分歧 (现状记录, 未裁决)**
+   - 本次审查结果与修复工具的推导不一致, 分歧已 pin 在
+     `tests/test_jump_index_integrity.py::test_reviewed_repair_divergence_is_pinned`
+     中, 任何新增分歧仍会让测试失败.
+   - **分歧清单**:
+     - 修复工具想删别名: `you're dead`.
+     - 修复工具想加回 (判据 4 判为畸形的 5 个别名):
+       `that's just the way goes`, `that's just the way is`,
+       `that's the way goes`, `that's the way is`, `stick from`.
+     - 修复工具想在 `lookup_collisions.txt` 补义项行 (新建或补行, 不是合并已有
+       重复行; 该文件无重复键): `look out for`, `back into`, `finish off`,
+       `reverse into`, `reverse out of`. 本次数据保留单行去重口径.
+   - 按审查口径落地, 修复工具未改; 哪边为准待裁决, 不要擅自改任一边来"消除"分歧.
+   - *例*: 查 `you're dead` -> 现在能重定向到卡片 `if I'm dead/you're dead`
+     (审查口径保留); 若按修复工具重跑, 这条别名会被删掉. 现状以数据文件为准,
+     分歧等裁决.
+   - **已裁决恢复的 3 个旧别名**: `if I'm dead`, `if you're dead` 指向
+     `if I'm dead/you're dead`, `out of force of habit` 指向
+     `by/through/out of force of habit`.
+
+--------------------------------------------------------------------------------
+8.5 开发准则与质量红线
+--------------------------------------------------------------------------------
 1. 不可侵入主干: 绝不修改 `dictionary/entries/part-*.txt` 正文与分片结构.
-2. 零 Key 冲突: `@@@LINK=` 严禁与正常词条、跳转卡片或其他重定向在 `StripKey` 下冲突.
+2. 零 Key 冲突: `@@@LINK=` 严禁与正常词条, 跳转卡片或其他重定向在 `StripKey` 下冲突.
 3. 零死链: 所有 `@@@LINK=` 目标必须直接存在于 `manifest.json` 或 `entries-jumps/*.txt`.
 4. 纯 CSS 样式: 卡片 HTML 严禁出现内联 `style="..."`.
 5. 测试与账目: 所有增强功能必须配备 `tests/test_*.py` 回归测试并保持 `python run.py --test` 全绿.
-注: 附录 1-11 为初始生成器运行时的原始回退、跳过、合并与冲突清单快照, 供排查溯源使用;
-后续修复与冲突转卡后的最新实测计数以第 1-9 节为准.
+
+注: 附录 1-11 为初始生成器运行时的原始回退, 跳过, 合并与冲突清单快照, 供排查溯源使用;
+后续修复与冲突转卡后的最新实测计数以第 1-8 节为准.
 ================================================================================
 
 ================================================================================
@@ -1203,7 +1300,7 @@ Feature 2 通过 `clean_hwd_to_keys()` 调用; Feature 3-6 直接调用:
 ================================================================================
 附录 4: 与 manifest.json 完全同大小写重名但保留不跳过的卡片清单 (共 100 条)
 
-(2026-11-27 补录: 以下第 66–100 条为复核时发现的遗漏碰撞, 原第 1–65 条的编号与顺序保持不变.)
+(以下第 66–100 条为复核时发现的遗漏碰撞, 原第 1–65 条的编号与顺序保持不变.)
 ================================================================================
 
   1. Cupid
@@ -1311,7 +1408,7 @@ Feature 2 通过 `clean_hwd_to_keys()` 调用; Feature 3-6 直接调用:
 ================================================================================
 附录 5: 与 manifest.json 仅大小写不同但保留不跳过的卡片清单 (共 70 条)
 
-(2026-11-27 补录: 以下第 64–70 条为复核时发现的遗漏碰撞, 原第 1–63 条的编号与顺序保持不变.)
+(以下第 64–70 条为复核时发现的遗漏碰撞, 原第 1–63 条的编号与顺序保持不变.)
 ================================================================================
 
   1. Advertiser  (manifest: advertiser)

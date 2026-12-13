@@ -4333,6 +4333,9 @@ be in over your head
 be in overdrive
 @@@LINK=go into overdrive/be in overdrive
 </>
+be in power to do
+@@@LINK=be in/within somebody's power to do
+</>
 be in raptures
 @@@LINK=be in raptures/go into raptures
 </>
@@ -4437,6 +4440,9 @@ be in your 30s
 </>
 be in your 40s
 @@@LINK=be in your 20s/30s/40s
+</>
+be in/within power to do
+@@@LINK=be in/within somebody's power to do
 </>
 be inclined
 @@@LINK=be/feel inclined to do
@@ -5817,6 +5823,12 @@ be with me
 </>
 be with you
 @@@LINK=be with you/me
+</>
+be within power
+@@@LINK=be in/within somebody's power to do
+</>
+be within power to do
+@@@LINK=be in/within somebody's power to do
 </>
 be within sb's power
 @@@LINK=be in/within somebody's power to do
@@ -13405,6 +13417,9 @@ hangdog look
 hanging is too good for
 @@@LINK=hanging/shooting is too good for
 </>
+happens to
+@@@LINK=something/anything/what happens to
+</>
 Happy Birthday
 @@@LINK=Happy Birthday/New Year/Christmas
 </>
@@ -17508,6 +17523,9 @@ leave the nest
 </>
 leave the phone off the hook
 @@@LINK=leave/take the phone off the hook
+</>
+leave to be desired
+@@@LINK=leave a lot/something/much to be desired
 </>
 leave to mercies
 @@@LINK=leave to tender mercies
