@@ -7,7 +7,7 @@
 a decrease of 5%
 @@@LINK=a decrease of 50/5%
 </>
-a decrease of 50
+a decrease of 50%
 @@@LINK=a decrease of 50/5%
 </>
 a game of football
@@ -136,9 +136,6 @@ against to all expectations
 against to expectations
 @@@LINK=against/contrary to all expectations
 </>
-ahead behind schedule
-@@@LINK=ahead of/behind schedule
-</>
 aid in
 @@@LINK=aid in/with doing
 </>
@@ -175,14 +172,8 @@ along the corridor
 alternate and
 @@@LINK=alternate and/with
 </>
-amalgamate into
-@@@LINK=amalgamate with/into
-</>
 amalgamate under
 @@@LINK=amalgamate with/into/under
-</>
-amalgamate with
-@@@LINK=amalgamate with/into
 </>
 amazed how
 @@@LINK=amazed that/how
@@ -538,7 +529,7 @@ be a worry to
 be active in
 @@@LINK=be active in doing
 </>
-be adjudged to be done
+be adjudged to be
 @@@LINK=be adjudged to be/have done
 </>
 be adjudged to have done
@@ -618,9 +609,6 @@ be buried beneath
 </>
 be buried in
 @@@LINK=be buried under/in
-</>
-be buried under
-@@@LINK=be buried under/beneath
 </>
 be choked with
 @@@LINK=be choked up with
@@ -1135,6 +1123,9 @@ behave as if
 behave as though
 @@@LINK=behave as if/though
 </>
+behind schedule
+@@@LINK=ahead of/behind schedule
+</>
 behind the wheel
 @@@LINK=at/behind the wheel
 </>
@@ -1630,9 +1621,6 @@ close round
 coach for
 @@@LINK=coach in/for
 </>
-coach in
-@@@LINK=coach in/for
-</>
 coach on
 @@@LINK=coach in/on
 </>
@@ -1834,12 +1822,6 @@ dare do
 dash on
 @@@LINK=dash against/on
 </>
-debate how
-@@@LINK=debate whether/what/how
-</>
-debate what
-@@@LINK=debate whether/what/how
-</>
 debate whether
 @@@LINK=debate whether/what/how
 </>
@@ -1900,12 +1882,6 @@ deport to
 deter from
 @@@LINK=deter from doing
 </>
-determine how
-@@@LINK=determine how/what/who
-</>
-determine what
-@@@LINK=determine how/what/who
-</>
 determine whether
 @@@LINK=determine how/whether/what
 </>
@@ -1917,12 +1893,6 @@ dictate a letter to
 </>
 dictate a memo to
 @@@LINK=dictate a letter/memo to
-</>
-dictate how
-@@@LINK=dictate what/how
-</>
-dictate what
-@@@LINK=dictate what/how
 </>
 dictate who
 @@@LINK=dictate who/what/how
@@ -2107,14 +2077,8 @@ drag through
 drape across
 @@@LINK=drape over/around/across
 </>
-drape around
-@@@LINK=drape over/around
-</>
 drape in
 @@@LINK=drape with/in
-</>
-drape over
-@@@LINK=drape over/around
 </>
 drape with
 @@@LINK=drape with/in
@@ -2251,7 +2215,7 @@ establish whether
 estimate how many
 @@@LINK=estimate how many/what
 </>
-estimate how what
+estimate what
 @@@LINK=estimate how many/what
 </>
 evacuate from
@@ -2340,9 +2304,6 @@ express as
 </>
 express by
 @@@LINK=express in/by/through
-</>
-express in
-@@@LINK=express as/in
 </>
 express through
 @@@LINK=express in/by/through
@@ -2488,12 +2449,6 @@ flick on
 flip on
 @@@LINK=flip on/off
 </>
-fly into
-@@@LINK=fly into/out of
-</>
-fold down
-@@@LINK=fold away/up/down
-</>
 fold over
 @@@LINK=fold over/under/down
 </>
@@ -2529,9 +2484,6 @@ for the duration
 </>
 for years
 @@@LINK=in/for years
-</>
-force into
-@@@LINK=force into doing
 </>
 foresee how
 @@@LINK=foresee what/how
@@ -2782,9 +2734,6 @@ hack your way into
 hack your way through
 @@@LINK=hack your way through/into
 </>
-hammer into
-@@@LINK=hammer in/into
-</>
 hanker after
 @@@LINK=hanker after/for
 </>
@@ -3000,9 +2949,6 @@ immediately in front of
 </>
 implant into
 @@@LINK=implant in/into
-</>
-import into
-@@@LINK=import from/into
 </>
 import to
 @@@LINK=import to/into
@@ -4051,9 +3997,6 @@ know sth of
 know where
 @@@LINK=know what/how/where
 </>
-know why
-@@@LINK=know how/what/why
-</>
 lavish on
 @@@LINK=lavish on/upon
 </>
@@ -4129,7 +4072,7 @@ lock around
 lock round
 @@@LINK=lock around/round
 </>
-London-based York-based
+London-based
 @@@LINK=London-based/New York-based
 </>
 long after
@@ -4186,9 +4129,6 @@ make from
 make out how
 @@@LINK=make out what/how/why
 </>
-make out what
-@@@LINK=make out what/how/why
-</>
 make out who
 @@@LINK=make out who/what
 </>
@@ -4199,9 +4139,6 @@ make sure of
 @@@LINK=make sure of doing
 </>
 manhandle across
-@@@LINK=manhandle into/onto/across
-</>
-manhandle into
 @@@LINK=manhandle into/onto/across
 </>
 manhandle onto
@@ -4338,9 +4275,6 @@ necessary for
 </>
 need I do
 @@@LINK=need I/we do
-</>
-need needn't
-@@@LINK=need not/needn't
 </>
 need not
 @@@LINK=need not/needn't
@@ -4843,9 +4777,6 @@ picture how
 picture what
 @@@LINK=picture what/how
 </>
-pile into
-@@@LINK=pile into/onto
-</>
 pile onto
 @@@LINK=pile into/onto
 </>
@@ -5007,9 +4938,6 @@ pretence of being
 </>
 pretence of doing
 @@@LINK=pretence of/at being/doing
-</>
-pretend to be
-@@@LINK=pretend to do/be
 </>
 pretension to be
 @@@LINK=pretensions to be
@@ -5380,9 +5308,6 @@ scrape away
 scrape down
 @@@LINK=scrape on/down/against
 </>
-scrape into
-@@@LINK=scrape off/into
-</>
 scrape off
 @@@LINK=scrape away/off
 </>
@@ -5392,14 +5317,8 @@ scratch away
 scratch from
 @@@LINK=scratch from/off
 </>
-scratch off
-@@@LINK=scratch from/off
-</>
 screw on
 @@@LINK=screw on/onto
-</>
-screw onto
-@@@LINK=screw into/onto/to
 </>
 screw to
 @@@LINK=screw into/onto/to
@@ -5431,17 +5350,8 @@ search under
 seat near
 @@@LINK=seat beside/near
 </>
-see how
-@@@LINK=see how/what/when
-</>
 see if
 @@@LINK=see if/whether
-</>
-see what
-@@@LINK=see how/what/when
-</>
-see when
-@@@LINK=see how/what/when
 </>
 see where
 @@@LINK=see where/what/who
@@ -5455,16 +5365,10 @@ see who
 see why
 @@@LINK=see why/what/how
 </>
-send away
-@@@LINK=send away/off
-</>
 send back
 @@@LINK=send back/away/over/home
 </>
 send home
-@@@LINK=send back/away/over/home
-</>
-send over
 @@@LINK=send back/away/over/home
 </>
 send through
@@ -6118,9 +6022,6 @@ think twice before doing
 think twice before you do
 @@@LINK=think twice before doing/before you do
 </>
-think what
-@@@LINK=think what/how/when
-</>
 think when
 @@@LINK=think what/how/when
 </>
@@ -6334,35 +6235,17 @@ trim away
 trim from
 @@@LINK=trim from/off
 </>
-trim off
-@@@LINK=trim away/off
-</>
-tuck behind
-@@@LINK=tuck behind/under/into
-</>
-tuck into
-@@@LINK=tuck behind/under/into
-</>
-tuck under
-@@@LINK=tuck behind/under/into
-</>
 tunnel your way through
 @@@LINK=tunnel your way under/through
 </>
 tunnel your way under
 @@@LINK=tunnel your way under/through
 </>
-turn around down
-@@@LINK=turn around/over/upside down
-</>
 turn left
 @@@LINK=turn left/right
 </>
 turn outside
 @@@LINK=turn out/outside/into
-</>
-turn over down
-@@@LINK=turn around/over/upside down
 </>
 turn right
 @@@LINK=turn left/right
@@ -6487,9 +6370,6 @@ underestimate how
 underestimate what
 @@@LINK=underestimate how/what
 </>
-understand how
-@@@LINK=understand how/what
-</>
 understand what
 @@@LINK=understand how/what
 </>
@@ -6606,12 +6486,6 @@ watch do
 </>
 watch doing
 @@@LINK=watch do/doing
-</>
-watch how
-@@@LINK=watch what/how/when
-</>
-watch what
-@@@LINK=watch what/how/when
 </>
 watch when
 @@@LINK=watch what/how/when

@@ -50,11 +50,13 @@ class PhrasalVerbsLookupTests(unittest.TestCase):
     def test_record_counts(self):
         cards = self.parse_cards()
         links = self.parse_links()
-        self.assertGreaterEqual(len(cards), 2300, 'Must have at least 2,300 jump cards')
-        self.assertGreaterEqual(len(links), 230, 'Must retain phrasal-verb lookup coverage')
+        # Exact counts after the strict-features batch (2026-12-12):
+        # clipped/duplicate F2 cards deleted, preserved senses restored.
+        self.assertEqual(len(cards), 2306, 'Phrasal-verb jump card count changed')
+        self.assertEqual(len(links), 294, 'Phrasal-verb redirect count changed')
 
     def test_multi_reflines_merged_jump_cards(self):
-        """Verify the exact 5 phrasal verbs that contain multiple entry references on one card.
+        """Verify the phrasal verbs that contain multiple entry references on one card.
 
         'bring round' is NOT included: it is a crossref-only stub in the source HTML
         (no definition, only a tail cross-reference to bring around/round) and must be
@@ -63,7 +65,16 @@ class PhrasalVerbsLookupTests(unittest.TestCase):
         cards = self.parse_cards()
         links = self.parse_links()
         multi_cards = {k: v for k, v in cards.items() if v.count('class="refline"') > 1}
-        expected_keys = {'bring on', 'pull on', 'run past', 'stitch up', 'tear up'}
+        # run past lost its second (crossref) row in the strict-features
+        # batch; the other multi-row cards gained their second sense row
+        # there (add_sense_row into phrasal_verbs.txt).
+        expected_keys = {
+            'bring on', 'burn up', 'burst into', 'chase down', 'chase up',
+            'come to', 'cut across', 'drill into', 'drop off', 'dump on',
+            'enter into', 'fit in', 'fit into', 'go in', 'go under',
+            'plunge into', 'pull on', 'stitch up', 'tear up', 'walk into',
+            'watch over',
+        }
         self.assertEqual(set(multi_cards.keys()), expected_keys)
         for k in expected_keys:
             self.assertEqual(cards[k].count('class="refline"'), 2, f'{k} must have exactly 2 reflines')

@@ -58,8 +58,17 @@ class VariantsLookupTests(unittest.TestCase):
 
     def test_all_targets_exist_in_manifest(self):
         mapping = self.parse_variants()
-        missing = [f"{v} -> {t}" for v, t in mapping.items() if t not in self.all_keys]
-        self.assertEqual(missing, [], 'All variant targets must exist in manifest keys')
+        # fool about -> fool around targets the F2 jump card, not a
+        # manifest entry (strict-features batch, early-0178).
+        jump_keys = set()
+        for path in (ROOT / 'dictionary/entries-jumps').glob('*.txt'):
+            for rec in path.read_text(encoding='utf-8').split('</>\n'):
+                if rec.strip():
+                    jump_keys.add(rec.split('\n', 1)[0].strip())
+        missing = [f"{v} -> {t}" for v, t in mapping.items()
+                   if t not in self.all_keys and t not in jump_keys]
+        self.assertEqual(missing, [],
+                         'All variant targets must exist in manifest or jump cards')
 
     def test_no_variant_key_conflicts_with_manifest_keys(self):
         mapping = self.parse_variants()

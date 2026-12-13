@@ -125,6 +125,23 @@ class CollocationsOutputTests(unittest.TestCase):
         self.links_path = ROOT / 'dictionary/entries-links/collocation_links.txt'
         self.existing = gc.load_existing_keys(ROOT / 'dictionary')
 
+
+    def _all_jump_keys(self):
+        if getattr(self, '_jump_keys_cache', None) is None:
+            keys = set()
+            for path in (ROOT / 'dictionary/entries-jumps').glob('*.txt'):
+                for rec in path.read_text(encoding='utf-8').split('</>\n'):
+                    if rec.strip():
+                        keys.add(rec.split('\n', 1)[0].strip())
+            self._jump_keys_cache = keys
+        return self._jump_keys_cache
+
+    def _manifest_cf(self):
+        if getattr(self, '_manifest_cf_cache', None) is None:
+            self._manifest_cf_cache = {k.casefold()
+                                       for k in self.existing['manifest']}
+        return self._manifest_cf_cache
+
     def _parse_cards(self):
         self.assertTrue(self.cards_path.is_file(), 'collocations.txt must exist')
         cards = {}
@@ -211,7 +228,15 @@ class CollocationsOutputTests(unittest.TestCase):
         for src, target in links.items():
             self.assertNotIn(src.casefold(), forbidden_links_cf, f'Link key conflicts with existing corpus: {src}')
             self.assertNotIn(src.casefold(), cards_cf, f'Link key conflicts with card key: {src}')
-            self.assertIn(target, cards, f'Link target missing from collocations.txt: {src} -> {target}')
+            # Targets may live in another jumps file or the manifest
+            # (e.g. people say that -> is said to be/do, the one collocation
+            # alias whose target lives outside collocations.txt);
+            # validate_redirects is
+            # the global check.
+            self.assertTrue(
+                target in cards or target in self._all_jump_keys()
+                or target.casefold() in self._manifest_cf(),
+                f'Link target missing everywhere: {src} -> {target}')
             self.assertNotIn(target, links, f'Circular/chained link target: {src} -> {target}')
             self.assertEqual(src.count('('), src.count(')'), f'Unbalanced parens in link key: {src}')
 

@@ -385,6 +385,17 @@ class LexicalUnitsOutputTests(unittest.TestCase):
         self.links_path = ROOT / 'dictionary/entries-links/lexical_unit_links.txt'
         self.existing = glu.load_existing_keys(ROOT / 'dictionary')
 
+
+    def _all_jump_keys(self):
+        if getattr(self, '_jump_keys_cache', None) is None:
+            keys = set()
+            for path in (ROOT / 'dictionary/entries-jumps').glob('*.txt'):
+                for rec in path.read_text(encoding='utf-8').split('</>\n'):
+                    if rec.strip():
+                        keys.add(rec.split('\n', 1)[0].strip())
+            self._jump_keys_cache = keys
+        return self._jump_keys_cache
+
     def _parse_cards(self):
         self.assertTrue(self.cards_path.is_file(), 'lexical_units.txt must exist')
         cards = {}
@@ -454,7 +465,13 @@ class LexicalUnitsOutputTests(unittest.TestCase):
             self.assertNotIn(src, forbidden_links, f'Link key conflicts with existing corpus: {src}')
             self.assertNotIn(src.lower(), manifest_lower, f'Link key case-insensitively conflicts with manifest: {src}')
             self.assertNotIn(src, cards, f'Link key conflicts with card key: {src}')
-            self.assertIn(target, cards, f'Link target missing from lexical_units.txt: {src} -> {target}')
+            # Targets may live in another jumps file (lookup_collisions,
+            # propforms, ...) or the manifest; validate_redirects is the
+            # global check.  Here we only require the target to exist.
+            self.assertTrue(
+                target in cards or target in self._all_jump_keys()
+                or target.lower() in manifest_lower,
+                f'Link target missing everywhere: {src} -> {target}')
             self.assertNotIn(target, links, f'Circular/chained link target: {src} -> {target}')
             self.assertEqual(src.count('('), src.count(')'), f'Unbalanced parens in link key: {src}')
             self.assertFalse(any(seg.startswith("'") for seg in src.split('/')), f'Broken apostrophe in link key: {src}')
