@@ -29,6 +29,82 @@ class JumpIndexTests(unittest.TestCase):
     def test_global_redirect_constraints(self):
         validate_redirects(self.project, self.cards, self.link_files)
 
+    def test_reviewed_slash_branches_keep_exact_redirects(self):
+        for query in ("if I'm dead", "if you're dead", "you're dead"):
+            with self.subTest(query=query):
+                self.assertEqual(self.redirects.get(query.casefold()),
+                                 "if I'm dead/you're dead")
+        self.assertIn('dead_1_s16"', self.cards["if i'm dead/you're dead"])
+        self.assertEqual(self.redirects.get('out of force of habit'),
+                         'by/through/out of force of habit')
+        self.assertIn('force_1_s18"', self.cards['by/through/out of force of habit'])
+
+    def test_strict_review_corrections_keep_supported_query_paths(self):
+        for query, anchor in {
+            'a little goes a long way': 'little_2_s9',
+            'be answerable to': 'answerable_s2',
+            'be at variance': 'variance_s2',
+            'be at variance with': 'variance_s2',
+            'be besotted': 'besotted_s2',
+            'be besotted with': 'besotted_s2',
+            'be right up there': 'right_2_s15',
+            'be right up there with': 'right_2_s15',
+            'draw a cheque': 'draw_1_s34',
+            'draw a cheque on': 'draw_1_s34',
+            'draw a check on': 'draw_1_s34',
+            'fill up': 'fill_1_s10',
+            'under the weight of': 'weight_1_s3',
+            'shed light on': 'light_1_s17',
+            'take on': 'take_2_s3',
+            'wander through': 'wander_1_s8',
+            'war against': 'war_s2',
+        }.items():
+            with self.subTest(query=query):
+                target = self.redirects.get(query, query).casefold()
+                self.assertIn(f'{anchor}"', self.cards.get(target, ''))
+
+        self.assertNotIn('be answerable to', self.redirects)
+        self.assertNotIn('be answerable to for', self.cards)
+
+        play = self.cards['play about']
+        self.assertIn('play_2_s1"', play)
+        self.assertIn('play_1_s58"', play)
+        self.assertIn('<span class="lexvar"> play about</span>', play)
+
+        shed = self.cards['shed light on']
+        self.assertIn('shed_2_s3"', shed)
+        self.assertIn('to make something easier to understand', shed)
+        self.assertNotIn('it lights the area around it', shed)
+
+    def test_strict_review_corrections_exclude_other_senses(self):
+        for query, expected, unrelated in (
+            ('the new year', 'new_year_s3', 'new_year_s1'),
+            ('vanish from', 'vanish_s2', 'vanish_s1'),
+            ('weight of', 'weight_1_s5', 'weight_1_s1'),
+            ('make a call', 'call_2_s5', 'call_2_s1'),
+            ('pose a challenge', 'challenge_1_s2', 'challenge_1_s1'),
+            ('pose a challenge to', 'challenge_1_s2', 'challenge_1_s1'),
+            ('present a challenge', 'challenge_1_s2', 'challenge_1_s1'),
+            ('present a challenge to', 'challenge_1_s2', 'challenge_1_s1'),
+            ('wander in', 'wander_1_s1', 'wander_1_s8'),
+            ('wander around', 'wander_1_s1', 'wander_1_s8'),
+            ('war between', 'war_s1', 'war_s2'),
+            ('war with', 'war_s1', 'war_s2'),
+        ):
+            with self.subTest(query=query):
+                target = self.redirects.get(query, query).casefold()
+                body = self.cards.get(target, '')
+                self.assertIn(f'{expected}"', body)
+                self.assertNotIn(f'{unrelated}"', body)
+
+        self.assertNotIn('weight_1_s3"', self.cards['weight of'])
+
+        express = self.cards['express in']
+        self.assertIn('express_1_s1"', express)
+        self.assertIn('express_1_s5"', express)
+        self.assertIn('<span class="propform">express something in/by/through something</span>', express)
+        self.assertNotIn('express doubts/reservations', express)
+
     def test_auxiliary_headwords_have_no_parentheses(self):
         self.assertEqual(
             sorted(key for key in self.cards.keys() | self.redirects.keys() if '(' in key or ')' in key),
@@ -380,11 +456,8 @@ class JumpIndexTests(unittest.TestCase):
         # The strict-features action batch (2026-12-12) intentionally
         # diverges from repair_slash_aliases: it deleted malformed/clipped
         # aliases (that's just the way goes/is, stick from), kept the
-        # reviewed single-row collision cards, and deleted the
-        # baseline branch aliases repair wants back (if I'm dead,
-        # if you're dead, out of force of habit -- a reviewed
-        # trade-off deletion, not a failure to add).  Pin the
-        # exact known divergence (file, alias, target) as multisets
+        # reviewed single-row collision cards. Pin the remaining known
+        # divergence (file, alias, target) as multisets
         # pending a features.txt ruling; any *new* repair change, or
         # drift inside the known divergence, still fails this test.
         from collections import Counter
@@ -397,12 +470,6 @@ class JumpIndexTests(unittest.TestCase):
             Counter((x['file'], x['alias'], x['target'])
                     for x in report['added']),
             Counter({
-                ('collocation_links.txt', "if I'm dead",
-                 "if I'm dead/you're dead"): 1,
-                ('collocation_links.txt', "if you're dead",
-                 "if I'm dead/you're dead"): 1,
-                ('lexical_unit_links.txt', 'out of force of habit',
-                 'by/through/out of force of habit'): 1,
                 ('lexical_unit_links.txt', "that's just the way goes",
                  "that's just the way is/that's just the way goes"): 1,
                 ('lexical_unit_links.txt', "that's just the way is",
@@ -425,7 +492,6 @@ class JumpIndexTests(unittest.TestCase):
             Counter({
                 ('lookup_collisions.txt', 'look out for',
                  'look out for number one'): 1,
-                ('lookup_collisions.txt', 'fill up', 'fill yourself'): 1,
                 ('lookup_collisions.txt', 'back into',
                  'back into/towards/out of'): 1,
                 ('lookup_collisions.txt', 'finish off',

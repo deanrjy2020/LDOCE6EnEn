@@ -1517,7 +1517,7 @@ a little bit
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://little#6504937708254a64972bf4d4ccdfcc9d_little_1_s4"><span class="lexunit">a little bit</span><span class="neutral"> at </span><span class="refhwd">little</span></a></span><span class="neutral"> — </span><span class="sensenum">a)</span> <span class="def">a small amount of something</span><span class="neutral">; </span><span class="sensenum">b)</span> <span class="def">slightly or to a small degree</span></div>
 </div></div>
 </>
-a little of goes a long way
+a little goes a long way
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://little#6504937708254a64972bf4d4ccdfcc9d_little_2_s9"><span class="lexunit">a little (of something) goes a long way</span><span class="registerlab"> spoken</span><span class="neutral"> at </span><span class="refhwd">little</span></a></span><span class="neutral"> — </span><span class="def"> used to say that only a small amount of something is needed or has a great effect</span></div>
 </div></div>
@@ -7055,7 +7055,7 @@ be another thing/matter
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://another#6504937708254a64972bf4d4ccdfcc9d_another_s12"><span class="lexunit">be another thing/matter</span><span class="neutral"> at </span><span class="refhwd">another</span></a></span><span class="neutral"> — </span><span class="def"> used to suggest that something may not be true, possible, easy etc, after mentioning something that is</span></div>
 </div></div>
 </>
-be answerable to for
+be answerable to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://answerable#6504937708254a64972bf4d4ccdfcc9d_answerable_s2"><span class="lexunit">be answerable to somebody (for something)</span><span class="neutral"> at </span><span class="refhwd">answerable</span></a></span><span class="neutral"> — </span><span class="def"> to have to explain your actions to someone in authority</span></div>
 </div></div>
@@ -23427,6 +23427,11 @@ fill shoes
 fill the bill
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fill#6504937708254a64972bf4d4ccdfcc9d_fill_1_s14"><span class="lexunit">fill the bill</span><span class="geo"> American English</span><span class="neutral"> at </span><span class="refhwd">fill</span></a></span><span class="neutral"> — </span><span class="def"> to have exactly the right qualities</span></div>
+</div></div>
+</>
+fill up
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fill#6504937708254a64972bf4d4ccdfcc9d_fill_1_s10"><span class="lexunit">fill yourself (up)/fill your face</span><span class="registerlab"> informal</span><span class="neutral"> at </span><span class="refhwd">fill</span></a></span><span class="neutral"> — </span><span class="def"> to eat so much food that you cannot eat any more</span></div>
 </div></div>
 </>
 fill yourself
@@ -58713,6 +58718,11 @@ take offence at
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://offence#6504937708254a64972bf4d4ccdfcc9d_offence_s6"><span class="lexunit">take offence (at something)</span><span class="neutral"> at </span><span class="refhwd">offence</span></a></span><span class="neutral"> — </span><span class="def"> to feel offended because of something someone says or does</span></div>
 </div></div>
 </>
+take on
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://take#6504937708254a64972bf4d4ccdfcc9d_take_2_s3"><span class="lexunit">somebody's take (on something)</span><span class="neutral"> at </span><span class="refhwd">take</span></a></span><span class="neutral"> — </span><span class="def"> someone's opinion about a situation or idea</span></div>
+</div></div>
+</>
 take on board
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://board#6504937708254a64972bf4d4ccdfcc9d_board_1_s16"><span class="lexunit">take something on board</span><span class="neutral"> at </span><span class="refhwd">board</span></a></span><span class="neutral"> — </span><span class="def"> to listen to and accept a suggestion, idea etc</span></div>
@@ -64696,7 +64706,6 @@ the New World
 the new year
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://New Year#6504937708254a64972bf4d4ccdfcc9d_new_year_s3"><span class="lexunit">the new year</span><span class="neutral"> at </span><span class="refhwd">New Year</span></a></span><span class="neutral"> — </span><span class="def"> the first few weeks of the year</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://New Year#6504937708254a64972bf4d4ccdfcc9d_new_year_s1"><span class="collo">Happy New Year</span><span class="neutral"> at </span><span class="refhwd">New Year</span></a></span> <span class="gloss"><span class="neutral"> (=</span>used as a greeting<span class="neutral">)</span></span></div>
 </div></div>
 </>
 the news

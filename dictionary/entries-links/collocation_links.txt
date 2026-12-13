@@ -18337,8 +18337,14 @@ if I know
 if I'd have known
 @@@LINK=if I had known/if I'd have known
 </>
+if I'm dead
+@@@LINK=if I'm dead/you're dead
+</>
 if you see what I mean
 @@@LINK=do/if you know/see what I mean
+</>
+if you're dead
+@@@LINK=if I'm dead/you're dead
 </>
 ignominious defeat
 @@@LINK=ignominious defeat/failure/retreat

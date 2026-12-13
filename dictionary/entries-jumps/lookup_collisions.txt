@@ -1117,7 +1117,7 @@ explain why
 express in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://express#6504937708254a64972bf4d4ccdfcc9d_express_1_s5"><span class="propform">express something as/in something</span><span class="neutral"> at </span><span class="refhwd">express</span></a></span><span class="neutral"> — </span><span class="def"> to change an amount or quantity into a different form, especially in mathematics</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://express#6504937708254a64972bf4d4ccdfcc9d_express_1_s1"><span class="collo">express doubts/reservations</span><span class="neutral"> at </span><span class="refhwd">express</span></a></span><span class="neutral"> — </span><span class="def"> to tell or show what you are feeling or thinking by using words, looks, or actions</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://express#6504937708254a64972bf4d4ccdfcc9d_express_1_s1"><span class="propform">express something in/by/through something</span><span class="neutral"> at </span><span class="refhwd">express</span></a></span><span class="neutral"> — </span><span class="def"> to tell or show what you are feeling or thinking by using words, looks, or actions</span></div>
 </div></div>
 </>
 express reservations
@@ -2194,7 +2194,6 @@ major role
 make a call
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://call#6504937708254a64972bf4d4ccdfcc9d_call_2_s5"><span class="collo">pay/make a call (on somebody)</span><span class="neutral"> at </span><span class="refhwd">call</span></a></span> <span class="gloss"><span class="neutral"> (=</span>visit someone<span class="neutral">)</span></span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://call#6504937708254a64972bf4d4ccdfcc9d_call_2_s1"><span class="propformprep">call for</span><span class="neutral"> at </span><span class="refhwd">call</span></a></span><span class="neutral"> — </span><span class="def"> when you speak to someone on the telephone</span></div>
 </div></div>
 </>
 make a good job of doing
@@ -2648,6 +2647,11 @@ play a role
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://play#6504937708254a64972bf4d4ccdfcc9d_play_1_s5"><span class="collo">play a role/part/character etc</span><span class="neutral"> at </span><span class="refhwd">play</span></a></span><span class="neutral"> — </span><span class="def"> to perform the actions and say the words of a particular character in a theatre performance, film etc</span></div>
 </div></div>
 </>
+play about
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://play#6504937708254a64972bf4d4ccdfcc9d_play_1_s58"><span class="entryhead"><span class="phrvbhwd">play around</span><span class="brevariant"><span class="neutral"> (</span><span class="linkword">also</span><span class="lexvar"> play about</span><span class="geo"> British English</span><span class="neutral">)</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">play</span></a></span></div>
+</div></div>
+</>
 play cupid
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://Cupid#6504937708254a64972bf4d4ccdfcc9d_cupid_1_s3"><span class="lexunit">play Cupid (to someone)</span><span class="neutral"> at </span><span class="refhwd">Cupid</span></a></span><span class="neutral"> — </span><span class="def"> to try to make two people become romantically involved with each other</span></div>
@@ -2694,13 +2698,11 @@ pop over
 pose a challenge
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://challenge#6504937708254a64972bf4d4ccdfcc9d_challenge_1_s2"><span class="collo">pose/represent/present a challenge (to somebody)</span><span class="neutral"> at </span><span class="refhwd">challenge</span></a></span><span class="neutral"> — </span><span class="def"> when someone refuses to accept that someone or something is right and legal</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://challenge#6504937708254a64972bf4d4ccdfcc9d_challenge_1_s1"><span class="propformprep">challenge of</span><span class="neutral"> at </span><span class="refhwd">challenge</span></a></span><span class="neutral"> — </span><span class="def"> something that tests strength, skill, or ability, especially in a way that is interesting</span></div>
 </div></div>
 </>
 pose a challenge to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://challenge#6504937708254a64972bf4d4ccdfcc9d_challenge_1_s2"><span class="collo">pose/represent/present a challenge (to somebody)</span><span class="neutral"> at </span><span class="refhwd">challenge</span></a></span><span class="neutral"> — </span><span class="def"> when someone refuses to accept that someone or something is right and legal</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://challenge#6504937708254a64972bf4d4ccdfcc9d_challenge_1_s1"><span class="collo">meet a challenge/rise to a challenge</span><span class="neutral"> at </span><span class="refhwd">challenge</span></a></span> <span class="gloss"><span class="neutral"> (=</span>successfully deal with one<span class="neutral">)</span></span></div>
 </div></div>
 </>
 pose a threat
@@ -2736,13 +2738,11 @@ preach the gospel
 present a challenge
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://challenge#6504937708254a64972bf4d4ccdfcc9d_challenge_1_s2"><span class="collo">pose/represent/present a challenge (to somebody)</span><span class="neutral"> at </span><span class="refhwd">challenge</span></a></span><span class="neutral"> — </span><span class="def"> when someone refuses to accept that someone or something is right and legal</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://challenge#6504937708254a64972bf4d4ccdfcc9d_challenge_1_s1"><span class="propformprep">challenge of</span><span class="neutral"> at </span><span class="refhwd">challenge</span></a></span><span class="neutral"> — </span><span class="def"> something that tests strength, skill, or ability, especially in a way that is interesting</span></div>
 </div></div>
 </>
 present a challenge to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://challenge#6504937708254a64972bf4d4ccdfcc9d_challenge_1_s2"><span class="collo">pose/represent/present a challenge (to somebody)</span><span class="neutral"> at </span><span class="refhwd">challenge</span></a></span><span class="neutral"> — </span><span class="def"> when someone refuses to accept that someone or something is right and legal</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://challenge#6504937708254a64972bf4d4ccdfcc9d_challenge_1_s1"><span class="collo">meet a challenge/rise to a challenge</span><span class="neutral"> at </span><span class="refhwd">challenge</span></a></span> <span class="gloss"><span class="neutral"> (=</span>successfully deal with one<span class="neutral">)</span></span></div>
 </div></div>
 </>
 pretend to be
@@ -3206,6 +3206,12 @@ settle an account
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://settle#6504937708254a64972bf4d4ccdfcc9d_settle_s7"><span class="collo">settle a bill/account/claim</span><span class="neutral"> at </span><span class="refhwd">settle</span></a></span><span class="neutral"> — </span><span class="def"> to pay money that is owed</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://settle#6504937708254a64972bf4d4ccdfcc9d_settle_s10"><span class="lexunit">settle a score/account</span><span class="neutral"> at </span><span class="refhwd">settle</span></a></span><span class="neutral"> — </span><span class="def"> to do something to hurt or cause trouble for someone because they have harmed or offended you</span></div>
+</div></div>
+</>
+shed light on
+<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://light#6504937708254a64972bf4d4ccdfcc9d_light_1_s17"><span class="lexunit">throw/shed/cast light on something</span><span class="neutral"> at </span><span class="refhwd">light</span></a></span><span class="neutral"> — </span><span class="def"> to provide new information that makes a difficult subject or problem easier to understand</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shed#6504937708254a64972bf4d4ccdfcc9d_shed_2_s3"><span class="lexunit">shed light</span><span class="neutral"> at </span><span class="refhwd">shed</span></a></span><span class="neutral"> — </span><span class="def">to make something easier to understand, by providing new or better information</span></div>
 </div></div>
 </>
 shine in

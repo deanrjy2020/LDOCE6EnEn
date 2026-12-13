@@ -3517,6 +3517,9 @@ be at the top of the agenda
 be at the top of the list
 @@@LINK=be at the top of the list/agenda
 </>
+be at variance with
+@@@LINK=be at variance
+</>
 be attuned to
 @@@LINK=be/become attuned to
 </>
@@ -3558,6 +3561,9 @@ be besieged with letters
 </>
 be besieged with requests
 @@@LINK=be besieged with letters/demands/requests
+</>
+be besotted with
+@@@LINK=be besotted
 </>
 be best hope
 @@@LINK=be last/only/best hope
@@ -5184,6 +5190,9 @@ be rewarded
 </>
 be riding the crest of a wave
 @@@LINK=be on/riding the crest of a wave
+</>
+be right up there with
+@@@LINK=be right up there
 </>
 be riveted by
 @@@LINK=be riveted on/to/by
@@ -9513,6 +9522,9 @@ drain a glass
 </>
 draw a check
 @@@LINK=draw a check on
+</>
+draw a cheque on
+@@@LINK=draw a cheque
 </>
 draw a comparison
 @@@LINK=draw a comparison/parallel/distinction
@@ -21073,6 +21085,9 @@ out of business
 out of focus
 @@@LINK=in focus/out of focus
 </>
+out of force of habit
+@@@LINK=by/through/out of force of habit
+</>
 out of interest
 @@@LINK=just out of interest/as a matter of interest
 </>
@@ -24420,9 +24435,6 @@ she's like
 </>
 she's no oil painting
 @@@LINK=he's/she's no oil painting
-</>
-shed light on
-@@@LINK=shed light
 </>
 sheer happiness
 @@@LINK=sheer luck/happiness/stupidity

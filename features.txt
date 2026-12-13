@@ -39,28 +39,28 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   直接滚动定位到宿主词条内的对应义项锚点; 若同一查询命中多个义项, 卡片会
   自动聚合展示多行跳转链接.
 
-【当前实测规模汇总】(2026-12-12 执行 1,766 个 jumps/links 动作后实测)
-- 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,432 条记录
-  (打包按不区分大小写合并后为 35,663 个词头, 含 39,602 条跳转行)
-- 重定向 (`dictionary/entries-links/*.txt`): 共 29,406 条
-  (F1 拼写变体 787 条 + F2-F6 短语/搭配 28,619 条)
-- **警告: `md5.txt` 当前为 stale (未更新)**, 上述规模是执行后数据实测,
+【当前实测规模汇总】(2026-12-12 严格口径审查及后续纠错后的实测)
+- 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,436 条记录
+  (打包按不区分大小写合并后为 35,664 个词头, 含 39,595 条跳转行)
+- 重定向 (`dictionary/entries-links/*.txt`): 共 29,412 条
+  (F1 拼写变体 787 条 + F2-F6 短语/搭配 28,625 条)
+- **警告: `md5.txt` 尚未纳入后续纠错**, 上述规模是当前源文件实测,
   不代表可直接发布; 发布前须在较大机器上跑全量 `--build --update-md5`
   并核对 `md5.txt` diff.
 
   文件                                           记录数    说明
   ---------------------------------------------  --------  ------------------------------
   entries-jumps/phrasal_verbs.txt                   2,306  短语动词卡片 (F2)
-  entries-jumps/lexical_units.txt                  14,784  词汇单元卡片 (F3)
+  entries-jumps/lexical_units.txt                  14,786  词汇单元卡片 (F3)
   entries-jumps/collocations.txt                    6,706  义项内固定搭配卡片 (F4)
   entries-jumps/prep_collocations.txt               6,663  义项内介词搭配卡片 (F5)
   entries-jumps/propforms.txt                       5,195  义项内句型搭配卡片 (F6)
-  entries-jumps/lookup_collisions.txt                 772  冲突转卡与多义项汇总查询卡
+  entries-jumps/lookup_collisions.txt                 774  冲突转卡与多义项汇总查询卡
   entries-jumps/spelling_variants.txt                   6  拼写变体独立卡片 (F1)
   entries-links/spelling_variant_links.txt            787  拼写变体重定向 (F1)
   entries-links/phrasal_verb_links.txt                294  短语动词变体重定向 (F2)
-  entries-links/lexical_unit_links.txt             10,621  词汇单元变体重定向 (F3)
-  entries-links/collocation_links.txt              13,524  固定搭配变体重定向 (F4)
+  entries-links/lexical_unit_links.txt             10,625  词汇单元变体重定向 (F3)
+  entries-links/collocation_links.txt              13,526  固定搭配变体重定向 (F4)
   entries-links/prep_collocation_links.txt          1,921  介词搭配变体重定向 (F5)
   entries-links/propform_links.txt                  2,259  句型搭配变体重定向 (F6)
 
@@ -202,9 +202,9 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
 - 提取工具: `tools/generate_lexical_units.py`
 - 语料扫描: 全库 23,148 处 `<span class="lexunit">` (排除顶部 6,288 处 `menuitem`
   快速菜单后, 实际带锚点释义区 16,860 处).
-- `dictionary/entries-jumps/lexical_units.txt`: 14,784 张直达卡片 (15,329 条跳转行,
-  其中 15,311 条带释义或 gloss)
-- `dictionary/entries-links/lexical_unit_links.txt`: 10,621 条重定向别名
+- `dictionary/entries-jumps/lexical_units.txt`: 14,786 张直达卡片 (15,330 条跳转行,
+  其中 15,312 条带释义或 gloss)
+- `dictionary/entries-links/lexical_unit_links.txt`: 10,625 条重定向别名
 
 【核心设计】
 - 采用“先清洗做卡片词头, 再展开括号/斜杠/简写做 `@@@LINK=` 别名”的架构:
@@ -246,7 +246,7 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
 - 提取工具: `tools/generate_collocations.py`
 - `dictionary/entries-jumps/collocations.txt`: 6,706 张直达卡片 (全部 6,869 条跳转行
   均附带释义或 gloss)
-- `dictionary/entries-links/collocation_links.txt`: 13,524 条重定向别名
+- `dictionary/entries-links/collocation_links.txt`: 13,526 条重定向别名
 
 【提取与过滤规则】
 1. 剥离内嵌与紧邻的标签 span, 修复孤立的未配对括号, 定位最近前置 sense anchor.
@@ -293,8 +293,8 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
 
 【产物与规模】
 - 提取工具: `tools/generate_prep_collocations.py` (复用 Feature 4 与 Feature 3)
-- `dictionary/entries-jumps/prep_collocations.txt`: 6,663 张直达卡片 (8,044 条跳转行,
-  其中 8,030 条带释义或 gloss)
+- `dictionary/entries-jumps/prep_collocations.txt`: 6,663 张直达卡片 (8,038 条跳转行,
+  其中 8,024 条带释义或 gloss)
 - `dictionary/entries-links/prep_collocation_links.txt`: 1,921 条重定向别名
 - CSS 约定: `LDOCE6EnEn.css` 中 `.propformprep` 默认为 `display:block`, 在 `.phrvbref`
   卡片内通过 `.phrvbref .propform,.phrvbref .propformprep{display:inline}` 设为行内显示.
@@ -386,11 +386,11 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   `ahead` 本身).
 - **卡片规则**: 普通卡片允许与原词条或其他卡片共存, 查词时阅读器会一并列出.
 - **解决方式**: 由修复工具 `tools/repair_slash_aliases.py` 将冲突重定向及需汇总多源
-  引用的短查询转为独立查询卡片, 放入 `lookup_collisions.txt` (772 张) 或
+  引用的短查询转为独立查询卡片, 放入 `lookup_collisions.txt` (774 张) 或
   `spelling_variants.txt` (6 张). 两文件不是生成器产物, 重跑生成器不会覆盖;
   本次审查也直接往 `lookup_collisions.txt` 增改卡片. 注意: 修复工具对当前
-  数据**不幂等** -- 实测重跑会改 4 个文件 (删别名 `you're dead`、加回 8 个
-  别名、给 6 个查询补义项行), 与本次审查的分歧见下文判据第 8 条, 不要
+  数据**不幂等** -- 实测重跑会改 4 个文件 (删别名 `you're dead`、加回 5 个
+  别名、给 5 个查询补义项行), 与本次审查的分歧见下文判据第 8 条, 不要
   擅自重跑它来“消除”分歧.
 
 【打包校验与同名卡片合并 (`tools/build_dictionary.py`)】
@@ -458,10 +458,8 @@ Feature 2 通过 `clean_hwd_to_keys()` 调用; Feature 3-6 直接调用:
    **红线: 禁止对已执行数据重跑同一清单.** 执行器第二遍本应 noop,
    但清单里的 J 行号引用依赖基线行号, 数据执行后行号已漂移, 重跑
    原清单可能把行号解析到别的卡; 部分写盘后也不得靠重跑原清单恢复.
-   例: 查 `you're dead` -> 本次换键保留的别名重定向到卡片
-   `if I'm dead/you're dead` (旧键 `if you're dead` 换成 `you're
-   dead`, 同组旧别名 `if I'm dead` 本次一并删除, 见判据 8);
-   生成器没生成这条, 手工保留是合法的.
+   例: `you're dead` 是手工补充的别名, 与恢复的 `if I'm dead`、
+   `if you're dead` 共同指向 `if I'm dead/you're dead` (见判据 8).
    **红线: 禁止整文件重跑生成器** (`tools/generate_*.py` 默认直接覆盖
    `entries-jumps/`/`entries-links/` 数据文件). 数据文件已含本次 1,766 个
    手工动作, 重跑任一生成器都会丢失该文件内的手工动作, 且施工清单不进
@@ -552,14 +550,11 @@ Feature 2 通过 `clean_hwd_to_keys()` 调用; Feature 3-6 直接调用:
    结果与修复工具的推导不一致, 分歧已 pin 在
    `tests/test_jump_index_integrity.py::test_reviewed_repair_divergence_is_pinned`
    中, 任何新增分歧仍会让测试失败. 现状是: 修复工具想删别名
-   `you're dead`; 想加回 8 个别名 (`if I'm dead`, `if you're dead`,
-   `out of force of habit`, `that's just the way goes`,
-   `that's just the way is`, `that's the way goes`, `that's the way is`,
-   `stick from`, 其中 5 个是判据 4 判为畸形的残段别名, 其余 3 个
-   (`if I'm dead`, `if you're dead`, `out of force of habit`)
-   是合法斜杠分支, 基线原本就有这 3 条存量别名, 本次审查时取舍
-   删除, 修复工具想加回); 还想给 6 个查询
-   (`look out for`, `fill up`, `back into`, `finish off`, `reverse into`,
+   `you're dead`; 想加回判据 4 判为畸形的 5 个别名
+   (`that's just the way goes`, `that's just the way is`,
+   `that's the way goes`, `that's the way is`, `stick from`);
+   还想给 5 个查询
+   (`look out for`, `back into`, `finish off`, `reverse into`,
    `reverse out of`) 在 `lookup_collisions.txt` 补义项行 (新建或补行,
    不是合并已有重复行; 该文件无重复键). 本次数据保留单行去重口径.
    按审查口径落地, 修复工具未改; 哪边为准待裁决, 不要擅自改任一边
@@ -567,6 +562,9 @@ Feature 2 通过 `clean_hwd_to_keys()` 调用; Feature 3-6 直接调用:
    例: 查 `you're dead` -> 现在能重定向到卡片
    `if I'm dead/you're dead` (审查口径保留); 若按修复工具重跑,
    这条别名会被删掉. 现状以数据文件为准, 分歧等裁决.
+   已裁决恢复 3 个旧别名: `if I'm dead`、`if you're dead` 指向
+   `if I'm dead/you're dead`, `out of force of habit` 指向
+   `by/through/out of force of habit`.
 
 【开发准则与质量红线】
 1. 不可侵入主干: 绝不修改 `dictionary/entries/part-*.txt` 正文与分片结构.
