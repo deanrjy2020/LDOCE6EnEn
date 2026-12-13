@@ -39,6 +39,57 @@ class JumpIndexTests(unittest.TestCase):
                          'by/through/out of force of habit')
         self.assertIn('force_1_s18"', self.cards['by/through/out of force of habit'])
 
+    def test_complete_lexical_unit_branches_keep_exact_lookups(self):
+        for anchors, queries in (
+            (('reason_1_s4',), ('all the more reason why',)),
+            (('associate_1_s3',), ('be associated',)),
+            (('variance_s2',), ('be at variance',)),
+            (('besotted_s2',), ('be besotted',)),
+            (('right_2_s15',), ('be right up there',)),
+            (('through_2_s2',), ('be through',)),
+            (('carry_1_s32',), ('carry the can',)),
+            (('fight_1_s11',), ('fight your way',)),
+            (('find_1_s25',), ('find favour',)),
+            (('mat_1_s5',), ('go to the mat',)),
+            (('issue_1_s8',), ('have issues',)),
+            (('high_2_s6',), ('high and dry',)),
+            (('wish_1_s16',), ("I don't wish to interfere",)),
+            (('alliance_s4',), ('in alliance',)),
+            (('justification_s3',), ('in justification',)),
+            (('sync_1_s2',), ('in sync',)),
+            (('tune_1_s7',), ('in tune with', 'out of tune with')),
+            (('pace_1_s5',), ('keep pace',)),
+            (('askance_s2',), ('look askance',)),
+            (('lose_s14',), ('lose touch',)),
+            (('way_1_s8',), ('make way',)),
+            (('league_s4',), ('not be in the same league',)),
+            (('fig_s3',), ('not care a fig',)),
+            (('bean_1_s9',), ('not care beans', 'not know beans')),
+            (('half_3_s8',), ('not half as good', 'not half as interesting',
+                              'not half so good', 'not half so interesting')),
+            (('alert_3_s3',), ('on alert for', 'on the alert')),
+            (('loan_1_s4',), ('on loan',)),
+            (('sync_1_s4',), ('out of sync',)),
+            (('pay_1_s5',), ('pay attention',)),
+            (('guard_1_s2', 'stand_1_s56'), ('stand guard',)),
+            (('street_1_s9',), ('streets ahead',)),
+            (('place_1_s24',), ('take second place',)),
+            (('piss_2_s4',), ('take the piss',)),
+            (('cudgel_s3',), ('take up the cudgels',)),
+            (('dope_1_s6',), ('the dope',)),
+            (('exact_1_s7',), ('the exact opposite',)),
+            (('lowdown_s2',), ('the lowdown',)),
+            (('turn_1_s8',), ('turn your back',)),
+        ):
+            for query in queries:
+                with self.subTest(query=query):
+                    key = query.casefold()
+                    target = self.redirects.get(key, key).casefold()
+                    body = self.cards.get(target)
+                    self.assertIsNotNone(body, f'Missing jump card for {target!r}')
+                    for anchor in anchors:
+                        self.assertIn(f'{anchor}"', body)
+
     def test_strict_review_corrections_keep_supported_query_paths(self):
         for query, anchor in {
             'a little goes a long way': 'little_2_s9',

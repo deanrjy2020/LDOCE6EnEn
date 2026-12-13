@@ -42,10 +42,9 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
 【当前实测规模汇总】(2026-12-12 严格口径审查及后续纠错后的实测)
 - 直达卡片 (`dictionary/entries-jumps/*.txt`): 共 36,436 条记录
   (打包按不区分大小写合并后为 35,664 个词头, 含 39,595 条跳转行)
-- 重定向 (`dictionary/entries-links/*.txt`): 共 29,412 条
-  (F1 拼写变体 787 条 + F2-F6 短语/搭配 28,625 条)
-- **警告: `md5.txt` 尚未纳入后续纠错**, 上述规模是当前源文件实测,
-  不代表可直接发布; 发布前须在较大机器上跑全量 `--build --update-md5`
+- 重定向 (`dictionary/entries-links/*.txt`): 共 29,437 条
+  (F1 拼写变体 787 条 + F2-F6 短语/搭配 28,650 条)
+- 上述规模来自当前源文件. 发布前须跑全量 `--build --update-md5`
   并核对 `md5.txt` diff.
 
   文件                                           记录数    说明
@@ -59,7 +58,7 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   entries-jumps/spelling_variants.txt                   6  拼写变体独立卡片 (F1)
   entries-links/spelling_variant_links.txt            787  拼写变体重定向 (F1)
   entries-links/phrasal_verb_links.txt                294  短语动词变体重定向 (F2)
-  entries-links/lexical_unit_links.txt             10,625  词汇单元变体重定向 (F3)
+  entries-links/lexical_unit_links.txt             10,650  词汇单元变体重定向 (F3)
   entries-links/collocation_links.txt              13,526  固定搭配变体重定向 (F4)
   entries-links/prep_collocation_links.txt          1,921  介词搭配变体重定向 (F5)
   entries-links/propform_links.txt                  2,259  句型搭配变体重定向 (F6)
@@ -204,7 +203,7 @@ Feature 3–6 只在同一检索键（casefold）、同一宿主和同一短语�
   快速菜单后, 实际带锚点释义区 16,860 处).
 - `dictionary/entries-jumps/lexical_units.txt`: 14,786 张直达卡片 (15,330 条跳转行,
   其中 15,312 条带释义或 gloss)
-- `dictionary/entries-links/lexical_unit_links.txt`: 10,625 条重定向别名
+- `dictionary/entries-links/lexical_unit_links.txt`: 10,650 条重定向别名
 
 【核心设计】
 - 采用“先清洗做卡片词头, 再展开括号/斜杠/简写做 `@@@LINK=` 别名”的架构:

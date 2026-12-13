@@ -3460,6 +3460,9 @@ be another matter
 be another thing
 @@@LINK=be another thing/matter
 </>
+be associated
+@@@LINK=be associated with
+</>
 be at home
 @@@LINK=be/feel at home
 </>
@@ -5602,6 +5605,9 @@ be thick as thieves
 be thirty-something
 @@@LINK=be thirty-something/forty-something
 </>
+be through
+@@@LINK=be through with
+</>
 be thrown in at the deep end
 @@@LINK=jump/be thrown in at the deep end
 </>
@@ -7287,6 +7293,9 @@ carry in your mind
 </>
 carry insurance
 @@@LINK=carry insurance/a guarantee
+</>
+carry the can
+@@@LINK=carry the can for
 </>
 carry to excess
 @@@LINK=carry too far/to extremes/to excess
@@ -10729,6 +10738,9 @@ fight to the finish
 fight tooth and nail for
 @@@LINK=fight tooth and nail for/fight tooth and nail
 </>
+fight your way
+@@@LINK=fight your way through/past
+</>
 fight your way past
 @@@LINK=fight your way through/past
 </>
@@ -10770,6 +10782,9 @@ find common cause against
 </>
 find common cause with
 @@@LINK=make/find common cause with/against
+</>
+find favour
+@@@LINK=find favour with
 </>
 find fulfilment in
 @@@LINK=find comfort/pleasure/fulfilment in
@@ -13867,6 +13882,9 @@ have in the palm of your hand
 have in your hot little hand
 @@@LINK=have/hold in your hot little hand
 </>
+have issues
+@@@LINK=have issues with
+</>
 have it away with
 @@@LINK=have it off/away with
 </>
@@ -14337,6 +14355,9 @@ hide a multitude of sins
 </>
 high adventure
 @@@LINK=high drama/adventure
+</>
+high and dry
+@@@LINK=leave high and dry
 </>
 high colouring
 @@@LINK=high complexion/colouring
@@ -17950,6 +17971,9 @@ look a sight
 look a treat
 @@@LINK=look/work a treat
 </>
+look askance
+@@@LINK=look askance at
+</>
 look awful
 @@@LINK=look/feel awful
 </>
@@ -18015,6 +18039,9 @@ lose in the telling
 </>
 lose in the translation
 @@@LINK=lose in the translation/telling
+</>
+lose touch
+@@@LINK=lose touch with
 </>
 lose your heart to
 @@@LINK=give/lose your heart to
@@ -18447,6 +18474,9 @@ make up your mind
 </>
 make water
 @@@LINK=make/pass water
+</>
+make way
+@@@LINK=make way for
 </>
 make you puke
 @@@LINK=make you want to puke
@@ -19897,6 +19927,9 @@ not be in any hurry
 not be in any hurry to do
 @@@LINK=be in no hurry/not be in any hurry to do
 </>
+not be in the same league
+@@@LINK=not be in the same league as
+</>
 not be myself
 @@@LINK=not feel/be myself
 </>
@@ -19957,6 +19990,9 @@ not budge an inch
 not by any means
 @@@LINK=by no means/not by any means
 </>
+not care a fig
+@@@LINK=not give a fig/not care a fig about/for
+</>
 not care a fig about
 @@@LINK=not give a fig/not care a fig about/for
 </>
@@ -19965,6 +20001,9 @@ not care a fig for
 </>
 not care a sod
 @@@LINK=not give/care a sod
+</>
+not care beans
+@@@LINK=not know/care beans about
 </>
 not care beans about
 @@@LINK=not know/care beans about
@@ -20056,13 +20095,25 @@ not give another thought
 not give tuppence
 @@@LINK=not care/give tuppence
 </>
+not half as good
+@@@LINK=not half as/so good/interesting as
+</>
 not half as good as
+@@@LINK=not half as/so good/interesting as
+</>
+not half as interesting
 @@@LINK=not half as/so good/interesting as
 </>
 not half as interesting as
 @@@LINK=not half as/so good/interesting as
 </>
+not half so good
+@@@LINK=not half as/so good/interesting as
+</>
 not half so good as
+@@@LINK=not half as/so good/interesting as
+</>
+not half so interesting
 @@@LINK=not half as/so good/interesting as
 </>
 not half so interesting as
@@ -20166,6 +20217,9 @@ not just any woman
 </>
 not just the opposite
 @@@LINK=not just/quite the opposite
+</>
+not know beans
+@@@LINK=not know/care beans about
 </>
 not know beans about
 @@@LINK=not know/care beans about
@@ -20674,6 +20728,9 @@ on a lighter note
 on alert
 @@@LINK=on the alert for
 </>
+on alert for
+@@@LINK=on the alert for
+</>
 on all counts
 @@@LINK=on all/several/both counts
 </>
@@ -20713,6 +20770,9 @@ on heels
 on its way
 @@@LINK=on the/your/its way
 </>
+on loan
+@@@LINK=on loan from
+</>
 on mature consideration
 @@@LINK=on mature reflection/consideration
 </>
@@ -20745,6 +20805,9 @@ on television
 </>
 on that account
 @@@LINK=on that account/on this account
+</>
+on the alert
+@@@LINK=on the alert for
 </>
 on the contrary
 @@@LINK=on the contrary/quite the contrary
@@ -21112,6 +21175,9 @@ out of play
 out of proportion
 @@@LINK=out of all proportion
 </>
+out of sync
+@@@LINK=out of sync with
+</>
 out of the mouths of babes
 @@@LINK=out of the mouths of babes and sucklings
 </>
@@ -21384,6 +21450,9 @@ pay a visit
 </>
 pay an old score
 @@@LINK=pay/settle an old score
+</>
+pay attention
+@@@LINK=pay attention to
 </>
 pay court
 @@@LINK=pay court to
@@ -25603,6 +25672,9 @@ stand bolt upright
 stand fast
 @@@LINK=stand firm/stand fast
 </>
+stand guard
+@@@LINK=stand guard over
+</>
 stand head and shoulders above
 @@@LINK=be/stand head and shoulders above
 </>
@@ -26046,6 +26118,9 @@ streak of light
 </>
 streak of lightning
 @@@LINK=streak of lightning/fire/light
+</>
+streets ahead
+@@@LINK=streets ahead of
 </>
 stretch credulity
 @@@LINK=stretch patience/credulity
