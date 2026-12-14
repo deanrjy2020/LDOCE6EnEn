@@ -5,6 +5,10 @@ Release notes
 
 vYYYY.MM.DD (next release)
 
+v2026.12.13
+
+1. 优化了词组索引
+
 v2026.12.03
 
 1. 修复 36 处交叉引用的跳转目标和显示编号.
