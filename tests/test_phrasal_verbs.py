@@ -50,20 +50,16 @@ class PhrasalVerbsLookupTests(unittest.TestCase):
     def test_record_counts(self):
         cards = self.parse_cards()
         links = self.parse_links()
-        # Exact counts after the strict-features batch (2026-12-12):
-        # clipped/duplicate F2 cards deleted, preserved senses restored.
+        # Post-review counts. Shared query cards are counted separately in features.txt.
         self.assertEqual(len(cards), 2306, 'Phrasal-verb jump card count changed')
-        self.assertEqual(len(links), 294, 'Phrasal-verb redirect count changed')
+        self.assertEqual(len(links), 286, 'Phrasal-verb redirect count changed')
 
     def test_multi_reflines_merged_jump_cards(self):
         """Verify the phrasal verbs that contain multiple entry references on one card.
 
-        'bring round' is NOT included: it is a crossref-only stub in the source HTML
-        (no definition, only a tail cross-reference to bring around/round) and must be
-        treated as a @@@LINK redirect, not an independent phrasal verb card.
+        The crossref-only 'bring round' stub is handled by the shared query card.
         """
         cards = self.parse_cards()
-        links = self.parse_links()
         multi_cards = {k: v for k, v in cards.items() if v.count('class="refline"') > 1}
         # run past lost its second (crossref) row in the strict-features
         # batch; the other multi-row cards gained their second sense row
@@ -79,9 +75,12 @@ class PhrasalVerbsLookupTests(unittest.TestCase):
         for k in expected_keys:
             self.assertEqual(cards[k].count('class="refline"'), 2, f'{k} must have exactly 2 reflines')
 
-        # bring round is a crossref stub: must be a @@@LINK to bring around/round, not a card
         self.assertNotIn('bring round', cards)
-        self.assertEqual(links.get('bring round'), 'bring around/round')
+        self.assertIsNone(self.parse_links().get('bring round'))
+        shared = self.parse_cards(self.cards_path.with_name('lookup_collisions.txt'))['bring round']
+        self.assertEqual(shared.count('class="refline"'), 2)
+        self.assertIn('bring_s29"', shared)
+        self.assertIn('bring_s3"', shared)
 
     def test_all_seven_tag_types(self):
         cards = self.parse_cards()

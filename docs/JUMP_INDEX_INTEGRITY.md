@@ -1,5 +1,7 @@
 # Jump-card and redirect integrity
 
+This document records an earlier review and its verification. Use [features.txt](../features.txt) for current jump-card and redirect rules and approved exceptions.
+
 The review of `fd9b20f` found six independent problems in Features 1-6.
 
 1. Slash alternatives can contain several words. The reviewed rules for

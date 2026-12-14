@@ -8,6 +8,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 
 import generate_collocations as gc
 import generate_lexical_units as glu
+from lookup_keys import auxiliary_records
 
 
 class CollocationsGeneratorTests(unittest.TestCase):
@@ -263,7 +264,11 @@ class CollocationsOutputTests(unittest.TestCase):
         self.assertIn('no longer be used', cards['fall into abeyance'])
         self.assertIn('above freezing/zero', cards)
         self.assertNotIn('above freezing', links)  # already in lexical_unit_links.txt
-        self.assertEqual(links.get('above zero'), 'above freezing/zero')
+        self.assertIsNone(links.get('above zero'))
+        shared_cards = dict(auxiliary_records(self.cards_path.with_name('lookup_collisions.txt')))
+        above_zero = shared_cards.get('above zero', '')
+        self.assertIn('above_1_s2"', above_zero)
+        self.assertIn('zero_1_s3"', above_zero)
         self.assertIn('get/go from A to B', cards)
         self.assertEqual(links.get('get from A to B'), 'get/go from A to B')
         self.assertEqual(links.get('go from A to B'), 'get/go from A to B')

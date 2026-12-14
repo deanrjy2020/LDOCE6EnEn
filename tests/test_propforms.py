@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 
 import generate_propforms as gp
+from lookup_keys import auxiliary_records
 
 
 class PropformsOutputTests(unittest.TestCase):
@@ -109,12 +110,16 @@ class PropformsOutputTests(unittest.TestCase):
         }
         for key in cards:
             self.assertNotIn(key.casefold(), forbidden_cards_cf, f'Card key conflicts with @@@LINK: {key}')
-        allowed_targets = (cards.keys() | self.existing['pv_cards'] | self.existing['lu_cards']
-                           | self.existing['collo_cards'] | self.existing['prep_cards'])
+        allowed_targets = {
+            key.casefold()
+            for path in self.cards_path.parent.glob('*.txt')
+            for key, _ in auxiliary_records(path)
+        }
         for src, target in links.items():
             self.assertNotIn(src.casefold(), forbidden_links_cf, f'Link key conflicts with existing corpus: {src}')
             self.assertNotIn(src.casefold(), cards_cf, f'Link key conflicts with card key: {src}')
-            self.assertIn(target, allowed_targets, f'Link target missing from jump cards: {src} -> {target}')
+            self.assertTrue(target.casefold() in allowed_targets,
+                            f'Link target missing from jump cards: {src} -> {target}')
             self.assertNotIn(target, links, f'Circular/chained link target: {src} -> {target}')
 
     def test_html_structure_of_jump_cards(self):

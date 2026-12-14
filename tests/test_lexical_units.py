@@ -498,7 +498,9 @@ class LexicalUnitsOutputTests(unittest.TestCase):
     def test_let_loose_and_20_odd_have_no_derivative_duplicates(self):
         cards = self._parse_cards()
         if 'let loose' in cards:
-            self.assertEqual(cards['let loose'].count('class="refline"'), 1)
+            self.assertEqual(cards['let loose'].count('class="refline"'), 2)
+            self.assertIn('loose_1_s14"', cards['let loose'])
+            self.assertIn('loose_1_s6"', cards['let loose'])
             self.assertIn('<span class="refhwd">loose</span>', cards['let loose'])
             self.assertNotIn('looseness', cards['let loose'])
         if '20-odd/30-odd' in cards:

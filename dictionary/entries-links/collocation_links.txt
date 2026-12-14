@@ -1768,9 +1768,6 @@ above normal
 above the norm
 @@@LINK=above/below the norm
 </>
-above zero
-@@@LINK=above freezing/zero
-</>
 absent father
 @@@LINK=absent parent/father
 </>
@@ -3331,9 +3328,6 @@ at a safe distance
 at a slight angle
 @@@LINK=at a slight/steep angle
 </>
-at a slow pace
-@@@LINK=at a slow/leisurely/brisk pace
-</>
 at a steep angle
 @@@LINK=at a slight/steep angle
 </>
@@ -3663,6 +3657,9 @@ bad sportsmanship
 </>
 bad temper
 @@@LINK=quick/bad/fiery temper
+</>
+bad times
+@@@LINK=good/bad/hard times
 </>
 bad timing
 @@@LINK=perfect/good/bad timing
@@ -5103,9 +5100,6 @@ below normal
 </>
 below the norm
 @@@LINK=above/below the norm
-</>
-below zero
-@@@LINK=below freezing/zero
 </>
 bemoan the absence of
 @@@LINK=bemoan the lack/absence/loss of
@@ -7101,9 +7095,6 @@ clean laundry
 </>
 clean sheet of paper
 @@@LINK=clean/blank sheet of paper
-</>
-clean through
-@@@LINK=straight/right/clean through
 </>
 clean up the mess
 @@@LINK=clear/clean up the mess
@@ -15114,6 +15105,9 @@ get a dressing-down
 </>
 get a fright
 @@@LINK=get/have a fright
+</>
+get a grip on
+@@@LINK=have/get a grip on
 </>
 get a haircut
 @@@LINK=have/get a haircut
@@ -23806,6 +23800,9 @@ moral standards
 moral vacuum
 @@@LINK=power/political/moral vacuum
 </>
+moral values
+@@@LINK=moral standards/values/principles
+</>
 morale boost
 @@@LINK=morale/ego boost
 </>
@@ -26372,7 +26369,7 @@ people say
 @@@LINK=they say/people say/it is said that
 </>
 people say that
-@@@LINK=is said to be/do
+@@@LINK=they say/people say/it is said that
 </>
 percentage change
 @@@LINK=percentage change/increase
@@ -28293,9 +28290,6 @@ pull a trick
 </>
 pull down the blinds
 @@@LINK=open/pull down/draw the blinds
-</>
-pull free
-@@@LINK=break/pull/struggle free
 </>
 pull open
 @@@LINK=pull open/shut
@@ -33916,9 +33910,6 @@ stout resistance
 stout support
 @@@LINK=stout defence/support/resistance
 </>
-straight ahead
-@@@LINK=straight/dead ahead
-</>
 straight past
 @@@LINK=straight/right past
 </>
@@ -35043,9 +35034,6 @@ take the responsibility
 </>
 take the roll
 @@@LINK=call/take the roll
-</>
-take time off
-@@@LINK=take time off work/school
 </>
 take time off school
 @@@LINK=take time off work/school
@@ -37565,9 +37553,6 @@ tragic irony
 @@@LINK=tragic/cruel/bitter irony
 </>
 trail home
-@@@LINK=trail in/home
-</>
-trail in
 @@@LINK=trail in/home
 </>
 train fare

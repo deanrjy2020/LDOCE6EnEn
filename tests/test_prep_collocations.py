@@ -45,7 +45,8 @@ class PrepCollocationsOutputTests(unittest.TestCase):
         links = self._parse_links()
         self.assertGreaterEqual(len(cards), 6200, 'Too few prep collocation jump cards generated')
         self.assertLessEqual(len(cards), 6800, 'Unexpectedly many prep collocation jump cards generated')
-        self.assertGreaterEqual(len(links), 1900, 'Too few prep collocation link redirects generated')
+        # Shared queries can move from redirects to cards in lookup_collisions.txt.
+        self.assertGreaterEqual(len(links), 1850, 'Too few prep collocation link redirects generated')
         self.assertLessEqual(len(links), 2400, 'Unexpectedly many prep collocation link redirects generated')
 
     def test_sorted_casefold_order(self):

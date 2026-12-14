@@ -31,6 +31,200 @@ class JumpIndexTests(unittest.TestCase):
     def test_global_redirect_constraints(self):
         validate_redirects(self.project, self.cards, self.link_files)
 
+    def test_short_queries_preserve_abbreviations_and_required_words(self):
+        for invalid, valid, anchor in (
+            ('A level in', 'A/S level in', 'a_s_level_s1'),
+            ('S level in', 'A/S level in', 'a_s_level_s1'),
+            ('put behind', 'put behind you', 'put_s74'),
+            ('the society at large', 'society at large', 'large_1_s6'),
+        ):
+            with self.subTest(query=invalid):
+                self.assertNotIn(invalid.casefold(), self.redirects)
+                self.assertNotIn(invalid.casefold(), self.cards)
+                target = self.redirects.get(valid.casefold(), valid)
+                self.assertIn(f'_{anchor}"', self.cards[target.casefold()])
+
+    def test_reviewed_queries_keep_distinct_senses(self):
+        for query, expected in (
+            ('get a grip on', ['grip_1_s3']),
+            ('get a grip on yourself', ['grip_1_s9']),
+            ('there goes', ['there_2_s28']),
+            ("for heaven's sake", ['heaven_s4']),
+            ('hit rock bottom', ['rock_bottom_s2', 'hit_1_s9', 'bottom_1_s18']),
+            ('throw off balance', ['balance_1_s6', 'off_balance_s3', 'off_balance_s1']),
+        ):
+            with self.subTest(query=query):
+                target = self.redirects.get(query, query)
+                bodies = [body for key, body in self.cards.items()
+                          if lookup_key(key) == lookup_key(target)]
+                anchors = re.findall(r'href="entry://[^"#]+#[0-9a-f]+_([^"]+)"', ''.join(bodies))
+                self.assertCountEqual(anchors, expected)
+
+    def test_reviewed_branches_resolve_to_the_matching_card(self):
+        for query, card, anchor in (
+            ('the hell to pay', 'the devil/hell to pay', 'pay_1_s22'),
+            ('people say that', 'they say/people say/it is said that', 'say_1_s4'),
+            ('be hedged in', 'hedge in', 'hedge_2_s7'),
+        ):
+            with self.subTest(query=query):
+                self.assertEqual(self.redirects.get(query), card)
+                self.assertIn(f'{anchor}"', self.cards[card])
+
+    def test_query_branches_only_add_distinct_meanings(self):
+        for query, kept, redundant in (
+            ('fill up', 'fill_1_s38', 'fill_1_s42'),
+            ('cut off', 'cut_1_s105', 'cut_1_s112'),
+            ('set on', 'set_1_s80', 'set_1_s84'),
+            ('score off', 'score_2_s11', 'score_2_s4'),
+            ('ahead of schedule', 'ahead_s7', 'schedule_1_s1'),
+            ('bear in mind that', 'bear_1_s5', 'mind_1_s9'),
+            ('a bumpy ride', 'ride_2_s6', 'bumpy_s4'),
+            ('off season', 'off_2_s4', 'season_1_s3'),
+            ('broad spectrum', 'broad_1_s2', 'spectrum_s1'),
+            ('get back', 'get_s94', 'back_1_s1'),
+            ('go back', 'go_1_s119', 'back_1_s1'),
+            ('leave behind', 'leave_1_s35', 'leave_1_s5'),
+            ('head back', 'head_2_s1', 'back_1_s1'),
+            ('take time off', 'take_1_s96', 'time_off_s1'),
+            ('straight ahead', 'ahead_s1', 'straight_1_s1'),
+        ):
+            with self.subTest(query=query):
+                body = self.cards[self.redirects.get(query, query).casefold()]
+                self.assertIn(f'_{kept}"', body)
+                self.assertNotIn(f'_{redundant}"', body)
+
+    def test_nested_query_labels_resolve_under_the_required_expression(self):
+        for short, full, anchor in (
+            ('aim at', 'take aim at', 'aim_1_s3'),
+            ('go for', 'go all out', 'go_1_s60'),
+            ('run to', 'come running', 'run_1_s55'),
+            ('set on', 'set straight/right', 'set_1_s25'),
+            ('bother about', 'not bother/not bother your head', 'bother_1_s11'),
+            ('bother with', 'not bother/not bother your head', 'bother_1_s11'),
+            ('what to do with', 'what to do with yourself', 'do_2_s91'),
+        ):
+            with self.subTest(query=short):
+                self.assertIn(f'_{anchor}"', self.cards[self.redirects.get(full, full)])
+                self.assertNotIn(f'_{anchor}"', self.cards[self.redirects.get(short, short)])
+        self.assertEqual(self.redirects.get('take a grip on yourself'), 'get/take a grip on')
+
+    def test_reviewed_shared_queries_keep_old_and_new_senses(self):
+        for query, expected in (
+            ('admit to', {'admit_s1', 'admit_s2', 'admit_s3', 'admit_s4'}),
+            ('climb down', {'climb_1_s1', 'climb_1_s13'}),
+            ('know how', {'know_1_s1', 'know_1_s2', 'know_1_s4'}),
+            ('prop up against', {'prop_1_s3'}),
+            ('second hand', {'hand_1_s28', 'hand_1_s78'}),
+        ):
+            with self.subTest(query=query):
+                self.assertIsNone(self.redirects.get(query))
+                body = self.cards.get(query, '')
+                anchors = re.findall(r'href="entry://[^"#]+#[0-9a-f]+_([^"]+)"', body)
+                self.assertCountEqual(anchors, expected)
+        self.assertIn('settle_s27"', self.cards['settle into'])
+        self.assertNotIn('settle_s3"', self.cards['settle into'])
+
+    def test_reviewed_cards_display_the_source_phrase_and_sense(self):
+        beside = self.cards['fall into step beside']
+        self.assertIn('fall_1_s36"', beside)
+        self.assertIn('>fall into step beside/with</span>', beside)
+        self.assertIn('>fall into step with</span>', self.cards['fall into step with'])
+        self.assertIn('to start to walk next to someone else', beside)
+        self.assertIn('other members of a group', self.cards['fall into step with'])
+        self.assertRegex(self.cards['draw attention to'],
+                         r'draw_1_s3"[^\n]*>draw attention to yourself</span>')
+        commonwealth = self.cards['the commonwealth']
+        self.assertRegex(commonwealth, r'entry://Commonwealth#[^"]+_commonwealth_s1"')
+        self.assertRegex(commonwealth, r'entry://Commonwealth#[^"]+_commonwealth_s2"')
+        for example in ('Virginia and Kentucky', 'Puerto Rico', 'Australia'):
+            self.assertIn(example, commonwealth)
+
+    def test_existing_aliases_keep_only_senses_supported_by_their_query(self):
+        for query, shared, anchor, shared_only in (
+            ('be the done thing', 'be done', 'done_2_s8', ('done_2_s12', 'done_2_s14')),
+            ('book into', 'book in', 'book_2_s9', ('book_2_s5',)),
+            ('cling on to', 'cling to', 'cling_s7', ('cling_s1', 'cling_s2')),
+            ('roll round', 'roll around', 'roll_1_s40', ('roll_1_s6',)),
+            ('skip out', 'skip off', 'skip_1_s16', ('skip_1_s12',)),
+            ('step aside', 'step down', 'step_2_s10', ('step_2_s1',)),
+        ):
+            with self.subTest(query=query):
+                self.assertIsNone(self.redirects.get(query))
+                card = self.cards.get(query, '')
+                self.assertEqual(card.count('<div class="refline">'), 1)
+                self.assertIn(f'{anchor}"', card)
+                for other in shared_only:
+                    self.assertNotIn(f'{other}"', card)
+                    self.assertIn(f'{other}"', self.cards[shared])
+
+    def test_short_queries_keep_their_polarity_and_required_reflexive(self):
+        for query, required, excluded in (
+            ('good for', 'good_1_s6', 'good_2_s2'),
+            ('seat beside', 'seat_2_s4', 'seat_2_s3'),
+            ('seat in', 'seat_1_s2', 'seat_2_s3'),
+            ('seat on', 'seat_1_s2', 'seat_2_s3'),
+        ):
+            with self.subTest(query=query):
+                self.assertIn(f'{required}"', self.cards[query])
+                self.assertNotIn(f'{excluded}"', self.cards[query])
+        self.assertIn('good_2_s2"', self.cards['not any good for'])
+        self.assertIn('seat_2_s3"', self.cards['seat yourself'])
+
+    def test_short_queries_show_one_row_per_matching_sense(self):
+        for query, expected in (
+            ('move from', {'move_1_s2', 'move_1_s6', 'move_1_s9', 'move_2_s3'}),
+            ('put first', {'first_2_s11'}),
+            ('scrape against', {'scrape_1_s2', 'scrape_1_s3'}),
+            ('scrape on', {'scrape_1_s2', 'scrape_1_s3'}),
+        ):
+            with self.subTest(query=query):
+                anchors = re.findall(r'href="entry://[^"#]+#[0-9a-f]+_([^"]+)"', self.cards[query])
+                self.assertCountEqual(anchors, expected)
+
+    def test_query_rows_respect_the_full_source_construction(self):
+        for query, kept, excluded, full_query in (
+            ('such as', 'such_s3', 'such_s7', 'such as/who/that'),
+            ('way out', 'way_1_s1', 'way_1_s12', 'on the/your/its way'),
+            ('have on', 'have_2_s66', 'have_2_s4', 'have on you'),
+            ('thank for', 'thank_s1', 'thank_s3', 'thank heavens for'),
+            ('stand on', 'stand_1_s4', 'stand_1_s37', 'stand firm on'),
+            ('stand on', 'stand_1_s4', 'stand_1_s39', 'stand pat on'),
+            ('poke in', 'poke_1_s2', 'poke_1_s5', 'poke a hole'),
+            ('poke into', 'poke_1_s24', 'poke_1_s5', 'poke a hole'),
+            ('poke through', 'poke_1_s3', 'poke_1_s5', 'poke a hole'),
+            ('prop up against', 'prop_1_s3', 'prop_1_s6', 'prop up on/against/with'),
+            ('sail for', 'sail_1_s2', 'sail_2_s3', 'set sail'),
+            ('long since', 'since_s6', 'long_2_s3', 'long ago/since'),
+        ):
+            with self.subTest(query=query, excluded=excluded):
+                self.assertIn(f'{kept}"', self.cards[query])
+                self.assertNotIn(f'{excluded}"', self.cards[query])
+                target = self.redirects.get(full_query, full_query).casefold()
+                self.assertIn(f'{excluded}"', self.cards[target])
+
+    def test_self_respecting_queries_keep_the_required_noun_slot(self):
+        for query in ('any self-respecting would do', 'no self-respecting would do'):
+            with self.subTest(query=query):
+                self.assertIsNone(self.redirects.get(query))
+                self.assertIsNone(self.cards.get(query))
+        self.assertIn('self_respecting_s1"', self.cards['no/any self-respecting would do'])
+
+    def test_single_sense_short_queries_use_the_matching_source_card(self):
+        for query, target, anchor in (
+            ('bargaining power', 'bargaining position/power', 'bargaining_s3'),
+            ('were to do', 'was/were to do', 'be_1_s8'),
+            ('long ago', 'long ago/a long time ago', 'ago_s1'),
+            ('in the small hours', 'in the early/small hours of the morning', 'hour_s6'),
+            ('star opposite', 'play/star/appear opposite', 'opposite_1_s3'),
+            ('visible to the naked eye', 'visible to/with the naked eye', 'naked_s3'),
+        ):
+            with self.subTest(query=query):
+                self.assertEqual(self.redirects.get(query), target)
+                self.assertIsNone(self.cards.get(query))
+                body = self.cards[target]
+                self.assertEqual(body.count('<div class="refline">'), 1)
+                self.assertIn(f'{anchor}"', body)
+
     def test_full_and_abbreviated_placeholder_queries_reach_the_same_senses(self):
         full_to_short = {'somebody': 'sb', 'something': 'sth'}
         short_to_full = {'sb': 'somebody', 'sth': 'something'}
@@ -70,9 +264,17 @@ class JumpIndexTests(unittest.TestCase):
             ('transmit from to', ('transmit_s2',)),
             ('range from something to', ('range_2_s1',)),
             ('sign for somebody to do', ('sign_1_s3', 'sign_2_s11')),
+            ('did use to do', ('used_to_s1',)),
+            ('did somebody use to do', ('used_to_s1', 'used_to_s2')),
+            ('did sb use to do', ('used_to_s1', 'used_to_s2')),
+            ('did something use to do', ('used_to_s2',)),
+            ('did sth use to do', ('used_to_s2',)),
+            ('did somebody use to be', ('used_to_s2',)),
+            ('did something use to be', ('used_to_s2',)),
         ):
             with self.subTest(query=query):
-                target = self.redirects.get(query, query).casefold()
+                folded = query.casefold()
+                target = self.redirects.get(folded, folded).casefold()
                 anchors = set(re.findall(r'href="entry://[^"#]+#[0-9a-f]+_([^"]+)"',
                                          self.cards.get(target, '')))
                 self.assertEqual(anchors, set(expected))

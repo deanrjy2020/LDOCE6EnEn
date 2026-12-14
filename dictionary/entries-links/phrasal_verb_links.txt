@@ -43,6 +43,21 @@ base on
 base upon
 @@@LINK=base on/upon
 </>
+be centred around
+@@@LINK=centre around/round
+</>
+be centred on
+@@@LINK=centre on/upon
+</>
+be centred round
+@@@LINK=centre around/round
+</>
+be centred upon
+@@@LINK=centre on/upon
+</>
+be hedged in
+@@@LINK=hedge in
+</>
 be holed up
 @@@LINK=hole up
 </>
@@ -67,9 +82,6 @@ bear on
 bear upon
 @@@LINK=bear on/upon
 </>
-book into
-@@@LINK=book in
-</>
 bottle it
 @@@LINK=bottle out
 </>
@@ -87,9 +99,6 @@ bring down on
 </>
 bring down upon
 @@@LINK=bring down on/upon
-</>
-bring round
-@@@LINK=bring around/round
 </>
 bring upon
 @@@LINK=bring on/upon
@@ -154,9 +163,6 @@ chance across
 chance upon
 @@@LINK=chance on/upon/across
 </>
-cling on to
-@@@LINK=cling to
-</>
 clock in
 @@@LINK=clock in/on
 </>
@@ -189,12 +195,6 @@ depend on
 </>
 depend upon
 @@@LINK=depend on/upon
-</>
-descend on
-@@@LINK=descend on/upon
-</>
-descend upon
-@@@LINK=descend on/upon
 </>
 dial back
 @@@LINK=dial back/down
@@ -291,9 +291,6 @@ fart about
 </>
 fart around
 @@@LINK=fart about/around
-</>
-fasten on
-@@@LINK=fasten on/upon
 </>
 fasten upon
 @@@LINK=fasten on/upon
@@ -571,12 +568,6 @@ play on
 play upon
 @@@LINK=play on/upon
 </>
-plod along
-@@@LINK=plod on/along
-</>
-plod on
-@@@LINK=plod on/along
-</>
 poke about
 @@@LINK=poke around
 </>
@@ -597,9 +588,6 @@ print off
 </>
 prise from
 @@@LINK=prise out of
-</>
-pull at
-@@@LINK=pull at/on
 </>
 push about
 @@@LINK=push around
@@ -645,9 +633,6 @@ rest upon
 </>
 revolve round
 @@@LINK=revolve around
-</>
-roll round
-@@@LINK=roll around
 </>
 roof in
 @@@LINK=roof in/over
@@ -721,9 +706,6 @@ skate around
 skate over
 @@@LINK=skate over/around
 </>
-skip out
-@@@LINK=skip off
-</>
 slick back
 @@@LINK=slick down/back
 </>
@@ -760,20 +742,11 @@ steam off
 steam open
 @@@LINK=steam open/off
 </>
-step aside
-@@@LINK=step down
-</>
 stink up
 @@@LINK=stink out
 </>
-strike on
-@@@LINK=strike on/upon
-</>
 strike upon
 @@@LINK=strike on/upon
-</>
-stumble on
-@@@LINK=stumble on/across/upon
 </>
 stumble upon
 @@@LINK=stumble on/across/upon
@@ -798,6 +771,9 @@ thirst after
 </>
 thirst for
 @@@LINK=thirst for/after
+</>
+thrill at
+@@@LINK=thrill to
 </>
 thrust on
 @@@LINK=thrust upon/on

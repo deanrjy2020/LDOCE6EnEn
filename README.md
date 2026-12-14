@@ -405,7 +405,7 @@ Update version.txt only when the user explicitly requests a version bump, using 
 
 Ordinary `python run.py --build` compares against md5.txt after packing, read-back, and copying resources, features.txt, and release_notes.txt. The output copy of md5.txt is published separately. A missing or invalid snapshot or any mismatch returns a nonzero exit code. Generated artifacts remain available for inspection.
 
-The build checks auxiliary redirects against the manifest and jump-card keys before packing. See [Jump-card and redirect integrity](docs/JUMP_INDEX_INTEGRITY.md) for the lookup and repair rules.
+The build checks auxiliary redirects against the manifest and jump-card keys before packing. [features.txt](features.txt) is the source of truth for jump-card and redirect rules. See [Jump-card and redirect integrity](docs/JUMP_INDEX_INTEGRITY.md) for the earlier review and verification history.
 
 For reviewed content/resource changes, keep version.txt unchanged unless the user explicitly requests a version bump, then explicitly accept the new hashes:
 

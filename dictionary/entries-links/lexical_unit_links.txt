@@ -5536,9 +5536,6 @@ be the brains behind
 be the brains of
 @@@LINK=be the brains behind/of
 </>
-be the done thing
-@@@LINK=be done
-</>
 be the height of fashion
 @@@LINK=be the height of fashion/stupidity/luxury
 </>
@@ -7221,9 +7218,6 @@ can't tell which is which
 </>
 can't very well
 @@@LINK=can't very well do
-</>
-can't wait
-@@@LINK=can't wait/can hardly wait
 </>
 canned laughter
 @@@LINK=canned music/laughter
@@ -10204,9 +10198,6 @@ exchange of ideas
 exchange of information
 @@@LINK=exchange of ideas/information
 </>
-exchange words with
-@@@LINK=exchange words/looks with
-</>
 excuse my French
 @@@LINK=pardon/excuse my French
 </>
@@ -10573,9 +10564,6 @@ feel bound to do
 feel called to do
 @@@LINK=be/feel called to do
 </>
-feel cold
-@@@LINK=be/feel/look/get cold
-</>
 feel conflicted
 @@@LINK=be/feel conflicted about
 </>
@@ -10629,9 +10617,6 @@ feel inclined to do
 </>
 feel left out
 @@@LINK=be/feel left out
-</>
-feel like
-@@@LINK=feel like doing
 </>
 feel like a fish out of water
 @@@LINK=be/feel like a fish out of water
@@ -10872,9 +10857,6 @@ finish on a high note
 </>
 first former
 @@@LINK=first/second/sixth former
-</>
-first place
-@@@LINK=first prize/place
 </>
 first prize
 @@@LINK=first prize/place
@@ -11911,7 +11893,7 @@ get a free ride
 get a good press
 @@@LINK=get/have a good press
 </>
-get a grip on
+get a grip on yourself
 @@@LINK=get/take a grip on
 </>
 get a look-in
@@ -12450,9 +12432,6 @@ give birth
 </>
 give chapter and verse
 @@@LINK=give/quote chapter and verse
-</>
-give colour to
-@@@LINK=lend/give colour to
 </>
 give consideration
 @@@LINK=give thought/attention/consideration
@@ -13642,9 +13621,6 @@ have a head for business
 have a head for facts
 @@@LINK=have a good head for figures/facts/business
 </>
-have a heart attack
-@@@LINK=give/have a heart attack
-</>
 have a heart of stone
 @@@LINK=be made of stone
 </>
@@ -14098,9 +14074,6 @@ have to yourself
 have wind of
 @@@LINK=get/have wind of
 </>
-have with you
-@@@LINK=have got with you
-</>
 have words
 @@@LINK=have/exchange words with
 </>
@@ -14418,9 +14391,6 @@ high life
 </>
 high living
 @@@LINK=high life/living
-</>
-high mark
-@@@LINK=high/low mark
 </>
 high opinion
 @@@LINK=high opinion/regard/praise
@@ -16909,9 +16879,6 @@ just that little bit better
 just that little bit easier
 @@@LINK=just that little bit better/easier
 </>
-just the same
-@@@LINK=just/all the same
-</>
 just the thing
 @@@LINK=just the thing/the very thing
 </>
@@ -17487,9 +17454,6 @@ leading lady
 </>
 leading man
 @@@LINK=leading lady/man
-</>
-lean back
-@@@LINK=sit/lie/lean back
 </>
 lean over backwards
 @@@LINK=bend/lean over backwards to do
@@ -20406,9 +20370,6 @@ not sit well with
 </>
 not sleep a wink
 @@@LINK=not get a wink of sleep/not sleep a wink
-</>
-not so bad
-@@@LINK=not so big/good/bad
 </>
 not so big
 @@@LINK=not so big/good/bad
@@ -23470,9 +23431,6 @@ righteous anger
 righteous indignation
 @@@LINK=righteous indignation/anger
 </>
-rip to pieces
-@@@LINK=pull/rip/tear to pieces
-</>
 rise to the challenge
 @@@LINK=rise to the occasion/challenge
 </>
@@ -24106,20 +24064,11 @@ searching glance
 searching look
 @@@LINK=searching look/glance/gaze
 </>
-seat beside
-@@@LINK=seat yourself
-</>
-seat in
-@@@LINK=seat yourself
-</>
 seat of government
 @@@LINK=seat of government/power
 </>
 seat of power
 @@@LINK=seat of government/power
-</>
-seat on
-@@@LINK=seat yourself
 </>
 Second Class Honours
 @@@LINK=First Class/Second Class Honours
@@ -24819,9 +24768,6 @@ shut in the door
 </>
 shut in the drawer
 @@@LINK=shut in the door/drawer
-</>
-shut the door on
-@@@LINK=shut the door/drawer on
 </>
 shut the drawer on
 @@@LINK=shut the door/drawer on
@@ -25897,9 +25843,6 @@ stay a ruling
 stay abreast of
 @@@LINK=keep/stay abreast of
 </>
-stay after
-@@@LINK=stay after school
-</>
 stay an execution
 @@@LINK=stay an order/ruling/execution
 </>
@@ -26689,7 +26632,7 @@ take a free ride
 take a gander at
 @@@LINK=have/take a gander at
 </>
-take a grip on
+take a grip on yourself
 @@@LINK=get/take a grip on
 </>
 take a hammering
@@ -27022,9 +26965,6 @@ tear heart out
 tear off a strip
 @@@LINK=tear off a strip/tear a strip off
 </>
-tear to pieces
-@@@LINK=tear to shreds/pieces
-</>
 tear to shreds
 @@@LINK=tear/rip to shreds
 </>
@@ -27060,9 +27000,6 @@ telephone link
 </>
 television fiend
 @@@LINK=television/sports/fresh-air fiend
-</>
-tell a lie
-@@@LINK=I tell a lie
 </>
 tell me another
 @@@LINK=tell me another one
@@ -27634,9 +27571,6 @@ the dubious pleasure of doing
 the elephant in the room
 @@@LINK=the elephant in the living room
 </>
-the end of the line
-@@@LINK=the end of the road/line
-</>
 the end of the road
 @@@LINK=the end of the road/line
 </>
@@ -27876,6 +27810,9 @@ the hard right
 </>
 the hell
 @@@LINK=like hell/the hell
+</>
+the hell to pay
+@@@LINK=the devil/hell to pay
 </>
 the higher reaches of
 @@@LINK=the higher/lower reaches of
@@ -28197,12 +28134,6 @@ the odds are loaded against
 </>
 the odds are stacked against
 @@@LINK=the odds/cards are stacked against
-</>
-the ones that
-@@@LINK=the ones who/that
-</>
-the ones who
-@@@LINK=the ones who/that
 </>
 the only problem is
 @@@LINK=the only problem is that
@@ -30724,9 +30655,6 @@ well suited for
 well suited to
 @@@LINK=best/well/ideally/perfectly suited to/for
 </>
-well-trodden path
-@@@LINK=well-trodden path/track/route
-</>
 well-trodden route
 @@@LINK=well-trodden path/track/route
 </>
@@ -31965,9 +31893,6 @@ you've got to be joking
 </>
 young gun
 @@@LINK=young gun/Turk
-</>
-young lady
-@@@LINK=young lady/man
 </>
 young man
 @@@LINK=young lady/man

@@ -304,9 +304,6 @@ batter on
 beat against
 @@@LINK=beat on/against/at
 </>
-beat at
-@@@LINK=beat on/against/at
-</>
 beat on
 @@@LINK=beat on/against/at
 </>
@@ -403,9 +400,6 @@ blunder around
 book about
 @@@LINK=book about/on
 </>
-book on
-@@@LINK=book about/on
-</>
 bore into
 @@@LINK=bore through/into
 </>
@@ -483,9 +477,6 @@ bruising on
 </>
 bruising to
 @@@LINK=bruising to/on
-</>
-bundle into
-@@@LINK=bundle into/through
 </>
 bundle through
 @@@LINK=bundle into/through
@@ -1063,12 +1054,6 @@ curl across
 curl along
 @@@LINK=curl across/along
 </>
-curl around
-@@@LINK=curl around/round
-</>
-curl round
-@@@LINK=curl around/round
-</>
 cut along
 @@@LINK=cut along/across/round
 </>
@@ -1339,6 +1324,9 @@ dissension in
 dissension within
 @@@LINK=dissension in/within/between/among
 </>
+distance from
+@@@LINK=distance from/between
+</>
 distressed at
 @@@LINK=distressed at/by
 </>
@@ -1405,9 +1393,6 @@ doubtful if
 doubtful whether
 @@@LINK=doubtful if/whether
 </>
-drag along
-@@@LINK=drag along/in/on
-</>
 drenched with
 @@@LINK=drenched in/with
 </>
@@ -1423,12 +1408,6 @@ drift from
 drift out
 @@@LINK=drift out/towards
 </>
-drift to
-@@@LINK=drift from/to/into
-</>
-drift towards
-@@@LINK=drift out/towards
-</>
 drill through
 @@@LINK=drill into/through
 </>
@@ -1441,9 +1420,6 @@ drip from
 drive along
 @@@LINK=drive to/along
 </>
-drive to
-@@@LINK=drive to/along
-</>
 drop by
 @@@LINK=drop by/round
 </>
@@ -1452,9 +1428,6 @@ drop from
 </>
 drop onto
 @@@LINK=drop down/onto/into
-</>
-drop round
-@@@LINK=drop by/round
 </>
 duck behind
 @@@LINK=duck behind/under
@@ -1467,9 +1440,6 @@ due in
 </>
 due on
 @@@LINK=due in/on/at
-</>
-dump in
-@@@LINK=dump in/on
 </>
 echo round
 @@@LINK=echo through/round
@@ -1857,9 +1827,6 @@ flail about
 </>
 flail around
 @@@LINK=flail around/about
-</>
-flash across
-@@@LINK=flash across/onto/past
 </>
 flash onto
 @@@LINK=flash across/onto/past
@@ -2320,9 +2287,6 @@ hazard for
 hazard to
 @@@LINK=hazard to/for
 </>
-head back
-@@@LINK=head for/towards/back
-</>
 head towards
 @@@LINK=head for/towards/back
 </>
@@ -2435,9 +2399,6 @@ hurry along
 @@@LINK=hurry through/along/down
 </>
 hurry down
-@@@LINK=hurry through/along/down
-</>
-hurry through
 @@@LINK=hurry through/along/down
 </>
 idea behind
@@ -2713,9 +2674,6 @@ lean over
 learn of
 @@@LINK=learn of/about
 </>
-lecture about
-@@@LINK=lecture on/about
-</>
 legislate against
 @@@LINK=legislate for/against
 </>
@@ -2778,9 +2736,6 @@ locate at
 </>
 locate in
 @@@LINK=locate in/at
-</>
-lodge at
-@@@LINK=lodge at/with
 </>
 log in to
 @@@LINK=log in/on to
@@ -2968,9 +2923,6 @@ mastery over
 match against
 @@@LINK=match against/between/with
 </>
-match with
-@@@LINK=match against/between/with
-</>
 maunder about
 @@@LINK=maunder on/about
 </>
@@ -3024,12 +2976,6 @@ mouth off to
 </>
 move about
 @@@LINK=move about/around
-</>
-move against
-@@@LINK=move on/against
-</>
-move from
-@@@LINK=move to/into/from
 </>
 move into
 @@@LINK=move to/into/from
@@ -3174,9 +3120,6 @@ pace forwards
 </>
 pace towards
 @@@LINK=pace backwards/towards/forwards
-</>
-pack into
-@@@LINK=pack into/in/onto
 </>
 pack onto
 @@@LINK=pack into/in/onto
@@ -3373,9 +3316,6 @@ ply between
 point towards
 @@@LINK=point to/towards
 </>
-poke in
-@@@LINK=poke into/in/through
-</>
 policy on
 @@@LINK=policy on/towards
 </>
@@ -3398,9 +3338,6 @@ pontificate on
 @@@LINK=pontificate about/on
 </>
 pop by
-@@@LINK=pop in/out/by
-</>
-pop in
 @@@LINK=pop in/out/by
 </>
 popular among
@@ -3429,9 +3366,6 @@ pound on
 </>
 pound through
 @@@LINK=pound along/through/down
-</>
-pour down
-@@@LINK=pour from/down/out
 </>
 prattle away
 @@@LINK=prattle away/on
@@ -3625,17 +3559,8 @@ prowl around
 puff along
 @@@LINK=puff along/up
 </>
-puff at
-@@@LINK=puff at/on
-</>
-puff on
-@@@LINK=puff at/on
-</>
 pump from
 @@@LINK=pump from/out of
-</>
-punch on
-@@@LINK=punch in/on
 </>
 punishable by
 @@@LINK=punishable by/with
@@ -4030,9 +3955,6 @@ rung of
 rung on
 @@@LINK=rung of/on
 </>
-S level in
-@@@LINK=A/S level in
-</>
 sail across
 @@@LINK=sail across/into/out of
 </>
@@ -4129,12 +4051,6 @@ scramble to
 scramble up
 @@@LINK=scramble up/down/over
 </>
-scrape against
-@@@LINK=scrape against/on
-</>
-scrape on
-@@@LINK=scrape against/on
-</>
 scream in
 @@@LINK=scream with/in
 </>
@@ -4204,17 +4120,8 @@ sheer away
 sheer off
 @@@LINK=sheer off/away
 </>
-shift from
-@@@LINK=shift from/to
-</>
 shift to
 @@@LINK=shift from/to
-</>
-shine at
-@@@LINK=shine at/in
-</>
-shine on
-@@@LINK=shine in/on
 </>
 shoot along
 @@@LINK=shoot through/along
@@ -4223,9 +4130,6 @@ shower down
 @@@LINK=shower down/over/upon
 </>
 shower over
-@@@LINK=shower down/over/upon
-</>
-shower upon
 @@@LINK=shower down/over/upon
 </>
 shrine of
@@ -4345,12 +4249,6 @@ skim through
 skip about
 @@@LINK=skip about/around/from
 </>
-skip across
-@@@LINK=skip across/along
-</>
-skip along
-@@@LINK=skip across/along
-</>
 skip around
 @@@LINK=skip about/around/from
 </>
@@ -4383,9 +4281,6 @@ skulk around
 </>
 skulk in
 @@@LINK=skulk about/around/in
-</>
-slam against
-@@@LINK=slam into/against
 </>
 slam into
 @@@LINK=slam into/against
@@ -4421,9 +4316,6 @@ slip down
 @@@LINK=slip off/down/from
 </>
 slip from
-@@@LINK=slip off/down/from
-</>
-slip off
 @@@LINK=slip off/down/from
 </>
 slip out of
@@ -4624,9 +4516,6 @@ splash across
 splash against
 @@@LINK=splash against/on/over
 </>
-splash on
-@@@LINK=splash against/on/over
-</>
 splatter across
 @@@LINK=splatter over/across
 </>
@@ -4641,9 +4530,6 @@ spoof of
 </>
 spoof on
 @@@LINK=spoof of/on
-</>
-spread across
-@@@LINK=spread over/across
 </>
 spring back
 @@@LINK=spring back/up
@@ -4762,9 +4648,6 @@ stand up under
 star with
 @@@LINK=star with/opposite
 </>
-start at
-@@@LINK=start at/from
-</>
 start back down
 @@@LINK=start back to/down/up
 </>
@@ -4795,9 +4678,6 @@ statement about
 statement on
 @@@LINK=statement on/about
 </>
-stay at
-@@@LINK=stay at/with
-</>
 stay away
 @@@LINK=stay away/in/on
 </>
@@ -4827,9 +4707,6 @@ steam into
 </>
 steer for
 @@@LINK=steer for/towards
-</>
-step back
-@@@LINK=step back/forwards/towards
 </>
 step forwards
 @@@LINK=step back/forwards/towards
@@ -5326,12 +5203,6 @@ tramp around
 tramp through
 @@@LINK=tramp through/across/around
 </>
-trample on
-@@@LINK=trample on/over/through
-</>
-trample over
-@@@LINK=trample on/over/through
-</>
 trample through
 @@@LINK=trample on/over/through
 </>
@@ -5439,12 +5310,6 @@ twirl around
 </>
 twirl round
 @@@LINK=twirl around/round
-</>
-twist around
-@@@LINK=twist round/around
-</>
-twist round
-@@@LINK=twist round/around
 </>
 uncertain about
 @@@LINK=uncertain about/of
@@ -5619,9 +5484,6 @@ war with
 </>
 watch on
 @@@LINK=watch on/over
-</>
-wave at
-@@@LINK=wave to/at
 </>
 wave to
 @@@LINK=wave to/at

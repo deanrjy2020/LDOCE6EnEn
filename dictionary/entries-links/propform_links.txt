@@ -85,9 +85,6 @@ admire for
 admit into
 @@@LINK=admit to/into
 </>
-admit to
-@@@LINK=admit to doing
-</>
 admonish for
 @@@LINK=admonish for doing
 </>
@@ -1441,6 +1438,9 @@ cast in
 cast opposite
 @@@LINK=cast alongside/opposite
 </>
+cast over
+@@@LINK=cast over/on/across
+</>
 catch from
 @@@LINK=catch from/off
 </>
@@ -1911,6 +1911,36 @@ dictate who
 </>
 did not use to be
 @@@LINK=did not use to be/do
+</>
+did sb use to be
+@@@LINK=did somebody use to be/do
+</>
+did sb use to be/do
+@@@LINK=did somebody use to be/do
+</>
+did sb use to do
+@@@LINK=did somebody use to do
+</>
+did somebody use to be
+@@@LINK=did somebody use to be/do
+</>
+did something use to be
+@@@LINK=did somebody use to be/do
+</>
+did something use to be/do
+@@@LINK=did somebody use to be/do
+</>
+did something use to do
+@@@LINK=did somebody use to be/do
+</>
+did sth use to be
+@@@LINK=did somebody use to be/do
+</>
+did sth use to be/do
+@@@LINK=did somebody use to be/do
+</>
+did sth use to do
+@@@LINK=did somebody use to be/do
 </>
 did use to be
 @@@LINK=did use to be/do
@@ -2866,9 +2896,6 @@ have time off
 hear how
 @@@LINK=hear what/how/who
 </>
-hear who
-@@@LINK=hear what/how/who
-</>
 heave into
 @@@LINK=heave out of/into/onto
 </>
@@ -3330,9 +3357,6 @@ in the shade
 </>
 in the shelter of
 @@@LINK=in/into/under the shelter of
-</>
-in the spotlight
-@@@LINK=in/into the spotlight
 </>
 in the spring
 @@@LINK=in/during the spring
@@ -4098,6 +4122,9 @@ know sth of
 </>
 know where
 @@@LINK=know what/how/where
+</>
+know whether
+@@@LINK=know if/whether
 </>
 lavish on
 @@@LINK=lavish on/upon
@@ -4897,9 +4924,6 @@ picture how
 picture what
 @@@LINK=picture what/how
 </>
-pile onto
-@@@LINK=pile into/onto
-</>
 pinpoint how
 @@@LINK=pinpoint what/how/why
 </>
@@ -5404,12 +5428,6 @@ rule against
 sack for
 @@@LINK=sack for doing
 </>
-say how
-@@@LINK=say how/why/who
-</>
-say who
-@@@LINK=say how/why/who
-</>
 say why
 @@@LINK=say how/why/who
 </>
@@ -5497,9 +5515,6 @@ see who
 see why
 @@@LINK=see why/what/how
 </>
-send back
-@@@LINK=send back/away/over/home
-</>
 send home
 @@@LINK=send back/away/over/home
 </>
@@ -5566,9 +5581,6 @@ shine around
 ship off
 @@@LINK=ship off/out
 </>
-ship out
-@@@LINK=ship off/out
-</>
 ship over
 @@@LINK=ship out/to/over
 </>
@@ -5598,9 +5610,6 @@ show into
 </>
 show out
 @@@LINK=show out/in
-</>
-shower on
-@@@LINK=shower on/over
 </>
 shunt around
 @@@LINK=shunt off/around/aside
@@ -5806,9 +5815,6 @@ spray onto
 spray over
 @@@LINK=spray on/onto/over
 </>
-spread on
-@@@LINK=spread on/over
-</>
 sprinkle on
 @@@LINK=sprinkle on/over
 </>
@@ -5838,12 +5844,6 @@ start off with doing
 </>
 steer away from
 @@@LINK=steer towards/away from/through
-</>
-steer to
-@@@LINK=steer through/to
-</>
-stick in
-@@@LINK=stick in/into/through
 </>
 stick into
 @@@LINK=stick in/into/through
@@ -6028,14 +6028,8 @@ tell to do
 tell when
 @@@LINK=tell when/how/whether/if
 </>
-tell where
-@@@LINK=tell how/what/where/who
-</>
 tell whether
 @@@LINK=tell when/how/whether/if
-</>
-tell who
-@@@LINK=tell how/what/where/who
 </>
 temper by
 @@@LINK=temper with/by
@@ -6498,6 +6492,9 @@ under orders from
 </>
 under orders to do
 @@@LINK=under orders from to do
+</>
+under par
+@@@LINK=at/above/below/under par
 </>
 under strain
 @@@LINK=under a strain
