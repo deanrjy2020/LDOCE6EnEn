@@ -480,6 +480,10 @@ Feature 1 索引正文词头 `<span class="entryhead">` 明列的变体, 来源�
   全局唯一, 且目标 100% 直接存在于 `manifest.json` 或 `entries-jumps/*.txt`.
 - `_merge_jump_files()`: 自动把 `entries-jumps/` 下 `key.casefold()` 相同的卡片
   合并为一张, 去重拼接 `<div class="refline">` 行, 显示词头优先取 `phrasal_verbs.txt`.
+- **同词条多义项跳转行排序**: 一张卡片若有多条 `<div class="refline">` 指向同一宿主词条
+  的不同义项 (无论在单个源文件内还是经 `_merge_jump_files()` 跨文件合并),
+  同一词条内的跳转行按锚点自然序从小到大排列 (如 `less_1_s1` 在 `less_2_s3` 之前,
+  `matter_1_s41` 在 `matter_1_s43` 之前); 指向不同宿主词条的跳转行保持各自首次出现的位置.
 - **合并只看 `casefold()`, 不看去标点后的 key**: 例如 `first hand` 卡片
   (`lookup_collisions.txt`, 锚点 `first_1_s14`, `hand_1_s26`) 与正文词条
   `first-hand` (`manifest` 中只有此形, 无 `firsthand` 词条) 折算去标点后同为

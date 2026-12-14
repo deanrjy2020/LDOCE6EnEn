@@ -8,7 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 
-from build_dictionary import build_dictionary, validate_redirects
+from build_dictionary import _merge_jump_files, build_dictionary, sort_same_entry_reflines, validate_redirects
 from content_test_source import source_for
 from dictionary_tools import split_dictionary
 from lookup_keys import auxiliary_records, lookup_key
@@ -30,6 +30,32 @@ class JumpIndexTests(unittest.TestCase):
 
     def test_global_redirect_constraints(self):
         validate_redirects(self.project, self.cards, self.link_files)
+
+    def test_same_entry_reflines_are_sorted_ascending(self):
+        for path in sorted((self.project / 'entries-jumps').glob('*.txt')):
+            for key, body in auxiliary_records(path):
+                reflines = [line for line in body.splitlines() if '<div class="refline">' in line]
+                if len(reflines) > 1:
+                    self.assertEqual(
+                        reflines,
+                        sort_same_entry_reflines(reflines),
+                        f'{path.name}: {key!r} has out-of-order same-entry reflines',
+                    )
+        no_less = self.cards['no less']
+        self.assertLess(no_less.index('less_1_s1"'), no_less.index('less_2_s3"'))
+        no_matter = self.cards['no matter what']
+        self.assertLess(no_matter.index('matter_1_s41"'), no_matter.index('matter_1_s43"'))
+
+        merged_text = _merge_jump_files(self.project / 'entries-jumps').decode('utf-8')
+        for record in merged_text.removesuffix('\n').removesuffix('\n</>').split('\n</>\n'):
+            key, _, body = record.partition('\n')
+            reflines = [line for line in body.splitlines() if '<div class="refline">' in line]
+            if len(reflines) > 1:
+                self.assertEqual(
+                    reflines,
+                    sort_same_entry_reflines(reflines),
+                    f'merged {key!r} has out-of-order same-entry reflines',
+                )
 
     def test_short_queries_preserve_abbreviations_and_required_words(self):
         for invalid, valid, anchor in (

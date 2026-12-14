@@ -2,6 +2,7 @@
 from collections import defaultdict
 from pathlib import Path
 import hashlib
+import re
 import shutil
 import subprocess
 import sys
@@ -99,6 +100,43 @@ def plan_resources(resources, target):
         plan.append((source, destination))
     return plan
 
+_REFLINE_LINK_RE = re.compile(r'href="entry://([^"#]+)(?:#([0-9a-f]+)_([^"]+))?"')
+
+
+def _refline_entry_and_key(line):
+    match = _REFLINE_LINK_RE.search(line)
+    if not match:
+        return None, ()
+    entry_name, _, anchor = match.groups()
+    if not anchor:
+        return entry_name.casefold(), ()
+    parts = re.split(r'(\d+)', anchor)
+    key = tuple((0, int(p)) if p.isdigit() else (1, p.casefold()) for p in parts)
+    return entry_name.casefold(), key
+
+
+def sort_same_entry_reflines(reflines):
+    """Sort reflines pointing to the same target entry in ascending anchor order."""
+    if len(reflines) < 2:
+        return list(reflines)
+    positions_by_entry = defaultdict(list)
+    items_by_entry = defaultdict(list)
+    for idx, line in enumerate(reflines):
+        entry, key = _refline_entry_and_key(line)
+        if entry is None:
+            continue
+        positions_by_entry[entry].append(idx)
+        items_by_entry[entry].append((key, idx, line))
+    result = list(reflines)
+    for entry, positions in positions_by_entry.items():
+        if len(positions) < 2:
+            continue
+        sorted_items = sorted(items_by_entry[entry], key=lambda item: (item[0], item[1]))
+        for pos, (_, _, line) in zip(positions, sorted_items):
+            result[pos] = line
+    return result
+
+
 def _merge_jump_files(extra_dir):
     """Merge entries-jumps/*.txt, combining reflines when multiple files share a key (case-insensitive)."""
     records_by_cf = defaultdict(list)
@@ -130,6 +168,7 @@ def _merge_jump_files(extra_dir):
             for line in body.splitlines():
                 if '<div class="refline">' in line and line not in reflines:
                     reflines.append(line)
+        reflines = sort_same_entry_reflines(reflines)
         merged_body = '\n'.join([
             '<link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">',
             *reflines,

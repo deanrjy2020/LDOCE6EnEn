@@ -51,8 +51,8 @@ a judgment
 </>
 a little more
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://little#6504937708254a64972bf4d4ccdfcc9d_little_3_s2"><span class="collo">a little more/better/further etc</span><span class="neutral"> at </span><span class="refhwd">little</span></a></span><span class="neutral"> — </span><span class="def"> slightly or to a small degree</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://little#6504937708254a64972bf4d4ccdfcc9d_little_2_s3"><span class="collo">a little more/less</span><span class="neutral"> at </span><span class="refhwd">little</span></a></span><span class="neutral"> — </span><span class="def"> a small amount</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://little#6504937708254a64972bf4d4ccdfcc9d_little_3_s2"><span class="collo">a little more/better/further etc</span><span class="neutral"> at </span><span class="refhwd">little</span></a></span><span class="neutral"> — </span><span class="def"> slightly or to a small degree</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://more#6504937708254a64972bf4d4ccdfcc9d_more_2_s2"><span class="collo">a little/many/some/any more</span><span class="neutral"> at </span><span class="refhwd">more</span></a></span><span class="neutral"> — </span><span class="def">an additional number or amount</span></div>
 </div></div>
 </>
@@ -76,8 +76,8 @@ a long way ahead
 </>
 a lot less
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://less#6504937708254a64972bf4d4ccdfcc9d_less_2_s1"><span class="collo">much/a lot less</span><span class="neutral"> at </span><span class="refhwd">less</span></a></span><span class="neutral"> — </span><span class="def">a smaller amount or not as much</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://less#6504937708254a64972bf4d4ccdfcc9d_less_1_s1"><span class="collo">much/a lot/far less</span><span class="neutral"> at </span><span class="refhwd">less</span></a></span><span class="neutral"> — </span><span class="def">not so much or to a smaller degree</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://less#6504937708254a64972bf4d4ccdfcc9d_less_2_s1"><span class="collo">much/a lot less</span><span class="neutral"> at </span><span class="refhwd">less</span></a></span><span class="neutral"> — </span><span class="def">a smaller amount or not as much</span></div>
 </div></div>
 </>
 a pig
@@ -165,8 +165,8 @@ all-day
 </>
 amalgamate into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://amalgamate#6504937708254a64972bf4d4ccdfcc9d_amalgamate_s2"><span class="propform">amalgamate something with/into something</span><span class="neutral"> at </span><span class="refhwd">amalgamate</span></a></span><span class="neutral"> — </span><span class="def"> to combine two or more things together to make one thing</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://amalgamate#6504937708254a64972bf4d4ccdfcc9d_amalgamate_s1"><span class="propform">amalgamate something with/into/under something</span><span class="neutral"> at </span><span class="refhwd">amalgamate</span></a></span><span class="neutral"> — </span><span class="def"> if two organizations amalgamate, or if one amalgamates with another, they join and make one big organization</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://amalgamate#6504937708254a64972bf4d4ccdfcc9d_amalgamate_s2"><span class="propform">amalgamate something with/into something</span><span class="neutral"> at </span><span class="refhwd">amalgamate</span></a></span><span class="neutral"> — </span><span class="def"> to combine two or more things together to make one thing</span></div>
 </div></div>
 </>
 amalgamate with
@@ -230,8 +230,8 @@ as yet
 </>
 at a slow pace
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pace#6504937708254a64972bf4d4ccdfcc9d_pace_1_s2"><span class="collo">at a slow/leisurely/brisk etc pace</span><span class="neutral"> at </span><span class="refhwd">pace</span></a></span><span class="neutral"> — </span><span class="def"> the speed at which someone walks, runs, or moves</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pace#6504937708254a64972bf4d4ccdfcc9d_pace_1_s1"><span class="propform">at a steady/slow etc pace</span><span class="neutral"> at </span><span class="refhwd">pace</span></a></span><span class="neutral"> — </span><span class="def"> the speed at which something happens or is done</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pace#6504937708254a64972bf4d4ccdfcc9d_pace_1_s2"><span class="collo">at a slow/leisurely/brisk etc pace</span><span class="neutral"> at </span><span class="refhwd">pace</span></a></span><span class="neutral"> — </span><span class="def"> the speed at which someone walks, runs, or moves</span></div>
 </div></div>
 </>
 at ease
@@ -283,8 +283,8 @@ at the touch of a button
 </>
 back into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://back#6504937708254a64972bf4d4ccdfcc9d_back_3_s2"><span class="propformprep">back into/out of/away from etc</span><span class="neutral"> at </span><span class="refhwd">back</span></a></span><span class="neutral"> — </span><span class="def"> to move backwards, or make someone or something move backwards</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://back#6504937708254a64972bf4d4ccdfcc9d_back_1_s1"><span class="propformprep">back in/to/into etc</span><span class="neutral"> at </span><span class="refhwd">back</span></a></span><span class="neutral"> — </span><span class="def"> in, into, or to the place or position where someone or something was before</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://back#6504937708254a64972bf4d4ccdfcc9d_back_3_s2"><span class="propformprep">back into/out of/away from etc</span><span class="neutral"> at </span><span class="refhwd">back</span></a></span><span class="neutral"> — </span><span class="def"> to move backwards, or make someone or something move backwards</span></div>
 </div></div>
 </>
 bad at
@@ -327,8 +327,8 @@ be cooking
 </>
 be entangled in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://entangle#6504937708254a64972bf4d4ccdfcc9d_entangle_s2"><span class="propform">be/get etc entangled in something</span><span class="neutral"> at </span><span class="refhwd">entangle</span></a></span><span class="neutral"> — </span><span class="def">to involve someone in an argument, a relationship, or a situation that is difficult to escape from</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://entangle#6504937708254a64972bf4d4ccdfcc9d_entangle_s1"><span class="propform">be/get entangled in/with something</span><span class="neutral"> at </span><span class="refhwd">entangle</span></a></span><span class="neutral"> — </span><span class="def">to make something become twisted and caught in a rope, net etc</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://entangle#6504937708254a64972bf4d4ccdfcc9d_entangle_s2"><span class="propform">be/get etc entangled in something</span><span class="neutral"> at </span><span class="refhwd">entangle</span></a></span><span class="neutral"> — </span><span class="def">to involve someone in an argument, a relationship, or a situation that is difficult to escape from</span></div>
 </div></div>
 </>
 be entangled with
@@ -357,8 +357,8 @@ be honour bound to do
 be in power
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://power#6504937708254a64972bf4d4ccdfcc9d_power_1_s2"><span class="propform">in power</span><span class="neutral"> at </span><span class="refhwd">power</span></a></span><span class="neutral"> — </span><span class="def"> the position of having political control of a country or government</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://power#6504937708254a64972bf4d4ccdfcc9d_power_1_s19"><span class="lexunit">be in somebody's power</span><span class="registerlab"> literary</span><span class="neutral"> at </span><span class="refhwd">power</span></a></span><span class="neutral"> — </span><span class="def"> to be in a situation in which someone has complete control over you</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://power#6504937708254a64972bf4d4ccdfcc9d_power_1_s15"><span class="lexunit">be in/within somebody's power (to do something)</span><span class="neutral"> at </span><span class="refhwd">power</span></a></span><span class="neutral"> — </span><span class="def"> if it is in someone's power to do something, they have the authority or ability to do it</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://power#6504937708254a64972bf4d4ccdfcc9d_power_1_s19"><span class="lexunit">be in somebody's power</span><span class="registerlab"> literary</span><span class="neutral"> at </span><span class="refhwd">power</span></a></span><span class="neutral"> — </span><span class="def"> to be in a situation in which someone has complete control over you</span></div>
 </div></div>
 </>
 be in the same boat
@@ -443,8 +443,8 @@ beat a retreat
 </>
 beat at
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://beat#6504937708254a64972bf4d4ccdfcc9d_beat_1_s3"><span class="propformprep">beat on/against/at etc</span><span class="neutral"> at </span><span class="refhwd">beat</span></a></span><span class="neutral"> — </span><span class="def"> to hit against something many times or continuously</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://beat#6504937708254a64972bf4d4ccdfcc9d_beat_1_s1"><span class="propform">beat somebody at/in something</span><span class="neutral"> at </span><span class="refhwd">beat</span></a></span><span class="neutral"> — </span><span class="def"> to get the most points, votes etc in a game, race, or competition</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://beat#6504937708254a64972bf4d4ccdfcc9d_beat_1_s3"><span class="propformprep">beat on/against/at etc</span><span class="neutral"> at </span><span class="refhwd">beat</span></a></span><span class="neutral"> — </span><span class="def"> to hit against something many times or continuously</span></div>
 </div></div>
 </>
 below zero
@@ -535,8 +535,8 @@ bride- to-be
 </>
 bring round
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://bring#6504937708254a64972bf4d4ccdfcc9d_bring_s29"><span class="entryhead"><span class="phrvbhwd">bring<span class="object"> somebody/something</span> around/round</span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">bring</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://bring#6504937708254a64972bf4d4ccdfcc9d_bring_s3"><span class="propform">bring something up/down/round etc</span><span class="neutral"> at </span><span class="refhwd">bring</span></a></span><span class="neutral"> — </span><span class="def"> to make something move in a particular direction</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://bring#6504937708254a64972bf4d4ccdfcc9d_bring_s29"><span class="entryhead"><span class="phrvbhwd">bring<span class="object"> somebody/something</span> around/round</span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">bring</span></a></span></div>
 </div></div>
 </>
 bring up short
@@ -552,16 +552,16 @@ broad spectrum
 </>
 bundle into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://bundle#6504937708254a64972bf4d4ccdfcc9d_bundle_2_s2"><span class="propformprep">bundle into/through etc</span><span class="neutral"> at </span><span class="refhwd">bundle</span></a></span><span class="neutral"> — </span><span class="def"> to move somewhere quickly in a group</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://bundle#6504937708254a64972bf4d4ccdfcc9d_bundle_2_s1"><span class="propform">bundle somebody into/through etc something</span><span class="neutral"> at </span><span class="refhwd">bundle</span></a></span><span class="neutral"> — </span><span class="def"> to quickly push someone or something somewhere because you are in a hurry or you want to hide them</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://bundle#6504937708254a64972bf4d4ccdfcc9d_bundle_2_s2"><span class="propformprep">bundle into/through etc</span><span class="neutral"> at </span><span class="refhwd">bundle</span></a></span><span class="neutral"> — </span><span class="def"> to move somewhere quickly in a group</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://bundle#6504937708254a64972bf4d4ccdfcc9d_bundle_2_s3"><span class="propform">bundle something with/into something</span><span class="neutral"> at </span><span class="refhwd">bundle</span></a></span><span class="neutral"> — </span><span class="def"> to include computer software or other services with a new computer at no extra cost</span></div>
 </div></div>
 </>
 burrow into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://burrow#6504937708254a64972bf4d4ccdfcc9d_burrow_1_s3"><span class="propformprep">burrow in/into/through etc</span><span class="neutral"> at </span><span class="refhwd">burrow</span></a></span><span class="neutral"> — </span><span class="def"> to search for something that is hidden in a container or under other things</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://burrow#6504937708254a64972bf4d4ccdfcc9d_burrow_1_s1"><span class="propformprep">burrow into/under/through etc</span><span class="neutral"> at </span><span class="refhwd">burrow</span></a></span><span class="neutral"> — </span><span class="def"> to make a hole or passage in the ground</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://burrow#6504937708254a64972bf4d4ccdfcc9d_burrow_1_s2"><span class="propformprep">burrow into/under/down etc</span><span class="neutral"> at </span><span class="refhwd">burrow</span></a></span><span class="neutral"> — </span><span class="def"> to press your body close to someone or under something because you want to get warm or feel safe</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://burrow#6504937708254a64972bf4d4ccdfcc9d_burrow_1_s3"><span class="propformprep">burrow in/into/through etc</span><span class="neutral"> at </span><span class="refhwd">burrow</span></a></span><span class="neutral"> — </span><span class="def"> to search for something that is hidden in a container or under other things</span></div>
 </div></div>
 </>
 businessperson
@@ -715,8 +715,8 @@ clean through
 </>
 clear of
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://clear#6504937708254a64972bf4d4ccdfcc9d_clear_2_s3"><span class="propform">clear somebody of (doing) something</span><span class="neutral"> at </span><span class="refhwd">clear</span></a></span><span class="neutral"> — </span><span class="def"> to prove that someone is not guilty of something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://clear#6504937708254a64972bf4d4ccdfcc9d_clear_1_s20"><span class="lexunit">be clear of something</span><span class="neutral"> at </span><span class="refhwd">clear</span></a></span><span class="neutral"> — </span><span class="def"> to not be touching something, or to be past someone or something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://clear#6504937708254a64972bf4d4ccdfcc9d_clear_2_s3"><span class="propform">clear somebody of (doing) something</span><span class="neutral"> at </span><span class="refhwd">clear</span></a></span><span class="neutral"> — </span><span class="def"> to prove that someone is not guilty of something</span></div>
 </div></div>
 </>
 clear the way for
@@ -726,8 +726,8 @@ clear the way for
 </>
 climb up
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://climb#6504937708254a64972bf4d4ccdfcc9d_climb_1_s4"><span class="propformprep">climb into/up etc</span><span class="neutral"> at </span><span class="refhwd">climb</span></a></span><span class="neutral"> — </span><span class="def"> to move gradually to a higher position</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://climb#6504937708254a64972bf4d4ccdfcc9d_climb_1_s1"><span class="propformprep">climb up/down/along etc</span><span class="neutral"> at </span><span class="refhwd">climb</span></a></span><span class="neutral"> — </span><span class="def"> to move up, down, or across something using your feet and hands, especially when this is difficult to do</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://climb#6504937708254a64972bf4d4ccdfcc9d_climb_1_s4"><span class="propformprep">climb into/up etc</span><span class="neutral"> at </span><span class="refhwd">climb</span></a></span><span class="neutral"> — </span><span class="def"> to move gradually to a higher position</span></div>
 </div></div>
 </>
 cling on to
@@ -737,8 +737,8 @@ cling on to
 </>
 clip from
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://clip#6504937708254a64972bf4d4ccdfcc9d_clip_2_s5"><span class="propform">clip something off/from something</span><span class="neutral"> at </span><span class="refhwd">clip</span></a></span><span class="neutral"> — </span><span class="def"> to slightly reduce an amount, quantity etc – used in news reports</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://clip#6504937708254a64972bf4d4ccdfcc9d_clip_2_s3"><span class="propform">clip something out of/from something</span><span class="neutral"> at </span><span class="refhwd">clip</span></a></span><span class="neutral"> — </span><span class="def"> to cut an article or picture from a newspaper, magazine etc</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://clip#6504937708254a64972bf4d4ccdfcc9d_clip_2_s5"><span class="propform">clip something off/from something</span><span class="neutral"> at </span><span class="refhwd">clip</span></a></span><span class="neutral"> — </span><span class="def"> to slightly reduce an amount, quantity etc – used in news reports</span></div>
 </div></div>
 </>
 close to
@@ -764,8 +764,8 @@ coat stand
 </>
 coax from
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://coax#6504937708254a64972bf4d4ccdfcc9d_coax_s4"><span class="entryhead"><span class="phrvbhwd">coax<span class="object"> something</span> out of/from<span class="object"> somebody</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">coax</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://coax#6504937708254a64972bf4d4ccdfcc9d_coax_s2"><span class="propform">coax something out of/from/into etc something</span><span class="neutral"> at </span><span class="refhwd">coax</span></a></span><span class="neutral"> — </span><span class="def">to make something such as a machine do something by dealing with it in a slow, patient, and careful way</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://coax#6504937708254a64972bf4d4ccdfcc9d_coax_s4"><span class="entryhead"><span class="phrvbhwd">coax<span class="object"> something</span> out of/from<span class="object"> somebody</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">coax</span></a></span></div>
 </div></div>
 </>
 coax into
@@ -776,9 +776,9 @@ coax into
 </>
 coax out of
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://coax#6504937708254a64972bf4d4ccdfcc9d_coax_s4"><span class="entryhead"><span class="phrvbhwd">coax<span class="object"> something</span> out of/from<span class="object"> somebody</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">coax</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://coax#6504937708254a64972bf4d4ccdfcc9d_coax_s1"><span class="propform">coax somebody into/out of (doing) something</span><span class="neutral"> at </span><span class="refhwd">coax</span></a></span><span class="neutral"> — </span><span class="def">to persuade someone to do something that they do not want to do by talking to them in a kind, gentle, and patient way</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://coax#6504937708254a64972bf4d4ccdfcc9d_coax_s2"><span class="propform">coax something out of/from/into etc something</span><span class="neutral"> at </span><span class="refhwd">coax</span></a></span><span class="neutral"> — </span><span class="def">to make something such as a machine do something by dealing with it in a slow, patient, and careful way</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://coax#6504937708254a64972bf4d4ccdfcc9d_coax_s4"><span class="entryhead"><span class="phrvbhwd">coax<span class="object"> something</span> out of/from<span class="object"> somebody</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">coax</span></a></span></div>
 </div></div>
 </>
 coffee maker
@@ -871,8 +871,8 @@ cram into
 </>
 creep into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://creep#6504937708254a64972bf4d4ccdfcc9d_creep_1_s3"><span class="propformprep">creep in/into/over etc</span><span class="neutral"> at </span><span class="refhwd">creep</span></a></span><span class="neutral"> — </span><span class="def">to gradually enter something and change it</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://creep#6504937708254a64972bf4d4ccdfcc9d_creep_1_s1"><span class="propformprep">creep into/over/around etc</span><span class="neutral"> at </span><span class="refhwd">creep</span></a></span><span class="neutral"> — </span><span class="def">to move in a quiet, careful way, especially to avoid attracting attention</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://creep#6504937708254a64972bf4d4ccdfcc9d_creep_1_s3"><span class="propformprep">creep in/into/over etc</span><span class="neutral"> at </span><span class="refhwd">creep</span></a></span><span class="neutral"> — </span><span class="def">to gradually enter something and change it</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://creep#6504937708254a64972bf4d4ccdfcc9d_creep_1_s5"><span class="propformprep">creep into/over etc</span><span class="neutral"> at </span><span class="refhwd">creep</span></a></span><span class="neutral"> — </span><span class="def">if mist, clouds etc creep, they gradually fill or cover a place</span></div>
 </div></div>
 </>
@@ -989,40 +989,40 @@ deny a claim
 </>
 descend on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://descend#6504937708254a64972bf4d4ccdfcc9d_descend_s10"><span class="entryhead"><span class="phrvbhwd">descend on/upon<span class="object"> somebody/something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">descend</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://descend#6504937708254a64972bf4d4ccdfcc9d_descend_s2"><span class="propformprep">descend on/upon/over</span><span class="neutral"> at </span><span class="refhwd">descend</span></a></span><span class="neutral"> — </span><span class="def"> if darkness, silence, a feeling etc descends, it becomes dark etc or you start to feel something, especially suddenly</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://descend#6504937708254a64972bf4d4ccdfcc9d_descend_s10"><span class="entryhead"><span class="phrvbhwd">descend on/upon<span class="object"> somebody/something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">descend</span></a></span></div>
 </div></div>
 </>
 descend upon
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://descend#6504937708254a64972bf4d4ccdfcc9d_descend_s10"><span class="entryhead"><span class="phrvbhwd">descend on/upon<span class="object"> somebody/something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">descend</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://descend#6504937708254a64972bf4d4ccdfcc9d_descend_s2"><span class="propformprep">descend on/upon/over</span><span class="neutral"> at </span><span class="refhwd">descend</span></a></span><span class="neutral"> — </span><span class="def"> if darkness, silence, a feeling etc descends, it becomes dark etc or you start to feel something, especially suddenly</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://descend#6504937708254a64972bf4d4ccdfcc9d_descend_s10"><span class="entryhead"><span class="phrvbhwd">descend on/upon<span class="object"> somebody/something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">descend</span></a></span></div>
 </div></div>
 </>
 determine how
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://determine#6504937708254a64972bf4d4ccdfcc9d_determine_s1"><span class="propform">determine how/what/who etc</span><span class="neutral"> at </span><span class="refhwd">determine</span></a></span><span class="neutral"> — </span><span class="def">to find out the facts about something</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://determine#6504937708254a64972bf4d4ccdfcc9d_determine_s3"><span class="propform">determine how/what/who etc</span><span class="neutral"> at </span><span class="refhwd">determine</span></a></span><span class="neutral"> — </span><span class="def">to officially decide something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://determine#6504937708254a64972bf4d4ccdfcc9d_determine_s2"><span class="propform">determine how/whether/what etc</span><span class="neutral"> at </span><span class="refhwd">determine</span></a></span><span class="neutral"> — </span><span class="def">if something determines something else, it directly influences or decides it</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://determine#6504937708254a64972bf4d4ccdfcc9d_determine_s3"><span class="propform">determine how/what/who etc</span><span class="neutral"> at </span><span class="refhwd">determine</span></a></span><span class="neutral"> — </span><span class="def">to officially decide something</span></div>
 </div></div>
 </>
 determine what
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://determine#6504937708254a64972bf4d4ccdfcc9d_determine_s1"><span class="propform">determine how/what/who etc</span><span class="neutral"> at </span><span class="refhwd">determine</span></a></span><span class="neutral"> — </span><span class="def">to find out the facts about something</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://determine#6504937708254a64972bf4d4ccdfcc9d_determine_s3"><span class="propform">determine how/what/who etc</span><span class="neutral"> at </span><span class="refhwd">determine</span></a></span><span class="neutral"> — </span><span class="def">to officially decide something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://determine#6504937708254a64972bf4d4ccdfcc9d_determine_s2"><span class="propform">determine how/whether/what etc</span><span class="neutral"> at </span><span class="refhwd">determine</span></a></span><span class="neutral"> — </span><span class="def">if something determines something else, it directly influences or decides it</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://determine#6504937708254a64972bf4d4ccdfcc9d_determine_s3"><span class="propform">determine how/what/who etc</span><span class="neutral"> at </span><span class="refhwd">determine</span></a></span><span class="neutral"> — </span><span class="def">to officially decide something</span></div>
 </div></div>
 </>
 dictate how
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dictate#6504937708254a64972bf4d4ccdfcc9d_dictate_1_s3"><span class="propform">dictate what/how etc</span><span class="neutral"> at </span><span class="refhwd">dictate</span></a></span><span class="neutral"> — </span><span class="def"> to control or influence something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dictate#6504937708254a64972bf4d4ccdfcc9d_dictate_1_s2"><span class="propform">dictate who/what/how etc</span><span class="neutral"> at </span><span class="refhwd">dictate</span></a></span><span class="neutral"> — </span><span class="def"> to tell someone exactly what they must do or how they must behave</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dictate#6504937708254a64972bf4d4ccdfcc9d_dictate_1_s3"><span class="propform">dictate what/how etc</span><span class="neutral"> at </span><span class="refhwd">dictate</span></a></span><span class="neutral"> — </span><span class="def"> to control or influence something</span></div>
 </div></div>
 </>
 dictate what
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dictate#6504937708254a64972bf4d4ccdfcc9d_dictate_1_s3"><span class="propform">dictate what/how etc</span><span class="neutral"> at </span><span class="refhwd">dictate</span></a></span><span class="neutral"> — </span><span class="def"> to control or influence something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dictate#6504937708254a64972bf4d4ccdfcc9d_dictate_1_s2"><span class="propform">dictate who/what/how etc</span><span class="neutral"> at </span><span class="refhwd">dictate</span></a></span><span class="neutral"> — </span><span class="def"> to tell someone exactly what they must do or how they must behave</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dictate#6504937708254a64972bf4d4ccdfcc9d_dictate_1_s3"><span class="propform">dictate what/how etc</span><span class="neutral"> at </span><span class="refhwd">dictate</span></a></span><span class="neutral"> — </span><span class="def"> to control or influence something</span></div>
 </div></div>
 </>
 dinner time
@@ -1072,20 +1072,20 @@ door to door
 </>
 double the amount
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_5_s1"><span class="collo">double the amount/number/size etc</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def">twice as big, twice as much, or twice as many</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_3_s1"><span class="collo">double the size/number/amount etc (of something)</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def"> to become twice as big or twice as much, or to make something twice as big or twice as much</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_5_s1"><span class="collo">double the amount/number/size etc</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def">twice as big, twice as much, or twice as many</span></div>
 </div></div>
 </>
 double the number
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_5_s1"><span class="collo">double the amount/number/size etc</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def">twice as big, twice as much, or twice as many</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_3_s1"><span class="collo">double the size/number/amount etc (of something)</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def"> to become twice as big or twice as much, or to make something twice as big or twice as much</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_5_s1"><span class="collo">double the amount/number/size etc</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def">twice as big, twice as much, or twice as many</span></div>
 </div></div>
 </>
 double the size
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_5_s1"><span class="collo">double the amount/number/size etc</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def">twice as big, twice as much, or twice as many</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_3_s1"><span class="collo">double the size/number/amount etc (of something)</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def"> to become twice as big or twice as much, or to make something twice as big or twice as much</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://double#6504937708254a64972bf4d4ccdfcc9d_double_5_s1"><span class="collo">double the amount/number/size etc</span><span class="neutral"> at </span><span class="refhwd">double</span></a></span><span class="neutral"> — </span><span class="def">twice as big, twice as much, or twice as many</span></div>
 </div></div>
 </>
 down river
@@ -1095,8 +1095,8 @@ down river
 </>
 drag along
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drag#6504937708254a64972bf4d4ccdfcc9d_drag_1_s8"><span class="propformprep">drag along/in/on</span><span class="neutral"> at </span><span class="refhwd">drag</span></a></span><span class="neutral"> — </span><span class="def"> if something is dragging along the ground, part of it is touching the ground as you move</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drag#6504937708254a64972bf4d4ccdfcc9d_drag_1_s1"><span class="propform">drag something away/along/through etc</span><span class="neutral"> at </span><span class="refhwd">drag</span></a></span><span class="neutral"> — </span><span class="def"> to pull something along the ground, often because it is too heavy to carry</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drag#6504937708254a64972bf4d4ccdfcc9d_drag_1_s8"><span class="propformprep">drag along/in/on</span><span class="neutral"> at </span><span class="refhwd">drag</span></a></span><span class="neutral"> — </span><span class="def"> if something is dragging along the ground, part of it is touching the ground as you move</span></div>
 </div></div>
 </>
 drag in
@@ -1133,8 +1133,8 @@ drenched in
 </>
 drift to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drift#6504937708254a64972bf4d4ccdfcc9d_drift_2_s3"><span class="propformprep">drift from/to/into</span><span class="neutral"> at </span><span class="refhwd">drift</span></a></span><span class="neutral"> — </span><span class="def"> a slow movement of large numbers of people that has not been planned</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drift#6504937708254a64972bf4d4ccdfcc9d_drift_2_s2"><span class="propformprep">drift towards/to</span><span class="neutral"> at </span><span class="refhwd">drift</span></a></span><span class="neutral"> — </span><span class="def"> a slow change or development from one situation, opinion etc to another</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drift#6504937708254a64972bf4d4ccdfcc9d_drift_2_s3"><span class="propformprep">drift from/to/into</span><span class="neutral"> at </span><span class="refhwd">drift</span></a></span><span class="neutral"> — </span><span class="def"> a slow movement of large numbers of people that has not been planned</span></div>
 </div></div>
 </>
 drift towards
@@ -1157,9 +1157,9 @@ drinking companion
 </>
 drive to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drive#6504937708254a64972bf4d4ccdfcc9d_drive_2_s1"><span class="propformprep">drive to/along etc</span><span class="neutral"> at </span><span class="refhwd">drive</span></a></span><span class="neutral"> — </span><span class="def"> a journey in a car</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drive#6504937708254a64972bf4d4ccdfcc9d_drive_1_s1"><span class="propformprep">drive to/down/off etc</span><span class="neutral"> at </span><span class="refhwd">drive</span></a></span><span class="neutral"> — </span><span class="def"> to make a car, truck, bus etc move along</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drive#6504937708254a64972bf4d4ccdfcc9d_drive_1_s3"><span class="propform">drive somebody to/into something</span><span class="neutral"> at </span><span class="refhwd">drive</span></a></span><span class="neutral"> — </span><span class="def"> to strongly influence someone to do something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drive#6504937708254a64972bf4d4ccdfcc9d_drive_2_s1"><span class="propformprep">drive to/along etc</span><span class="neutral"> at </span><span class="refhwd">drive</span></a></span><span class="neutral"> — </span><span class="def"> a journey in a car</span></div>
 </div></div>
 </>
 drop in
@@ -1169,14 +1169,14 @@ drop in
 </>
 drop round
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drop#6504937708254a64972bf4d4ccdfcc9d_drop_1_s11"><span class="propformprep">drop by/round</span><span class="neutral"> at </span><span class="refhwd">drop</span></a></span><span class="neutral"> — </span><span class="def"> to visit someone you know, usually without arranging a particular time</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drop#6504937708254a64972bf4d4ccdfcc9d_drop_1_s10"><span class="propform">drop something round/in</span><span class="neutral"> at </span><span class="refhwd">drop</span></a></span><span class="neutral"> — </span><span class="def"> to take something to a place and leave it there</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://drop#6504937708254a64972bf4d4ccdfcc9d_drop_1_s11"><span class="propformprep">drop by/round</span><span class="neutral"> at </span><span class="refhwd">drop</span></a></span><span class="neutral"> — </span><span class="def"> to visit someone you know, usually without arranging a particular time</span></div>
 </div></div>
 </>
 dump in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dump#6504937708254a64972bf4d4ccdfcc9d_dump_1_s4"><span class="propformprep">dump in/on</span><span class="neutral"> at </span><span class="refhwd">dump</span></a></span><span class="neutral"> — </span><span class="def"> to get rid of goods by selling them in a foreign country at a much lower price</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dump#6504937708254a64972bf4d4ccdfcc9d_dump_1_s1"><span class="propform">dump something in/into something</span><span class="neutral"> at </span><span class="refhwd">dump</span></a></span><span class="neutral"> — </span><span class="def"> to put something somewhere in a careless untidy way</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://dump#6504937708254a64972bf4d4ccdfcc9d_dump_1_s4"><span class="propformprep">dump in/on</span><span class="neutral"> at </span><span class="refhwd">dump</span></a></span><span class="neutral"> — </span><span class="def"> to get rid of goods by selling them in a foreign country at a much lower price</span></div>
 </div></div>
 </>
 early riser
@@ -1249,8 +1249,8 @@ exclude from
 </>
 excuse for
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://excuse#6504937708254a64972bf4d4ccdfcc9d_excuse_2_s1"><span class="propform">excuse for (doing) something</span><span class="neutral"> at </span><span class="refhwd">excuse</span></a></span><span class="neutral"> — </span><span class="def">a reason that you give to explain careless or offensive behaviour</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://excuse#6504937708254a64972bf4d4ccdfcc9d_excuse_1_s3"><span class="propform">excuse somebody for (doing) something</span><span class="neutral"> at </span><span class="refhwd">excuse</span></a></span><span class="neutral"> — </span><span class="def"> to forgive someone for doing something that is not seriously wrong, such as being rude or careless</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://excuse#6504937708254a64972bf4d4ccdfcc9d_excuse_2_s1"><span class="propform">excuse for (doing) something</span><span class="neutral"> at </span><span class="refhwd">excuse</span></a></span><span class="neutral"> — </span><span class="def">a reason that you give to explain careless or offensive behaviour</span></div>
 </div></div>
 </>
 excuse me
@@ -1278,8 +1278,8 @@ explain why
 </>
 express in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://express#6504937708254a64972bf4d4ccdfcc9d_express_1_s5"><span class="propform">express something as/in something</span><span class="neutral"> at </span><span class="refhwd">express</span></a></span><span class="neutral"> — </span><span class="def"> to change an amount or quantity into a different form, especially in mathematics</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://express#6504937708254a64972bf4d4ccdfcc9d_express_1_s1"><span class="propform">express something in/by/through something</span><span class="neutral"> at </span><span class="refhwd">express</span></a></span><span class="neutral"> — </span><span class="def"> to tell or show what you are feeling or thinking by using words, looks, or actions</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://express#6504937708254a64972bf4d4ccdfcc9d_express_1_s5"><span class="propform">express something as/in something</span><span class="neutral"> at </span><span class="refhwd">express</span></a></span><span class="neutral"> — </span><span class="def"> to change an amount or quantity into a different form, especially in mathematics</span></div>
 </div></div>
 </>
 express reservations
@@ -1340,8 +1340,8 @@ fare well
 </>
 fasten on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fasten#6504937708254a64972bf4d4ccdfcc9d_fasten_s11"><span class="entryhead"><span class="phrvbhwd">fasten on/upon<span class="object"> something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">fasten</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fasten#6504937708254a64972bf4d4ccdfcc9d_fasten_s4"><span class="propformprep">fasten on/onto</span><span class="neutral"> at </span><span class="refhwd">fasten</span></a></span><span class="neutral"> — </span><span class="def"> to hold something firmly with your hands, legs, arms, or teeth</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fasten#6504937708254a64972bf4d4ccdfcc9d_fasten_s11"><span class="entryhead"><span class="phrvbhwd">fasten on/upon<span class="object"> something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">fasten</span></a></span></div>
 </div></div>
 </>
 feel cold
@@ -1375,9 +1375,9 @@ feel like your old self
 </>
 fight over
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fight#6504937708254a64972bf4d4ccdfcc9d_fight_1_s6"><span class="propformprep">fight about/over</span><span class="neutral"> at </span><span class="refhwd">fight</span></a></span><span class="neutral"> — </span><span class="def"> to argue about something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fight#6504937708254a64972bf4d4ccdfcc9d_fight_1_s1"><span class="propformprep">fight about/over/for</span><span class="neutral"> at </span><span class="refhwd">fight</span></a></span><span class="neutral"> — </span><span class="def"> to take part in a war or battle</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fight#6504937708254a64972bf4d4ccdfcc9d_fight_1_s2"><span class="propformprep">fight about/over/for</span><span class="neutral"> at </span><span class="refhwd">fight</span></a></span><span class="neutral"> — </span><span class="def"> if someone fights another person, or if two people fight, they hit and kick the other person in order to hurt them</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fight#6504937708254a64972bf4d4ccdfcc9d_fight_1_s6"><span class="propformprep">fight about/over</span><span class="neutral"> at </span><span class="refhwd">fight</span></a></span><span class="neutral"> — </span><span class="def"> to argue about something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fight#6504937708254a64972bf4d4ccdfcc9d_fight_2_s1"><span class="propformprep">fight over/about</span><span class="neutral"> at </span><span class="refhwd">fight</span></a></span><span class="neutral"> — </span><span class="def"> a situation in which two people or groups hit, push etc each other</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fight#6504937708254a64972bf4d4ccdfcc9d_fight_2_s3"><span class="propformprep">fight over/about</span><span class="neutral"> at </span><span class="refhwd">fight</span></a></span><span class="neutral"> — </span><span class="def"> an argument</span></div>
 </div></div>
@@ -1480,8 +1480,8 @@ fly away
 </>
 fly in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fly#6504937708254a64972bf4d4ccdfcc9d_fly_1_s7"><span class="propformprep">fly away/off/in etc</span><span class="neutral"> at </span><span class="refhwd">fly</span></a></span><span class="neutral"> — </span><span class="def"> to move through the air using wings</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fly#6504937708254a64972bf4d4ccdfcc9d_fly_1_s1"><span class="propformprep">fly from/out of/in etc</span><span class="neutral"> at </span><span class="refhwd">fly</span></a></span><span class="neutral"> — </span><span class="def"> to travel by plane</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fly#6504937708254a64972bf4d4ccdfcc9d_fly_1_s7"><span class="propformprep">fly away/off/in etc</span><span class="neutral"> at </span><span class="refhwd">fly</span></a></span><span class="neutral"> — </span><span class="def"> to move through the air using wings</span></div>
 </div></div>
 </>
 fly into
@@ -1492,9 +1492,9 @@ fly into
 </>
 fly out of
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fly#6504937708254a64972bf4d4ccdfcc9d_fly_1_s8"><span class="propformprep">fly down/across/out of etc</span><span class="neutral"> at </span><span class="refhwd">fly</span></a></span><span class="neutral"> — </span><span class="def">to move somewhere quickly and suddenly</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fly#6504937708254a64972bf4d4ccdfcc9d_fly_1_s1"><span class="propformprep">fly from/out of/in etc</span><span class="neutral"> at </span><span class="refhwd">fly</span></a></span><span class="neutral"> — </span><span class="def"> to travel by plane</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fly#6504937708254a64972bf4d4ccdfcc9d_fly_1_s4"><span class="propform">fly something into/out of etc something</span><span class="neutral"> at </span><span class="refhwd">fly</span></a></span><span class="neutral"> — </span><span class="def"> to take goods or people somewhere by plane</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fly#6504937708254a64972bf4d4ccdfcc9d_fly_1_s8"><span class="propformprep">fly down/across/out of etc</span><span class="neutral"> at </span><span class="refhwd">fly</span></a></span><span class="neutral"> — </span><span class="def">to move somewhere quickly and suddenly</span></div>
 </div></div>
 </>
 fold away
@@ -1504,8 +1504,8 @@ fold away
 </>
 fold down
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fold#6504937708254a64972bf4d4ccdfcc9d_fold_1_s3"><span class="propform">fold (something) away/up/down etc</span><span class="neutral"> at </span><span class="refhwd">fold</span></a></span><span class="neutral"> — </span><span class="def"> if something such as a piece of furniture folds, or you fold it, you make it smaller or move it to a different position by bending it</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fold#6504937708254a64972bf4d4ccdfcc9d_fold_1_s1"><span class="propform">fold something over/under/down etc</span><span class="neutral"> at </span><span class="refhwd">fold</span></a></span><span class="neutral"> — </span><span class="def"> to bend a piece of paper, cloth etc by laying or pressing one part over another</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://fold#6504937708254a64972bf4d4ccdfcc9d_fold_1_s3"><span class="propform">fold (something) away/up/down etc</span><span class="neutral"> at </span><span class="refhwd">fold</span></a></span><span class="neutral"> — </span><span class="def"> if something such as a piece of furniture folds, or you fold it, you make it smaller or move it to a different position by bending it</span></div>
 </div></div>
 </>
 follow-on from
@@ -1537,8 +1537,8 @@ free to do
 </>
 Friday night
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://night#6504937708254a64972bf4d4ccdfcc9d_night_s2"><span class="collo">Friday/Saturday etc night</span><span class="neutral"> at </span><span class="refhwd">night</span></a></span><span class="neutral"> — </span><span class="def"> the time during the evening until you go to bed</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://night#6504937708254a64972bf4d4ccdfcc9d_night_s1"><span class="propform">(on) Friday night/that night etc</span><span class="neutral"> at </span><span class="refhwd">night</span></a></span><span class="neutral"> — </span><span class="def"> the dark part of each 24-hour period when the sun cannot be seen and when most people sleep</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://night#6504937708254a64972bf4d4ccdfcc9d_night_s2"><span class="collo">Friday/Saturday etc night</span><span class="neutral"> at </span><span class="refhwd">night</span></a></span><span class="neutral"> — </span><span class="def"> the time during the evening until you go to bed</span></div>
 </div></div>
 </>
 frighten the life out of
@@ -1598,8 +1598,8 @@ gastric juices
 </>
 gather up
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://gather#6504937708254a64972bf4d4ccdfcc9d_gather_1_s13"><span class="lexunit">gather somebody to you/gather somebody up</span><span class="registerlab"> literary</span><span class="neutral"> at </span><span class="refhwd">gather</span></a></span><span class="neutral"> — </span><span class="def"> to take someone into your arms and hold them in order to protect them or show them love</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://gather#6504937708254a64972bf4d4ccdfcc9d_gather_1_s3"><span class="propformprep">gather up/together</span><span class="neutral"> at </span><span class="refhwd">gather</span></a></span><span class="neutral"> — </span><span class="def"> to get things from different places and put them together in one place</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://gather#6504937708254a64972bf4d4ccdfcc9d_gather_1_s13"><span class="lexunit">gather somebody to you/gather somebody up</span><span class="registerlab"> literary</span><span class="neutral"> at </span><span class="refhwd">gather</span></a></span><span class="neutral"> — </span><span class="def"> to take someone into your arms and hold them in order to protect them or show them love</span></div>
 </div></div>
 </>
 gaze at
@@ -1614,8 +1614,8 @@ get back to
 </>
 get entangled in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://entangle#6504937708254a64972bf4d4ccdfcc9d_entangle_s2"><span class="propform">be/get etc entangled in something</span><span class="neutral"> at </span><span class="refhwd">entangle</span></a></span><span class="neutral"> — </span><span class="def">to involve someone in an argument, a relationship, or a situation that is difficult to escape from</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://entangle#6504937708254a64972bf4d4ccdfcc9d_entangle_s1"><span class="propform">be/get entangled in/with something</span><span class="neutral"> at </span><span class="refhwd">entangle</span></a></span><span class="neutral"> — </span><span class="def">to make something become twisted and caught in a rope, net etc</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://entangle#6504937708254a64972bf4d4ccdfcc9d_entangle_s2"><span class="propform">be/get etc entangled in something</span><span class="neutral"> at </span><span class="refhwd">entangle</span></a></span><span class="neutral"> — </span><span class="def">to involve someone in an argument, a relationship, or a situation that is difficult to escape from</span></div>
 </div></div>
 </>
 get entangled with
@@ -1636,8 +1636,8 @@ get the wrong end of the stick
 </>
 give colour to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://colour#6504937708254a64972bf4d4ccdfcc9d_colour_1_s12"><span class="lexunit">lend/give colour to something</span><span class="neutral"> at </span><span class="refhwd">colour</span></a></span><span class="neutral"> — </span><span class="def"> to make something, especially something unusual, appear likely or true</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://colour#6504937708254a64972bf4d4ccdfcc9d_colour_1_s10"><span class="collo">add/give colour to something</span><span class="neutral"> at </span><span class="refhwd">colour</span></a></span> <span class="gloss"><span class="neutral"> (=</span>make something more interesting<span class="neutral">)</span></span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://colour#6504937708254a64972bf4d4ccdfcc9d_colour_1_s12"><span class="lexunit">lend/give colour to something</span><span class="neutral"> at </span><span class="refhwd">colour</span></a></span><span class="neutral"> — </span><span class="def"> to make something, especially something unusual, appear likely or true</span></div>
 </div></div>
 </>
 give thought
@@ -1654,8 +1654,8 @@ glance at
 </>
 gnaw at
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://gnaw#6504937708254a64972bf4d4ccdfcc9d_gnaw_s3"><span class="entryhead"><span class="phrvbhwd">gnaw (away) at<span class="object"> somebody/something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">gnaw</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://gnaw#6504937708254a64972bf4d4ccdfcc9d_gnaw_s1"><span class="propformprep">gnaw at/on</span><span class="neutral"> at </span><span class="refhwd">gnaw</span></a></span><span class="neutral"> — </span><span class="def">to keep biting something hard</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://gnaw#6504937708254a64972bf4d4ccdfcc9d_gnaw_s3"><span class="entryhead"><span class="phrvbhwd">gnaw (away) at<span class="object"> somebody/something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">gnaw</span></a></span></div>
 </div></div>
 </>
 go back to
@@ -1753,8 +1753,8 @@ goodness knows
 </>
 guess what
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://guess#6504937708254a64972bf4d4ccdfcc9d_guess_1_s10"><span class="lexunit">guess what/you'll never guess who/what etc</span><span class="registerlab"> spoken</span><span class="neutral"> at </span><span class="refhwd">guess</span></a></span><span class="neutral"> — </span><span class="def"> used before you tell someone something that will surprise them</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://guess#6504937708254a64972bf4d4ccdfcc9d_guess_1_s1"><span class="propform">guess what/who/how etc</span><span class="neutral"> at </span><span class="refhwd">guess</span></a></span><span class="neutral"> — </span><span class="def"> to try to answer a question or form an opinion when you are not sure whether you will be correct</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://guess#6504937708254a64972bf4d4ccdfcc9d_guess_1_s10"><span class="lexunit">guess what/you'll never guess who/what etc</span><span class="registerlab"> spoken</span><span class="neutral"> at </span><span class="refhwd">guess</span></a></span><span class="neutral"> — </span><span class="def"> used before you tell someone something that will surprise them</span></div>
 </div></div>
 </>
 hammer away
@@ -1785,14 +1785,14 @@ hate for
 </>
 haul out of
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://haul#6504937708254a64972bf4d4ccdfcc9d_haul_1_s3"><span class="lexunit">haul yourself up/out of etc something</span><span class="neutral"> at </span><span class="refhwd">haul</span></a></span><span class="neutral"> — </span><span class="sensenum">a)</span> <span class="def">to move somewhere with a lot of effort, especially because you are injured or tired</span><span class="neutral">; </span><span class="sensenum">b)</span> <span class="def">to succeed in achieving a higher position in society, in a competition etc</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://haul#6504937708254a64972bf4d4ccdfcc9d_haul_1_s1"><span class="propform">haul something off/onto/out of etc something</span><span class="neutral"> at </span><span class="refhwd">haul</span></a></span><span class="neutral"> — </span><span class="def">to pull something heavy with a continuous steady movement</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://haul#6504937708254a64972bf4d4ccdfcc9d_haul_1_s3"><span class="lexunit">haul yourself up/out of etc something</span><span class="neutral"> at </span><span class="refhwd">haul</span></a></span><span class="neutral"> — </span><span class="sensenum">a)</span> <span class="def">to move somewhere with a lot of effort, especially because you are injured or tired</span><span class="neutral">; </span><span class="sensenum">b)</span> <span class="def">to succeed in achieving a higher position in society, in a competition etc</span></div>
 </div></div>
 </>
 have a heart attack
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://heart attack#6504937708254a64972bf4d4ccdfcc9d_heart_attack_s3"><span class="lexunit">give somebody/have a heart attack</span><span class="registerlab"> informal</span><span class="neutral"> at </span><span class="refhwd">heart attack</span></a></span><span class="neutral"> — </span><span class="def"> to make someone suddenly feel frightened, surprised, or shocked, or to suddenly feel this way</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://heart attack#6504937708254a64972bf4d4ccdfcc9d_heart_attack_s1"><span class="collo">have/suffer a heart attack</span><span class="neutral"> at </span><span class="refhwd">heart attack</span></a></span><span class="neutral"> — </span><span class="def">a sudden serious medical condition in which someone's heart stops working normally, causing them great pain</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://heart attack#6504937708254a64972bf4d4ccdfcc9d_heart_attack_s3"><span class="lexunit">give somebody/have a heart attack</span><span class="registerlab"> informal</span><span class="neutral"> at </span><span class="refhwd">heart attack</span></a></span><span class="neutral"> — </span><span class="def"> to make someone suddenly feel frightened, surprised, or shocked, or to suddenly feel this way</span></div>
 </div></div>
 </>
 have a thick skin
@@ -1813,10 +1813,10 @@ have nothing on
 </>
 have on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://have#6504937708254a64972bf4d4ccdfcc9d_have_2_s18"><span class="collo">have something open/closed/on etc</span><span class="neutral"> at </span><span class="refhwd">have</span></a></span><span class="neutral"> — </span><span class="def"> used to say that your body or something else is in a particular position or state, because you moved or did something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://have#6504937708254a64972bf4d4ccdfcc9d_have_2_s66"><span class="lexunit">have (got) something on</span><span class="neutral"> at </span><span class="refhwd">have</span></a></span><span class="neutral"> — </span><span class="def"> to be wearing a piece of clothing or type of clothing</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://have#6504937708254a64972bf4d4ccdfcc9d_have_2_s72"><span class="lexunit">have (got) something on</span><span class="geo"> British English</span><span class="neutral"> at </span><span class="refhwd">have</span></a></span><span class="neutral"> — </span><span class="def"> to have arranged to do something, go somewhere etc, especially when this means you cannot do something else</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://have#6504937708254a64972bf4d4ccdfcc9d_have_2_s74"><span class="lexunit">have (got) something on somebody</span><span class="neutral"> at </span><span class="refhwd">have</span></a></span><span class="neutral"> — </span><span class="def"> to know about something bad that someone has done</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://have#6504937708254a64972bf4d4ccdfcc9d_have_2_s18"><span class="collo">have something open/closed/on etc</span><span class="neutral"> at </span><span class="refhwd">have</span></a></span><span class="neutral"> — </span><span class="def"> used to say that your body or something else is in a particular position or state, because you moved or did something</span></div>
 </div></div>
 </>
 have to do
@@ -1826,8 +1826,8 @@ have to do
 </>
 have with you
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://have#6504937708254a64972bf4d4ccdfcc9d_have_2_s24"><span class="lexunit">have (got) somebody with you</span><span class="neutral"> at </span><span class="refhwd">have</span></a></span><span class="neutral"> — </span><span class="def"> if you have someone with you, they are present with you</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://have#6504937708254a64972bf4d4ccdfcc9d_have_2_s4"><span class="propform">have something on/with you</span><span class="neutral"> at </span><span class="refhwd">have</span></a></span><span class="neutral"> — </span><span class="def"> to be holding something or carrying it with you</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://have#6504937708254a64972bf4d4ccdfcc9d_have_2_s24"><span class="lexunit">have (got) somebody with you</span><span class="neutral"> at </span><span class="refhwd">have</span></a></span><span class="neutral"> — </span><span class="def"> if you have someone with you, they are present with you</span></div>
 </div></div>
 </>
 have your hair cut
@@ -1843,8 +1843,8 @@ head back
 </>
 hear who
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://hear#6504937708254a64972bf4d4ccdfcc9d_hear_s3"><span class="propform">hear what/how/who etc</span><span class="neutral"> at </span><span class="refhwd">hear</span></a></span><span class="neutral"> — </span><span class="def"> to be told or find out a piece of information</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://hear#6504937708254a64972bf4d4ccdfcc9d_hear_s1"><span class="propform">hear what/who etc</span><span class="neutral"> at </span><span class="refhwd">hear</span></a></span><span class="neutral"> — </span><span class="def"> to know that a sound is being made, using your ears</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://hear#6504937708254a64972bf4d4ccdfcc9d_hear_s3"><span class="propform">hear what/how/who etc</span><span class="neutral"> at </span><span class="refhwd">hear</span></a></span><span class="neutral"> — </span><span class="def"> to be told or find out a piece of information</span></div>
 </div></div>
 </>
 hearing impaired
@@ -1882,8 +1882,8 @@ high level
 </>
 high mark
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://mark#6504937708254a64972bf4d4ccdfcc9d_mark_2_s10"><span class="lexunit">high/low mark</span><span class="neutral"> at </span><span class="refhwd">mark</span></a></span><span class="neutral"> — </span><span class="def"> approval or disapproval of something or of the way someone has done something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://mark#6504937708254a64972bf4d4ccdfcc9d_mark_2_s6"><span class="collo">good/high mark</span><span class="neutral"> at </span><span class="refhwd">mark</span></a></span><span class="neutral"> — </span><span class="def"> a letter or number given by a teacher to show how good a student's work is</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://mark#6504937708254a64972bf4d4ccdfcc9d_mark_2_s10"><span class="lexunit">high/low mark</span><span class="neutral"> at </span><span class="refhwd">mark</span></a></span><span class="neutral"> — </span><span class="def"> approval or disapproval of something or of the way someone has done something</span></div>
 </div></div>
 </>
 high pressure
@@ -1921,8 +1921,8 @@ hit the buffers
 </>
 hold aloof from
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s2"><span class="collo">hold/keep (yourself) aloof from something</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">deliberately not becoming involved in something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s1"><span class="collo">keep/hold yourself aloof (from somebody)</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">unfriendly and deliberately not talking to other people</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s2"><span class="collo">hold/keep (yourself) aloof from something</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">deliberately not becoming involved in something</span></div>
 </div></div>
 </>
 hold interest
@@ -1982,8 +1982,8 @@ ill advised to do
 </>
 import into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://import#6504937708254a64972bf4d4ccdfcc9d_import_2_s3"><span class="propform">import something from/into something</span><span class="neutral"> at </span><span class="refhwd">import</span></a></span><span class="neutral"> — </span><span class="def">to move information from one computer to another</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://import#6504937708254a64972bf4d4ccdfcc9d_import_2_s2"><span class="propform">import something to/into something</span><span class="neutral"> at </span><span class="refhwd">import</span></a></span><span class="neutral"> — </span><span class="def">to introduce something new or different in a place where it did not previously exist</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://import#6504937708254a64972bf4d4ccdfcc9d_import_2_s3"><span class="propform">import something from/into something</span><span class="neutral"> at </span><span class="refhwd">import</span></a></span><span class="neutral"> — </span><span class="def">to move information from one computer to another</span></div>
 </div></div>
 </>
 in a stable condition
@@ -1998,8 +1998,8 @@ in bounds
 </>
 in circulation
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://circulation#6504937708254a64972bf4d4ccdfcc9d_circulation_s6"><span class="lexunit">in circulation/out of circulation</span><span class="registerlab"> informal</span><span class="neutral"> at </span><span class="refhwd">circulation</span></a></span><span class="neutral"> — </span><span class="def"> when someone takes part or does not take part in social activities at a particular time</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://circulation#6504937708254a64972bf4d4ccdfcc9d_circulation_s2"><span class="propform">in/out of circulation</span><span class="neutral"> at </span><span class="refhwd">circulation</span></a></span><span class="neutral"> — </span><span class="def"> the exchange of information, money etc from one person to another in a group or society</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://circulation#6504937708254a64972bf4d4ccdfcc9d_circulation_s6"><span class="lexunit">in circulation/out of circulation</span><span class="registerlab"> informal</span><span class="neutral"> at </span><span class="refhwd">circulation</span></a></span><span class="neutral"> — </span><span class="def"> when someone takes part or does not take part in social activities at a particular time</span></div>
 </div></div>
 </>
 in control
@@ -2066,8 +2066,8 @@ in store
 </>
 in the front
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://front#6504937708254a64972bf4d4ccdfcc9d_front_1_s18"><span class="lexunit">in (the) front/up front</span><span class="neutral"> at </span><span class="refhwd">front</span></a></span><span class="neutral"> — </span><span class="def"> in the front part of a car, next to the driver or where the driver sits</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://front#6504937708254a64972bf4d4ccdfcc9d_front_1_s2"><span class="collo">at/in the front (of something)</span><span class="neutral"> at </span><span class="refhwd">front</span></a></span><span class="neutral"> — </span><span class="def"> the part of something that is furthest forward in the direction that it is facing or moving</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://front#6504937708254a64972bf4d4ccdfcc9d_front_1_s18"><span class="lexunit">in (the) front/up front</span><span class="neutral"> at </span><span class="refhwd">front</span></a></span><span class="neutral"> — </span><span class="def"> in the front part of a car, next to the driver or where the driver sits</span></div>
 </div></div>
 </>
 in the long term
@@ -2141,8 +2141,8 @@ job- seeker
 </>
 jump onto
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://jump#6504937708254a64972bf4d4ccdfcc9d_jump_1_s2"><span class="propform">jump from/out of/onto etc something</span><span class="neutral"> at </span><span class="refhwd">jump</span></a></span><span class="neutral"> — </span><span class="def"> to let yourself drop from a place that is above the ground</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://jump#6504937708254a64972bf4d4ccdfcc9d_jump_1_s1"><span class="propform">jump over/across/onto etc something</span><span class="neutral"> at </span><span class="refhwd">jump</span></a></span><span class="neutral"> — </span><span class="def"> to push yourself up into the air, or over or away from something etc, using your legs</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://jump#6504937708254a64972bf4d4ccdfcc9d_jump_1_s2"><span class="propform">jump from/out of/onto etc something</span><span class="neutral"> at </span><span class="refhwd">jump</span></a></span><span class="neutral"> — </span><span class="def"> to let yourself drop from a place that is above the ground</span></div>
 </div></div>
 </>
 jump to
@@ -2157,14 +2157,14 @@ jump up
 </>
 just the same
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://same#6504937708254a64972bf4d4ccdfcc9d_same_2_s6"><span class="lexunit">just/all the same</span><span class="neutral"> at </span><span class="refhwd">same</span></a></span><span class="neutral"> — </span><span class="def"> in spite of a particular situation, opinion etc</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://same#6504937708254a64972bf4d4ccdfcc9d_same_1_s1"><span class="collo">just/exactly the same something</span><span class="neutral"> at </span><span class="refhwd">same</span></a></span><span class="neutral"> — </span><span class="def">used to say two or more people, things, events etc are exactly like each other</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://same#6504937708254a64972bf4d4ccdfcc9d_same_2_s6"><span class="lexunit">just/all the same</span><span class="neutral"> at </span><span class="refhwd">same</span></a></span><span class="neutral"> — </span><span class="def"> in spite of a particular situation, opinion etc</span></div>
 </div></div>
 </>
 keep aloof from
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s2"><span class="collo">hold/keep (yourself) aloof from something</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">deliberately not becoming involved in something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s1"><span class="collo">keep/hold yourself aloof (from somebody)</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">unfriendly and deliberately not talking to other people</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s2"><span class="collo">hold/keep (yourself) aloof from something</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">deliberately not becoming involved in something</span></div>
 </div></div>
 </>
 keep away
@@ -2246,8 +2246,8 @@ land holding
 </>
 last for
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://last#6504937708254a64972bf4d4ccdfcc9d_last_4_s4"><span class="collo">last (somebody) for/until/to etc</span><span class="neutral"> at </span><span class="refhwd">last</span></a></span><span class="neutral"> — </span><span class="def"> to be enough for someone for a period of time</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://last#6504937708254a64972bf4d4ccdfcc9d_last_4_s1"><span class="propformprep">last for/until/through etc</span><span class="neutral"> at </span><span class="refhwd">last</span></a></span><span class="neutral"> — </span><span class="def"> to continue for a particular length of time</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://last#6504937708254a64972bf4d4ccdfcc9d_last_4_s4"><span class="collo">last (somebody) for/until/to etc</span><span class="neutral"> at </span><span class="refhwd">last</span></a></span><span class="neutral"> — </span><span class="def"> to be enough for someone for a period of time</span></div>
 </div></div>
 </>
 last post
@@ -2262,8 +2262,8 @@ last thing
 </>
 last until
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://last#6504937708254a64972bf4d4ccdfcc9d_last_4_s4"><span class="collo">last (somebody) for/until/to etc</span><span class="neutral"> at </span><span class="refhwd">last</span></a></span><span class="neutral"> — </span><span class="def"> to be enough for someone for a period of time</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://last#6504937708254a64972bf4d4ccdfcc9d_last_4_s1"><span class="propformprep">last for/until/through etc</span><span class="neutral"> at </span><span class="refhwd">last</span></a></span><span class="neutral"> — </span><span class="def"> to continue for a particular length of time</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://last#6504937708254a64972bf4d4ccdfcc9d_last_4_s4"><span class="collo">last (somebody) for/until/to etc</span><span class="neutral"> at </span><span class="refhwd">last</span></a></span><span class="neutral"> — </span><span class="def"> to be enough for someone for a period of time</span></div>
 </div></div>
 </>
 late night
@@ -2318,8 +2318,8 @@ leisure wear
 </>
 lend support to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://lend#6504937708254a64972bf4d4ccdfcc9d_lend_s12"><span class="lexunit">lend weight/support to something</span><span class="neutral"> at </span><span class="refhwd">lend</span></a></span><span class="neutral"> — </span><span class="def"> to make an opinion or belief seem more likely to be correct</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://lend#6504937708254a64972bf4d4ccdfcc9d_lend_s10"><span class="lexunit">lend (your) support (to something)</span><span class="neutral"> at </span><span class="refhwd">lend</span></a></span><span class="neutral"> — </span><span class="def"> to support or help someone</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://lend#6504937708254a64972bf4d4ccdfcc9d_lend_s12"><span class="lexunit">lend weight/support to something</span><span class="neutral"> at </span><span class="refhwd">lend</span></a></span><span class="neutral"> — </span><span class="def"> to make an opinion or belief seem more likely to be correct</span></div>
 </div></div>
 </>
 let do
@@ -2377,8 +2377,8 @@ little-known
 </>
 lodge at
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://lodge#6504937708254a64972bf4d4ccdfcc9d_lodge_1_s6"><span class="propformprep">lodge at/with etc</span><span class="neutral"> at </span><span class="refhwd">lodge</span></a></span><span class="neutral"> — </span><span class="def"> to pay to live in a room in someone's house</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://lodge#6504937708254a64972bf4d4ccdfcc9d_lodge_1_s4"><span class="propform">lodge somebody in/at something</span><span class="neutral"> at </span><span class="refhwd">lodge</span></a></span><span class="neutral"> — </span><span class="def"> to provide someone with a place to stay for a short time</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://lodge#6504937708254a64972bf4d4ccdfcc9d_lodge_1_s6"><span class="propformprep">lodge at/with etc</span><span class="neutral"> at </span><span class="refhwd">lodge</span></a></span><span class="neutral"> — </span><span class="def"> to pay to live in a room in someone's house</span></div>
 </div></div>
 </>
 long haul
@@ -2571,8 +2571,8 @@ motion of no confidence
 </>
 motion to do
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://motion#6504937708254a64972bf4d4ccdfcc9d_motion_2_s1"><span class="propform">motion (for) somebody to do something</span><span class="neutral"> at </span><span class="refhwd">motion</span></a></span><span class="neutral"> — </span><span class="def">to give someone directions or instructions by moving your hand or head</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://motion#6504937708254a64972bf4d4ccdfcc9d_motion_1_s3"><span class="propform">motion to do something/motion that</span><span class="neutral"> at </span><span class="refhwd">motion</span></a></span><span class="neutral"> — </span><span class="def"> a proposal that is made formally at a meeting, and then is usually decided on by voting</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://motion#6504937708254a64972bf4d4ccdfcc9d_motion_2_s1"><span class="propform">motion (for) somebody to do something</span><span class="neutral"> at </span><span class="refhwd">motion</span></a></span><span class="neutral"> — </span><span class="def">to give someone directions or instructions by moving your hand or head</span></div>
 </div></div>
 </>
 mount a challenge
@@ -2589,33 +2589,33 @@ move against
 </>
 move away from
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s10"><span class="propformprep">move away from/off/to etc</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to start talking or writing about a different subject</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s3"><span class="propformprep">move towards/away from</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to change from one opinion or way of thinking to another</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s10"><span class="propformprep">move away from/off/to etc</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to start talking or writing about a different subject</span></div>
 </div></div>
 </>
 move from
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s2"><span class="propformprep">move to/into/from</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> if a person or company moves, or if you move them, they go to live or work in a different place</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s6"><span class="propform">move somebody to/into/from something</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to change to a different job, class etc, or to make someone change to a different job, class etc</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_2_s3"><span class="propformprep">move towards/from/against/to</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> a change, especially one which improves a situation</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s9"><span class="propform">move something to/from something</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to change the time or order of something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_2_s3"><span class="propformprep">move towards/from/against/to</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> a change, especially one which improves a situation</span></div>
 </div></div>
 </>
 move quickly
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s5"><span class="collo">move fast/quickly/swiftly</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to start taking action, especially in order to achieve something or deal with a problem</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s1"><span class="collo">move quickly/slowly/steadily etc</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to change from one place or position to another, or to make something do this</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s5"><span class="collo">move fast/quickly/swiftly</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to start taking action, especially in order to achieve something or deal with a problem</span></div>
 </div></div>
 </>
 move to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s10"><span class="propformprep">move away from/off/to etc</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to start talking or writing about a different subject</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s1"><span class="propformprep">move away/out/to/towards etc</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to change from one place or position to another, or to make something do this</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s2"><span class="propformprep">move to/into/from</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> if a person or company moves, or if you move them, they go to live or work in a different place</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_2_s3"><span class="propformprep">move towards/from/against/to</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> a change, especially one which improves a situation</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s9"><span class="propform">move something to/from something</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to change the time or order of something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s2"><span class="propform">move somebody to/into/from etc something</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> if a person or company moves, or if you move them, they go to live or work in a different place</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s6"><span class="propform">move somebody to/into/from something</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to change to a different job, class etc, or to make someone change to a different job, class etc</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s9"><span class="propform">move something to/from something</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to change the time or order of something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_1_s10"><span class="propformprep">move away from/off/to etc</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> to start talking or writing about a different subject</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://move#6504937708254a64972bf4d4ccdfcc9d_move_2_s3"><span class="propformprep">move towards/from/against/to</span><span class="neutral"> at </span><span class="refhwd">move</span></a></span><span class="neutral"> — </span><span class="def"> a change, especially one which improves a situation</span></div>
 </div></div>
 </>
 move towards
@@ -2655,14 +2655,14 @@ my word
 </>
 news about
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://news#6504937708254a64972bf4d4ccdfcc9d_news_s2"><span class="propformprep">news about/on/of</span><span class="neutral"> at </span><span class="refhwd">news</span></a></span><span class="neutral"> — </span><span class="def">reports of recent events in the newspapers or on the radio or television</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://news#6504937708254a64972bf4d4ccdfcc9d_news_s1"><span class="propformprep">news of/about</span><span class="neutral"> at </span><span class="refhwd">news</span></a></span><span class="neutral"> — </span><span class="def">information about something that has happened recently</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://news#6504937708254a64972bf4d4ccdfcc9d_news_s2"><span class="propformprep">news about/on/of</span><span class="neutral"> at </span><span class="refhwd">news</span></a></span><span class="neutral"> — </span><span class="def">reports of recent events in the newspapers or on the radio or television</span></div>
 </div></div>
 </>
 news of
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://news#6504937708254a64972bf4d4ccdfcc9d_news_s2"><span class="propformprep">news about/on/of</span><span class="neutral"> at </span><span class="refhwd">news</span></a></span><span class="neutral"> — </span><span class="def">reports of recent events in the newspapers or on the radio or television</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://news#6504937708254a64972bf4d4ccdfcc9d_news_s1"><span class="propformprep">news of/about</span><span class="neutral"> at </span><span class="refhwd">news</span></a></span><span class="neutral"> — </span><span class="def">information about something that has happened recently</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://news#6504937708254a64972bf4d4ccdfcc9d_news_s2"><span class="propformprep">news about/on/of</span><span class="neutral"> at </span><span class="refhwd">news</span></a></span><span class="neutral"> — </span><span class="def">reports of recent events in the newspapers or on the radio or television</span></div>
 </div></div>
 </>
 next year
@@ -2840,8 +2840,8 @@ other half
 </>
 out of circulation
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://circulation#6504937708254a64972bf4d4ccdfcc9d_circulation_s6"><span class="lexunit">in circulation/out of circulation</span><span class="registerlab"> informal</span><span class="neutral"> at </span><span class="refhwd">circulation</span></a></span><span class="neutral"> — </span><span class="def"> when someone takes part or does not take part in social activities at a particular time</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://circulation#6504937708254a64972bf4d4ccdfcc9d_circulation_s2"><span class="propform">in/out of circulation</span><span class="neutral"> at </span><span class="refhwd">circulation</span></a></span><span class="neutral"> — </span><span class="def"> the exchange of information, money etc from one person to another in a group or society</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://circulation#6504937708254a64972bf4d4ccdfcc9d_circulation_s6"><span class="lexunit">in circulation/out of circulation</span><span class="registerlab"> informal</span><span class="neutral"> at </span><span class="refhwd">circulation</span></a></span><span class="neutral"> — </span><span class="def"> when someone takes part or does not take part in social activities at a particular time</span></div>
 </div></div>
 </>
 out of order
@@ -2857,8 +2857,8 @@ over and over again
 </>
 pack into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pack#6504937708254a64972bf4d4ccdfcc9d_pack_1_s3"><span class="propformprep">pack into/in/onto</span><span class="neutral"> at </span><span class="refhwd">pack</span></a></span><span class="neutral"> — </span><span class="def"> to go in large numbers into a space, or to make people or animals do this, until the space is too full</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pack#6504937708254a64972bf4d4ccdfcc9d_pack_1_s2"><span class="propform">pack something in/into something</span><span class="neutral"> at </span><span class="refhwd">pack</span></a></span><span class="neutral"> — </span><span class="def"> to put something into a box or other container, so that it can be moved, sold, or stored</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pack#6504937708254a64972bf4d4ccdfcc9d_pack_1_s3"><span class="propformprep">pack into/in/onto</span><span class="neutral"> at </span><span class="refhwd">pack</span></a></span><span class="neutral"> — </span><span class="def"> to go in large numbers into a space, or to make people or animals do this, until the space is too full</span></div>
 </div></div>
 </>
 paint a picture
@@ -2901,8 +2901,8 @@ pay a call
 </>
 peep into
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://peep#6504937708254a64972bf4d4ccdfcc9d_peep_2_s1"><span class="propformprep">peep at/into</span><span class="neutral"> at </span><span class="refhwd">peep</span></a></span><span class="neutral"> — </span><span class="def">a quick or secret look at something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://peep#6504937708254a64972bf4d4ccdfcc9d_peep_1_s1"><span class="propformprep">peep into/through/out etc</span><span class="neutral"> at </span><span class="refhwd">peep</span></a></span><span class="neutral"> — </span><span class="def"> to look at something quickly and secretly, especially through a hole or opening</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://peep#6504937708254a64972bf4d4ccdfcc9d_peep_2_s1"><span class="propformprep">peep at/into</span><span class="neutral"> at </span><span class="refhwd">peep</span></a></span><span class="neutral"> — </span><span class="def">a quick or secret look at something</span></div>
 </div></div>
 </>
 perform a function
@@ -2941,14 +2941,14 @@ pitch camp
 </>
 play a part
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://play#6504937708254a64972bf4d4ccdfcc9d_play_1_s7"><span class="lexunit">play a part/role</span><span class="neutral"> at </span><span class="refhwd">play</span></a></span><span class="neutral"> — </span><span class="def"> to have an effect or influence on something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://play#6504937708254a64972bf4d4ccdfcc9d_play_1_s5"><span class="collo">play a role/part/character etc</span><span class="neutral"> at </span><span class="refhwd">play</span></a></span><span class="neutral"> — </span><span class="def"> to perform the actions and say the words of a particular character in a theatre performance, film etc</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://play#6504937708254a64972bf4d4ccdfcc9d_play_1_s7"><span class="lexunit">play a part/role</span><span class="neutral"> at </span><span class="refhwd">play</span></a></span><span class="neutral"> — </span><span class="def"> to have an effect or influence on something</span></div>
 </div></div>
 </>
 play a role
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://play#6504937708254a64972bf4d4ccdfcc9d_play_1_s7"><span class="lexunit">play a part/role</span><span class="neutral"> at </span><span class="refhwd">play</span></a></span><span class="neutral"> — </span><span class="def"> to have an effect or influence on something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://play#6504937708254a64972bf4d4ccdfcc9d_play_1_s5"><span class="collo">play a role/part/character etc</span><span class="neutral"> at </span><span class="refhwd">play</span></a></span><span class="neutral"> — </span><span class="def"> to perform the actions and say the words of a particular character in a theatre performance, film etc</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://play#6504937708254a64972bf4d4ccdfcc9d_play_1_s7"><span class="lexunit">play a part/role</span><span class="neutral"> at </span><span class="refhwd">play</span></a></span><span class="neutral"> — </span><span class="def"> to have an effect or influence on something</span></div>
 </div></div>
 </>
 play about
@@ -2978,14 +2978,14 @@ play school
 </>
 plod along
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://plod#6504937708254a64972bf4d4ccdfcc9d_plod_s3"><span class="entryhead"><span class="phrvbhwd">plod on/along</span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">plod</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://plod#6504937708254a64972bf4d4ccdfcc9d_plod_s1"><span class="propformprep">plod on/along/back</span><span class="neutral"> at </span><span class="refhwd">plod</span></a></span><span class="neutral"> — </span><span class="def"> to walk along slowly, especially when this is difficult</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://plod#6504937708254a64972bf4d4ccdfcc9d_plod_s3"><span class="entryhead"><span class="phrvbhwd">plod on/along</span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">plod</span></a></span></div>
 </div></div>
 </>
 plod on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://plod#6504937708254a64972bf4d4ccdfcc9d_plod_s3"><span class="entryhead"><span class="phrvbhwd">plod on/along</span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">plod</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://plod#6504937708254a64972bf4d4ccdfcc9d_plod_s1"><span class="propformprep">plod on/along/back</span><span class="neutral"> at </span><span class="refhwd">plod</span></a></span><span class="neutral"> — </span><span class="def"> to walk along slowly, especially when this is difficult</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://plod#6504937708254a64972bf4d4ccdfcc9d_plod_s3"><span class="entryhead"><span class="phrvbhwd">plod on/along</span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">plod</span></a></span></div>
 </div></div>
 </>
 pluck from
@@ -3051,8 +3051,8 @@ positive response
 </>
 pour down
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pour#6504937708254a64972bf4d4ccdfcc9d_pour_s2"><span class="propformprep">pour from/down/out</span><span class="neutral"> at </span><span class="refhwd">pour</span></a></span><span class="neutral"> — </span><span class="def"> if a lot of liquid or smoke pours out, it comes out from somewhere in very large amounts</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pour#6504937708254a64972bf4d4ccdfcc9d_pour_s1"><span class="propform">pour something into/out/down etc (something)</span><span class="neutral"> at </span><span class="refhwd">pour</span></a></span><span class="neutral"> — </span><span class="def"> to make a liquid or other substance flow out of or into a container by holding it at an angle</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pour#6504937708254a64972bf4d4ccdfcc9d_pour_s2"><span class="propformprep">pour from/down/out</span><span class="neutral"> at </span><span class="refhwd">pour</span></a></span><span class="neutral"> — </span><span class="def"> if a lot of liquid or smoke pours out, it comes out from somewhere in very large amounts</span></div>
 </div></div>
 </>
 pour from
@@ -3063,8 +3063,8 @@ pour from
 </>
 pour out of
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pour#6504937708254a64972bf4d4ccdfcc9d_pour_s6"><span class="propformprep">pour into/out of</span><span class="neutral"> at </span><span class="refhwd">pour</span></a></span><span class="neutral"> — </span><span class="def"> if light is pouring into or out of a place, a lot of light is coming in or out</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pour#6504937708254a64972bf4d4ccdfcc9d_pour_s5"><span class="propformprep">pour into/out of/from etc</span><span class="neutral"> at </span><span class="refhwd">pour</span></a></span><span class="neutral"> — </span><span class="def"> if a lot of people or things pour into or out of a place, a lot of them arrive or leave at the same time</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pour#6504937708254a64972bf4d4ccdfcc9d_pour_s6"><span class="propformprep">pour into/out of</span><span class="neutral"> at </span><span class="refhwd">pour</span></a></span><span class="neutral"> — </span><span class="def"> if light is pouring into or out of a place, a lot of light is coming in or out</span></div>
 </div></div>
 </>
 preach the gospel
@@ -3085,8 +3085,8 @@ present a challenge to
 </>
 pretend to be
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pretend#6504937708254a64972bf4d4ccdfcc9d_pretend_1_s2"><span class="propform">pretend to do/be something</span><span class="neutral"> at </span><span class="refhwd">pretend</span></a></span><span class="neutral"> — </span><span class="def"> to claim that something is true, when it is not</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pretend#6504937708254a64972bf4d4ccdfcc9d_pretend_1_s1"><span class="propform">pretend to do something</span><span class="neutral"> at </span><span class="refhwd">pretend</span></a></span><span class="neutral"> — </span><span class="def"> to behave as if something is true when in fact you know it is not, in order to deceive people or for fun</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pretend#6504937708254a64972bf4d4ccdfcc9d_pretend_1_s2"><span class="propform">pretend to do/be something</span><span class="neutral"> at </span><span class="refhwd">pretend</span></a></span><span class="neutral"> — </span><span class="def"> to claim that something is true, when it is not</span></div>
 </div></div>
 </>
 print out
@@ -3132,14 +3132,14 @@ pull into
 </>
 pump out of
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pump#6504937708254a64972bf4d4ccdfcc9d_pump_2_s5"><span class="propformprep">pump from/out of</span><span class="neutral"> at </span><span class="refhwd">pump</span></a></span><span class="neutral"> — </span><span class="def"> if a liquid pumps from somewhere, it comes out suddenly in small amounts</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pump#6504937708254a64972bf4d4ccdfcc9d_pump_2_s1"><span class="propform">pump something into/out of/through something</span><span class="neutral"> at </span><span class="refhwd">pump</span></a></span><span class="neutral"> — </span><span class="def"> to make liquid or gas move in a particular direction, using a pump</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://pump#6504937708254a64972bf4d4ccdfcc9d_pump_2_s5"><span class="propformprep">pump from/out of</span><span class="neutral"> at </span><span class="refhwd">pump</span></a></span><span class="neutral"> — </span><span class="def"> if a liquid pumps from somewhere, it comes out suddenly in small amounts</span></div>
 </div></div>
 </>
 punch on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://punch#6504937708254a64972bf4d4ccdfcc9d_punch_2_s1"><span class="propformprep">punch in/on</span><span class="neutral"> at </span><span class="refhwd">punch</span></a></span><span class="neutral"> — </span><span class="def"> a quick strong hit made with your <span class="nondv"><span class="refhwd">fist</span><span class="gloss"><span class="neutral"> (=</span>closed hand<span class="neutral">)</span></span></span></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://punch#6504937708254a64972bf4d4ccdfcc9d_punch_1_s1"><span class="propform">punch somebody on/in something</span><span class="neutral"> at </span><span class="refhwd">punch</span></a></span><span class="neutral"> — </span><span class="def"> to hit someone or something hard with your <span class="nondv"><span class="refhwd">fist</span><span class="gloss"><span class="neutral"> (=</span>closed hand<span class="neutral">)</span></span></span></span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://punch#6504937708254a64972bf4d4ccdfcc9d_punch_2_s1"><span class="propformprep">punch in/on</span><span class="neutral"> at </span><span class="refhwd">punch</span></a></span><span class="neutral"> — </span><span class="def"> a quick strong hit made with your <span class="nondv"><span class="refhwd">fist</span><span class="gloss"><span class="neutral"> (=</span>closed hand<span class="neutral">)</span></span></span></span></div>
 </div></div>
 </>
 purple with rage
@@ -3261,8 +3261,8 @@ relieve the monotony
 </>
 remain aloof
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s2"><span class="collo">remain/stand aloof (from something)</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">deliberately not becoming involved in something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s1"><span class="collo">remain/stay aloof (from somebody)</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">unfriendly and deliberately not talking to other people</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://aloof#6504937708254a64972bf4d4ccdfcc9d_aloof_s2"><span class="collo">remain/stand aloof (from something)</span><span class="neutral"> at </span><span class="refhwd">aloof</span></a></span><span class="neutral"> — </span><span class="def">deliberately not becoming involved in something</span></div>
 </div></div>
 </>
 remarkable feat
@@ -3328,8 +3328,8 @@ right of centre
 </>
 rip to pieces
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://piece#6504937708254a64972bf4d4ccdfcc9d_piece_1_s13"><span class="lexunit">pull/rip/tear somebody/something to pieces</span><span class="neutral"> at </span><span class="refhwd">piece</span></a></span><span class="neutral"> — </span><span class="def"> to criticize someone or their ideas very severely</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://piece#6504937708254a64972bf4d4ccdfcc9d_piece_1_s11"><span class="lexunit">smash/rip/tear something to pieces</span><span class="neutral"> at </span><span class="refhwd">piece</span></a></span><span class="neutral"> — </span><span class="def"> to damage something badly by breaking it into many parts</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://piece#6504937708254a64972bf4d4ccdfcc9d_piece_1_s13"><span class="lexunit">pull/rip/tear somebody/something to pieces</span><span class="neutral"> at </span><span class="refhwd">piece</span></a></span><span class="neutral"> — </span><span class="def"> to criticize someone or their ideas very severely</span></div>
 </div></div>
 </>
 rise from the dead
@@ -3516,8 +3516,8 @@ seat on
 </>
 second half
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://half#6504937708254a64972bf4d4ccdfcc9d_half_2_s2"><span class="collo">first/second half</span><span class="neutral"> at </span><span class="refhwd">half</span></a></span><span class="neutral"> — </span><span class="def"> one of the two parts into which a sports event is divided</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://half#6504937708254a64972bf4d4ccdfcc9d_half_2_s1"><span class="collo">first/second/other half (of something)</span><span class="neutral"> at </span><span class="refhwd">half</span></a></span><span class="neutral"> — </span><span class="def"> one of two equal parts of something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://half#6504937708254a64972bf4d4ccdfcc9d_half_2_s2"><span class="collo">first/second half</span><span class="neutral"> at </span><span class="refhwd">half</span></a></span><span class="neutral"> — </span><span class="def"> one of the two parts into which a sports event is divided</span></div>
 </div></div>
 </>
 second hand
@@ -3550,20 +3550,20 @@ seemingly oblivious
 </>
 sell for $50
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s2"><span class="collo">sell at/for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span> <span class="gloss"><span class="neutral"> (=</span>be offered for sale at £100/$50/30p etc<span class="neutral">)</span></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s1"><span class="collo">sell something for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span><span class="neutral"> — </span><span class="def"> to give something to someone in exchange for money</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s2"><span class="collo">sell at/for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span> <span class="gloss"><span class="neutral"> (=</span>be offered for sale at £100/$50/30p etc<span class="neutral">)</span></span></div>
 </div></div>
 </>
 sell for 30p
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s2"><span class="collo">sell at/for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span> <span class="gloss"><span class="neutral"> (=</span>be offered for sale at £100/$50/30p etc<span class="neutral">)</span></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s1"><span class="collo">sell something for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span><span class="neutral"> — </span><span class="def"> to give something to someone in exchange for money</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s2"><span class="collo">sell at/for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span> <span class="gloss"><span class="neutral"> (=</span>be offered for sale at £100/$50/30p etc<span class="neutral">)</span></span></div>
 </div></div>
 </>
 sell for £100
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s2"><span class="collo">sell at/for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span> <span class="gloss"><span class="neutral"> (=</span>be offered for sale at £100/$50/30p etc<span class="neutral">)</span></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s1"><span class="collo">sell something for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span><span class="neutral"> — </span><span class="def"> to give something to someone in exchange for money</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sell#6504937708254a64972bf4d4ccdfcc9d_sell_1_s2"><span class="collo">sell at/for £100/$50/30p etc</span><span class="neutral"> at </span><span class="refhwd">sell</span></a></span> <span class="gloss"><span class="neutral"> (=</span>be offered for sale at £100/$50/30p etc<span class="neutral">)</span></span></div>
 </div></div>
 </>
 send a signal
@@ -3575,8 +3575,8 @@ send a signal
 </>
 send back
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://send#6504937708254a64972bf4d4ccdfcc9d_send_s3"><span class="propform">send somebody back/away/over/home etc</span><span class="neutral"> at </span><span class="refhwd">send</span></a></span><span class="neutral"> — </span><span class="def"> to ask or tell someone to go somewhere, especially so that they can do something for you there</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://send#6504937708254a64972bf4d4ccdfcc9d_send_s1"><span class="propform">send something back/up/over etc</span><span class="neutral"> at </span><span class="refhwd">send</span></a></span><span class="neutral"> — </span><span class="def"> to arrange for something to go or be taken to another place, especially by post</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://send#6504937708254a64972bf4d4ccdfcc9d_send_s3"><span class="propform">send somebody back/away/over/home etc</span><span class="neutral"> at </span><span class="refhwd">send</span></a></span><span class="neutral"> — </span><span class="def"> to ask or tell someone to go somewhere, especially so that they can do something for you there</span></div>
 </div></div>
 </>
 services
@@ -3591,8 +3591,8 @@ set a trap
 </>
 set against
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://set#6504937708254a64972bf4d4ccdfcc9d_set_3_s6"><span class="lexunit">set on/upon/against (doing) something</span><span class="neutral"> at </span><span class="refhwd">set</span></a></span><span class="neutral"> — </span><span class="def"> determined about something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://set#6504937708254a64972bf4d4ccdfcc9d_set_1_s40"><span class="lexunit">set yourself against (doing) something</span><span class="neutral"> at </span><span class="refhwd">set</span></a></span><span class="neutral"> — </span><span class="def"> to decide that you are opposed to doing or having something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://set#6504937708254a64972bf4d4ccdfcc9d_set_3_s6"><span class="lexunit">set on/upon/against (doing) something</span><span class="neutral"> at </span><span class="refhwd">set</span></a></span><span class="neutral"> — </span><span class="def"> determined about something</span></div>
 </div></div>
 </>
 set against doing
@@ -3602,8 +3602,8 @@ set against doing
 </>
 set on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://set#6504937708254a64972bf4d4ccdfcc9d_set_3_s6"><span class="lexunit">set on/upon/against (doing) something</span><span class="neutral"> at </span><span class="refhwd">set</span></a></span><span class="neutral"> — </span><span class="def"> determined about something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://set#6504937708254a64972bf4d4ccdfcc9d_set_1_s1"><span class="propform">set something (down) on something</span><span class="neutral"> at </span><span class="refhwd">set</span></a></span><span class="neutral"> — </span><span class="def"> to carefully put something down somewhere</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://set#6504937708254a64972bf4d4ccdfcc9d_set_3_s6"><span class="lexunit">set on/upon/against (doing) something</span><span class="neutral"> at </span><span class="refhwd">set</span></a></span><span class="neutral"> — </span><span class="def"> determined about something</span></div>
 </div></div>
 </>
 set the tone
@@ -3642,20 +3642,20 @@ shed light on
 </>
 shift from
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shift#6504937708254a64972bf4d4ccdfcc9d_shift_2_s1"><span class="propformprep">shift from/to</span><span class="neutral"> at </span><span class="refhwd">shift</span></a></span><span class="neutral"> — </span><span class="def">a change in the way people think about something, in the way something is done etc</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shift#6504937708254a64972bf4d4ccdfcc9d_shift_1_s2"><span class="propform">shift something away/onto/from etc</span><span class="neutral"> at </span><span class="refhwd">shift</span></a></span><span class="neutral"> — </span><span class="def"> to change a situation, discussion etc by giving special attention to one idea or subject instead of to a previous one</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shift#6504937708254a64972bf4d4ccdfcc9d_shift_2_s1"><span class="propformprep">shift from/to</span><span class="neutral"> at </span><span class="refhwd">shift</span></a></span><span class="neutral"> — </span><span class="def">a change in the way people think about something, in the way something is done etc</span></div>
 </div></div>
 </>
 shine at
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shine#6504937708254a64972bf4d4ccdfcc9d_shine_1_s6"><span class="propformprep">shine at/in</span><span class="neutral"> at </span><span class="refhwd">shine</span></a></span><span class="neutral"> — </span><span class="def"> to be very good at something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shine#6504937708254a64972bf4d4ccdfcc9d_shine_1_s2"><span class="propform">shine something on/at/around etc something</span><span class="neutral"> at </span><span class="refhwd">shine</span></a></span><span class="neutral"> — </span><span class="def"> if you shine a light somewhere, you point it in that direction</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shine#6504937708254a64972bf4d4ccdfcc9d_shine_1_s6"><span class="propformprep">shine at/in</span><span class="neutral"> at </span><span class="refhwd">shine</span></a></span><span class="neutral"> — </span><span class="def"> to be very good at something</span></div>
 </div></div>
 </>
 shine in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shine#6504937708254a64972bf4d4ccdfcc9d_shine_1_s6"><span class="propformprep">shine at/in</span><span class="neutral"> at </span><span class="refhwd">shine</span></a></span><span class="neutral"> — </span><span class="def"> to be very good at something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shine#6504937708254a64972bf4d4ccdfcc9d_shine_1_s1"><span class="propformprep">shine in/on</span><span class="neutral"> at </span><span class="refhwd">shine</span></a></span><span class="neutral"> — </span><span class="def"> to produce bright light</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shine#6504937708254a64972bf4d4ccdfcc9d_shine_1_s6"><span class="propformprep">shine at/in</span><span class="neutral"> at </span><span class="refhwd">shine</span></a></span><span class="neutral"> — </span><span class="def"> to be very good at something</span></div>
 </div></div>
 </>
 shine on
@@ -3666,8 +3666,8 @@ shine on
 </>
 ship out
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://ship#6504937708254a64972bf4d4ccdfcc9d_ship_2_s3"><span class="propform">ship somebody off/out etc</span><span class="neutral"> at </span><span class="refhwd">ship</span></a></span><span class="neutral"> — </span><span class="def"> to order someone to go somewhere</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://ship#6504937708254a64972bf4d4ccdfcc9d_ship_2_s1"><span class="propform">ship something out/to/over etc</span><span class="neutral"> at </span><span class="refhwd">ship</span></a></span><span class="neutral"> — </span><span class="def"> to send goods somewhere by ship, plane, truck etc</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://ship#6504937708254a64972bf4d4ccdfcc9d_ship_2_s3"><span class="propform">ship somebody off/out etc</span><span class="neutral"> at </span><span class="refhwd">ship</span></a></span><span class="neutral"> — </span><span class="def"> to order someone to go somewhere</span></div>
 </div></div>
 </>
 shoe maker
@@ -3699,14 +3699,14 @@ shout out
 </>
 shower on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shower#6504937708254a64972bf4d4ccdfcc9d_shower_2_s3"><span class="propform">shower something on/over something</span><span class="neutral"> at </span><span class="refhwd">shower</span></a></span><span class="neutral"> — </span><span class="def"> to scatter a lot of things onto a person or place, or to be scattered in this way</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shower#6504937708254a64972bf4d4ccdfcc9d_shower_2_s2"><span class="propform">shower something on/upon somebody</span><span class="neutral"> at </span><span class="refhwd">shower</span></a></span><span class="neutral"> — </span><span class="def"> to give someone a lot of things</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shower#6504937708254a64972bf4d4ccdfcc9d_shower_2_s3"><span class="propform">shower something on/over something</span><span class="neutral"> at </span><span class="refhwd">shower</span></a></span><span class="neutral"> — </span><span class="def"> to scatter a lot of things onto a person or place, or to be scattered in this way</span></div>
 </div></div>
 </>
 shower upon
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shower#6504937708254a64972bf4d4ccdfcc9d_shower_2_s3"><span class="propformprep">shower down/over/upon</span><span class="neutral"> at </span><span class="refhwd">shower</span></a></span><span class="neutral"> — </span><span class="def"> to scatter a lot of things onto a person or place, or to be scattered in this way</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shower#6504937708254a64972bf4d4ccdfcc9d_shower_2_s2"><span class="propform">shower something on/upon somebody</span><span class="neutral"> at </span><span class="refhwd">shower</span></a></span><span class="neutral"> — </span><span class="def"> to give someone a lot of things</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://shower#6504937708254a64972bf4d4ccdfcc9d_shower_2_s3"><span class="propformprep">shower down/over/upon</span><span class="neutral"> at </span><span class="refhwd">shower</span></a></span><span class="neutral"> — </span><span class="def"> to scatter a lot of things onto a person or place, or to be scattered in this way</span></div>
 </div></div>
 </>
 shut the door on
@@ -3717,8 +3717,8 @@ shut the door on
 </>
 sign for somebody to do
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sign#6504937708254a64972bf4d4ccdfcc9d_sign_2_s11"><span class="propform">sign for somebody to do something</span><span class="neutral"> at </span><span class="refhwd">sign</span></a></span><span class="neutral"> — </span><span class="def"> to try to tell someone something or ask them to do something by using signs and movements</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sign#6504937708254a64972bf4d4ccdfcc9d_sign_1_s3"><span class="propform">sign (for somebody) to do something</span><span class="neutral"> at </span><span class="refhwd">sign</span></a></span><span class="neutral"> — </span><span class="def"> a movement, sound etc that you make in order to tell someone something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://sign#6504937708254a64972bf4d4ccdfcc9d_sign_2_s11"><span class="propform">sign for somebody to do something</span><span class="neutral"> at </span><span class="refhwd">sign</span></a></span><span class="neutral"> — </span><span class="def"> to try to tell someone something or ask them to do something by using signs and movements</span></div>
 </div></div>
 </>
 signal to do
@@ -3773,8 +3773,8 @@ skip out
 </>
 slam against
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://slam#6504937708254a64972bf4d4ccdfcc9d_slam_1_s3"><span class="propformprep">slam into/against etc</span><span class="neutral"> at </span><span class="refhwd">slam</span></a></span><span class="neutral"> — </span><span class="def"> to hit or attack someone or something with a lot of force</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://slam#6504937708254a64972bf4d4ccdfcc9d_slam_1_s2"><span class="propform">slam something down/against/onto</span><span class="neutral"> at </span><span class="refhwd">slam</span></a></span><span class="neutral"> — </span><span class="def"> to put something on or against a surface with a fast violent movement</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://slam#6504937708254a64972bf4d4ccdfcc9d_slam_1_s3"><span class="propformprep">slam into/against etc</span><span class="neutral"> at </span><span class="refhwd">slam</span></a></span><span class="neutral"> — </span><span class="def"> to hit or attack someone or something with a lot of force</span></div>
 </div></div>
 </>
 slice into
@@ -3862,8 +3862,8 @@ sorry for
 </>
 speculate on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://speculate#6504937708254a64972bf4d4ccdfcc9d_speculate_s2"><span class="propformprep">speculate in/on</span><span class="neutral"> at </span><span class="refhwd">speculate</span></a></span><span class="neutral"> — </span><span class="def"> to buy goods, property,<span class="nondv"> <span class="refhwd">share</span><span class="suffix">s</span></span> in a company etc, hoping that you will make a large profit when you sell them</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://speculate#6504937708254a64972bf4d4ccdfcc9d_speculate_s1"><span class="propform">speculate on/about (why/what etc)</span><span class="neutral"> at </span><span class="refhwd">speculate</span></a></span><span class="neutral"> — </span><span class="def"> to guess about the possible causes or effects of something, without knowing all the facts or details</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://speculate#6504937708254a64972bf4d4ccdfcc9d_speculate_s2"><span class="propformprep">speculate in/on</span><span class="neutral"> at </span><span class="refhwd">speculate</span></a></span><span class="neutral"> — </span><span class="def"> to buy goods, property,<span class="nondv"> <span class="refhwd">share</span><span class="suffix">s</span></span> in a company etc, hoping that you will make a large profit when you sell them</span></div>
 </div></div>
 </>
 spell checker
@@ -3908,14 +3908,14 @@ spray on
 </>
 spread across
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s9"><span class="propformprep">spread over/across</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> if an expression spreads over someone's face, it slowly appears on their face</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s3"><span class="propform">spread something over/across/on something</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> to open something out or arrange a group of things so that they cover a flat surface</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s9"><span class="propformprep">spread over/across</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> if an expression spreads over someone's face, it slowly appears on their face</span></div>
 </div></div>
 </>
 spread on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s5"><span class="propform">spread something on/over something</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> to put a soft substance over a surface, or to be soft enough to be put over a surface</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s3"><span class="propform">spread something over/across/on something</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> to open something out or arrange a group of things so that they cover a flat surface</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s5"><span class="propform">spread something on/over something</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> to put a soft substance over a surface, or to be soft enough to be put over a surface</span></div>
 </div></div>
 </>
 spread the gospel
@@ -3926,8 +3926,8 @@ spread the gospel
 </>
 spread to
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s2"><span class="propformprep">spread to/through/over etc</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> to become known about or used by more and more people</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s1"><span class="propform">spread (from something) to something</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> if something spreads or is spread, it becomes larger or moves so that it affects more people or a larger area</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://spread#6504937708254a64972bf4d4ccdfcc9d_spread_1_s2"><span class="propformprep">spread to/through/over etc</span><span class="neutral"> at </span><span class="refhwd">spread</span></a></span><span class="neutral"> — </span><span class="def"> to become known about or used by more and more people</span></div>
 </div></div>
 </>
 spur to
@@ -3959,14 +3959,14 @@ stand on
 </>
 start at
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://start#6504937708254a64972bf4d4ccdfcc9d_start_1_s10"><span class="propformprep">start at/from</span><span class="neutral"> at </span><span class="refhwd">start</span></a></span><span class="neutral"> — </span><span class="def"> if prices, amounts, or rates start at or from a particular number, that is the lowest number at which you can get or buy something</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://start#6504937708254a64972bf4d4ccdfcc9d_start_1_s9"><span class="propformprep">start in/at</span><span class="neutral"> at </span><span class="refhwd">start</span></a></span><span class="neutral"> — </span><span class="def"> if a river, road, path etc starts somewhere, it begins in that place</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://start#6504937708254a64972bf4d4ccdfcc9d_start_1_s10"><span class="propformprep">start at/from</span><span class="neutral"> at </span><span class="refhwd">start</span></a></span><span class="neutral"> — </span><span class="def"> if prices, amounts, or rates start at or from a particular number, that is the lowest number at which you can get or buy something</span></div>
 </div></div>
 </>
 stay after
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stay#6504937708254a64972bf4d4ccdfcc9d_stay_1_s9"><span class="lexunit">stay after (school)</span><span class="neutral"> at </span><span class="refhwd">stay</span></a></span><span class="neutral"> — </span><span class="def"> to remain at school after the day's classes are finished, often as a punishment</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stay#6504937708254a64972bf4d4ccdfcc9d_stay_1_s1"><span class="propformprep">stay behind/after</span><span class="neutral"> at </span><span class="refhwd">stay</span></a></span><span class="neutral"> — </span><span class="def"> to remain in a place rather than leave</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stay#6504937708254a64972bf4d4ccdfcc9d_stay_1_s9"><span class="lexunit">stay after (school)</span><span class="neutral"> at </span><span class="refhwd">stay</span></a></span><span class="neutral"> — </span><span class="def"> to remain at school after the day's classes are finished, often as a punishment</span></div>
 </div></div>
 </>
 stay at
@@ -3994,8 +3994,8 @@ steer clear of
 </>
 steer through
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://steer#6504937708254a64972bf4d4ccdfcc9d_steer_1_s3"><span class="propform">steer something through/to etc something</span><span class="neutral"> at </span><span class="refhwd">steer</span></a></span><span class="neutral"> — </span><span class="def"> to be in charge of an organization, team etc and make decisions that help it to be successful, especially during a difficult time</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://steer#6504937708254a64972bf4d4ccdfcc9d_steer_1_s2"><span class="propform">steer somebody towards/away from/through etc something</span><span class="neutral"> at </span><span class="refhwd">steer</span></a></span><span class="neutral"> — </span><span class="def"> to guide someone's behaviour or the way a situation develops</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://steer#6504937708254a64972bf4d4ccdfcc9d_steer_1_s3"><span class="propform">steer something through/to etc something</span><span class="neutral"> at </span><span class="refhwd">steer</span></a></span><span class="neutral"> — </span><span class="def"> to be in charge of an organization, team etc and make decisions that help it to be successful, especially during a difficult time</span></div>
 </div></div>
 </>
 steer to
@@ -4029,8 +4029,8 @@ step in
 </>
 stick in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stick#6504937708254a64972bf4d4ccdfcc9d_stick_1_s2"><span class="propform">stick (something) in/into/through something</span><span class="neutral"> at </span><span class="refhwd">stick</span></a></span><span class="neutral"> — </span><span class="def"> if a pointed object sticks into something, or if you stick it there, it is pushed into it</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stick#6504937708254a64972bf4d4ccdfcc9d_stick_1_s1"><span class="propform">stick something on/to/in etc something</span><span class="neutral"> at </span><span class="refhwd">stick</span></a></span><span class="neutral"> — </span><span class="def"> to attach something to something else using a substance, or to become attached to a surface</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stick#6504937708254a64972bf4d4ccdfcc9d_stick_1_s2"><span class="propform">stick (something) in/into/through something</span><span class="neutral"> at </span><span class="refhwd">stick</span></a></span><span class="neutral"> — </span><span class="def"> if a pointed object sticks into something, or if you stick it there, it is pushed into it</span></div>
 </div></div>
 </>
 stick on
@@ -4040,8 +4040,8 @@ stick on
 </>
 stick through
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stick#6504937708254a64972bf4d4ccdfcc9d_stick_1_s30"><span class="propformprep">stick out of/from/through etc</span><span class="neutral"> at </span><span class="refhwd">stick</span></a></span><span class="neutral"> — </span><span class="def">if something sticks out, you notice it because part of it comes out further than the rest of a surface</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stick#6504937708254a64972bf4d4ccdfcc9d_stick_1_s2"><span class="propform">stick (something) in/into/through something</span><span class="neutral"> at </span><span class="refhwd">stick</span></a></span><span class="neutral"> — </span><span class="def"> if a pointed object sticks into something, or if you stick it there, it is pushed into it</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stick#6504937708254a64972bf4d4ccdfcc9d_stick_1_s30"><span class="propformprep">stick out of/from/through etc</span><span class="neutral"> at </span><span class="refhwd">stick</span></a></span><span class="neutral"> — </span><span class="def">if something sticks out, you notice it because part of it comes out further than the rest of a surface</span></div>
 </div></div>
 </>
 stone cold
@@ -4077,9 +4077,9 @@ strange ways
 </>
 stream out
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stream#6504937708254a64972bf4d4ccdfcc9d_stream_2_s5"><span class="propformprep">stream in/out/behind etc</span><span class="neutral"> at </span><span class="refhwd">stream</span></a></span><span class="neutral"> — </span><span class="def"> to move freely in a current of wind or water</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stream#6504937708254a64972bf4d4ccdfcc9d_stream_2_s2"><span class="propformprep">stream out/across/past etc</span><span class="neutral"> at </span><span class="refhwd">stream</span></a></span><span class="neutral"> — </span><span class="def"> to move in a continuous flow in the same direction</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stream#6504937708254a64972bf4d4ccdfcc9d_stream_2_s1"><span class="propformprep">stream out/from/onto etc</span><span class="neutral"> at </span><span class="refhwd">stream</span></a></span><span class="neutral"> — </span><span class="def"> to flow quickly and in great amounts</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stream#6504937708254a64972bf4d4ccdfcc9d_stream_2_s2"><span class="propformprep">stream out/across/past etc</span><span class="neutral"> at </span><span class="refhwd">stream</span></a></span><span class="neutral"> — </span><span class="def"> to move in a continuous flow in the same direction</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stream#6504937708254a64972bf4d4ccdfcc9d_stream_2_s5"><span class="propformprep">stream in/out/behind etc</span><span class="neutral"> at </span><span class="refhwd">stream</span></a></span><span class="neutral"> — </span><span class="def"> to move freely in a current of wind or water</span></div>
 </div></div>
 </>
 strength of mind
@@ -4101,8 +4101,8 @@ strike on
 </>
 stumble on
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stumble#6504937708254a64972bf4d4ccdfcc9d_stumble_s5"><span class="entryhead"><span class="phrvbhwd">stumble on/across/upon<span class="object"> something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">stumble</span></a></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stumble#6504937708254a64972bf4d4ccdfcc9d_stumble_s1"><span class="propformprep">stumble over/on</span><span class="neutral"> at </span><span class="refhwd">stumble</span></a></span><span class="neutral"> — </span><span class="def">to hit your foot against something or put your foot down awkwardly while you are walking or running, so that you almost fall</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://stumble#6504937708254a64972bf4d4ccdfcc9d_stumble_s5"><span class="entryhead"><span class="phrvbhwd">stumble on/across/upon<span class="object"> something</span></span><span class="pos"> phrasal verb</span></span><span class="neutral"> at </span><span class="refhwd">stumble</span></a></span></div>
 </div></div>
 </>
 successful in
@@ -4228,14 +4228,14 @@ tell a lie
 </>
 tell where
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://tell#6504937708254a64972bf4d4ccdfcc9d_tell_s2"><span class="propform">tell somebody how/what/where/who etc</span><span class="neutral"> at </span><span class="refhwd">tell</span></a></span><span class="neutral"> — </span><span class="def"> to give information in ways other than talking</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://tell#6504937708254a64972bf4d4ccdfcc9d_tell_s1"><span class="propform">tell somebody what/how/where/who etc</span><span class="neutral"> at </span><span class="refhwd">tell</span></a></span><span class="neutral"> — </span><span class="def"> if someone tells you something, they communicate information, a story, their feelings etc to you</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://tell#6504937708254a64972bf4d4ccdfcc9d_tell_s2"><span class="propform">tell somebody how/what/where/who etc</span><span class="neutral"> at </span><span class="refhwd">tell</span></a></span><span class="neutral"> — </span><span class="def"> to give information in ways other than talking</span></div>
 </div></div>
 </>
 tell who
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://tell#6504937708254a64972bf4d4ccdfcc9d_tell_s2"><span class="propform">tell somebody how/what/where/who etc</span><span class="neutral"> at </span><span class="refhwd">tell</span></a></span><span class="neutral"> — </span><span class="def"> to give information in ways other than talking</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://tell#6504937708254a64972bf4d4ccdfcc9d_tell_s1"><span class="propform">tell somebody what/how/where/who etc</span><span class="neutral"> at </span><span class="refhwd">tell</span></a></span><span class="neutral"> — </span><span class="def"> if someone tells you something, they communicate information, a story, their feelings etc to you</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://tell#6504937708254a64972bf4d4ccdfcc9d_tell_s2"><span class="propform">tell somebody how/what/where/who etc</span><span class="neutral"> at </span><span class="refhwd">tell</span></a></span><span class="neutral"> — </span><span class="def"> to give information in ways other than talking</span></div>
 </div></div>
 </>
 thank for
@@ -4277,8 +4277,8 @@ the conventional wisdom
 </>
 the end of the line
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://end#6504937708254a64972bf4d4ccdfcc9d_end_1_s22"><span class="lexunit">the end of the road/line</span><span class="neutral"> at </span><span class="refhwd">end</span></a></span><span class="neutral"> — </span><span class="def"> the end of a process, activity, or state</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://end#6504937708254a64972bf4d4ccdfcc9d_end_1_s5"><span class="collo">the end of the phone/line</span><span class="neutral"> at </span><span class="refhwd">end</span></a></span><span class="neutral"> — </span><span class="def"> one of two places that are connected by a telephone call, journey etc</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://end#6504937708254a64972bf4d4ccdfcc9d_end_1_s22"><span class="lexunit">the end of the road/line</span><span class="neutral"> at </span><span class="refhwd">end</span></a></span><span class="neutral"> — </span><span class="def"> the end of a process, activity, or state</span></div>
 </div></div>
 </>
 the fact of the matter is
@@ -4310,26 +4310,26 @@ the next time
 </>
 the one that
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s4"><span class="lexunit">the one(s) who/that</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def"> the person or people who</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s1"><span class="propform">the one(s) (that/who/which)</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def">used to mean someone or something of a type that has already been mentioned or is known about</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s4"><span class="lexunit">the one(s) who/that</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def"> the person or people who</span></div>
 </div></div>
 </>
 the one who
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s4"><span class="lexunit">the one(s) who/that</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def"> the person or people who</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s1"><span class="propform">the one(s) (that/who/which)</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def">used to mean someone or something of a type that has already been mentioned or is known about</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s4"><span class="lexunit">the one(s) who/that</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def"> the person or people who</span></div>
 </div></div>
 </>
 the ones that
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s4"><span class="lexunit">the one(s) who/that</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def"> the person or people who</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s1"><span class="propform">the one(s) (that/who/which)</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def">used to mean someone or something of a type that has already been mentioned or is known about</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s4"><span class="lexunit">the one(s) who/that</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def"> the person or people who</span></div>
 </div></div>
 </>
 the ones who
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s4"><span class="lexunit">the one(s) who/that</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def"> the person or people who</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s1"><span class="propform">the one(s) (that/who/which)</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def">used to mean someone or something of a type that has already been mentioned or is known about</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://one#6504937708254a64972bf4d4ccdfcc9d_one_2_s4"><span class="lexunit">the one(s) who/that</span><span class="neutral"> at </span><span class="refhwd">one</span></a></span><span class="neutral"> — </span><span class="def"> the person or people who</span></div>
 </div></div>
 </>
 the previous day
@@ -4345,8 +4345,8 @@ the same
 </>
 the thing
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://thing#6504937708254a64972bf4d4ccdfcc9d_thing_s63"><span class="lexunit">(do/try) the ... thing</span><span class="geo"> American English</span><span class="registerlab"> spoken</span><span class="neutral"> at </span><span class="refhwd">thing</span></a></span><span class="neutral"> — </span><span class="def"> used to talk about an activity and everything that is involved with it</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://thing#6504937708254a64972bf4d4ccdfcc9d_thing_s61"><span class="lexunit">the (latest) thing</span><span class="registerlab"> informal</span><span class="neutral"> at </span><span class="refhwd">thing</span></a></span><span class="neutral"> — </span><span class="def"> something that is popular or fashionable at the moment</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://thing#6504937708254a64972bf4d4ccdfcc9d_thing_s63"><span class="lexunit">(do/try) the ... thing</span><span class="geo"> American English</span><span class="registerlab"> spoken</span><span class="neutral"> at </span><span class="refhwd">thing</span></a></span><span class="neutral"> — </span><span class="def"> used to talk about an activity and everything that is involved with it</span></div>
 </div></div>
 </>
 the works
@@ -4369,8 +4369,8 @@ there you are
 there you go
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://there#6504937708254a64972bf4d4ccdfcc9d_there_2_s20"><span class="lexunit">there it is/there you are/there you go</span><span class="neutral"> at </span><span class="refhwd">there</span></a></span><span class="neutral"> — </span><span class="def"> used to say that nothing can be done to change an unsatisfactory situation</span></div>
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://there#6504937708254a64972bf4d4ccdfcc9d_there_2_s24"><span class="lexunit">there you are/there you go</span><span class="neutral"> at </span><span class="refhwd">there</span></a></span><span class="neutral"> — </span><span class="sensenum">a)</span> <span class="def">used when giving something to someone or when you have done something for someone</span><span class="neutral">; </span><span class="sensenum">b)</span> <span class="def">used when you think you have proved to someone that what you are telling them is right</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://there#6504937708254a64972bf4d4ccdfcc9d_there_2_s22"><span class="lexunit">there you go/she goes etc (again)</span><span class="neutral"> at </span><span class="refhwd">there</span></a></span><span class="neutral"> — </span><span class="def"> used when someone does something annoying that they often do</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://there#6504937708254a64972bf4d4ccdfcc9d_there_2_s24"><span class="lexunit">there you are/there you go</span><span class="neutral"> at </span><span class="refhwd">there</span></a></span><span class="neutral"> — </span><span class="sensenum">a)</span> <span class="def">used when giving something to someone or when you have done something for someone</span><span class="neutral">; </span><span class="sensenum">b)</span> <span class="def">used when you think you have proved to someone that what you are telling them is right</span></div>
 </div></div>
 </>
 there's no free lunch
@@ -4402,8 +4402,8 @@ throw off balance
 </>
 throw off-balance
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://off-balance#6504937708254a64972bf4d4ccdfcc9d_off_balance_s3"><span class="lexunit">catch/throw somebody off-balance</span><span class="neutral"> at </span><span class="refhwd">off-balance</span></a></span><span class="neutral"> — </span><span class="def"> to surprise or shock someone because they are not prepared for something that happens</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://off-balance#6504937708254a64972bf4d4ccdfcc9d_off_balance_s1"><span class="collo">throw/knock/push etc somebody off-balance</span><span class="neutral"> at </span><span class="refhwd">off-balance</span></a></span><span class="neutral"> — </span><span class="def">in an unsteady position and likely to fall</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://off-balance#6504937708254a64972bf4d4ccdfcc9d_off_balance_s3"><span class="lexunit">catch/throw somebody off-balance</span><span class="neutral"> at </span><span class="refhwd">off-balance</span></a></span><span class="neutral"> — </span><span class="def"> to surprise or shock someone because they are not prepared for something that happens</span></div>
 </div></div>
 </>
 tighten your grip
@@ -4499,8 +4499,8 @@ tourist destination
 </>
 trail in
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://trail#6504937708254a64972bf4d4ccdfcc9d_trail_1_s3"><span class="collo">trail in/home</span><span class="neutral"> at </span><span class="refhwd">trail</span></a></span> <span class="gloss"><span class="neutral"> (=</span>finish in a bad position<span class="neutral">)</span></span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://trail#6504937708254a64972bf4d4ccdfcc9d_trail_1_s1"><span class="propformprep">trail in/on/over etc</span><span class="neutral"> at </span><span class="refhwd">trail</span></a></span><span class="neutral"> — </span><span class="def"> to pull something behind you, especially along the ground, or to be pulled in this way</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://trail#6504937708254a64972bf4d4ccdfcc9d_trail_1_s3"><span class="collo">trail in/home</span><span class="neutral"> at </span><span class="refhwd">trail</span></a></span> <span class="gloss"><span class="neutral"> (=</span>finish in a bad position<span class="neutral">)</span></span></div>
 </div></div>
 </>
 train wreck
@@ -4746,8 +4746,8 @@ wave at
 </>
 way around
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://way#6504937708254a64972bf4d4ccdfcc9d_way_1_s38"><span class="lexunit">way around/round/up</span><span class="neutral"> at </span><span class="refhwd">way</span></a></span><span class="neutral"> — </span><span class="def"> a particular order or position that something should be in</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://way#6504937708254a64972bf4d4ccdfcc9d_way_1_s1"><span class="propformprep">way out/out of/around</span><span class="neutral"> at </span><span class="refhwd">way</span></a></span><span class="neutral"> — </span><span class="def"> a method that you use to do or achieve something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://way#6504937708254a64972bf4d4ccdfcc9d_way_1_s38"><span class="lexunit">way around/round/up</span><span class="neutral"> at </span><span class="refhwd">way</span></a></span><span class="neutral"> — </span><span class="def"> a particular order or position that something should be in</span></div>
 </div></div>
 </>
 weave your magic
@@ -4894,8 +4894,8 @@ within earshot
 </>
 within reach
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://reach#6504937708254a64972bf4d4ccdfcc9d_reach_2_s3"><span class="lexunit">within (easy) reach of something</span><span class="neutral"> at </span><span class="refhwd">reach</span></a></span><span class="neutral"> — </span><span class="def"> close to a place</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://reach#6504937708254a64972bf4d4ccdfcc9d_reach_2_s1"><span class="propform">within reach (of somebody)</span><span class="neutral"> at </span><span class="refhwd">reach</span></a></span><span class="neutral"> — </span><span class="def"> the distance that you can stretch out your arm to touch something</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://reach#6504937708254a64972bf4d4ccdfcc9d_reach_2_s3"><span class="lexunit">within (easy) reach of something</span><span class="neutral"> at </span><span class="refhwd">reach</span></a></span><span class="neutral"> — </span><span class="def"> close to a place</span></div>
 </div></div>
 </>
 within sight
@@ -4952,8 +4952,8 @@ year after year
 </>
 you know what
 <link rel="stylesheet" type="text/css" href="LDOCE6EnEn.css"><div class="entry"><div class="phrvbref">
-<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://know#6504937708254a64972bf4d4ccdfcc9d_know_1_s70"><span class="lexunit">you know who/what</span><span class="neutral"> at </span><span class="refhwd">know</span></a></span><span class="neutral"> — </span><span class="def"> used to talk about someone or something without mentioning their name</span></div>
 <div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://know#6504937708254a64972bf4d4ccdfcc9d_know_1_s30"><span class="collo">(do) you know what/something?</span><span class="neutral"> at </span><span class="refhwd">know</span></a></span><span class="neutral"> — </span><span class="def"> used to start talking about something, or make someone listen</span></div>
+<div class="refline"><span class="crossref"><span class="neutral">➔ </span><a href="entry://know#6504937708254a64972bf4d4ccdfcc9d_know_1_s70"><span class="lexunit">you know who/what</span><span class="neutral"> at </span><span class="refhwd">know</span></a></span><span class="neutral"> — </span><span class="def"> used to talk about someone or something without mentioning their name</span></div>
 </div></div>
 </>
 you would be well advised to do
