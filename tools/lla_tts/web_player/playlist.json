@@ -1,0 +1,554 @@
+{
+  "groups": [
+    {
+      "folder": "0901-0910",
+      "tracks": [
+        {
+          "id": "0901",
+          "name": "the parts of the legal process",
+          "base": "0901-the parts of the legal process"
+        },
+        {
+          "id": "0902",
+          "name": "the people in the legal process",
+          "base": "0902-the people in the legal process"
+        },
+        {
+          "id": "0903",
+          "name": "to bring someone to court to be judged",
+          "base": "0903-to bring someone to court to be judged"
+        },
+        {
+          "id": "0904",
+          "name": "to be judged in a court of law",
+          "base": "0904-to be judged in a court of law"
+        },
+        {
+          "id": "0905",
+          "name": "when a legal case is judged in court",
+          "base": "0905-when a legal case is judged in court"
+        },
+        {
+          "id": "0906",
+          "name": "to put something over, on, or around something else",
+          "base": "0906-to put something over, on, or around something else"
+        },
+        {
+          "id": "0907",
+          "name": "to be on top of something",
+          "base": "0907-to be on top of something"
+        },
+        {
+          "id": "0908",
+          "name": "to be covered with something",
+          "base": "0908-to be covered with something"
+        },
+        {
+          "id": "0909",
+          "name": "something that is used to cover something else",
+          "base": "0909-something that is used to cover something else"
+        },
+        {
+          "id": "0910",
+          "name": "a thin flat layer that covers a surface",
+          "base": "0910-a thin flat layer that covers a surface"
+        }
+      ]
+    },
+    {
+      "folder": "0911-0920",
+      "tracks": [
+        {
+          "id": "0911",
+          "name": "people",
+          "base": "0911-people"
+        },
+        {
+          "id": "0912",
+          "name": "crazy things or ideas or situations",
+          "base": "0912-crazy things ideas situations"
+        },
+        {
+          "id": "0913",
+          "name": "to start to feel crazy because you are extremely bored, worried, etc",
+          "base": "0913-to start to feel crazy because you are extremely bored, worried, etc"
+        },
+        {
+          "id": "0914",
+          "name": "to start to behave in a crazy and excited way",
+          "base": "0914-to start to behave in a crazy and excited way"
+        },
+        {
+          "id": "0915",
+          "name": "to make someone feel crazy",
+          "base": "0915-to make someone feel crazy"
+        },
+        {
+          "id": "0916",
+          "name": "a crazy person",
+          "base": "0916-a crazy person"
+        },
+        {
+          "id": "0917",
+          "name": "a crime",
+          "base": "0917-a crime"
+        },
+        {
+          "id": "0918",
+          "name": "crimes in general",
+          "base": "0918-crimes in general"
+        },
+        {
+          "id": "0919",
+          "name": "someone who is guilty of a crime",
+          "base": "0919-someone who is guilty of a crime"
+        },
+        {
+          "id": "0920",
+          "name": "a group of criminals",
+          "base": "0920-a group of criminals"
+        }
+      ]
+    },
+    {
+      "folder": "0921-0930",
+      "tracks": [
+        {
+          "id": "0921",
+          "name": "to do something that is a crime",
+          "base": "0921-to do something that is a crime"
+        },
+        {
+          "id": "0922",
+          "name": "to say what you think is bad about someone or something",
+          "base": "0922-to say what you think is bad about someone or something"
+        },
+        {
+          "id": "0923",
+          "name": "to strongly criticize someone or something",
+          "base": "0923-to strongly criticize someone or something"
+        },
+        {
+          "id": "0924",
+          "name": "to be criticized",
+          "base": "0924-to be criticized"
+        },
+        {
+          "id": "0925",
+          "name": "to criticize someone or something unfairly",
+          "base": "0925-to criticize someone or something unfairly"
+        },
+        {
+          "id": "0926",
+          "name": "something you say or write in order to criticize",
+          "base": "0926-something you say or write in order to criticize"
+        },
+        {
+          "id": "0927",
+          "name": "intended to criticize someone or something",
+          "base": "0927-intended to criticize someone or something"
+        },
+        {
+          "id": "0928",
+          "name": "someone who criticizes",
+          "base": "0928-someone who criticizes"
+        },
+        {
+          "id": "0929",
+          "name": "a large number of people together in a public place",
+          "base": "0929-a large number of people together in a public place"
+        },
+        {
+          "id": "0930",
+          "name": "when a place is full of people",
+          "base": "0930-when a place is full of people"
+        }
+      ]
+    },
+    {
+      "folder": "0931-0940",
+      "tracks": [
+        {
+          "id": "0931",
+          "name": "when a crowd fills a place",
+          "base": "0931-when a crowd fills a place"
+        },
+        {
+          "id": "0932",
+          "name": "when people come together to make a crowd",
+          "base": "0932-when people come together to make a crowd"
+        },
+        {
+          "id": "0933",
+          "name": "when a crowd separates",
+          "base": "0933-when a crowd separates"
+        },
+        {
+          "id": "0934",
+          "name": "to make a crowd separate",
+          "base": "0934-to make a crowd separate"
+        },
+        {
+          "id": "0935",
+          "name": "words for describing people who are cruel",
+          "base": "0935-words for describing people who are cruel"
+        },
+        {
+          "id": "0936",
+          "name": "cruel behaviour or punishments or treatment",
+          "base": "0936-cruel behaviour punishments treatment"
+        },
+        {
+          "id": "0937",
+          "name": "deliberately cruel in order to upset someone",
+          "base": "0937-deliberately cruel in order to upset someone"
+        },
+        {
+          "id": "0938",
+          "name": "cruel behaviour",
+          "base": "0938-cruel behaviour"
+        },
+        {
+          "id": "0939",
+          "name": "to treat a person or animal in a cruel way",
+          "base": "0939-to treat a person or animal in a cruel way"
+        },
+        {
+          "id": "0940",
+          "name": "not cruel",
+          "base": "0940-not cruel"
+        }
+      ]
+    },
+    {
+      "folder": "0941-0950",
+      "tracks": [
+        {
+          "id": "0941",
+          "name": "to cry",
+          "base": "0941-to cry"
+        },
+        {
+          "id": "0942",
+          "name": "to start to cry",
+          "base": "0942-to start to cry"
+        },
+        {
+          "id": "0943",
+          "name": "almost crying",
+          "base": "0943-almost crying"
+        },
+        {
+          "id": "0944",
+          "name": "to make someone cry",
+          "base": "0944-to make someone cry"
+        },
+        {
+          "id": "0945",
+          "name": "to stop crying",
+          "base": "0945-to stop crying"
+        },
+        {
+          "id": "0946",
+          "name": "to cure someone",
+          "base": "0946-to cure someone"
+        },
+        {
+          "id": "0947",
+          "name": "something that cures someone",
+          "base": "0947-something that cures someone"
+        },
+        {
+          "id": "0948",
+          "name": "when a disease cannot be cured",
+          "base": "0948-when a disease cannot be cured"
+        },
+        {
+          "id": "0949",
+          "name": "with scissors, a knife, or a sharp object",
+          "base": "0949-with scissors, a knife, or a sharp object"
+        },
+        {
+          "id": "0950",
+          "name": "to cut food",
+          "base": "0950-to cut food"
+        }
+      ]
+    },
+    {
+      "folder": "0951-0960",
+      "tracks": [
+        {
+          "id": "0951",
+          "name": "to cut part of your body, especially accidentally",
+          "base": "0951-to cut part of your body, especially accidentally"
+        },
+        {
+          "id": "0952",
+          "name": "when a doctor or scientist makes a cut in someone's body",
+          "base": "0952-when a doctor or scientist makes a cut in someone's body"
+        },
+        {
+          "id": "0953",
+          "name": "to cut someone's hair, beard, or fingernails",
+          "base": "0953-to cut someone's hair, beard, or fingernails"
+        },
+        {
+          "id": "0954",
+          "name": "to cut wood, plants, or grass",
+          "base": "0954-to cut wood, plants, or grass"
+        },
+        {
+          "id": "0955",
+          "name": "to remove something by cutting",
+          "base": "0955-to remove something by cutting"
+        },
+        {
+          "id": "0956",
+          "name": "to make a shape by cutting",
+          "base": "0956-to make a shape by cutting"
+        },
+        {
+          "id": "0957",
+          "name": "to damage something",
+          "base": "0957-to damage something"
+        },
+        {
+          "id": "0958",
+          "name": "to damage something deliberately",
+          "base": "0958-to damage something deliberately"
+        },
+        {
+          "id": "0959",
+          "name": "when weather or water or chemicals etc slowly damage something",
+          "base": "0959-when weather water chemicals etc slowly damage something"
+        },
+        {
+          "id": "0960",
+          "name": "to damage something by using it",
+          "base": "0960-to damage something by using it"
+        }
+      ]
+    },
+    {
+      "folder": "0961-0970",
+      "tracks": [
+        {
+          "id": "0961",
+          "name": "physical damage caused by something",
+          "base": "0961-physical damage caused by something"
+        },
+        {
+          "id": "0962",
+          "name": "to dance",
+          "base": "0962-to dance"
+        },
+        {
+          "id": "0963",
+          "name": "a set of movements performed to a particular type of music",
+          "base": "0963-a set of movements performed to a particular type of music"
+        },
+        {
+          "id": "0964",
+          "name": "someone who dances",
+          "base": "0964-someone who dances"
+        },
+        {
+          "id": "0965",
+          "name": "a social event where people dance",
+          "base": "0965-a social event where people dance"
+        },
+        {
+          "id": "0966",
+          "name": "to invent a set of movements or steps to be used in a dance",
+          "base": "0966-to invent a set of movements or steps to be used in a dance"
+        },
+        {
+          "id": "0967",
+          "name": "dangerous",
+          "base": "0967-dangerous"
+        },
+        {
+          "id": "0968",
+          "name": "to be likely to be dangerous to people or things",
+          "base": "0968-to be likely to be dangerous to people or things"
+        },
+        {
+          "id": "0969",
+          "name": "to be in a dangerous situation",
+          "base": "0969-to be in a dangerous situation"
+        },
+        {
+          "id": "0970",
+          "name": "to do something that may hurt or kill you",
+          "base": "0970-to do something that may hurt or kill you"
+        }
+      ]
+    },
+    {
+      "folder": "0971-0980",
+      "tracks": [
+        {
+          "id": "0971",
+          "name": "to put someone else in a dangerous situation",
+          "base": "0971-to put someone else in a dangerous situation"
+        },
+        {
+          "id": "0972",
+          "name": "danger of death or serious harm",
+          "base": "0972-danger of death or serious harm"
+        },
+        {
+          "id": "0973",
+          "name": "dark and with little or no light",
+          "base": "0973-dark and with little or no light"
+        },
+        {
+          "id": "0974",
+          "name": "to become dark",
+          "base": "0974-to become dark"
+        },
+        {
+          "id": "0975",
+          "name": "darkness",
+          "base": "0975-darkness"
+        },
+        {
+          "id": "0976",
+          "name": "no longer alive",
+          "base": "0976-no longer alive"
+        },
+        {
+          "id": "0977",
+          "name": "to do things that need doing",
+          "base": "0977-to do things that need doing"
+        },
+        {
+          "id": "0978",
+          "name": "to deal with a problem or difficult situation",
+          "base": "0978-to deal with a problem or difficult situation"
+        },
+        {
+          "id": "0979",
+          "name": "to deal successfully with a difficult situation",
+          "base": "0979-to deal successfully with a difficult situation"
+        },
+        {
+          "id": "0980",
+          "name": "to deal with a difficult situation in a particular way",
+          "base": "0980-to deal with a difficult situation in a particular way"
+        }
+      ]
+    },
+    {
+      "folder": "0981-0990",
+      "tracks": [
+        {
+          "id": "0981",
+          "name": "when there are difficult problems that you must deal with",
+          "base": "0981-when there are difficult problems that you must deal with"
+        },
+        {
+          "id": "0982",
+          "name": "a particular way of dealing with something",
+          "base": "0982-a particular way of dealing with something"
+        },
+        {
+          "id": "0983",
+          "name": "to decay",
+          "base": "0983-to decay"
+        },
+        {
+          "id": "0984",
+          "name": "something that has decayed",
+          "base": "0984-something that has decayed"
+        },
+        {
+          "id": "0985",
+          "name": "to make something decay",
+          "base": "0985-to make something decay"
+        },
+        {
+          "id": "0986",
+          "name": "the process of decaying",
+          "base": "0986-the process of decaying"
+        },
+        {
+          "id": "0987",
+          "name": "to decide to do something",
+          "base": "0987-to decide to do something"
+        },
+        {
+          "id": "0988",
+          "name": "to decide that something is true",
+          "base": "0988-to decide that something is true"
+        },
+        {
+          "id": "0989",
+          "name": "something that has been decided",
+          "base": "0989-something that has been decided"
+        },
+        {
+          "id": "0990",
+          "name": "when someone has the right or responsibility to decide",
+          "base": "0990-when someone has the right or responsibility to decide"
+        }
+      ]
+    },
+    {
+      "folder": "0991-1000",
+      "tracks": [
+        {
+          "id": "0991",
+          "name": "able to make decisions quickly and firmly",
+          "base": "0991-able to make decisions quickly and firmly"
+        },
+        {
+          "id": "0992",
+          "name": "when someone has not yet decided",
+          "base": "0992-when someone has not yet decided"
+        },
+        {
+          "id": "0993",
+          "name": "unable to decide about something",
+          "base": "0993-unable to decide about something"
+        },
+        {
+          "id": "0994",
+          "name": "not good at making decisions quickly and firmly",
+          "base": "0994-not good at making decisions quickly and firmly"
+        },
+        {
+          "id": "0995",
+          "name": "to decorate something",
+          "base": "0995-to decorate something"
+        },
+        {
+          "id": "0996",
+          "name": "decorated in a particular way",
+          "base": "0996-decorated in a particular way"
+        },
+        {
+          "id": "0997",
+          "name": "used to decorate something",
+          "base": "0997-used to decorate something"
+        },
+        {
+          "id": "0998",
+          "name": "having a lot of decoration",
+          "base": "0998-having a lot of decoration"
+        },
+        {
+          "id": "0999",
+          "name": "someone who decorates",
+          "base": "0999-someone who decorates"
+        },
+        {
+          "id": "1000",
+          "name": "water or hole or snow or sand",
+          "base": "1000-water hole snow sand"
+        }
+      ]
+    }
+  ]
+}

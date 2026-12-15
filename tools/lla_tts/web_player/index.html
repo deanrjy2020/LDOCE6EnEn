@@ -1,0 +1,1023 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101718">
+<title>LLA Listening Room</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#89ecc3;--muted:#a3b4b6;--edge:#304041}
+body{margin:0;background:#101718;color:#f4f7f6;font:16px system-ui,-apple-system,sans-serif}
+main{max-width:1260px;margin:auto;height:100vh;height:100dvh;display:flex;flex-direction:column;padding:0 4vw env(safe-area-inset-bottom)}
+header,footer,.row,.controls,.timeline{display:flex;align-items:center;gap:14px}
+header{display:flex;justify-content:flex-end;padding:20px 0;border-bottom:1px solid var(--edge);font-weight:650}
+header b{margin-right:auto;letter-spacing:2px;color:var(--mint)}
+small,.timeline{color:var(--muted);font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit;background:none;cursor:pointer;border:none;border-radius:12px;min-height:44px;padding:0 12px}
+select,#menu{background:#233233}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 32%;flex:1;min-height:0;position:relative}
+article{min-width:0;display:flex;flex-direction:column;padding:22px 4vw 0 0;min-height:0}
+h1{font-size:clamp(18px,2vw,26px);line-height:1.3;margin:0;overflow-wrap:anywhere}
+#words{overflow:auto;flex:1;min-height:0;scrollbar-width:none;overflow-anchor:none;mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent)}
+#words::-webkit-scrollbar{display:none}
+#words:before,#words:after{content:"";display:block;height:50%}
+#words{--caption-size:clamp(23px,2.45vw,35px)}
+#words button{display:block;text-align:left;width:100%;font-size:var(--caption-size);font-weight:600;line-height:1.35;padding:10px 0;color:#849696;overflow-wrap:anywhere}
+#words .active{color:var(--mint);font-size:calc(var(--caption-size) * 1.2);font-weight:700}
+#words.long-line{-webkit-mask-image:none;mask-image:none}
+@media(prefers-reduced-motion:no-preference){
+    #words button{transition:color .18s}
+    #words .active{transform-origin:left top;animation:emphasize .2s ease-out}
+}
+@keyframes emphasize{from{transform:scale(.833333)}to{transform:scale(1)}}
+footer{border-top:1px solid var(--edge);flex-direction:column;padding:10px 0 16px;gap:6px}
+.timeline{width:100%;font-size:14px}
+input{flex:1;min-width:0;height:30px;accent-color:var(--mint);cursor:pointer}
+.controls{justify-content:center;width:100%;gap:clamp(4px,2vw,24px)}
+.controls button{font-weight:650;min-width:44px;padding:0 6px}
+.controls button:not(#play){box-sizing:border-box;flex:0 0 44px}
+svg{fill:currentColor;width:24px;height:24px;vertical-align:middle}
+#play{background:var(--mint);color:#102522;width:60px;height:60px;border-radius:50%}
+#play svg{width:30px;height:30px}
+#status,#wake-status{color:#ffd08c;font-size:14px}
+@media(max-width:780px){
+.grid{display:flex}article{width:100%;padding:14px 0 0}header{padding:8px 0;gap:8px}
+#play{width:52px;height:52px}select{padding:0 4px}
+.controls{justify-content:space-between}footer{padding:4px 0 10px}
+}
+@media(max-height:500px){header{padding:2px 0}article{padding-top:4px}h1{font-size:16px;margin:0}footer{padding:0;gap:0}#play{width:44px;height:44px}#words{--caption-size:20px}}
+#auto{font-size:14px;display:flex;align-items:center;gap:7px;color:var(--muted);cursor:pointer}
+#track-options{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 12px;min-height:44px}
+#track-options #speed{flex:none;min-height:44px}
+#cloud{display:block;padding:0 12px 10px;font-size:13px;color:var(--muted)}
+#auto input{flex:none;width:18px;height:18px;margin:0}
+@media(max-width:365px){main{padding-inline:2vw}}
+@media(max-width:380px){.controls{gap:2px;font-size:15px}.controls button{padding:0 2px}}
+
+header{position:relative;z-index:2;gap:10px}
+.picker{position:relative;flex:0 0 auto}
+.picker-toggle{display:flex;align-items:center;justify-content:center;gap:6px;background:#233233;color:var(--mint);white-space:nowrap;font-variant-numeric:tabular-nums}
+.picker-toggle:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);flex:none}
+.picker-toggle[aria-expanded="true"]{background:#304741}
+.picker-panel{position:absolute;z-index:3;top:calc(100% + 6px);left:50%;transform:translateX(-50%);width:190px;max-height:min(65dvh,460px);overflow:auto;overscroll-behavior:contain;background:#172322;border:1px solid var(--edge);border-radius:12px;padding:4px;box-shadow:0 8px 24px #0007}
+.picker-panel[hidden]{display:none}
+.picker:last-child .picker-panel{left:auto;right:0;transform:none;width:min(440px,92vw)}
+.picker-row{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:stretch;border-radius:8px}
+.picker-row.with-heart{grid-template-columns:24px 44px minmax(0,1fr)}
+.track-listen-count{font-variant-numeric:tabular-nums}
+.track-favorite[aria-pressed="false"] svg,.track-favorite[aria-pressed="true"] .track-listen-count{display:none}
+.picker-row.selected{background:#213d36;color:var(--mint)}
+.picker-check{align-self:center;text-align:center;color:var(--mint)}
+.picker-option{min-width:0;text-align:left;width:100%;padding:8px;line-height:1.3;overflow-wrap:anywhere}
+.picker-option:disabled{color:var(--muted);opacity:.5;cursor:default}
+.picker-option:not(:disabled):hover,.picker-heart:not(:disabled):hover{background:#ffffff0b}
+.picker-heart:disabled{opacity:.45;cursor:default}
+.track-heading{display:flex;align-items:center;gap:2px}
+.track-heading h1{min-width:0}
+#current-favorite{width:30px;flex:0 0 30px}
+#current-favorite:disabled{visibility:hidden}
+.picker-number{color:var(--muted);margin-right:8px;font-variant-numeric:tabular-nums}
+.picker-heart{padding:0;color:var(--muted);display:grid;place-items:center}
+.picker-heart svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.picker-heart[aria-pressed="true"]{color:#ff5e76}
+.picker-heart[aria-pressed="true"] svg{fill:currentColor}
+.grid{display:flex}.grid article{width:100%;padding-right:0}
+@media(max-width:780px){
+header{gap:5px}
+header b{font-size:13px;letter-spacing:1px}
+.picker{position:static}
+.picker-toggle{font-size:clamp(11px,3.2vw,15px);padding:0 7px;gap:4px}
+.picker-panel,.picker:last-child .picker-panel{top:100%;left:0;right:0;transform:none;width:100%}
+}
+</style>
+</head>
+<body>
+<main>
+<header><b>LLA</b>
+<div class="picker">
+<button id="major" class="picker-toggle" type="button" disabled aria-label="Large group" aria-expanded="false" aria-controls="major-options">100s</button>
+<div id="major-options" class="picker-panel" role="group" aria-label="Large groups" hidden></div>
+</div>
+<div class="picker">
+<button id="group" class="picker-toggle" type="button" disabled aria-label="Small group" aria-expanded="false" aria-controls="group-options">10s</button>
+<div id="group-options" class="picker-panel" role="group" aria-label="Small groups" hidden></div>
+</div>
+<div class="picker">
+<button id="menu" class="picker-toggle" type="button" disabled aria-label="Tracks" aria-expanded="false" aria-controls="playlist">----</button>
+<div id="playlist" class="picker-panel" role="group" aria-label="Tracks" hidden>
+<div id="track-options">
+<label id="auto"><input id="continuous" type="checkbox" checked>Auto-next group</label>
+<select id="speed" aria-label="Playback speed"><option value=".5">0.5x</option><option value=".75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="1.75">1.75x</option><option value="2">2x</option></select>
+</div>
+<small id="cloud" role="status">Checking shared progress...</small>
+<div id="track-rows"></div>
+</div>
+</div>
+</header>
+<div class="grid">
+<article>
+<div class="track-heading">
+<button id="current-favorite" class="picker-heart" type="button" aria-label="Favorite current MP3" aria-pressed="false" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-9-5.4-9-12a4.8 4.8 0 0 1 9-2.2A4.8 4.8 0 0 1 21 9c0 6.6-9 12-9 12Z"/></svg></button>
+<h1 id="title"></h1>
+</div>
+<div id="status" role="status">Loading playlist...</div>
+<div id="wake-status" role="status" hidden></div>
+<div id="words" aria-label="Transcript"></div>
+</article>
+</div>
+<footer>
+<div class="timeline"><span id="now">0:00</span><input aria-label="Seek" type="range" min="0" max="1" value="0" step="0.01" id="seek"><span id="total">0:00</span></div>
+<div class="controls">
+<button id="prev" aria-label="Previous track" disabled><svg viewBox="0 0 24 24"><path d="M5 5h3v14H5zm14 0L9 12l10 7z"/></svg></button>
+<button id="back" aria-label="Back 10 seconds">-10s</button>
+<button id="play" aria-label="Play" disabled><svg viewBox="0 0 24 24"><path id="icon" d="M7 4v16l13-8z"/></svg></button>
+<button id="forward" aria-label="Forward 10 seconds">+10s</button>
+<button id="next" aria-label="Next track" disabled><svg viewBox="0 0 24 24"><path d="M16 5h3v14h-3zM5 5l10 7-10 7z"/></svg></button>
+</div>
+</footer>
+</main>
+<div id="engine" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+// Keep the screen awake while the player page is visible on iPhone.
+(function enableIPhoneWakeLock(){
+    if(!/\biPhone\b/i.test(navigator.userAgent))return;
+
+    const notice=$('wake-status');
+    const show=message=>{
+        notice.textContent=message;
+        notice.hidden=!message;
+    };
+    const supported=typeof navigator.wakeLock?.request==='function';
+    let activated=false;
+
+    const retryDelays=[750,2500], stableLockMs=30000;
+    let lock=null,pending=false,onPage=true,eligible=false,epoch=0,retries=0,timer=null;
+    let wasReleased=false;
+    const shouldHold=()=>onPage && document.visibilityState==='visible';
+    const release=held=>{void held.release().catch(()=>{})};
+
+    function clearRetry(){
+        if(timer!==null){clearTimeout(timer);timer=null}
+    }
+    function retry(error){
+        if(!shouldHold() || timer!==null)return;
+        if(retries>=retryDelays.length){
+            const reason=wasReleased?'Keep screen on was released.':
+                error==='NotAllowedError'?'Keep screen on was denied.':'Could not keep the screen on.';
+            show(reason+' Tap the page to try again.');
+            return;
+        }
+        timer=setTimeout(()=>{timer=null;void requestLock()},retryDelays[retries++]);
+    }
+    async function requestLock(){
+        if(!activated || !supported || !shouldHold() || pending || timer!==null || (lock && !lock.released))return;
+        const requestedEpoch=epoch;
+        pending=true;
+        try{
+            const held=await navigator.wakeLock.request('screen');
+            if(!shouldHold() || requestedEpoch!==epoch){
+                if(!held.released)release(held);
+                return;
+            }
+            const acquiredAt=performance.now();
+            const onRelease=()=>{
+                if(lock!==held)return;
+                lock=null;
+                // Reset the allowance only after a sustained recovery, not a rapid release cycle.
+                if(performance.now()-acquiredAt>=stableLockMs)retries=0;
+                wasReleased=true;
+                retry();
+            };
+            lock=held;
+            held.addEventListener('release',onRelease,{once:true});
+            if(held.released)onRelease();
+            else show('');
+        }catch(error){
+            if(requestedEpoch===epoch)retry(error?.name);
+        }finally{
+            pending=false;
+            // A background request can settle after the page has already returned.
+            if(requestedEpoch!==epoch && shouldHold())void requestLock();
+        }
+    }
+    function updateVisibility(){
+        const next=shouldHold();
+        if(next===eligible)return;
+        eligible=next;
+        epoch++;
+        clearRetry();
+        show('');
+        retries=0;
+        wasReleased=false;
+        if(next){void requestLock();return}
+        const held=lock;
+        lock=null;
+        if(held && !held.released)release(held);
+    }
+    function retryOnInteraction(event){
+        if(!event.isTrusted || !shouldHold() || pending || timer!==null || (lock && !lock.released))return;
+        if(!supported){
+            show('Keep screen on is not available in this browser.');
+            return;
+        }
+        activated=true;
+        retries=0;
+        wasReleased=false;
+        show('');
+        void requestLock();
+    }
+    document.addEventListener('visibilitychange',updateVisibility);
+    // Request on the real tap/click, before the control handles it.
+    document.addEventListener('click',retryOnInteraction,true);
+    document.addEventListener('keydown',retryOnInteraction,true);
+    window.addEventListener('pagehide',()=>{onPage=false;updateVisibility()});
+    window.addEventListener('pageshow',()=>{onPage=true;updateVisibility()});
+    updateVisibility();
+})();
+
+function majorIndex(folder){
+    const match=/^(\d{4})-(\d{4})$/.exec(folder);
+    if(!match)return -1;
+    const first=Number(match[1]);
+    return first>=1&&first<=4953?Math.floor((first-1)/100):-1;
+}
+function majorLabel(index){
+    const start=index*100+1, last=Math.min(start+99,4953);
+    return String(start).padStart(4,'0')+'-'+String(last).padStart(4,'0');
+}
+async function init(){
+const response=await fetch('./playlist.json',{cache:'no-cache'});
+if(!response.ok)throw Error('playlist.json');
+const catalogText=await response.text();
+const {groups}=JSON.parse(catalogText);
+const catalogVersion=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(catalogText))),n=>n.toString(16).padStart(2,'0')).join('');
+const groupByFolder=new Map(groups.map(g=>[g.folder,g]));
+const words=$('words'), list=$('playlist'), speed=$('speed'), seek=$('seek');
+const group=$('group'), continuous=$('continuous'),trackRows=$('track-rows');
+const firstGroupInMajor=new Map(),tracksByMajor=new Map();
+groups.forEach((g,i)=>{
+    const key=majorIndex(g.folder);
+    if(key<0||!g.tracks.length)return;
+    if(!firstGroupInMajor.has(key))firstGroupInMajor.set(key,i);
+    if(!tracksByMajor.has(key))tracksByMajor.set(key,[]);
+    tracksByMajor.get(key).push(...g.tracks);
+});
+const key='lla-library-v1:'+new URL('.',location.href).pathname;
+let saved={};
+try {saved=JSON.parse(localStorage.getItem(key))||{}} catch {}
+const cloud=$('cloud');
+let progressBlocked=false;
+const refreshHint='Playlist changed. Refresh to resume sync.';
+function blockProgress(){
+    progressBlocked=true;
+    cloud.textContent=refreshHint;
+}
+function sameProgressMark(a,b){
+    if(!a||!b)return !a&&!b;
+    return a.base===b.base&&a.time===b.time&&(a.round??null)===(b.round??null)
+        &&(a.listenGeneration??'0')===(b.listenGeneration??'0');
+}
+function mergeProgress(known,local,remote,pending){
+    const progress={...remote};
+    for(const folder of pending.keys()){
+        if(known&&local?.[folder]&&sameProgressMark(known[folder],remote[folder]))progress[folder]=local[folder];
+        else pending.delete(folder); // Both devices changed this group, or its original state is unknown.
+    }
+    return progress;
+}
+function knowsPlayback(s){
+    return !!groupByFolder.get(s?.folder)?.tracks.some(t=>t.base===s?.progress?.[s.folder]?.base);
+}
+async function requestProgress(body){
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),3500);
+    try {
+        const options={cache:'no-store',signal:controller.signal};
+        if(body)Object.assign(options,{method:'PUT',headers:{'Content-Type':'application/json'},
+            body:JSON.stringify(body),keepalive:true});
+        const result=await fetch('/api/progress',options);
+        if(!result.ok && result.status!==409 && result.status!==412)throw Error('Offline');
+        const data=await result.json();
+        if((result.status===412&&data.code==='playlist_changed')||(typeof data.catalog==='string'&&data.catalog!==catalogVersion)){
+            blockProgress();
+            throw Error(refreshHint);
+        }
+        if(result.status===412)throw Error('Sync unavailable');
+        if(result.status===409)data.conflict=true;
+        if(!Number.isSafeInteger(data.revision))throw Error('Invalid response');
+        return data;
+    } finally {clearTimeout(timer)}
+}
+let revision=saved.revision??null, dirty=!!saved.dirty, busy=false;
+const pendingGroups=new Map();
+const pendingSettings=new Map((Array.isArray(saved.pendingSettings)?saved.pendingSettings:[])
+    .filter(name=>name==='rate'||name==='continuous').map(name=>[name,Symbol()]));
+if(pendingSettings.size)dirty=true;
+let cloudProgress=saved.cloudProgress&&typeof saved.cloudProgress==="object"?saved.cloudProgress:null;
+const pendingFolders=Array.isArray(saved.pendingGroups)?saved.pendingGroups:(dirty?[saved.folder]:[]);
+for(const folder of pendingFolders)if(groupByFolder.has(folder))pendingGroups.set(folder,Symbol());
+let seekTimer,lastUpload=Date.now();
+try {
+    const remote=await requestProgress();
+    if(remote.state&&!knowsPlayback(remote.state))blockProgress();
+    else{
+        if(remote.state && !(dirty && revision===remote.revision)){
+            const remoteProgress=remote.state.progress;
+            const merged=mergeProgress(cloudProgress,saved.progress,remoteProgress,pendingGroups);
+            const folder=pendingGroups.has(saved.folder)?saved.folder:remote.state.folder;
+            const settings=Object.fromEntries([...pendingSettings.keys()].map(name=>[name,saved[name]]));
+            saved={...remote.state,...settings,folder,progress:merged};
+            dirty=pendingGroups.size>0||pendingSettings.size>0;
+        }
+        cloudProgress=remote.state?.progress??{};
+        revision=remote.revision;
+        cloud.textContent=remote.state?'Shared progress':'Shared progress ready';
+    }
+} catch {if(!progressBlocked)cloud.textContent='Local only'}
+const progress={};
+for(const g of groups){
+    const mark=saved.progress?.[g.folder];
+    if(mark && g.tracks.some(t=>t.base===mark.base))progress[g.folder]=mark;
+}
+for(const folder of pendingGroups.keys())if(!progress[folder])pendingGroups.delete(folder);
+if(dirty&&!pendingGroups.size&&!pendingSettings.size)dirty=false;
+continuous.checked=saved.continuous!==false;
+for(const opt of speed.options) if(Number(opt.value)===saved.rate) opt.selected=true;
+let gi=Math.max(0,groups.findIndex(g=>g.folder===saved.folder));
+let tracks=groups[gi].tracks;
+function position(g){
+    const mark=progress[g.folder];
+    const i=g.tracks.findIndex(t=>t.base===mark?.base);
+    return i<0?[0,0]:[i,Number(mark.time)||0];
+}
+let [index,resume]=position(groups[gi]);
+let lines=[], active=-1, generation=0,lastSave=0;
+const url=(t,ext)=>'./'+encodeURIComponent(groups[gi].folder)+'/'+encodeURIComponent(t.base)+'.'+ext;
+let ap;
+try {
+    ap=new APlayer({container:$('engine'),loop:'none',preload:'metadata',
+        audio:[{name:'Listening Room',artist:'LLA',url:url(tracks[index],'mp3')}]});
+} catch {}
+const audio=ap?ap.audio:new Audio();
+audio.preload='metadata';
+let listenRound=null,listenGeneration="0",startRoundAtZero=false,expectedResume=null;
+const validRound=value=>typeof value==="string" && /^[0-9a-f]{32}$/.test(value);
+function loadListenRound(track,seconds){
+    const mark=progress[groups[gi].folder];
+    listenRound=seconds>0 && mark?.base===track.base && Math.abs(mark.time-seconds)<0.01 && validRound(mark.round)?mark.round:null;
+    listenGeneration=listenRound&&validGeneration(mark?.listenGeneration)?mark.listenGeneration:"0";
+    startRoundAtZero=seconds===0;
+    expectedResume=null;
+}
+function startListenRound(){
+    if(!startRoundAtZero || audio.seeking || audio.currentTime>0.05)return;
+    const id=String(tracks[index].id);
+    const known=pendingFavorites.get(id)?.reset??favoriteGenerations.get(id)??(favoriteGenerationsReady?"0":null);
+    // An unknown generation must never be silently upgraded on completion.
+    if(known===null)return;
+    startRoundAtZero=false;
+    listenGeneration=known;
+    listenRound=Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,"0")).join("");
+}
+function spoilListenRound(){
+    listenRound=null;
+    startRoundAtZero=false;
+    expectedResume=null;
+}
+function onListenSeek(){
+    if(expectedResume!==null && Math.abs(audio.currentTime-expectedResume)<0.05)return;
+    if(listenRound || audio.currentTime>0.05)spoilListenRound();
+}
+function finishListenRound(){
+    if(!listenRound || audio.seeking)return;
+    const round=listenRound, generation=listenGeneration;
+    spoilListenRound();
+    pendingCompletions.set(round,{id:String(tracks[index].id),generation});
+    favoriteMutation++;
+    rememberFavorites();
+    return round;
+}
+audio.addEventListener("play",startListenRound);
+audio.addEventListener("playing",startListenRound);
+audio.addEventListener("seeking",onListenSeek);
+audio.addEventListener("seeked",()=>{expectedResume=null});
+audio.addEventListener("error",spoilListenRound);
+function save(finished=false){
+    const folder=groups[gi].folder;
+    const atEnd=finished||audio.ended;
+    progress[folder]={base:tracks[index].base,time:atEnd?0:(resume||audio.currentTime)};
+    if(!atEnd&&listenRound){
+        progress[folder].round=listenRound;
+        if(listenGeneration!=="0")progress[folder].listenGeneration=listenGeneration;
+    }
+    const snapshot={folder,progress,rate:Number(speed.value),continuous:continuous.checked};
+    try {localStorage.setItem(key,JSON.stringify({...snapshot,revision,dirty,cloudProgress,pendingGroups:[...pendingGroups.keys()],pendingSettings:[...pendingSettings.keys()]}))} catch {}
+    return snapshot;
+}
+function applySharedSettings(s){
+    if(!pendingSettings.has('continuous'))continuous.checked=s.continuous;
+    if(!pendingSettings.has('rate')){
+        for(const opt of speed.options)opt.selected=Number(opt.value)===s.rate;
+        audio.playbackRate=Number(speed.value);
+    }
+}
+function restore(remote){
+    const s=remote.state;
+    if(!knowsPlayback(s)){blockProgress();return false}
+    clearTimeout(seekTimer);
+    seekTimer=null;
+    const active=groups[gi].folder;
+    const merged=mergeProgress(cloudProgress,progress,s.progress,pendingGroups);
+    cloudProgress=s.progress;
+    revision=remote.revision;
+    dirty=pendingGroups.size>0||pendingSettings.size>0;
+    applySharedSettings(s);
+    for(const item of groups){
+        const mark=merged[item.folder];
+        if(mark)progress[item.folder]=mark;
+        else delete progress[item.folder];
+    }
+    // An unrelated cloud update must not interrupt playback on our still-pending group.
+    if(pendingGroups.has(active)){save();return true}
+    const g=groups.findIndex(item=>item.folder===s.folder);
+    if(!audio.paused){if(ap)ap.pause();else audio.pause()}
+    const [i,time]=position(groups[g]);
+    gi=g;tracks=groups[g].tracks;
+    renderList();
+    resume=time;
+    display(i);
+    audio.src=url(tracks[i],'mp3');
+    audio.load();
+    save();
+    return true;
+}
+function queueGroup(folder){
+    pendingGroups.set(folder,Symbol());
+    dirty=true;
+}
+function progressDelta(snapshot){
+    const folders=[snapshot.folder,...[...pendingGroups.keys()].filter(f=>f!==snapshot.folder)].slice(0,12);
+    return Object.fromEntries(folders.filter(f=>snapshot.progress[f]).map(f=>[f,snapshot.progress[f]]));
+}
+async function exchange(){
+    if(busy||progressBlocked)return;
+    busy=true;
+    let retry=false;
+    try {
+        if(!dirty || revision===null){
+            const remote=await requestProgress();
+            if(remote.state && (remote.revision!==revision||!knowsPlayback(remote.state))){
+                if(restore(remote)){cloud.textContent='Shared progress loaded';retry=dirty}
+                return;
+            }
+            revision=remote.revision;
+        }
+        if(dirty){
+            const snapshot=save();
+            const delta=progressDelta(snapshot);
+            const sent=new Map(Object.keys(delta).map(f=>[f,pendingGroups.get(f)]));
+            const sentSettings=new Map(pendingSettings);
+            const settings=Object.fromEntries([...sentSettings.keys()].map(name=>[name,snapshot[name]]));
+            const remote=await requestProgress({revision,catalog:catalogVersion,state:{folder:snapshot.folder,progress:delta,settings}});
+            if(remote.state){
+                if(restore(remote)){cloud.textContent='Newer shared progress loaded';retry=dirty}
+                return;
+            }
+            revision=remote.revision;
+            if(!remote.conflict){
+                cloudProgress={...cloudProgress,...delta};
+                for(const [f,token] of sent)if(pendingGroups.get(f)===token)pendingGroups.delete(f);
+                for(const [name,token] of sentSettings)if(pendingSettings.get(name)===token)pendingSettings.delete(name);
+                if(remote.settings)applySharedSettings(remote.settings);
+            }
+            dirty=remote.conflict||pendingGroups.size>0||pendingSettings.size>0;
+            retry=dirty;
+            save();
+        }
+        cloud.textContent='Shared progress';
+    } catch {
+        if(!progressBlocked)cloud.textContent='Local only';
+    } finally {
+        busy=false;
+        if(retry)void exchange();
+    }
+}
+function publish(){
+    clearTimeout(seekTimer);
+    seekTimer=null;
+    queueGroup(groups[gi].folder);
+    lastUpload=Date.now();
+    save();
+    void exchange();
+}
+function refresh(){
+    if(!document.hidden && audio.paused && !seekTimer)exchange();
+}
+function background(){
+    if(!audio.paused || seekTimer)publish();
+    else save();
+}
+function clock(t){
+    return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+}
+function center(){
+    const el=words.children[active];
+    if(!el)return;
+    words.classList.toggle('long-line',el.offsetHeight>words.clientHeight*.76);
+    const y=el.getBoundingClientRect().top-words.getBoundingClientRect().top;
+    words.scrollTo({top:words.scrollTop+y-Math.max(0,(words.clientHeight-el.offsetHeight)/2),
+        behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
+function sync(){
+    const time=resume||audio.currentTime||0;
+    seek.value=time;
+    $('now').textContent=clock(time);
+    let n=0;
+    while(n+1<lines.length && lines[n+1].time<=time) n++;
+    if(lines.length && n!==active){
+        const next=words.children[n];
+        const oldTop=next.offsetTop;
+        if(active>=0) words.children[active].classList.remove('active');
+        active=n;
+        next.classList.add('active');
+        // Keep the incoming line in place while the previous line shrinks.
+        words.scrollTop+=next.offsetTop-oldTop;
+        center();
+    }
+}
+function jump(t){
+    if(!Number.isFinite(audio.duration))return;
+    spoilListenRound();
+    resume=0;
+    audio.currentTime=Math.min(audio.duration,Math.max(0,t));
+    sync();save();
+    clearTimeout(seekTimer);
+    seekTimer=setTimeout(publish,350);
+}
+async function transcript(track,id){
+    lines=[];active=-1;words.textContent='Loading transcript...';
+    try {
+        const response=await fetch(url(track,'lrc'));
+        if(!response.ok)throw Error();
+        const text=await response.text();
+        if(id!==generation)return;
+        const fragment=document.createDocumentFragment();
+        for(const row of text.split(/\r?\n/)){
+            const m=row.trim().match(/^\[(\d+):(\d+(?:\.\d+)?)\](.+)$/);
+            if(!m)continue;
+            const time=Number(m[1])*60+Number(m[2]);
+            const b=document.createElement('button');
+            b.textContent=m[3];b.onclick=()=>{
+                if(pickers.some(([,panel])=>!panel.hidden)){openPicker();return}
+                jump(time);center();
+            };
+            fragment.appendChild(b);lines.push({time});
+        }
+        if(!lines.length)throw Error();
+        words.textContent='';words.appendChild(fragment);sync();
+    } catch {
+        if(id===generation)words.textContent='Transcript unavailable. Open the site over HTTPS and check the LRC file.';
+    }
+}
+const favoritesKey="lla-favorites-v1:"+new URL(".",location.href).pathname;
+const changesKey=favoritesKey+":pending";
+const completionsKey=favoritesKey+":completions";
+const generationsKey=favoritesKey+":generations";
+const countsKey=favoritesKey+":counts";
+const generationReadyKey=generationsKey+":known";
+const validGeneration=value=>value==="0"||validRound(value);
+let favorites=new Set(),pendingFavorites=new Map(),favoriteSyncJob=null,favoriteMutation=0;
+let favoriteGenerations=new Map(),favoriteGenerationsReady=false,favoriteSnapshotConfirmed=false;
+let listenCounts={};
+function validatedListenCounts(counts){
+    return Object.fromEntries(Object.entries(counts??{}).filter(([id,n])=>/^\d{1,8}$/.test(id)&&Number.isSafeInteger(n)&&n>0));
+}
+try{listenCounts=validatedListenCounts(JSON.parse(localStorage.getItem(countsKey)))}catch{}
+const pendingCompletions=new Map();
+try{
+    const entries=JSON.parse(localStorage.getItem(completionsKey));
+    if(Array.isArray(entries))for(const entry of entries){
+        if(Array.isArray(entry) && validRound(entry[0]) && typeof entry[1]==="string")pendingCompletions.set(entry[0],{id:entry[1],generation:validGeneration(entry[2])?entry[2]:"0"});
+    }
+}catch{}
+try{
+    const stored=JSON.parse(localStorage.getItem(favoritesKey));
+    if(Array.isArray(stored))favorites=new Set(stored.filter(id=>typeof id==="string"));
+    const generations=JSON.parse(localStorage.getItem(generationsKey));
+    favoriteGenerationsReady=Array.isArray(generations)&&localStorage.getItem(generationReadyKey)==="true";
+    if(Array.isArray(generations))for(const entry of generations){
+        if(Array.isArray(entry)&&typeof entry[0]==="string"&&validGeneration(entry[1]))favoriteGenerations.set(entry[0],entry[1]);
+    }
+    const changes=JSON.parse(localStorage.getItem(changesKey));
+    if(Array.isArray(changes))for(const entry of changes){
+        if(Array.isArray(entry) && typeof entry[0]==="string" && typeof entry[1]==="boolean"){
+            pendingFavorites.set(entry[0],{starred:entry[1],reset:validRound(entry[2])?entry[2]:undefined});
+        }
+    }
+}catch{}
+function rememberFavorites(){
+    try{
+        localStorage.setItem(favoritesKey,JSON.stringify([...favorites]));
+        localStorage.setItem(countsKey,JSON.stringify(listenCounts));
+        localStorage.setItem(completionsKey,JSON.stringify([...pendingCompletions].map(([round,record])=>[round,record.id,record.generation])));
+        localStorage.setItem(generationsKey,JSON.stringify([...favoriteGenerations]));
+        if(favoriteGenerationsReady)localStorage.setItem(generationReadyKey,"true");
+        localStorage.setItem(changesKey,JSON.stringify([...pendingFavorites].map(([id,change])=>[id,change.starred,change.reset])));
+    }catch{}
+}
+function isFavorite(id){return pendingFavorites.get(id)?.starred??favorites.has(id)}
+function favoriteIds(items){return [...new Set(items.map(track=>String(track.id)))]}
+function allFavorited(ids){return ids.length>0&&ids.every(isFavorite)}
+function paintFavorite(){
+    for(const button of document.querySelectorAll('.picker-heart')){
+        const pressed=allFavorited(button.favoriteIds||[]);
+        button.setAttribute('aria-pressed',String(pressed));
+        if(button.listenCountBadge){
+            const [id]=button.favoriteIds;
+            const count=pendingFavorites.get(id)?.reset?0:(listenCounts[id]??0);
+            button.listenCountBadge.textContent="("+count+")";
+            button.setAttribute('aria-description',pressed?'Favorited':count+' complete listens');
+        }
+    }
+}
+function syncFavorites(){
+    if(location.protocol==="file:")return Promise.resolve();
+    if(!favoriteSyncJob)favoriteSyncJob=drainFavorites().finally(()=>{favoriteSyncJob=null});
+    // A click can land after the drain's last check but before the Promise settles.
+    const requested=favoriteMutation;
+    return favoriteSyncJob.then(()=>requested>lastFavoritePass?syncFavorites():undefined);
+}
+let lastFavoritePass=-1;
+async function drainFavorites(){
+    do{
+        lastFavoritePass=favoriteMutation;
+        await exchangeFavorites();
+    }while(lastFavoritePass!==favoriteMutation);
+}
+async function waitForInitialFavorites(sync){
+    let timer;
+    try{await Promise.race([sync,new Promise(resolve=>{timer=setTimeout(resolve,2200)})])}
+    finally{clearTimeout(timer)}
+}
+function favoriteRequest(options){
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),2000);
+    return fetch("/api/favorites",{...options,signal:controller.signal}).finally(()=>clearTimeout(timer));
+}
+async function exchangeFavorites(){
+    try{
+        while(pendingFavorites.size){
+            const [id,change]=pendingFavorites.entries().next().value;
+            const batch=[...pendingFavorites].filter(([,entry])=>entry.starred===change.starred && entry.reset===change.reset).slice(0,100);
+            const result=await favoriteRequest({
+                method:"PUT",headers:{"Content-Type":"application/json"},
+                body:JSON.stringify({...batch.length===1?{id}:{ids:batch.map(([key])=>key)},starred:change.starred,reset:change.reset}),keepalive:true
+            });
+            if(!result.ok){
+                if(result.status!==400)return;
+                const problem=await result.json().catch(()=>null);
+                if(problem?.code!=='unknown_track'||!Array.isArray(problem.unknownIds))return;
+                const unknown=new Set(problem.unknownIds);
+                let removed=false;
+                for(const [key,entry] of batch)if(unknown.has(key)&&pendingFavorites.get(key)===entry){
+                    pendingFavorites.delete(key);
+                    // A completion can also be retried later, so do not remove unrelated rounds.
+                    removed=true;
+                }
+                if(!removed)return;
+                rememberFavorites();
+                paintFavorite();
+                continue;
+            }
+            for(const [key,entry] of batch){
+                if(entry.starred)favorites.add(key);else favorites.delete(key);
+                if(entry.reset){
+                    favoriteGenerations.set(key,entry.reset);
+                    delete listenCounts[key];
+                }
+                if(pendingFavorites.get(key)===entry)pendingFavorites.delete(key);
+            }
+            rememberFavorites();
+        }
+        for(const [round,{id,generation}] of pendingCompletions){
+            if(pendingFavorites.has(id))continue;
+            const result=await favoriteRequest({
+                method:"POST",headers:{"Content-Type":"application/json"},
+                body:JSON.stringify({id,round,generation}),keepalive:true
+            });
+            if(!result.ok){
+                if(result.status!==400)return;
+                const problem=await result.json().catch(()=>null);
+                if(problem?.code!=='unknown_track'||!Array.isArray(problem.unknownIds)||!problem.unknownIds.includes(id))return;
+            }
+            pendingCompletions.delete(round);
+            rememberFavorites();
+        }
+        const response=await favoriteRequest({cache:"no-store"});
+        if(response.ok){
+            const data=await response.json();
+            if(Array.isArray(data.ids)){
+                favorites=new Set(data.ids.filter(id=>typeof id==="string"));
+                if(data.counts&&typeof data.counts==="object"&&!Array.isArray(data.counts))listenCounts=validatedListenCounts(data.counts);
+                if(data.generations&&typeof data.generations==="object"&&!Array.isArray(data.generations)){
+                    favoriteGenerations=new Map(Object.entries(data.generations).filter(([,value])=>validGeneration(value)));
+                    favoriteGenerationsReady=true;
+                    favoriteSnapshotConfirmed=true;
+                }
+                rememberFavorites();
+                paintFavorite();
+            }
+        }
+    }catch{
+        // Keep queued changes and retry when the page is visible or the connection returns.
+    }
+}
+function setFavorites(ids,starred){
+    // Clearing a favorite also clears earlier unsent listens for that track.
+    const reset=starred?undefined:crypto.randomUUID().replace(/-/g,"");
+    if(reset){
+        const cleared=new Set(ids);
+        for(const [round,{id}] of pendingCompletions)if(cleared.has(id))pendingCompletions.delete(round);
+    }
+    for(const id of ids)pendingFavorites.set(id,{starred,reset:reset??pendingFavorites.get(id)?.reset});
+    favoriteMutation++;
+    rememberFavorites();
+    paintFavorite();
+    void syncFavorites();
+}
+window.addEventListener("online",syncFavorites);
+window.addEventListener("pageshow",e=>{if(e.persisted)void syncFavorites()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)void syncFavorites()});
+setInterval(()=>{if(!document.hidden)void syncFavorites()},30000);
+const launchFavorites=syncFavorites();
+const currentFavorite=$('current-favorite');
+currentFavorite.onclick=()=>{
+    const ids=currentFavorite.favoriteIds;
+    if(ids?.length)setFavorites(ids,!allFavorited(ids));
+};
+function showTrackHeading(track){
+    currentFavorite.favoriteIds=[String(track.id)];
+    currentFavorite.disabled=false;
+    const id=String(track.id).padStart(4,'0');
+    $('menu').textContent=id;
+    $('menu').setAttribute('aria-label','Tracks, current MP3 '+id);
+    $('title').textContent=track.name;
+}
+function display(i){
+    index=i;
+    const track=tracks[i];
+    showTrackHeading(track);
+    loadListenRound(track,resume);
+    $('status').textContent='';
+    document.title=track.name+' | LLA';
+    [...trackRows.children].forEach((row,j)=>setSelectedRow(row,i===j));
+    paintFavorite();
+    seek.value=0;seek.disabled=true;$('total').textContent='0:00';
+    $('now').textContent=clock(resume);
+    transcript(track,++generation);
+}
+function start(){
+    $('status').textContent='';
+    if(ap)ap.play();
+    else audio.play().catch(()=>{$('status').textContent='Tap Play to continue.'});
+}
+function choose(i,g=gi,time=0,play=true){
+    clearTimeout(seekTimer);
+    queueGroup(groups[gi].folder);
+    save();
+    openPicker();
+    if(ap)ap.pause();else audio.pause();
+    if(g!==gi){
+        gi=g;
+        tracks=groups[g].tracks;
+        renderList();
+    }
+    resume=time;
+    display(i);
+    audio.src=url(tracks[i],'mp3');
+    audio.load();
+    if(play)start();
+    publish();
+}
+function switchGroup(g){
+    if(!groups[g])return;
+    const [i,time]=position(groups[g]);
+    choose(i,g,time,!audio.paused);
+}
+function publishSetting(name){
+    pendingSettings.set(name,Symbol());
+    publish();
+}
+continuous.onchange=()=>publishSetting('continuous');
+function nextUnstarred(groups,groupIndex,trackIndex,acrossGroups,isFavorite){
+    const current=groups[groupIndex].tracks;
+    if(!acrossGroups){
+        for(let step=1;step<=current.length;step++){
+            const i=(trackIndex+step)%current.length;
+            if(!isFavorite(String(current[i].id)))return [i,groupIndex];
+        }
+        return null;
+    }
+    for(let g=groupIndex;g<groups.length;g++){
+        const tracks=groups[g].tracks;
+        for(let i=g===groupIndex?trackIndex+1:0;i<tracks.length;i++){
+            if(!isFavorite(String(tracks[i].id)))return [i,g];
+        }
+    }
+    return null;
+}
+audio.addEventListener('ended',async event=>{
+    event.stopImmediatePropagation();
+    const trackGeneration=generation, finishedRound=finishListenRound();
+    queueGroup(groups[gi].folder);
+    save(true);
+    const syncing=syncFavorites();
+    const nextTrack=()=>nextUnstarred(groups,gi,index,continuous.checked,isFavorite);
+    let next=nextTrack();
+    let waitingForRepeat=false;
+    // Another track can start now. Only a repeat of this track depends on its new favorite status.
+    if(next&&next[0]===index&&next[1]===gi&&finishedRound&&navigator.onLine!==false){
+        let timer;
+        const ready=await Promise.race([
+            syncing.then(()=>!pendingCompletions.has(finishedRound)),
+            new Promise(resolve=>{timer=setTimeout(()=>resolve(false),650)})
+        ]);
+        clearTimeout(timer);
+        if(generation!==trackGeneration || !audio.ended)return;
+        next=nextTrack();
+        waitingForRepeat=!ready&&next?.[0]===index&&next?.[1]===gi;
+    }
+    if(next&&!waitingForRepeat){choose(...next);return}
+    if(ap)ap.pause();
+    jump(0);loadListenRound(tracks[index],0);state();
+    $('status').textContent=waitingForRepeat?'Listening count is syncing. Tap Play to continue.':'No more unstarred tracks';
+    publish();
+},true);
+
+const pickers=[
+    [$('major'),$('major-options')],
+    [$('group'),$('group-options')],
+    [$('menu'),list]
+];
+const heartSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-9-5.4-9-12a4.8 4.8 0 0 1 9-2.2A4.8 4.8 0 0 1 21 9c0 6.6-9 12-9 12Z"/></svg>';
+function openPicker(target=null,focus=false){
+    for(const [button,panel] of pickers){
+        const open=button===target;
+        button.setAttribute('aria-expanded',String(open));
+        panel.hidden=!open;
+        if(open){
+            panel.querySelector('.selected')?.scrollIntoView({block:'nearest'});
+            if(focus)(panel.querySelector('.selected .picker-option')||panel.querySelector('.picker-option:not(:disabled)'))?.focus();
+        }
+    }
+}
+for(const [button] of pickers){
+    button.onclick=()=>openPicker(button.getAttribute('aria-expanded')==='true'?null:button);
+    button.onkeydown=event=>{if(event.key==='ArrowDown'){event.preventDefault();openPicker(button,true)}};
+}
+document.addEventListener('click',event=>{
+    if(!event.target.closest('.picker'))openPicker();
+});
+document.addEventListener('keydown',event=>{
+    if(event.key!=='Escape')return;
+    const active=pickers.find(([,panel])=>!panel.hidden);
+    if(active){event.preventDefault();openPicker();active[0].focus()}
+});
+function rowFor(label,{chosen=false,disabled=false,number,ids,onPick}){
+    const row=document.createElement('div');
+    row.className='picker-row'+(ids?' with-heart':'');
+    const check=document.createElement('span');
+    check.className='picker-check';
+    check.setAttribute('aria-hidden','true');
+    row.append(check);
+    if(ids){
+        const heart=document.createElement('button');
+        heart.type='button';heart.className='picker-heart';heart.disabled=disabled||!ids.length;
+        heart.innerHTML=heartSvg;
+        if(number!=null){
+            heart.classList.add('track-favorite');
+            const count=document.createElement('span');
+            count.className='track-listen-count';
+            count.setAttribute('aria-hidden','true');
+            heart.listenCountBadge=count;
+            heart.append(count);
+        }
+        heart.setAttribute('aria-label','Favorite '+(number?'track '+number:'group '+label));
+        heart.favoriteIds=ids;
+        heart.onclick=()=>setFavorites(ids,!allFavorited(ids));
+        row.append(heart);
+    }
+    const button=document.createElement('button');
+    button.type='button';button.className='picker-option';button.disabled=disabled;
+    if(number!=null){
+        const badge=document.createElement('small');badge.className='picker-number';
+        badge.textContent=number;button.append(badge);
+    }
+    button.append(label);
+    button.onclick=onPick;
+    row.append(button);
+    setSelectedRow(row,chosen);
+    return row;
+}
+function setSelectedRow(row,chosen){
+    row.classList.toggle('selected',chosen);
+    row.querySelector('.picker-check').textContent=chosen?'✓':'';
+    const button=row.querySelector('.picker-option');
+    if(chosen)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current');
+}
+function renderList(){
+    const major=majorIndex(groups[gi].folder);
+    $('major').textContent=major<0?'100s':majorLabel(major);
+    group.textContent=groups[gi].folder;
+    const majorPanel=$('major-options'),groupPanel=$('group-options');
+    majorPanel.replaceChildren(...Array.from({length:50},(_,n)=>{
+        const g=firstGroupInMajor.get(n);
+        return rowFor(majorLabel(n),{chosen:n===major,disabled:g===undefined,ids:favoriteIds(tracksByMajor.get(n)||[]),onPick:()=>{
+            if(g===undefined)return;
+            if(n===major){openPicker();return}
+            switchGroup(g);
+        }});
+    }));
+    groupPanel.replaceChildren(...groups.flatMap((g,i)=>{
+        if(majorIndex(g.folder)!==major||!g.tracks.length)return [];
+        return [rowFor(g.folder,{chosen:i===gi,ids:favoriteIds(g.tracks),onPick:()=>{
+            if(i===gi){openPicker();return}
+            switchGroup(i);
+        }})];
+    }));
+    trackRows.replaceChildren(...tracks.map((t,i)=>rowFor(t.name,{
+        number:t.id,ids:[String(t.id)],onPick:()=>choose(i)
+    })));
+    paintFavorite();
+}
+function metadata(){
+    if(!Number.isFinite(audio.duration))return;
+    audio.playbackRate=Number(speed.value);
+    seek.max=audio.duration;seek.disabled=false;
+    $('total').textContent=clock(audio.duration);
+    if(resume>0 && resume<audio.duration){
+        expectedResume=resume;
+        audio.currentTime=resume;
+    }else if(resume>0){
+        // A previously completed track resumes at zero as a fresh listening round.
+        loadListenRound(tracks[index],0);
+        if(!audio.paused)startListenRound();
+    }
+    resume=0;sync();
+}
+function state(){
+    const paused=audio.paused;
+    $('icon').setAttribute('d',paused?'M7 4v16l13-8z':'M5 5h5v14H5zm9 0h5v14h-5z');
+    $('play').setAttribute('aria-label',paused?'Play':'Pause');
+}
+audio.addEventListener('loadedmetadata',metadata);
+audio.addEventListener('play',state);
+audio.addEventListener('pause',()=>{
+    state();
+    if(audio.paused && !audio.ended && audio.readyState>=1)publish();
+});
+audio.addEventListener('playing',()=>{$('status').textContent='';audio.playbackRate=Number(speed.value);center()});
+audio.addEventListener('timeupdate',()=>{
+    sync();
+    if(Date.now()-lastSave>1000){save();lastSave=Date.now()}
+    if(!audio.paused && Date.now()-lastUpload>=10000)publish();
+});
+audio.addEventListener('error',()=>{$('status').textContent='Cannot load this MP3. Check the file and try again.'});
+window.addEventListener('pagehide',background);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)background();else {refresh();center()}});
+window.addEventListener('online',refresh);
+window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});
+setInterval(refresh,30000);
+window.addEventListener('resize',center);
+$('play').onclick=()=>audio.paused?start():(ap?ap.pause():audio.pause());
+$('prev').onclick=()=>choose((index+tracks.length-1)%tracks.length);
+$('next').onclick=()=>choose((index+1)%tracks.length);
+$('back').onclick=()=>jump(audio.currentTime-10);
+$('forward').onclick=()=>jump(audio.currentTime+10);
+seek.oninput=()=>jump(Number(seek.value));
+speed.onchange=()=>{audio.playbackRate=Number(speed.value);publishSetting('rate')};
+renderList();
+if(!ap)audio.src=url(tracks[index],'mp3');
+display(index);
+if(audio.readyState>=1)metadata();
+if(!favoriteSnapshotConfirmed&&navigator.onLine!==false){
+    const status=$('status');
+    const waiting='Loading listening history…';
+    if(!status.textContent)status.textContent=waiting;
+    await waitForInitialFavorites(launchFavorites);
+    if(status.textContent===waiting)status.textContent='';
+}
+for(const id of ['major','group','menu','play','prev','next'])$(id).disabled=false;
+if(dirty)exchange();
+}
+init().catch(error=>{
+    console.error(error);
+    $('status').textContent=location.protocol==='file:'?'Open this folder through a web server or Cloudflare Pages.':'Cannot load playlist.json. Check the uploaded files and reload.';
+});
+</script>
+</body>
+</html>
