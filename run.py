@@ -116,6 +116,8 @@ def main():
     parser.add_argument('--section', type=section_range, metavar='N|START-END',
                         help=f'1-based line number or inclusive range (up to {TTS_MAX_SECTIONS}) for --gen-tts')
 
+    parser.add_argument('--section-break', type=int, metavar='SECONDS',
+                        help='Seconds between TTS sections (default: 0; not added to batch pauses)')
     parser.add_argument('--batch-break', type=int, metavar='SECONDS',
                         help=f'Seconds between TTS batches (default: {TTS_BATCH_PAUSE_SECONDS}, 0 disables)')
 
@@ -132,11 +134,12 @@ def main():
         parser.error('--eudic-exe requires --eudic-test')
     if args.section is not None and args.gen_tts is None:
         parser.error('--section requires --gen-tts')
-    if args.batch_break is not None:
-        if args.gen_tts is None:
-            parser.error('--batch-break requires --gen-tts')
-        if args.batch_break < 0:
-            parser.error('--batch-break must be a nonnegative number of seconds')
+    for option, seconds in (('--section-break', args.section_break), ('--batch-break', args.batch_break)):
+        if seconds is not None:
+            if args.gen_tts is None:
+                parser.error(f'{option} requires --gen-tts')
+            if seconds < 0:
+                parser.error(f'{option} must be a nonnegative number of seconds')
     other_action = args.setup or args.pack or args.unpack or args.verify or args.eudic_test or args.gen_tts is not None
     if args.test and other_action:
         parser.error('--test can only be combined with --build')
@@ -156,22 +159,33 @@ def main():
         sys.path.insert(0, str(ROOT / 'tools/lla_tts'))
         from generate_lla_tts import generate_v1_section
 
+        section_break = args.section_break or 0
         batch_break = TTS_BATCH_PAUSE_SECONDS if args.batch_break is None else args.batch_break
         range_label = f'{args.section.start:04d}-{args.section.stop - 1:04d}' if len(args.section) > 1 else None
+        first_audio_wait = {'seconds': 0.0, 'segments': 0}
+        exit_code = 0
         for index, section in enumerate(args.section, start=1):
             try:
-                if range_label is not None:
-                    generate_v1_section(args.gen_tts, section, ROOT / 'build/LLA', range_label=range_label)
-                else:
-                    generate_v1_section(args.gen_tts, section, ROOT / 'build/LLA')
+                generate_v1_section(args.gen_tts, section, ROOT / 'build/LLA', range_label=range_label,
+                                    first_audio_wait=first_audio_wait)
             except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as error:
                 print(f'--gen-tts: section {section} failed: {error}', file=sys.stderr)
-                return 1
-            if batch_break and index % TTS_BATCH_SIZE == 0 and index < len(args.section):
-                print(f'Finished {index}/{len(args.section)} sections; '
-                      f'waiting {batch_break} seconds before the next batch.', flush=True)
-                sleep(batch_break)
-        return 0
+                exit_code = 1
+                break
+            if index < len(args.section):
+                at_batch_boundary = index % TTS_BATCH_SIZE == 0
+                pause = max(section_break, batch_break) if at_batch_boundary else section_break
+                if pause:
+                    next_unit = 'batch' if at_batch_boundary and batch_break else 'section'
+                    print(f'Finished {index}/{len(args.section)} sections; '
+                          f'waiting {pause} seconds before the next {next_unit}.', flush=True)
+                    sleep(pause)
+        total = first_audio_wait['seconds']
+        segments = first_audio_wait['segments']
+        average = f'{total / segments:.2f}s' if segments else 'n/a'
+        print(f'TTS first-audio wait (including retries): {total:.2f}s total, '
+              f'{average} per segment across {segments} attempted segment(s).', flush=True)
+        return exit_code
 
     if args.eudic_test:
         if (args.file is not None or args.output is not None or args.input is not None

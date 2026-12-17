@@ -136,7 +136,9 @@ class GenerateLlaTtsTests(unittest.TestCase):
                         with self.assertRaises(SystemExit) as error:
                             main()
                         self.assertEqual(error.exception.code, 2)
-        generator.generate_v1_section.assert_called_once_with(source, 100, root / 'build/LLA')
+        generator.generate_v1_section.assert_called_once_with(
+            source, 100, root / 'build/LLA', range_label=None,
+            first_audio_wait={'seconds': 0.0, 'segments': 0})
 
     def test_run_gen_tts_section_range_is_inclusive_and_limited_to_one_hundred(self):
         root = Path(__file__).resolve().parents[1]
@@ -157,6 +159,15 @@ class GenerateLlaTtsTests(unittest.TestCase):
                 ('902-1001', [], list(range(902, 1002)), {'range_label': '0902-1001'},
                  [(n, 60) for n in range(10, 100, 10)]),
                 ('902-902', [], [902], {}, []),
+                ('902-902', ['--section-break', '10'], [902], {}, []),
+                ('902-904', ['--section-break', '10'], [902, 903, 904],
+                 {'range_label': '0902-0904'}, [(1, 10), (2, 10)]),
+                ('902-912', ['--section-break', '10', '--batch-break', '300'], list(range(902, 913)),
+                 {'range_label': '0902-0912'}, [(n, 10) for n in range(1, 10)] + [(10, 300)]),
+                ('902-912', ['--section-break', '90'], list(range(902, 913)),
+                 {'range_label': '0902-0912'}, [(n, 90) for n in range(1, 11)]),
+                ('902-912', ['--section-break', '10', '--batch-break', '0'], list(range(902, 913)),
+                 {'range_label': '0902-0912'}, [(n, 10) for n in range(1, 11)]),
             ]:
                 with self.subTest(spec=spec, extra=extra), patch.object(
                     sys, 'argv', ['run.py', '--gen-tts', str(source), '--section', spec, *extra]
@@ -166,13 +177,15 @@ class GenerateLlaTtsTests(unittest.TestCase):
                     self.assertEqual(main(), 0)
                     self.assertEqual(
                         [(call.args, call.kwargs) for call in generator.generate_v1_section.call_args_list],
-                        [((source, n, root / 'build/LLA'), kwargs) for n in expected]
+                        [((source, n, root / 'build/LLA'), {'range_label': None, **kwargs,
+                           'first_audio_wait': {'seconds': 0.0, 'segments': 0}}) for n in expected]
                     )
                     self.assertEqual(sleeps_after, expected_sleeps)
             gen_args = ['--gen-tts', str(source), '--section']
             invalid = [[*gen_args, spec] for spec in ('902-1002', '911-902', '0-2', '902-', '902-903-904')]
-            invalid += [[*gen_args, '902-912', '--batch-break', delay] for delay in ('-1', '1.5')]
-            invalid += [['--test', '--batch-break', '0']]
+            for option in ('--section-break', '--batch-break'):
+                invalid += [[*gen_args, '902-912', option, delay] for delay in ('-1', '1.5')]
+                invalid += [['--test', option, '0']]
             for args in invalid:
                 with self.subTest(args=args), redirect_stderr(StringIO()), patch.object(sys, 'argv', ['run.py', *args]):
                     generator.reset_mock()
@@ -180,6 +193,37 @@ class GenerateLlaTtsTests(unittest.TestCase):
                         main()
                     self.assertEqual(error.exception.code, 2)
                     generator.generate_v1_section.assert_not_called()
+
+    def test_run_gen_tts_summarizes_first_audio_wait_on_success_and_failure(self):
+        root = Path(__file__).resolve().parents[1]
+        main = runpy.run_path(str(root / 'run.py'))['main']
+        tts = load_generator(root / 'tools/lla_tts/generate_lla_tts.py')
+        argv = ['run.py', '--gen-tts', 'extracted_lla.txt', '--section', '1024-1025']
+        for fails in (False, True):
+            def generate(_source, section, _build, *, range_label, first_audio_wait):
+                first_audio_wait['segments'] += 1
+                timings = {'edge': 0.0}
+                log = tts['log_tts_timing']
+                if section == 1025:
+                    with self.assertRaises(TimeoutError), log('no audio', timings, 'edge',
+                                                              stream_timing={}, first_audio_wait=first_audio_wait):
+                        raise TimeoutError
+                    if fails:
+                        raise RuntimeError('stopped')
+                with log('got audio', timings, 'edge', stream_timing={'first_audio': 2.0},
+                         first_audio_wait=first_audio_wait):
+                    pass
+
+            module = Mock(generate_v1_section=generate)
+            clock = Mock(side_effect=lambda: next(ticks))
+            ticks = iter(range(0, 24, 4))
+            with self.subTest(fails=fails), patch.dict(sys.modules, {'generate_lla_tts': module}), \
+                    patch.object(sys, 'argv', argv), patch.object(sys, 'path', list(sys.path)), \
+                    patch('time.perf_counter', clock), redirect_stderr(StringIO()), redirect_stdout(StringIO()) as out:
+                self.assertEqual(main(), int(fails))
+            expected = '6.00s total, 3.00s' if fails else '8.00s total, 4.00s'
+            self.assertIn(f'{expected} per segment across 2 attempted segment(s).', out.getvalue())
+            self.assertEqual(out.getvalue().count('TTS first-audio wait (including retries):'), 1)
 
     def test_run_gen_tts_stops_after_section_validation_failure(self):
         root = Path(__file__).resolve().parents[1]
@@ -235,12 +279,12 @@ class GenerateLlaTtsTests(unittest.TestCase):
                     synthesize.assert_called_with(source, 100, build / 'segmented-mp3' / stem,
                                                   build / 'pause-mp3', keep_edge_silence=True,
                                                   delivery_dir=build / 'TTS' / stem, skip_empty=True,
-                                                  name_from_title=True)
+                                                  name_from_title=True, first_audio_wait=None)
                     generate(source, 961, build, range_label='0961-0970')
                     synthesize.assert_called_with(source, 961, build / 'segmented-mp3' / stem,
                                                   build / 'pause-mp3', keep_edge_silence=True,
                                                   delivery_dir=build / 'TTS' / stem / '0961-0970',
-                                                  skip_empty=True, name_from_title=True)
+                                                  skip_empty=True, name_from_title=True, first_audio_wait=None)
 
     def test_uncut_section_keeps_edge_silence_and_writes_separate_output(self):
         script = Path(__file__).resolve().parents[1] / "tools/lla_tts/generate_lla_tts.py"

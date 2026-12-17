@@ -50,9 +50,10 @@ python run.py lookup --help
 python -m pip install --upgrade edge-tts
 python run.py --gen-tts "build/LLA/extracted_lla.txt" --section 100
 python run.py --gen-tts "build/LLA/extracted_lla.txt" --section 902-911
+python run.py --gen-tts "build/LLA/extracted_lla.txt" --section 902-912 --section-break 10 --batch-break 300
 ```
 
-需要在线 Edge TTS 和 PATH 中的 FFmpeg. 输入文件是 `extracted_lla.txt`. `--section` 可指定从 1 开始的单个文件行号, 或包含两端且最多 100 节的连续范围. 按顺序生成, 每节校验通过才继续; 失败立即停止并返回非零退出码. 每处理 10 个行号且还有下一组时默认等待 60 秒; 用 `--batch-break 100` 改为等待 100 秒, `--batch-break 0` 不等待, 最后一组不等待. 只有标题的 section 仍会跳过.
+需要在线 Edge TTS 和 PATH 中的 FFmpeg. 输入文件是 `extracted_lla.txt`. `--section` 可指定从 1 开始的单个文件行号, 或包含两端且最多 100 节的连续范围. 按顺序生成, 每节校验通过才继续; 失败立即停止并返回非零退出码. 每处理 10 个行号且还有下一组时默认等待 60 秒; 用 `--batch-break 100` 改为等待 100 秒, `--batch-break 0` 不等待, 最后一组不等待. `--section-break 10` 在相邻两节之间等待 10 秒 (默认 0 秒); 若同一处也有组间休息, 只等两者中较长的时间. 最后一节结束后不等待. 只有标题的 section 仍会跳过. 命令结束时会汇总首次收到音频前的等待总时间和每段平均等待时间 (包含重试, 断线没收到音频时计到该次尝试结束; 不含节间休息).
 
 同名 MP3 和 LRC 放在 `build/LLA/TTS/<输入文件名去掉 .txt>/` (传入包含多节的 `--section` 范围时, 放在该目录下的四位编号范围子目录, 例如 `0902-0911/`). 文件名使用 `编号-标题`, 比如 `0167-to answer the telephone the door.mp3`. 标题里的 `/` 换成空格. 朗读稿, SRT 和停顿报告放在 `build/LLA/segmented-mp3/` 下对应的子目录. 每次生成都会回读 MP3, 核对音频, 字幕和停顿. 过长停顿会提示, 成品照常保存.
 

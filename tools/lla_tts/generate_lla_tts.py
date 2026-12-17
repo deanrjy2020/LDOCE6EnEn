@@ -7,6 +7,7 @@ import asyncio
 import re
 import argparse
 from array import array
+from contextlib import contextmanager
 from datetime import timedelta
 from pathlib import Path
 from shutil import copyfile
@@ -186,7 +187,9 @@ def text_to_mp3(
     output_srt: str | None,
     voice: str,
     rate: str,
-    volume: str
+    volume: str,
+    *,
+    stream_timing: dict | None = None,
 ):
     """
     Convert text to speech using Edge TTS and save as mp3.
@@ -203,11 +206,18 @@ def text_to_mp3(
     submaker = edge_tts.SubMaker()
     async def save_audio():
         with open(output_mp3, "wb") as file:
+            started = time.perf_counter()
             async for chunk in communicate.stream():
                 if chunk["type"] == "audio":
+                    if stream_timing is not None:
+                        elapsed = time.perf_counter() - started
+                        stream_timing.setdefault('first_audio', elapsed)
+                        stream_timing['last_audio'] = elapsed
                     file.write(chunk["data"])
                 elif chunk["type"] in ("WordBoundary", "SentenceBoundary"):
                     submaker.feed(chunk)
+            if stream_timing is not None:
+                stream_timing['stream_complete'] = time.perf_counter() - started
 
     asyncio.run(save_audio())
     if output_srt is not None:
@@ -322,8 +332,36 @@ def publish_section_outputs(outputs, lock):
             lock.unlink()
 
 
+@contextmanager
+def log_tts_timing(label, totals, phase, *, report=False, stream_timing=None, first_audio_wait=None):
+    started = time.perf_counter()
+    result = 'ok'
+    try:
+        yield
+    except BaseException as error:
+        result = f'failed ({type(error).__name__})'
+        raise
+    finally:
+        elapsed = time.perf_counter() - started
+        totals[phase] += elapsed
+        if first_audio_wait is not None and stream_timing is not None:
+            first_audio_wait['seconds'] += stream_timing.get('first_audio', elapsed)
+        if report or result != 'ok':
+            details = ''
+            if stream_timing is not None:
+                first = stream_timing.get('first_audio')
+                last = stream_timing.get('last_audio')
+                completed = stream_timing.get('stream_complete')
+                first_value = f'{first:.2f}s' if first is not None else 'n/a'
+                last_value = f'{last:.2f}s' if last is not None and completed is not None else 'n/a'
+                complete_value = f'{completed:.2f}s' if completed is not None else 'n/a'
+                details = (f', first audio {first_value}, last audio {last_value}, '
+                           f'stream complete {complete_value}')
+            print(f'TTS timing: {label}: {elapsed:.2f}s, {result}{details}', flush=True)
+
+
 def synthesize_section(source, section, output, pause_cache, *, plan_only=False, keep_edge_silence=False,
-                       delivery_dir=None, skip_empty=False, name_from_title=False):
+                       delivery_dir=None, skip_empty=False, name_from_title=False, first_audio_wait=None):
     title, plan = plan_section(source, section, skip_empty=skip_empty)
     if not plan:
         return None
@@ -358,69 +396,90 @@ def synthesize_section(source, section, output, pause_cache, *, plan_only=False,
 
     with TemporaryDirectory(dir=output) as directory:
         temporary = Path(directory)
-        pauses = load_pauses(pause_cache, temporary)
+        timings = {'edge': 0.0, 'local': 0.0, 'backoff': 0.0}
+        with log_tts_timing(f'section {section}, local pause assets', timings, 'local'):
+            pauses = load_pauses(pause_cache, temporary)
         pcm = bytearray()
         subtitles = edge_tts.SubMaker()
         inserted_at = []
         for index, (text, pause) in enumerate(plan, 1):
             print(f'Synthesizing section {section}, segment {index}/{len(plan)}', flush=True)
             segment = temporary / 'speech.mp3'
+            if first_audio_wait is not None:
+                first_audio_wait['segments'] += 1
             for attempt in range(3):
                 try:
-                    cues = text_to_mp3(text, segment, None, use_voice, '-20%', '+0%').cues
-                    speech = decode_pcm(segment)
-                    if not speech:
-                        raise no_audio('Decoded segment contains no audio')
+                    label = f'section {section}, segment {index}/{len(plan)}, script attempt {attempt + 1}/3'
+                    stream_timing = {}
+                    with log_tts_timing(f'{label}, {len(text)} chars, Edge TTS wait', timings, 'edge',
+                                        report=True, stream_timing=stream_timing, first_audio_wait=first_audio_wait):
+                        cues = text_to_mp3(text, segment, None, use_voice, '-20%', '+0%',
+                                           stream_timing=stream_timing).cues
+                    with log_tts_timing(f'{label}, local decode', timings, 'local'):
+                        speech = decode_pcm(segment)
+                        if not speech:
+                            raise no_audio('Decoded segment contains no audio')
+                    print(f'TTS audio: {label}, duration {len(speech) / (2 * SAMPLE_RATE):.2f}s', flush=True)
                     break
                 except retryable as error:
                     if attempt == 2:
+                        print(f'TTS timing summary (failed): section {section}, '
+                              f'Edge TTS wait {timings["edge"]:.2f}s, local audio {timings["local"]:.2f}s, '
+                              f'script retry waits {timings["backoff"]:.2f}s', flush=True)
                         raise RuntimeError(f'Edge TTS failed for section {section}, segment {index}: {error}') from error
-                    time.sleep(2 ** attempt)
-            trimmed = 0
-            if not keep_edge_silence:
-                speech, trimmed = trim_edge_silence(speech)
-            start = timedelta(seconds=(len(pcm) // 2) / SAMPLE_RATE)
-            offset = start - timedelta(seconds=trimmed / SAMPLE_RATE)
-            end = start + timedelta(seconds=(len(speech) // 2) / SAMPLE_RATE)
-            for cue in cues:
-                cue_start = max(start, cue.start + offset)
-                cue_end = min(cue.end + offset, end)
-                if cue_start < cue_end:
-                    subtitles.feed({
-                        'type': 'SentenceBoundary',
-                        'offset': round(cue_start / timedelta(microseconds=1)) * 10,
-                        'duration': round((cue_end - cue_start) / timedelta(microseconds=1)) * 10,
-                        'text': cue.content,
-                    })
-            pcm.extend(speech)
-            inserted_at.append((len(pcm) // 2) * 1000 / SAMPLE_RATE)
-            pcm.extend(pauses[pause])
+                    with log_tts_timing(f'{label}, script retry wait ({2 ** attempt}s scheduled)',
+                                        timings, 'backoff', report=True):
+                        time.sleep(2 ** attempt)
+            with log_tts_timing(f'section {section}, segment {index}, local assembly', timings, 'local'):
+                trimmed = 0
+                if not keep_edge_silence:
+                    speech, trimmed = trim_edge_silence(speech)
+                start = timedelta(seconds=(len(pcm) // 2) / SAMPLE_RATE)
+                offset = start - timedelta(seconds=trimmed / SAMPLE_RATE)
+                end = start + timedelta(seconds=(len(speech) // 2) / SAMPLE_RATE)
+                for cue in cues:
+                    cue_start = max(start, cue.start + offset)
+                    cue_end = min(cue.end + offset, end)
+                    if cue_start < cue_end:
+                        subtitles.feed({
+                            'type': 'SentenceBoundary',
+                            'offset': round(cue_start / timedelta(microseconds=1)) * 10,
+                            'duration': round((cue_end - cue_start) / timedelta(microseconds=1)) * 10,
+                            'text': cue.content,
+                        })
+                pcm.extend(speech)
+                inserted_at.append((len(pcm) // 2) * 1000 / SAMPLE_RATE)
+                pcm.extend(pauses[pause])
 
-        staged_mp3 = temporary / f'{name}.mp3'
-        staged_txt = temporary / f'{name}.txt'
-        staged_srt = temporary / f'{name}.srt'
-        staged_lrc = temporary / f'{name}.lrc'
-        ffmpeg('-f', 's16le', '-ar', str(SAMPLE_RATE), '-ac', '1', '-i', 'pipe:0',
-               '-c:a', 'libmp3lame', staged_mp3, pcm=pcm)
-        save_text(staged_txt, plan_text)
-        save_text(staged_srt, subtitles.get_srt())
-        srt_to_lrc.srt_to_lrc(staged_srt, staged_lrc)
-        checks = [staged_txt, staged_srt]
-        if keep_edge_silence:
-            from check_lla_tts import audit_v1
+        with log_tts_timing(f'section {section}, local encode, check and save', timings, 'local', report=True):
+            staged_mp3 = temporary / f'{name}.mp3'
+            staged_txt = temporary / f'{name}.txt'
+            staged_srt = temporary / f'{name}.srt'
+            staged_lrc = temporary / f'{name}.lrc'
+            ffmpeg('-f', 's16le', '-ar', str(SAMPLE_RATE), '-ac', '1', '-i', 'pipe:0',
+                   '-c:a', 'libmp3lame', staged_mp3, pcm=pcm)
+            save_text(staged_txt, plan_text)
+            save_text(staged_srt, subtitles.get_srt())
+            srt_to_lrc.srt_to_lrc(staged_srt, staged_lrc)
+            checks = [staged_txt, staged_srt]
+            if keep_edge_silence:
+                from check_lla_tts import audit_v1
 
-            report = audit_v1(staged_mp3, plan=plan, inserted_at=inserted_at, expected_samples=len(pcm) // 2)
-            checks.append(report)
-        delivery = output if delivery_dir is None else delivery_dir
-        delivery.mkdir(parents=True, exist_ok=True)
-        mp3 = delivery / staged_mp3.name
-        releases = [(path, output / path.name) for path in checks]
-        releases.extend([(staged_lrc, delivery / staged_lrc.name), (staged_mp3, mp3)])
-        publish_section_outputs(releases, output / f'.{name}.lock')
+                report = audit_v1(staged_mp3, plan=plan, inserted_at=inserted_at, expected_samples=len(pcm) // 2)
+                checks.append(report)
+            delivery = output if delivery_dir is None else delivery_dir
+            delivery.mkdir(parents=True, exist_ok=True)
+            mp3 = delivery / staged_mp3.name
+            releases = [(path, output / path.name) for path in checks]
+            releases.extend([(staged_lrc, delivery / staged_lrc.name), (staged_mp3, mp3)])
+            publish_section_outputs(releases, output / f'.{name}.lock')
+        print(f'TTS timing summary: section {section}, '
+              f'Edge TTS wait {timings["edge"]:.2f}s, local audio {timings["local"]:.2f}s, '
+              f'script retry waits {timings["backoff"]:.2f}s', flush=True)
         return mp3
 
 
-def generate_v1_section(source, section, build_dir, range_label=None):
+def generate_v1_section(source, section, build_dir, range_label=None, *, first_audio_wait=None):
     if source.name not in V1_INPUT_NAMES:
         raise ValueError(f'Expected one of: {", ".join(V1_INPUT_NAMES)}')
     if not source.is_file():
@@ -433,7 +492,7 @@ def generate_v1_section(source, section, build_dir, range_label=None):
         delivery_dir = delivery_dir / range_label
     mp3 = synthesize_section(source, section, output, build_dir / 'pause-mp3', keep_edge_silence=True,
                              delivery_dir=delivery_dir,
-                             skip_empty=True, name_from_title=True)
+                             skip_empty=True, name_from_title=True, first_audio_wait=first_audio_wait)
     if mp3 is None:
         print(f'Section {section} has no PHRASE entries in {source.name}. Skipped.')
         return
