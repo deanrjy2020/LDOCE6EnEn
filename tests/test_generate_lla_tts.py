@@ -140,7 +140,7 @@ class GenerateLlaTtsTests(unittest.TestCase):
             source, 100, root / 'build/LLA', range_label=None,
             first_audio_wait={'seconds': 0.0, 'segments': 0})
 
-    def test_run_gen_tts_section_range_is_inclusive_and_limited_to_one_hundred(self):
+    def test_run_gen_tts_section_range_is_inclusive_without_a_fixed_limit(self):
         root = Path(__file__).resolve().parents[1]
         main = runpy.run_path(str(root / 'run.py'))['main']
         generator = Mock()
@@ -158,6 +158,10 @@ class GenerateLlaTtsTests(unittest.TestCase):
                 ('902-912', ['--batch-break', '0'], list(range(902, 913)), {'range_label': '0902-0912'}, []),
                 ('902-1001', [], list(range(902, 1002)), {'range_label': '0902-1001'},
                  [(n, 60) for n in range(10, 100, 10)]),
+                ('902-1002', [], list(range(902, 1003)), {'range_label': '0902-1002'},
+                 [(n, 60) for n in range(10, 101, 10)]),
+                ('1-4953', ['--batch-break', '0'], list(range(1, 4954)),
+                 {'range_label': '0001-4953'}, []),
                 ('902-902', [], [902], {}, []),
                 ('902-902', ['--section-break', '10'], [902], {}, []),
                 ('902-904', ['--section-break', '10'], [902, 903, 904],
@@ -182,7 +186,7 @@ class GenerateLlaTtsTests(unittest.TestCase):
                     )
                     self.assertEqual(sleeps_after, expected_sleeps)
             gen_args = ['--gen-tts', str(source), '--section']
-            invalid = [[*gen_args, spec] for spec in ('902-1002', '911-902', '0-2', '902-', '902-903-904')]
+            invalid = [[*gen_args, spec] for spec in ('911-902', '0-2', '902-', '902-903-904')]
             for option in ('--section-break', '--batch-break'):
                 invalid += [[*gen_args, '902-912', option, delay] for delay in ('-1', '1.5')]
                 invalid += [['--test', option, '0']]

@@ -2,7 +2,7 @@
 
 ## TTS 生成规则
 
-`--gen-tts` 接受 `extracted_lla.txt`. `--section` 指定输入文件中从 1 开始的单个行号或最多 100 个连续行号 (例如 `902-911`, 包含两端). 每节完成并通过校验才继续, 失败立即停止. 没有 `PHRASE` 的 section 跳过. 安装命令和输出路径见 [README 的音频生成说明](../README.md#生成-lla-section-的音频).
+`--gen-tts` 接受 `extracted_lla.txt`. `--section` 指定输入文件中从 1 开始的单个行号或连续行号范围 (例如 `902-911`, 包含两端). 每节完成并通过校验才继续, 失败立即停止. 没有 `PHRASE` 的 section 跳过. 安装命令和输出路径见 [README 的音频生成说明](../README.md#生成-lla-section-的音频).
 
 ### 朗读文本
 

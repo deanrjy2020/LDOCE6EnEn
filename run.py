@@ -10,7 +10,6 @@ from time import perf_counter, sleep
 from tools.build_version import read_version
 
 ROOT = Path(__file__).resolve().parent
-TTS_MAX_SECTIONS = 100
 TTS_BATCH_SIZE = 10
 TTS_BATCH_PAUSE_SECONDS = 60
 
@@ -30,8 +29,6 @@ def section_range(value):
     end = int(match[2]) if match[2] is not None else start
     if start < 1 or end < start:
         raise argparse.ArgumentTypeError('section numbers must be positive and in ascending order')
-    if end - start + 1 > TTS_MAX_SECTIONS:
-        raise argparse.ArgumentTypeError(f'a section range may contain at most {TTS_MAX_SECTIONS} sections')
     return range(start, end + 1)
 
 
@@ -114,7 +111,7 @@ def main():
     parser.add_argument('--test', action='store_true', help='Run all test suites before building if --build is also given')
     parser.add_argument('--eudic-exe', type=input_path, help='Override the Eudic executable for --eudic-test')
     parser.add_argument('--section', type=section_range, metavar='N|START-END',
-                        help=f'1-based line number or inclusive range (up to {TTS_MAX_SECTIONS}) for --gen-tts')
+                        help='1-based line number or inclusive range for --gen-tts')
 
     parser.add_argument('--section-break', type=int, metavar='SECONDS',
                         help='Seconds between TTS sections (default: 0; not added to batch pauses)')
