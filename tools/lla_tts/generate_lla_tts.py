@@ -6,14 +6,18 @@ import time
 import asyncio
 import re
 import argparse
+import hashlib
+import json
 from array import array
 from contextlib import contextmanager
 from datetime import timedelta
 from pathlib import Path
-from shutil import copyfile
+from shutil import copyfile, rmtree
 import subprocess
 import sys
-from tempfile import TemporaryDirectory, mkdtemp
+from tempfile import NamedTemporaryFile, TemporaryDirectory, mkdtemp
+from types import SimpleNamespace
+from zipfile import BadZipFile, ZipFile
 
 TOOLS_DIR = Path(__file__).resolve().parents[1]
 if str(TOOLS_DIR) not in sys.path:
@@ -71,6 +75,9 @@ PAUSE_AFTER = {"PHRASE": 1500, "THESPROPFORM": 1000, "EXAMPLE": 500}
 PAUSE_AFTER_TOPIC = 2000
 PAUSE_MARKER = '\x1e'
 SAMPLE_RATE = 24000
+TTS_RATE = "-20%"
+TTS_VOLUME = "+0%"
+CHECKPOINT_VERSION = 1
 V1_INPUT_NAMES = ('extracted_lla.txt',)
 
 
@@ -360,8 +367,73 @@ def log_tts_timing(label, totals, phase, *, report=False, stream_timing=None, fi
             print(f'TTS timing: {label}: {elapsed:.2f}s, {result}{details}', flush=True)
 
 
+def checkpoint_directory(root, section, plan, keep_edge_silence):
+    # Independent of the command's section range and final delivery directory.
+    settings = [CHECKPOINT_VERSION, section, plan, use_voice, TTS_RATE, TTS_VOLUME,
+                '+0Hz', SAMPLE_RATE, 's16le-mono', keep_edge_silence]
+    fingerprint = hashlib.sha256(json.dumps(settings, ensure_ascii=False).encode('utf-8')).hexdigest()
+    return root / f'{section:04d}' / fingerprint
+
+
+def validate_segment(speech, cues, text):
+    if not speech or len(speech) % 2 or not any(abs(sample) > 130 for sample in array('h', speech)):
+        raise ValueError('Segment has no audible PCM')
+    def normalize(value):
+        return re.sub(r'\W+', '', value.casefold())
+
+    duration = timedelta(seconds=(len(speech) // 2) / SAMPLE_RATE)
+    if any(not isinstance(cue.content, str) for cue in cues):
+        raise ValueError('Invalid segment subtitle text')
+    # Match the assembly path: ignore cues outside the decoded speech interval.
+    audible_cues = [cue for cue in cues if max(timedelta(0), cue.start) < min(cue.end, duration)]
+    if not audible_cues or normalize(''.join(cue.content for cue in audible_cues)) != normalize(text):
+        raise ValueError('Segment subtitles are incomplete or invalid')
+
+
+def load_segment_checkpoint(path, text):
+    try:
+        with ZipFile(path) as archive:
+            speech = archive.read('speech.pcm')
+            metadata = json.loads(archive.read('cues.json'))
+        if metadata['key'] != path.parent.name or metadata['segment'] != path.name:
+            raise ValueError('Checkpoint identity mismatch')
+        cues = [SimpleNamespace(start=timedelta(microseconds=start),
+                                end=timedelta(microseconds=end), content=content)
+                for start, end, content in metadata['cues']]
+        validate_segment(speech, cues, text)
+        return speech, cues
+    except FileNotFoundError:
+        return None
+    except (BadZipFile, ValueError, TypeError, KeyError, OverflowError, EOFError, RuntimeError) as error:
+        print(f'Ignoring invalid segment checkpoint {path.name}: {error}', flush=True)
+        return None
+
+
+def save_segment_checkpoint(path, speech, cues, text):
+    validate_segment(speech, cues, text)
+    microsecond = timedelta(microseconds=1)
+    metadata = {'key': path.parent.name, 'segment': path.name,
+                'cues': [(cue.start // microsecond, cue.end // microsecond, cue.content) for cue in cues]}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    # One atomic file contains both decoded audio and exact (unrounded) cue times.
+    staged = None
+    try:
+        with NamedTemporaryFile(dir=path.parent, prefix='.segment-', suffix='.tmp', delete=False) as stream:
+            staged = Path(stream.name)
+            with ZipFile(stream, 'w') as archive:
+                archive.writestr('speech.pcm', speech)
+                archive.writestr('cues.json', json.dumps(metadata, ensure_ascii=False))
+            stream.flush()
+            os.fsync(stream.fileno())
+        move_with_retry(staged, path, replace=True)
+    finally:
+        if staged is not None:
+            staged.unlink(missing_ok=True)
+
+
 def synthesize_section(source, section, output, pause_cache, *, plan_only=False, keep_edge_silence=False,
-                       delivery_dir=None, skip_empty=False, name_from_title=False, first_audio_wait=None):
+                       delivery_dir=None, skip_empty=False, name_from_title=False, first_audio_wait=None,
+                       checkpoint_root=None):
     title, plan = plan_section(source, section, skip_empty=skip_empty)
     if not plan:
         return None
@@ -394,6 +466,8 @@ def synthesize_section(source, section, output, pause_cache, *, plan_only=False,
     incomplete_audio = getattr(edge_tts.exceptions, 'IncompleteAudio', no_audio)
     retryable = (ClientError, TimeoutError, no_audio, incomplete_audio, subprocess.CalledProcessError)
 
+    checkpoint = (checkpoint_directory(checkpoint_root, section, plan, keep_edge_silence)
+                  if checkpoint_root is not None else None)
     with TemporaryDirectory(dir=output) as directory:
         temporary = Path(directory)
         timings = {'edge': 0.0, 'local': 0.0, 'backoff': 0.0}
@@ -403,33 +477,45 @@ def synthesize_section(source, section, output, pause_cache, *, plan_only=False,
         subtitles = edge_tts.SubMaker()
         inserted_at = []
         for index, (text, pause) in enumerate(plan, 1):
-            print(f'Synthesizing section {section}, segment {index}/{len(plan)}', flush=True)
-            segment = temporary / 'speech.mp3'
-            if first_audio_wait is not None:
-                first_audio_wait['segments'] += 1
-            for attempt in range(3):
-                try:
-                    label = f'section {section}, segment {index}/{len(plan)}, script attempt {attempt + 1}/3'
-                    stream_timing = {}
-                    with log_tts_timing(f'{label}, {len(text)} chars, Edge TTS wait', timings, 'edge',
-                                        report=True, stream_timing=stream_timing, first_audio_wait=first_audio_wait):
-                        cues = text_to_mp3(text, segment, None, use_voice, '-20%', '+0%',
-                                           stream_timing=stream_timing).cues
-                    with log_tts_timing(f'{label}, local decode', timings, 'local'):
-                        speech = decode_pcm(segment)
-                        if not speech:
-                            raise no_audio('Decoded segment contains no audio')
-                    print(f'TTS audio: {label}, duration {len(speech) / (2 * SAMPLE_RATE):.2f}s', flush=True)
-                    break
-                except retryable as error:
-                    if attempt == 2:
-                        print(f'TTS timing summary (failed): section {section}, '
-                              f'Edge TTS wait {timings["edge"]:.2f}s, local audio {timings["local"]:.2f}s, '
-                              f'script retry waits {timings["backoff"]:.2f}s', flush=True)
-                        raise RuntimeError(f'Edge TTS failed for section {section}, segment {index}: {error}') from error
-                    with log_tts_timing(f'{label}, script retry wait ({2 ** attempt}s scheduled)',
-                                        timings, 'backoff', report=True):
-                        time.sleep(2 ** attempt)
+            segment_path = checkpoint / f'{index:04d}.zip' if checkpoint is not None else None
+            cached = None
+            if segment_path is not None:
+                with log_tts_timing(f'section {section}, segment {index}, checkpoint lookup', timings, 'local'):
+                    cached = load_segment_checkpoint(segment_path, text)
+            if cached is not None:
+                speech, cues = cached
+                print(f'Reusing cached segment {index}/{len(plan)} for section {section}', flush=True)
+            else:
+                print(f'Synthesizing section {section}, segment {index}/{len(plan)}', flush=True)
+                segment = temporary / 'speech.mp3'
+                if first_audio_wait is not None:
+                    first_audio_wait['segments'] += 1
+                for attempt in range(3):
+                    try:
+                        label = f'section {section}, segment {index}/{len(plan)}, script attempt {attempt + 1}/3'
+                        stream_timing = {}
+                        with log_tts_timing(f'{label}, {len(text)} chars, Edge TTS wait', timings, 'edge',
+                                            report=True, stream_timing=stream_timing, first_audio_wait=first_audio_wait):
+                            cues = text_to_mp3(text, segment, None, use_voice, TTS_RATE, TTS_VOLUME,
+                                               stream_timing=stream_timing).cues
+                        with log_tts_timing(f'{label}, local decode', timings, 'local'):
+                            speech = decode_pcm(segment)
+                            if not speech:
+                                raise no_audio('Decoded segment contains no audio')
+                        print(f'TTS audio: {label}, duration {len(speech) / (2 * SAMPLE_RATE):.2f}s', flush=True)
+                        break
+                    except retryable as error:
+                        if attempt == 2:
+                            print(f'TTS timing summary (failed): section {section}, '
+                                  f'Edge TTS wait {timings["edge"]:.2f}s, local audio {timings["local"]:.2f}s, '
+                                  f'script retry waits {timings["backoff"]:.2f}s', flush=True)
+                            raise RuntimeError(f'Edge TTS failed for section {section}, segment {index}: {error}') from error
+                        with log_tts_timing(f'{label}, script retry wait ({2 ** attempt}s scheduled)',
+                                            timings, 'backoff', report=True):
+                            time.sleep(2 ** attempt)
+                if segment_path is not None:
+                    with log_tts_timing(f'section {section}, segment {index}, checkpoint', timings, 'local'):
+                        save_segment_checkpoint(segment_path, speech, cues, text)
             with log_tts_timing(f'section {section}, segment {index}, local assembly', timings, 'local'):
                 trimmed = 0
                 if not keep_edge_silence:
@@ -473,6 +559,14 @@ def synthesize_section(source, section, output, pause_cache, *, plan_only=False,
             releases = [(path, output / path.name) for path in checks]
             releases.extend([(staged_lrc, delivery / staged_lrc.name), (staged_mp3, mp3)])
             publish_section_outputs(releases, output / f'.{name}.lock')
+            if checkpoint is not None and checkpoint.exists():
+                try:
+                    rmtree(checkpoint)
+                    if not any(checkpoint.parent.iterdir()):
+                        checkpoint.parent.rmdir()
+                except OSError as error:
+                    # Published outputs are valid even if checkpoint cleanup fails.
+                    print(f'TTS checkpoint cleanup: {error}', flush=True)
         print(f'TTS timing summary: section {section}, '
               f'Edge TTS wait {timings["edge"]:.2f}s, local audio {timings["local"]:.2f}s, '
               f'script retry waits {timings["backoff"]:.2f}s', flush=True)
@@ -492,7 +586,8 @@ def generate_v1_section(source, section, build_dir, range_label=None, *, first_a
         delivery_dir = delivery_dir / range_label
     mp3 = synthesize_section(source, section, output, build_dir / 'pause-mp3', keep_edge_silence=True,
                              delivery_dir=delivery_dir,
-                             skip_empty=True, name_from_title=True, first_audio_wait=first_audio_wait)
+                             skip_empty=True, name_from_title=True, first_audio_wait=first_audio_wait,
+                             checkpoint_root=build_dir / 'segment-checkpoints' / source.stem)
     if mp3 is None:
         print(f'Section {section} has no PHRASE entries in {source.name}. Skipped.')
         return

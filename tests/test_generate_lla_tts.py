@@ -1,4 +1,6 @@
 from contextlib import redirect_stderr, redirect_stdout
+from datetime import timedelta
+from types import SimpleNamespace
 from io import StringIO
 from pathlib import Path
 import runpy
@@ -120,6 +122,158 @@ class GenerateLlaTtsTests(unittest.TestCase):
                 result = synthesize(None, 1, output, output, keep_edge_silence=True)
             self.assertEqual(result.read_bytes(), b'\0' * 8)
         self.assertEqual([call.args[0] for call in speech.call_args_list], ['First', 'Second', 'Second', 'Second'])
+
+    def test_run_gen_tts_resumes_segments_across_ranges(self):
+        class NoAudio(Exception):
+            pass
+
+        class SubMaker:
+            def __init__(self):
+                self.cues = []
+
+            def feed(self, msg):
+                self.cues.append(SimpleNamespace(
+                    start=timedelta(microseconds=msg['offset'] // 10),
+                    end=timedelta(microseconds=(msg['offset'] + msg['duration']) // 10),
+                    content=msg['text']))
+
+            def get_srt(self):
+                return repr([(cue.start, cue.end, cue.content) for cue in self.cues])
+
+        root = Path(__file__).resolve().parents[1]
+        script = root / 'tools/lla_tts/generate_lla_tts.py'
+        main = runpy.run_path(str(root / 'run.py'))['main']
+        edge = Mock(SubMaker=SubMaker)
+        edge.exceptions.NoAudioReceived = NoAudio
+        edge.exceptions.IncompleteAudio = NoAudio
+        lrc = Mock()
+        lrc.srt_to_lrc.side_effect = lambda srt, path: path.write_bytes(srt.read_bytes())
+        check = Mock()
+
+        def audit(mp3, **kwargs):
+            report = mp3.with_suffix('.pauses.json')
+            report.write_text(repr(kwargs), encoding='utf-8')
+            return report
+
+        check.audit_v1.side_effect = audit
+        with patch.dict(sys.modules, {'srt_to_lrc': lrc}):
+            tts = load_generator(script)
+        plan = [(f'Segment {n}', 500) for n in range(1, 13)]
+        calls = []
+        failing = True
+
+        def synth(text, path, *_args, **_kwargs):
+            calls.append(text)
+            path.write_bytes(b'partial audio')
+            if failing and text == 'Segment 11':
+                raise NoAudio('stream disconnected')
+            # Distinct audio lengths and fractional-ms cue times detect offset drift.
+            n = int(text.split()[-1])
+            path.write_bytes(b'\x00\x10' * (2400 + n * 24))
+            return SimpleNamespace(cues=[SimpleNamespace(
+                start=timedelta(microseconds=123),
+                end=timedelta(milliseconds=90), content=text)])
+
+        def encode(*args, pcm):
+            args[-1].write_bytes(pcm)
+
+        module = SimpleNamespace(generate_v1_section=tts['generate_v1_section'])
+        with tempfile.TemporaryDirectory() as temporary:
+            base = Path(temporary)
+            source = base / 'extracted_lla.txt'
+            source.write_text('Heading@@PHRASE0@@word\n' * 3, encoding='utf-8')
+
+            def run(workspace, spec):
+                with patch.dict(main.__globals__, {'ROOT': workspace, 'sleep': Mock()}), \
+                        patch.object(sys, 'argv', ['run.py', '--gen-tts', str(source), '--section', spec]), \
+                        redirect_stdout(StringIO()) as printed, redirect_stderr(StringIO()):
+                    result = main()
+                return result, printed.getvalue()
+
+            with patch.dict(tts['synthesize_section'].__globals__, {
+                'plan_section': lambda _source, section, **kwargs: (
+                    f'Heading {section}', plan if section == 1 else []),
+                'load_pauses': lambda *_: {500: b'\0' * 24000},
+                'text_to_mp3': synth, 'decode_pcm': Path.read_bytes, 'ffmpeg': encode,
+            }), patch.dict(sys.modules, {
+                'aiohttp': Mock(ClientError=ConnectionError), 'edge_tts': edge,
+                'check_lla_tts': check, 'generate_lla_tts': module,
+            }), patch.object(sys, 'path', list(sys.path)), patch('time.sleep'):
+                resumed = base / 'resumed'
+                self.assertEqual(run(resumed, '1-2')[0], 1)
+                self.assertEqual(calls, [text for text, _ in plan[:10]] + ['Segment 11'] * 3)
+                self.assertFalse(list((resumed / 'build/LLA/TTS').rglob('*.mp3')))
+                failing = False
+                calls.clear()
+                result, log = run(resumed, '1-3')
+                self.assertEqual(result, 0)
+                self.assertEqual(calls, ['Segment 11', 'Segment 12'])
+                self.assertIn('across 2 attempted segment(s)', log)
+                self.assertEqual(log.count('Reusing cached segment'), 10)
+                clean = base / 'clean'
+                calls.clear()
+                self.assertEqual(run(clean, '1-3')[0], 0)
+                self.assertEqual(calls, [text for text, _ in plan])
+                for suffix in ('.mp3', '.lrc', '.srt', '.pauses.json', '.txt'):
+                    a = next((resumed / 'build/LLA').rglob(f'0001-Heading 1{suffix}'))
+                    b = next((clean / 'build/LLA').rglob(f'0001-Heading 1{suffix}'))
+                    self.assertEqual(a.read_bytes(), b.read_bytes(), suffix)
+                self.assertFalse(list((resumed / 'build/LLA/segment-checkpoints').rglob('*.zip')))
+                # A final publish failure must not lose already validated speech.
+                publish_failure = base / 'publish-failure'
+                calls.clear()
+                with patch.dict(tts['synthesize_section'].__globals__, {
+                    'publish_section_outputs': Mock(side_effect=PermissionError('output busy')),
+                }):
+                    self.assertEqual(run(publish_failure, '1-2')[0], 1)
+                self.assertEqual(calls, [text for text, _ in plan])
+                self.assertEqual(len(list((publish_failure / 'build/LLA/segment-checkpoints').rglob('*.zip'))), 12)
+                calls.clear()
+                self.assertEqual(run(publish_failure, '1-3')[0], 0)
+                self.assertEqual(calls, [])
+                self.assertFalse(list((publish_failure / 'build/LLA/segment-checkpoints').rglob('*.zip')))
+
+    def test_segment_checkpoint_validates_audio_metadata_and_settings(self):
+        script = Path(__file__).resolve().parents[1] / 'tools/lla_tts/generate_lla_tts.py'
+        with patch.dict(sys.modules, {'srt_to_lrc': Mock()}):
+            tts = load_generator(script)
+        directory = tts['checkpoint_directory']
+        save = tts['save_segment_checkpoint']
+        load = tts['load_segment_checkpoint']
+        speech = b'\x00\x10' * 2400
+        cues = [SimpleNamespace(start=timedelta(microseconds=123),
+                                end=timedelta(milliseconds=90), content='First')]
+        plan = [('First', 500)]
+        with tempfile.TemporaryDirectory() as temporary, redirect_stdout(StringIO()):
+            root = Path(temporary)
+            cache = directory(root, 1, plan, True)
+            path = cache / '0001.zip'
+            save(path, speech, cues, 'First')
+            self.assertEqual(load(path, 'First'), (speech, cues))
+            self.assertIsNone(load(path, 'Different'))
+            different_segment = cache / '0002.zip'
+            different_segment.write_bytes(path.read_bytes())
+            self.assertIsNone(load(different_segment, 'First'))
+            for changed in (
+                directory(root, 2, plan, True),
+                directory(root, 1, [('Changed', 500)], True),
+                directory(root, 1, [('First', 1000)], True),
+                directory(root, 1, plan, False),
+            ):
+                self.assertNotEqual(cache, changed)
+                self.assertIsNone(load(changed / path.name, 'First'))
+            for key, value in (('use_voice', 'DifferentVoice'), ('TTS_RATE', '+0%'),
+                               ('TTS_VOLUME', '+5%'), ('CHECKPOINT_VERSION', 2)):
+                with patch.dict(directory.__globals__, {key: value}):
+                    self.assertNotEqual(cache, directory(root, 1, plan, True))
+            path.write_bytes(b'broken checkpoint')
+            self.assertIsNone(load(path, 'First'))
+            with self.assertRaisesRegex(ValueError, 'no audible PCM'):
+                save(path, b'\0' * 4800, cues, 'First')
+            self.assertEqual(path.read_bytes(), b'broken checkpoint')
+            save(path, speech, cues, 'First')
+            self.assertEqual(load(path, 'First'), (speech, cues))
+            self.assertFalse(list(cache.glob('*.tmp')))
 
     def test_run_gen_tts_requires_a_positive_section_and_dispatches_v1(self):
         root = Path(__file__).resolve().parents[1]
@@ -283,12 +437,14 @@ class GenerateLlaTtsTests(unittest.TestCase):
                     synthesize.assert_called_with(source, 100, build / 'segmented-mp3' / stem,
                                                   build / 'pause-mp3', keep_edge_silence=True,
                                                   delivery_dir=build / 'TTS' / stem, skip_empty=True,
-                                                  name_from_title=True, first_audio_wait=None)
+                                                  name_from_title=True, first_audio_wait=None,
+                                                  checkpoint_root=build / 'segment-checkpoints' / stem)
                     generate(source, 961, build, range_label='0961-0970')
                     synthesize.assert_called_with(source, 961, build / 'segmented-mp3' / stem,
                                                   build / 'pause-mp3', keep_edge_silence=True,
                                                   delivery_dir=build / 'TTS' / stem / '0961-0970',
-                                                  skip_empty=True, name_from_title=True, first_audio_wait=None)
+                                                  skip_empty=True, name_from_title=True, first_audio_wait=None,
+                                                  checkpoint_root=build / 'segment-checkpoints' / stem)
 
     def test_uncut_section_keeps_edge_silence_and_writes_separate_output(self):
         script = Path(__file__).resolve().parents[1] / "tools/lla_tts/generate_lla_tts.py"
