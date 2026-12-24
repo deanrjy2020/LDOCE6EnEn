@@ -16,7 +16,7 @@ BACKEND = ROOT / 'tools/lla_tts/azure_tts_backend.py'
 
 
 class AzureTtsTests(unittest.TestCase):
-    def make_sdk(self, *, canceled=False, words_only=False):
+    def make_sdk(self, *, canceled=False, words_only=False, boundary_text='A & B.'):
         sdk = Mock()
         sdk.SpeechSynthesisBoundaryType.Sentence = 'sentence'
         sdk.SpeechSynthesisBoundaryType.Word = 'word'
@@ -27,10 +27,10 @@ class AzureTtsTests(unittest.TestCase):
         def get_result():
             boundary = synth.synthesis_word_boundary.connect.call_args.args[0]
             boundary(SimpleNamespace(audio_offset=1000000, duration=timedelta(seconds=1),
-                                     text='A & B.', boundary_type='word'))
+                                     text=boundary_text, boundary_type='word'))
             if not words_only:
                 boundary(SimpleNamespace(audio_offset=1000000, duration=timedelta(seconds=1),
-                                         text='A & B.', boundary_type='sentence'))
+                                         text=boundary_text, boundary_type='sentence'))
             synth.synthesizing.connect.call_args.args[0](SimpleNamespace(result=result))
             if canceled:
                 return SimpleNamespace(reason='Canceled', cancellation_details=SimpleNamespace(error_code='TooManyRequests'))
@@ -68,6 +68,13 @@ class AzureTtsTests(unittest.TestCase):
                 self.assertEqual(list(voice)[0].attrib['rate'], '-20%')
                 self.assertEqual(list(voice)[0].text, 'A & B.')
                 self.assertTrue({'first_audio', 'last_audio', 'stream_complete'} <= timing.keys())
+
+    def test_xml_entities_in_returned_subtitles(self):
+        with tempfile.TemporaryDirectory() as directory:
+            sdk, _ = self.make_sdk(boundary_text='A &amp; B &lt; C &gt; D.')
+            result = self.call_backend(sdk, Path(directory) / 'speech.mp3', {})
+            self.assertEqual(result.cues[0].content, 'A & B < C > D.')
+            self.assertEqual(result.word_cues[0].content, 'A & B < C > D.')
 
     def test_provider_specific_pause_plan(self):
         script = ROOT / 'tools/lla_tts/generate_lla_tts.py'

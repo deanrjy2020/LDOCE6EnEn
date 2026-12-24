@@ -5,7 +5,7 @@ import time
 from datetime import timedelta
 from pathlib import Path
 from types import SimpleNamespace
-from xml.sax.saxutils import escape, quoteattr
+from xml.sax.saxutils import escape, quoteattr, unescape
 
 
 def plan_to_mp3(plan, output_mp3, output_srt, voice, rate, volume, *, stream_timing=None):
@@ -36,7 +36,7 @@ def _synthesize(body, output_mp3, output_srt, voice, rate, volume, *, stream_tim
     def boundary(event):
         start = timedelta(microseconds=event.audio_offset / 10)
         if event.duration > timedelta(0):
-            cue = SimpleNamespace(start=start, end=start + event.duration, content=event.text)
+            cue = SimpleNamespace(start=start, end=start + event.duration, content=unescape(event.text))
             if event.boundary_type == sdk.SpeechSynthesisBoundaryType.Sentence:
                 sentences.append(cue)
             elif event.boundary_type == sdk.SpeechSynthesisBoundaryType.Word:
