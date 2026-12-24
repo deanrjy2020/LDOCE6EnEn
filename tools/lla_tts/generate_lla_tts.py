@@ -72,6 +72,7 @@ BEFORE_EXAMPLE_BREAK = '\n\n'
 END_SECTION_BREAK = '\n\n'
 SECTION_FOOTER = "That's all for this topic."
 PAUSE_AFTER = {"PHRASE": 1500, "THESPROPFORM": 1000, "EXAMPLE": 500}
+AZURE_PAUSE_AFTER = {"PHRASE": 2140, "THESPROPFORM": 1640, "EXAMPLE": 675}
 PAUSE_AFTER_TOPIC = 2000
 PAUSE_MARKER = '\x1e'
 SAMPLE_RATE = 24000
@@ -81,13 +82,13 @@ CHECKPOINT_VERSION = 1
 V1_INPUT_NAMES = ('extracted_lla.txt',)
 
 
-def add_pause_markers(line):
+def add_pause_markers(line, *, pause_after=PAUSE_AFTER):
     fields = re.split(r"(?=@@(?:PHRASE\d+|THESPROPFORM\d+|EXAMPLE\d+|DEFINE|GLOSS|VARIANT)@@)", line)
     marked = [fields[0]]
     for field in fields[1:]:
         tag = field.split('@@', 2)[1].rstrip('0123456789')
         marked.append(field)
-        pause = PAUSE_AFTER.get(tag, 0)
+        pause = pause_after.get(tag, 0)
         if pause:
             marked.append(f'{PAUSE_MARKER}{pause}{PAUSE_MARKER}')
     return ''.join(marked)
@@ -110,7 +111,7 @@ def _replace_indexed_tag(line: str, tag: str, label: str, before_break: str, max
     return replaced
 
 
-def read_n_lines_from_lla(path: str, start_line: int, n: int, *, mark_pauses=False) -> tuple[str, str]:
+def read_n_lines_from_lla(path: str, start_line: int, n: int, *, mark_pauses=False, pause_after=PAUSE_AFTER) -> tuple[str, str]:
     """
     Read n lines starting from start_line (1-based index).
     Return (raw_text, processed_text)
@@ -142,7 +143,7 @@ def read_n_lines_from_lla(path: str, start_line: int, n: int, *, mark_pauses=Fal
             if "/" in line:
                 raise ValueError(f"Unreplaced slash at line {line_num}: {line}")
             if mark_pauses:
-                line = add_pause_markers(line)
+                line = add_pause_markers(line, pause_after=pause_after)
 
             # 替换 PHRASE<n> (最多 14 个, 即 0 ~ 13)
             line = _replace_indexed_tag(line, "PHRASE", "Phrase", BEFORE_PHRASE_BREAK, 13, line_num)
@@ -235,8 +236,8 @@ def text_to_mp3(
     # )
 
 
-def plan_section(source, section, *, skip_empty=False):
-    raw, text = read_n_lines_from_lla(source, section, 1, mark_pauses=True)
+def plan_section(source, section, *, skip_empty=False, pause_after=PAUSE_AFTER):
+    raw, text = read_n_lines_from_lla(source, section, 1, mark_pauses=True, pause_after=pause_after)
     if not raw and (not skip_empty or text == SECTION_FOOTER):
         raise ValueError(f'Section {section} does not exist in {source}')
     title = raw.split('@@', 1)[0]
@@ -573,13 +574,106 @@ def synthesize_section(source, section, output, pause_cache, *, plan_only=False,
         return mp3
 
 
-def generate_v1_section(source, section, build_dir, range_label=None, *, first_audio_wait=None):
+def synthesize_azure_section(source, section, output, delivery, *, first_audio_wait=None):
+    """One Azure SSML request per section; no local pause or segment assembly."""
+    from azure_tts_backend import plan_to_mp3
+    from edge_tts import SubMaker
+
+    title, plan = plan_section(source, section, skip_empty=True, pause_after=AZURE_PAUSE_AFTER)
+    if not plan:
+        return None
+    filename_title = re.sub(r' */ *', ' ', title)
+    if not filename_title.strip() or re.search(r'[<>:"\\|?*\x00-\x1f]', filename_title):
+        raise ValueError(f'Section {section} title cannot be used as a filename: {title!r}')
+    name = f'{section:04d}-{filename_title}'
+    output.mkdir(parents=True, exist_ok=True)
+    delivery.mkdir(parents=True, exist_ok=True)
+    full_text = ' '.join(text for text, _ in plan)
+    timings = {'edge': 0.0, 'local': 0.0, 'backoff': 0.0}
+    stream_timing = {}
+    with TemporaryDirectory(dir=output) as directory:
+        temporary = Path(directory)
+        raw = temporary / 'speech.mp3'
+        print(f'Synthesizing section {section}, Azure single request ({len(plan)} planned segments)', flush=True)
+        if first_audio_wait is not None:
+            first_audio_wait['segments'] += 1
+        with log_tts_timing(f'section {section}, {len(full_text)} chars, Azure TTS wait',
+                            timings, 'edge', report=True, stream_timing=stream_timing,
+                            first_audio_wait=first_audio_wait):
+            result = plan_to_mp3(plan, raw, None, use_voice, TTS_RATE, TTS_VOLUME,
+                                 stream_timing=stream_timing)
+        with log_tts_timing(f'section {section}, local encode, check and save', timings, 'local', report=True):
+            speech = decode_pcm(raw)
+            cues = result.cues
+            try:
+                validate_segment(speech, cues, full_text)
+            except ValueError:
+                # A service sentence boundary can omit part of the SSML text.
+                # Word boundaries are safe only if they cover all spoken text.
+                cues = result.word_cues
+                validate_segment(speech, cues, full_text)
+            duration = timedelta(seconds=len(speech) / (2 * SAMPLE_RATE))
+            subtitles = SubMaker()
+            previous = timedelta(0)
+            for cue in cues:
+                start, end = max(timedelta(0), cue.start), min(duration, cue.end)
+                if start >= end or start < previous:
+                    raise ValueError('Azure subtitle timestamps are invalid')
+                previous = start
+                subtitles.feed({'type': 'SentenceBoundary',
+                                'offset': round(start / timedelta(microseconds=1)) * 10,
+                                'duration': round((end - start) / timedelta(microseconds=1)) * 10,
+                                'text': cue.content})
+            staged_mp3 = temporary / f'{name}.mp3'
+            staged_txt = temporary / f'{name}.txt'
+            staged_srt = temporary / f'{name}.srt'
+            staged_lrc = temporary / f'{name}.lrc'
+            staged_report = temporary / f'{name}.azure.json'
+            ffmpeg('-f', 's16le', '-ar', str(SAMPLE_RATE), '-ac', '1', '-i', 'pipe:0',
+                   '-c:a', 'libmp3lame', staged_mp3, pcm=speech)
+            if len(decode_pcm(staged_mp3)) != len(speech):
+                raise ValueError('Azure final audio duration differs after encoding')
+            save_text(staged_txt, '\n\n'.join(
+                f'[Segment {index}, {pause} ms after]\n{text}'
+                for index, (text, pause) in enumerate(plan, 1)) + '\n')
+            save_text(staged_srt, subtitles.get_srt())
+            srt_to_lrc.srt_to_lrc(staged_srt, staged_lrc)
+            save_text(staged_report, json.dumps({
+                'provider': 'azure', 'requests': 1, 'planned_break_ms': [p for _, p in plan],
+                'audio_duration_ms': round(duration.total_seconds() * 1000), 'subtitle_cues': len(cues),
+                'subtitle_coverage': 'complete',
+            }, indent=2) + '\n')
+            if not staged_lrc.stat().st_size:
+                raise ValueError('Azure LRC is empty')
+            mp3 = delivery / staged_mp3.name
+            releases = [(path, output / path.name) for path in (staged_txt, staged_srt, staged_report)]
+            releases.extend([(staged_lrc, delivery / staged_lrc.name), (staged_mp3, mp3)])
+            publish_section_outputs(releases, output / f'.{name}.lock')
+        print(f'TTS timing summary: section {section}, Azure TTS wait {timings["edge"]:.2f}s, '
+              f'local audio {timings["local"]:.2f}s, requests 1', flush=True)
+        return mp3
+
+
+def generate_v1_section(source, section, build_dir, range_label=None, *, first_audio_wait=None, provider="edge"):
     if source.name not in V1_INPUT_NAMES:
         raise ValueError(f'Expected one of: {", ".join(V1_INPUT_NAMES)}')
     if not source.is_file():
         raise ValueError(f'LLA input file does not exist: {source}')
     if section < 1:
         raise ValueError('Section must be a positive line number')
+    if provider == 'azure':
+        build_dir = build_dir.with_name(build_dir.name + '-azure')
+        output = build_dir / 'segmented-mp3' / source.stem
+        delivery = build_dir / 'TTS' / source.stem
+        if range_label is not None:
+            delivery = delivery / range_label
+        mp3 = synthesize_azure_section(source, section, output, delivery, first_audio_wait=first_audio_wait)
+        if mp3 is not None:
+            print(f'MP3: {mp3}')
+            print(f'LRC: {mp3.with_suffix(".lrc")}')
+        return mp3
+    if provider != 'edge':
+        raise ValueError(f'Unknown TTS provider: {provider}')
     output = build_dir / 'segmented-mp3' / source.stem
     delivery_dir = build_dir / 'TTS' / source.stem
     if range_label is not None:

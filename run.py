@@ -113,6 +113,8 @@ def main():
     parser.add_argument('--section', type=section_range, metavar='N|START-END',
                         help='1-based line number or inclusive range for --gen-tts')
 
+    parser.add_argument('--tts-provider', choices=('edge', 'azure'),
+                        help='TTS backend (default: edge); Azure uses whole-section SSML with separate output')
     parser.add_argument('--section-break', type=int, metavar='SECONDS',
                         help='Seconds between TTS sections (default: 0; not added to batch pauses)')
     parser.add_argument('--batch-break', type=int, metavar='SECONDS',
@@ -129,6 +131,8 @@ def main():
         parser.error('--update-md5 requires --build')
     if args.eudic_exe is not None and not args.eudic_test:
         parser.error('--eudic-exe requires --eudic-test')
+    if args.tts_provider is not None and args.gen_tts is None:
+        parser.error('--tts-provider requires --gen-tts')
     if args.section is not None and args.gen_tts is None:
         parser.error('--section requires --gen-tts')
     for option, seconds in (('--section-break', args.section_break), ('--batch-break', args.batch_break)):
@@ -156,6 +160,7 @@ def main():
         sys.path.insert(0, str(ROOT / 'tools/lla_tts'))
         from generate_lla_tts import generate_v1_section
 
+        provider_options = {'provider': args.tts_provider} if args.tts_provider == 'azure' else {}
         section_break = args.section_break or 0
         batch_break = TTS_BATCH_PAUSE_SECONDS if args.batch_break is None else args.batch_break
         range_label = f'{args.section.start:04d}-{args.section.stop - 1:04d}' if len(args.section) > 1 else None
@@ -164,7 +169,7 @@ def main():
         for index, section in enumerate(args.section, start=1):
             try:
                 generate_v1_section(args.gen_tts, section, ROOT / 'build/LLA', range_label=range_label,
-                                    first_audio_wait=first_audio_wait)
+                                    first_audio_wait=first_audio_wait, **provider_options)
             except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as error:
                 print(f'--gen-tts: section {section} failed: {error}', file=sys.stderr)
                 exit_code = 1
